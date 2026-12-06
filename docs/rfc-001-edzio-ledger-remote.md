@@ -108,9 +108,9 @@ export function mount(el: HTMLElement, props: MountProps): Unmount;
 | Contract | exported claims valid in `jsonschema` and `ajv`; generated types compile against fixtures; pointer `contract` matches the package | pytest (EDZIO), Rstest, `tsc` | host CI and remote CI | < 20 s |
 | Federation | both containers built for real: names, exposes, who owns React, ASCII bundles, `ledger-format` shared at `^2.0.0` and not a singleton | Rstest federation config | remote CI | < 60 s |
 | Consumers | the React 19 shell (`shell/`, lends one React) and the plain host (no React) in Chrome at 1440 and 375, en and pl: every published claim, no sideways scroll, axe with colour contrast; the skew test (the shell offers `ledger-format` 1.4.0, the remote needs 2.x → own copy, read from the share scope and logged) | Playwright (`scripts/consumers.mjs`) | remote CI | < 60 s |
-| End to end | host + remote in Chrome at 1440 and 375: up, down, slow, broken, contract mismatch | Playwright | pre-production: the remote's preview deploy against a local host build | < 3 min |
-| Real broken release | a deliberately broken build at `/v0.0.0-broken/` with a pointer the live host is aimed at in a preview; the refusal recorded | Playwright, recorded | pre-production, once per contract major | manual trigger |
-| Synthetic check | live pequ.dev: mounted?, which release, how long | scheduled GitHub Actions + Playwright, opens an issue on failure; runbook in the repo | production, every 6 h | < 2 min |
+| End to end | host + remote in Chrome at 1440 and 375: up, down, slow, broken, contract mismatch | Playwright (`npm run ledger:e2e` on the host) | host CI, against the host's fresh build and the live pointer | < 3 min |
+| Real broken release | a deliberately broken build at `/preview/v0.0.0-broken/` (manifest changed after its sha256 was taken; `scripts/preview-broken.mjs`) with `/preview/contract-1.json`; the live host aimed at the preview path refuses it with `integrity`, recorded | Playwright (`ledger:synthetic --remote … --expect integrity` on the host) | production host, once per contract major | manual trigger |
+| Synthetic check | live pequ.dev: mounted?, which release, how long | scheduled GitHub Actions + Playwright, opens an issue on failure; [runbook](runbook-synthetic-check.md) | production, every 6 h | < 2 min |
 
 Lint policy as Redpanda Console does it: no real-time waits or polling loops in tests, no wall clock, no
 unreasoned skips, reasons on every suppression, no `@ts-ignore`.
