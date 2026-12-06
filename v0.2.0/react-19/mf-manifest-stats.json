@@ -1,0 +1,159 @@
+{
+  "id": "edzio_ledger_react19",
+  "name": "edzio_ledger_react19",
+  "metaData": {
+    "name": "edzio_ledger_react19",
+    "globalName": "edzio_ledger_react19",
+    "buildInfo": {
+      "buildVersion": "0.2.0",
+      "buildName": "edzio-ledger"
+    },
+    "publicPath": "auto",
+    "remoteEntry": {
+      "name": "embedded.js",
+      "path": "",
+      "type": "global"
+    },
+    "types": {
+      "path": "",
+      "name": "",
+      "zip": "",
+      "api": ""
+    },
+    "pluginVersion": "2.9.7"
+  },
+  "shared": [
+    {
+      "id": "edzio_ledger_react19:ledger-format",
+      "name": "ledger-format",
+      "version": "2.0.0",
+      "requiredVersion": "^2.0.0",
+      "singleton": false,
+      "assets": {
+        "js": {
+          "sync": [
+            "static/js/async/9.355e48060c.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "usedIn": [
+        "src/LedgerTable.tsx"
+      ],
+      "usedExports": []
+    },
+    {
+      "id": "edzio_ledger_react19:react/jsx-runtime",
+      "name": "react/jsx-runtime",
+      "version": "19.3.1",
+      "requiredVersion": "^19.3.0",
+      "singleton": true,
+      "assets": {
+        "js": {
+          "sync": [],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "usedIn": [
+        "src/LedgerTable.tsx"
+      ],
+      "usedExports": []
+    },
+    {
+      "id": "edzio_ledger_react19:react",
+      "name": "react",
+      "version": "19.3.1",
+      "requiredVersion": "^19.3.0",
+      "singleton": true,
+      "assets": {
+        "js": {
+          "sync": [],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "usedIn": [
+        "src/LedgerTable.tsx"
+      ],
+      "usedExports": []
+    },
+    {
+      "id": "edzio_ledger_react19:react-dom",
+      "name": "react-dom",
+      "version": "19.3.1",
+      "requiredVersion": "^19.3.0",
+      "singleton": true,
+      "assets": {
+        "js": {
+          "sync": [],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      },
+      "usedIn": [],
+      "usedExports": []
+    }
+  ],
+  "remotes": [],
+  "exposes": [
+    {
+      "path": "./types",
+      "file": "src/types.ts",
+      "id": "edzio_ledger_react19:types",
+      "name": "types",
+      "requires": [],
+      "assets": {
+        "js": {
+          "sync": [
+            "static/js/async/__federation_expose_types.d606d874c0.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      }
+    },
+    {
+      "path": "./LedgerTable",
+      "file": "src/LedgerTable.tsx",
+      "id": "edzio_ledger_react19:LedgerTable",
+      "name": "LedgerTable",
+      "requires": [
+        "ledger-format",
+        "react/jsx-runtime",
+        "react"
+      ],
+      "assets": {
+        "js": {
+          "sync": [
+            "static/js/async/__federation_expose_LedgerTable.a82b70c41e.js",
+            "static/js/async/r.b3b8a3b16e.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [
+            "static/css/async/__federation_expose_LedgerTable.e0b0867755.css"
+          ],
+          "async": []
+        }
+      }
+    }
+  ]
+}
