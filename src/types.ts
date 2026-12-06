@@ -1,6 +1,6 @@
 // src/types.ts: the contract between a host and EDZIO Ledger (RFC-001 §5). `PublicClaim` is a hand-written mirror of
 // EDZIO's public-claims schema until BRO-239 generates it; everything else here is the stable API. Contract 1.1.0
-// (BRO-240) added `quote`, `status`, and `check` and `shown` on the `filtered` event.
+// (BRO-240) added the optional `quote` and `status`, and `check` and `shown` on the `filtered` event.
 export type Verdict = 'PASS' | 'FAIL' | 'UNKNOWN';
 export type Study = 'euro' | 's3' | 'zalando' | 'tickmill';
 export type Locale = 'en' | 'pl';
@@ -10,8 +10,9 @@ export interface PublicClaim {
   study: Study;
   check: string;
   claim: string;
-  // The verbatim words of the public edition that state the value.
-  quote: string;
+  // The verbatim words of the public edition that state the value. EDZIO's export always carries it; optional
+  // so a host still sending the 1.0 shape stays type-compatible within contract 1.x.
+  quote?: string;
   value: string | number | boolean | Array<string | number> | null;
   unit: string | null;
   source: { url: string | null; captured: string };
