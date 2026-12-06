@@ -1,13 +1,16 @@
-// src/LedgerTable.tsx: the ledger as a table (BRO-240). TanStack Table owns filtering and sorting; this
+// src/LedgerTable.tsx: the ledger as a table (BRO-240). TanStack Table owns filtering, faceting and sorting; this
 // component owns the markup, the states and accessibility. A row is one sentence of a study: claims that share their
 // wording (one sentence stating several values) show once, with every check, verdict and record they carry; counts
 // stay in claims. Rows virtualise from VIRTUALISE_FROM rows up, with spacer rows so the markup stays a real table. Exposed by the React 19 container, and rendered by ./mount for hosts
 // on another React major.
 import {
   type ColumnFiltersState,
+  columnFacetingFeature,
   columnFilteringFeature,
   constructFilterFn,
   createColumnHelper,
+  createFacetedRowModel,
+  createFacetedUniqueValues,
   createFilteredRowModel,
   createSortedRowModel,
   filterFn_equals,
@@ -45,6 +48,9 @@ const features = tableFeatures({
   columnFilteringFeature,
   filteredRowModel: createFilteredRowModel(),
   filterFns: { equals: filterFn_equals, contains },
+  columnFacetingFeature,
+  facetedRowModel: createFacetedRowModel(),
+  facetedUniqueValues: createFacetedUniqueValues(),
   rowSortingFeature,
   sortedRowModel: createSortedRowModel(),
   sortFns: { text: sortFn_text },
@@ -91,13 +97,19 @@ export function toRows(claims: PublicClaim[]): ClaimRow[] {
 const firstVerdict = (r: ClaimRow) => VERDICT_ORDER[r.verdicts[0] ?? 'UNKNOWN'];
 
 const helper = createColumnHelper<typeof features, ClaimRow>();
-// Headers and cells are rendered below from `strings`, so the columns stay module-level and locale-free.
+// Headers and cells are rendered below from `strings`, so the columns stay module-level and locale-free. Each filtered
+// column gives TanStack's faceting one value per claim in the row (getUniqueValues), so option counts are claims.
 const columns = helper.columns([
   helper.accessor('claim', { sortFn: 'text' }),
-  helper.accessor('study', { filterFn: 'equals', sortFn: 'text' }),
+  helper.accessor('study', {
+    filterFn: 'equals',
+    sortFn: 'text',
+    getUniqueValues: (r) => r.claims.map((c) => c.study),
+  }),
   helper.accessor('checks', {
     id: 'check',
     filterFn: 'contains',
+    getUniqueValues: (r) => r.claims.map((c) => c.check),
     sortDescFirst: false,
     sortFn: (a, b) => a.original.checks.join().localeCompare(b.original.checks.join()),
   }),
@@ -106,6 +118,7 @@ const columns = helper.columns([
   helper.accessor('verdicts', {
     id: 'verdict',
     filterFn: 'contains',
+    getUniqueValues: (r) => r.claims.map((c) => c.verdict),
     sortDescFirst: false,
     sortFn: (a, b) => firstVerdict(a.original) - firstVerdict(b.original),
   }),
@@ -284,12 +297,8 @@ export function LedgerTable({ claims, locale, study, status = 'ready', onEvent }
   };
   const filterControl = (col: Filtered) => {
     if (col === 'study' && study) return null;
-    // Counts are claims, under the other filters, so an option says how many claims it would show.
-    const others = columnFilters.filter((f) => f.id !== col);
-    const counts = new Map<string, number>();
-    for (const c of claims) {
-      if (others.every((f) => c[f.id as Filtered] === f.value)) counts.set(c[col], (counts.get(c[col]) ?? 0) + 1);
-    }
+    const facets = table.getColumn(col)?.getFacetedUniqueValues() ?? new Map<unknown, number>();
+    const counts = new Map<string, number>([...facets].map(([v, n]) => [String(v), n]));
     const chosenValue = filterValue(columnFilters, col);
     if (chosenValue && !counts.has(chosenValue)) counts.set(chosenValue, 0);
     const values = [...counts.keys()].sort((a, b) =>

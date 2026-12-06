@@ -175,6 +175,12 @@ describe('LedgerTable', () => {
     const links = screen.getAllByRole('link');
     expect(links.map((a) => a.getAttribute('aria-label'))).toEqual(['s3.json, line 12', 's3.json, line 40']);
     expect(links[1]?.getAttribute('href')).toMatch(/s3\.json#L40$/);
+    // Option counts come from TanStack's faceting, one value per claim in the row
+    const checks = within(screen.getByLabelText('Check'))
+      .getAllByRole('option')
+      .map((o) => o.textContent);
+    expect(checks).toEqual(['All', 'market (1)', 'pages (1)']);
+    expect(within(screen.getByLabelText('Evidence')).getByRole('option', { name: 'Backed (2)' })).toBeTruthy();
     fireEvent.change(screen.getByLabelText('Check'), { target: { value: 'market' } });
     expect(bodyRows()).toHaveLength(1);
     expect(screen.getByText('Showing 1 of 2 claims')).toBeTruthy();
