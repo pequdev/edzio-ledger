@@ -1,0 +1,44 @@
+# Publishes one immutable release to the gh-pages branch (RFC-001 §6) when a v<semver> tag is pushed. GitHub Pages
+# serves that branch. An existing /v<semver>/ is never overwritten; the pointer contract-<major>.json moves.
+name: release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+concurrency:
+  group: pages-release
+  cancel-in-progress: false
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version-file: .bun-version
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: bun install --frozen-lockfile
+      - name: Tag matches package.json
+        run: test "${GITHUB_REF_NAME}" = "v$(node -p "require('./package.json').version")"
+      - run: bun run lint && bun run type:check && bun run test && bun run build && bun run test:federation
+      - name: Check out gh-pages (or start it)
+        run: |
+          git fetch origin gh-pages:gh-pages 2>/dev/null || true
+          if git show-ref --quiet refs/heads/gh-pages; then
+            git worktree add pages gh-pages
+          else
+            git worktree add --orphan -b gh-pages pages
+          fi
+      - run: node scripts/release.mjs --pages pages
+      - name: Publish
+        working-directory: pages
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Release ${GITHUB_REF_NAME}"
+          git push origin gh-pages
