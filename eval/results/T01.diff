@@ -1,0 +1,134 @@
+diff --git a/docs/component-registry.md b/docs/component-registry.md
+index f38bd83..79a74ec 100644
+--- a/docs/component-registry.md
++++ b/docs/component-registry.md
+@@ -6,12 +6,12 @@ that adds or changes a part.
+ ## Components
+ | Part | File | Use |
+ |---|---|---|
+-| `LedgerTable` | `src/LedgerTable.tsx` | The ledger. Props: `claims`, `locale`, `study?` (fixes the study, hides its filter), `status?` (`ready`, `loading`, `error`), `onEvent?`. Columns are module-level TanStack Table v9 definitions; headers and cells render from `strings`. |
++| `LedgerTable` | `src/LedgerTable.tsx` | The ledger. Props: `claims`, `locale`, `study?` (fixes the study, hides its filter), `status?` (`ready`, `loading`, `error`), `onEvent?`. Columns are module-level TanStack Table v9 definitions; headers and cells render from `strings`. The Claim cell adds the verbatim `quote` in a `<q>`, labelled by `strings.quote`, only when it differs from `claim` (table and cards alike). |
+ | `mount` | `src/mount.tsx` | Renders `LedgerTable` with this bundle's React into a host node; one root per node; reports `mounted` once after commit; returns `unmount`. |
+ | `strings` | `src/strings.ts` | Every interface string, `en` and `pl`. Accessible names come from here. |
+ | `ledger-format` | `packages/ledger-format/index.ts` | `formatCaptured(iso, locale)`, `formatCount(n, locale)`. Shared through federation at `^2.0.0`. |
+ | `contract` | `src/contract.ts` | `parse`, `compatible(expected, offered)`, `readPointer(body)`. |
+-| `sample` | `src/sample.ts` | `sampleClaims` (three synthetic claims: one per verdict, one without a source), `manyClaims(n)`. |
++| `sample` | `src/sample.ts` | `sampleClaims` (three synthetic claims: one per verdict, one without a source; every `quote` equals its `claim`), `manyClaims(n)`. |
+ | `violations` | `src/axe.ts` | axe-core on a rendered node, for component tests. |
+ 
+ ## Tokens (`src/ledger.css`)
+@@ -29,7 +29,7 @@ Custom properties on `.edzio-ledger`, from pequ.dev's tokens; a host may overrid
+ 
+ ## Class names
+ BEM under `edzio-ledger`: `__filters`, `__filter`, `__clear`, `__count`, `__state`, `__scroll`, `__table`, `__sort`,
+-`__arrow`, `__spacer`, `__none`, `__verdict` (with `data-verdict`). Cells carry `data-col` and `data-label`; the
++`__arrow`, `__spacer`, `__none`, `__quote` (the verbatim `<q>` under a claim), `__verdict` (with `data-verdict`). Cells carry `data-col` and `data-label`; the
+ card layout (below 56rem of the ledger's width) reads `data-label`.
+ 
+ ## Patterns
+diff --git a/src/LedgerTable.test.tsx b/src/LedgerTable.test.tsx
+index bceb083..cc25191 100644
+--- a/src/LedgerTable.test.tsx
++++ b/src/LedgerTable.test.tsx
+@@ -43,6 +43,39 @@ describe('LedgerTable', () => {
+     expect(screen.getByText('none')).toBeTruthy();
+   });
+ 
++  test('a quote equal to its claim is not repeated', () => {
++    const { container } = render(<LedgerTable claims={sampleClaims} locale="en" />);
++    expect(container.querySelectorAll('q')).toHaveLength(0);
++    expect(screen.queryByText(/In the publication/)).toBeNull();
++    expect(screen.getAllByText('A synthetic claim that passes')).toHaveLength(1);
++  });
++
++  test('the verbatim quote under a claim only when it differs, labelled, in both locales', async () => {
++    // Synthetic: one sample claim whose quote differs from its wording.
++    const claims = sampleClaims.map((c) =>
++      c.id === 'sample-fail' ? { ...c, quote: 'Synthetic words that state it' } : c,
++    );
++    const { container, rerender } = render(<LedgerTable claims={claims} locale="en" />);
++    const quotes = container.querySelectorAll('[data-col="claim"] q');
++    expect(quotes).toHaveLength(1);
++    expect(quotes[0]?.textContent).toBe('Synthetic words that state it');
++    const fail = screen.getByRole('rowheader', { name: /A synthetic claim that fails/ });
++    expect(fail.textContent).toBe('A synthetic claim that fails In the publication: Synthetic words that state it');
++    const pass = screen.getByRole('rowheader', { name: 'A synthetic claim that passes' });
++    expect(within(pass).queryByText(/In the publication/)).toBeNull();
++    expect(await violations(container)).toEqual([]);
++    rerender(<LedgerTable claims={claims} locale="pl" />);
++    expect(screen.getByText('W publikacji:', { exact: false })).toBeTruthy();
++    expect(await violations(container)).toEqual([]);
++  });
++
++  test('the published claims: a quote only where it differs from the claim', () => {
++    const { container } = render(<LedgerTable claims={published} locale="en" />);
++    const differing = published.filter((c) => c.quote !== c.claim);
++    expect(differing.length).toBeGreaterThan(0);
++    expect(container.querySelectorAll('[data-col="claim"] q')).toHaveLength(differing.length);
++  });
++
+   test('capture dates in the reader’s locale, the machine date in datetime', () => {
+     render(<LedgerTable claims={sampleClaims} locale="pl" />);
+     const time = screen.getAllByText(/2026/)[0];
+diff --git a/src/LedgerTable.tsx b/src/LedgerTable.tsx
+index fec92f1..bd73793 100644
+--- a/src/LedgerTable.tsx
++++ b/src/LedgerTable.tsx
+@@ -86,7 +86,17 @@ function sourceCell(c: PublicClaim, t: Strings): ReactNode {
+ function cell(col: ColumnId, c: PublicClaim, t: Strings, locale: string): ReactNode {
+   switch (col) {
+     case 'claim':
+-      return c.claim;
++      // The verbatim words follow the claim only when they differ from it, so nothing is read twice.
++      return c.quote === c.claim ? (
++        c.claim
++      ) : (
++        <>
++          {c.claim}{' '}
++          <span className="edzio-ledger__quote">
++            {t.quote} <q>{c.quote}</q>
++          </span>
++        </>
++      );
+     case 'study':
+       return t.studies[c.study];
+     case 'check':
+diff --git a/src/ledger.css b/src/ledger.css
+index 6d2d21a..63576f6 100644
+--- a/src/ledger.css
++++ b/src/ledger.css
+@@ -168,6 +168,14 @@
+   white-space: nowrap;
+ }
+ 
++/* The verbatim words of the publication under a claim, shown only when they differ from it. */
++.edzio-ledger__quote {
++  display: block;
++  margin-top: 0.35rem;
++  font-size: 0.875rem;
++  color: var(--edzio-muted);
++}
++
+ .edzio-ledger__none {
+   color: var(--edzio-muted);
+ }
+diff --git a/src/strings.ts b/src/strings.ts
+index c7b57ad..e604847 100644
+--- a/src/strings.ts
++++ b/src/strings.ts
+@@ -22,6 +22,7 @@ export const strings = {
+     loading: 'Loading claims…',
+     error: 'The claims could not be loaded.',
+     noSource: 'none',
++    quote: 'In the publication:',
+     verdicts: { PASS: 'Backed', FAIL: 'Contradicted', UNKNOWN: 'No source' } satisfies Record<Verdict, string>,
+     studies: {
+       euro: 'RTV Euro AGD',
+@@ -49,6 +50,7 @@ export const strings = {
+     loading: 'Wczytuję twierdzenia…',
+     error: 'Nie udało się wczytać twierdzeń.',
+     noSource: 'brak',
++    quote: 'W publikacji:',
+     verdicts: { PASS: 'Potwierdzone', FAIL: 'Podważone', UNKNOWN: 'Brak źródła' } satisfies Record<Verdict, string>,
+     studies: {
+       euro: 'RTV Euro AGD',

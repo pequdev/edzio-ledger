@@ -1,0 +1,30 @@
+{
+  "id": "T03",
+  "predicted": 0.7,
+  "firstTimePass": true,
+  "passed": true,
+  "retries": 0,
+  "humanFixNeeded": false,
+  "cost": 0.4766264,
+  "seconds": 103,
+  "stat": " 4 files changed, 91 insertions(+), 5 deletions(-)",
+  "attempts": [
+    {
+      "n": 1,
+      "code": 0,
+      "seconds": 103,
+      "session": "e987ae77-3573-489a-8b6d-82ad5ae6f76e",
+      "turns": 17,
+      "cost": 0.4766264,
+      "models": [
+        "claude-opus-5-5"
+      ],
+      "error": false,
+      "summary": "I added `formatValue(value, unit, locale)` to `packages/ledger-format` and exported it. `npx -y bun@1.4.5 run quality:gate` passes; I haven't committed anything.\n\n**How it behaves**\n- **Numbers** use `Intl.NumberFormat` for the reader's locale, with the unit added after a space when there is one. No unit (`null`, `undefined` or `\"\"`) means just the number. Strings and yes/no values never get the unit.\n- **Lists** are joined with \", \" and each item is formatted the same way, so `[1000, 2.5]` with `ms` in English gives `1,000 ms, 2.5 ms`.\n- **Booleans** give \"tak\"/\"nie\" when the language is Polish (`pl`, `pl-PL` and so on) and \"yes\"/\"no\" for every other locale.\n- **`null`** gives \"—\" and **strings** come back unchanged.\n- `formatCount` now reuses the same cached number formatter. The package version (2.0.0) is unchanged.\n\n**Decision for you:** AGENTS.md says interface strings live in `src/strings.ts`, but I put the four yes/no words inside the package instead. The package is shared through federation and can't import from the app, and the required signature leaves no way to pass the words in. A comment in the code and the registry entry say so. If you'd rather keep them in `strings.ts`, the function would need to take the words as an argument, which changes the signature you specified.\n\n**Tests:** the new file is `packages/ledger-format/index.test.ts`. The test runner only looked under `src/` before, so I widened `rstest.config.ts` to include `packages/**/*.test.ts`. The new tests run in the gate: 4 test files and 26 tests, all passing. The Polish number test compares against `Intl` output rather than a fixed string, because the thousands separator can vary between environments.\n\n**Registry:** I updated the `ledger-format` row in `docs/component-registry.md`.",
+      "gate": true,
+      "acceptance": true,
+      "gateTail": null,
+      "acceptanceTail": null
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+diff --git a/docs/component-registry.md b/docs/component-registry.md
+index f38bd83..e7fcb4b 100644
+--- a/docs/component-registry.md
++++ b/docs/component-registry.md
+@@ -6,7 +6,7 @@ that adds or changes a part.
+ ## Components
+ | Part | File | Use |
+ |---|---|---|
+-| `LedgerTable` | `src/LedgerTable.tsx` | The ledger. Props: `claims`, `locale`, `study?` (fixes the study, hides its filter), `status?` (`ready`, `loading`, `error`), `onEvent?`. Columns are module-level TanStack Table v9 definitions; headers and cells render from `strings`. |
++| `LedgerTable` | `src/LedgerTable.tsx` | The ledger. Props: `claims`, `locale`, `study?` (fixes the study, hides its filter), `status?` (`ready`, `loading`, `error`), `onEvent?` (`filtered` when a filter changes; `sorted` with `column` and `direction`: `asc`, `desc`, or `null` when sorting is removed). Columns are module-level TanStack Table v9 definitions; headers and cells render from `strings`. |
+ | `mount` | `src/mount.tsx` | Renders `LedgerTable` with this bundle's React into a host node; one root per node; reports `mounted` once after commit; returns `unmount`. |
+ | `strings` | `src/strings.ts` | Every interface string, `en` and `pl`. Accessible names come from here. |
+ | `ledger-format` | `packages/ledger-format/index.ts` | `formatCaptured(iso, locale)`, `formatCount(n, locale)`. Shared through federation at `^2.0.0`. |
+diff --git a/package.json b/package.json
+index b06c1f7..df3ad2f 100644
+--- a/package.json
++++ b/package.json
+@@ -9,7 +9,7 @@
+   "engines": {
+     "node": ">=22.22"
+   },
+-  "contract": "1.1.0",
++  "contract": "1.2.0",
+   "scripts": {
+     "build": "rsbuild build && rsbuild build --config rsbuild.config.react19.ts",
+     "build:shell": "rsbuild build --config rsbuild.config.shell.ts",
+diff --git a/src/LedgerTable.test.tsx b/src/LedgerTable.test.tsx
+index bceb083..15d9749 100644
+--- a/src/LedgerTable.test.tsx
++++ b/src/LedgerTable.test.tsx
+@@ -98,6 +98,23 @@ describe('LedgerTable', () => {
+     expect(within(bodyRows()[0] as HTMLElement).getByText('No source')).toBeTruthy();
+   });
+ 
++  test('sorting reports the column and direction to the host, null when removed', () => {
++    const onEvent = rs.fn();
++    render(<LedgerTable claims={sampleClaims} locale="en" onEvent={onEvent} />);
++    const verdict = screen.getByRole('button', { name: 'Sort by Evidence' });
++    fireEvent.click(verdict);
++    expect(onEvent).toHaveBeenLastCalledWith({ type: 'sorted', column: 'verdict', direction: 'asc' });
++    fireEvent.click(verdict);
++    expect(onEvent).toHaveBeenLastCalledWith({ type: 'sorted', column: 'verdict', direction: 'desc' });
++    fireEvent.click(verdict);
++    expect(onEvent).toHaveBeenLastCalledWith({ type: 'sorted', column: 'verdict', direction: null });
++    expect(screen.getByRole('columnheader', { name: /Evidence/ }).getAttribute('aria-sort')).toBeNull();
++    fireEvent.click(verdict);
++    fireEvent.click(screen.getByRole('button', { name: 'Sort by Study' }));
++    expect(onEvent).toHaveBeenLastCalledWith({ type: 'sorted', column: 'study', direction: 'asc' });
++    expect(onEvent).toHaveBeenCalledTimes(5);
++  });
++
+   test('loading, error and empty states', () => {
+     const { rerender } = render(<LedgerTable claims={[]} locale="en" status="loading" />);
+     expect(screen.getByRole('status').textContent).toBe('Loading claims…');
+diff --git a/src/LedgerTable.tsx b/src/LedgerTable.tsx
+index fec92f1..f38b57a 100644
+--- a/src/LedgerTable.tsx
++++ b/src/LedgerTable.tsx
+@@ -25,7 +25,7 @@ import { type ReactNode, useId, useRef, useState } from 'react';
+ 
+ import './ledger.css';
+ import { type Strings, strings } from './strings';
+-import type { LedgerProps, PublicClaim, Study, Verdict } from './types';
++import type { LedgerColumn, LedgerProps, PublicClaim, SortDirection, Study, Verdict } from './types';
+ 
+ // From this many rows the body renders only what is in view. Below it every row is in the DOM (find in page works).
+ export const VIRTUALISE_FROM = 200;
+@@ -34,7 +34,7 @@ const ROW_ESTIMATE = 56;
+ const VERDICT_ORDER: Record<Verdict, number> = { PASS: 0, FAIL: 1, UNKNOWN: 2 };
+ const FILTERED = ['study', 'check', 'verdict'] as const;
+ type Filtered = (typeof FILTERED)[number];
+-type ColumnId = 'claim' | Filtered | 'source' | 'captured';
++type ColumnId = LedgerColumn;
+ 
+ const features = tableFeatures({
+   columnFilteringFeature,
+@@ -107,6 +107,21 @@ function cell(col: ColumnId, c: PublicClaim, t: Strings, locale: string): ReactN
+ const ariaSort = (dir: false | 'asc' | 'desc') =>
+   dir === 'asc' ? 'ascending' : dir === 'desc' ? 'descending' : undefined;
+ 
++type SortChange = { column: ColumnId; direction: SortDirection | null };
++const direction = (s: SortingState, col: string): SortDirection | null => {
++  const entry = s.find((x) => x.id === col);
++  return entry ? (entry.desc ? 'desc' : 'asc') : null;
++};
++// What one sort change means to a host: the column (or columns, with shift for multi-sort) that now sort differently.
++// A column replaced by another is implied by the new column; a removal reports the removed column with `null`.
++const sortChanges = (prev: SortingState, next: SortingState): SortChange[] => {
++  const changed = next
++    .filter((s) => direction(prev, s.id) !== direction(next, s.id))
++    .map((s) => ({ column: s.id as ColumnId, direction: direction(next, s.id) }));
++  if (changed.length > 0) return changed;
++  return prev.filter((s) => direction(next, s.id) === null).map((s) => ({ column: s.id as ColumnId, direction: null }));
++};
++
+ const matches = (claims: PublicClaim[], filters: ColumnFiltersState) =>
+   claims.filter((c) => filters.every((f) => c[f.id as Filtered] === f.value)).length;
+ 
+@@ -127,7 +142,12 @@ export function LedgerTable({ claims, locale, study, status = 'ready', onEvent }
+     data: claims,
+     getRowId: (c) => c.id,
+     state: { sorting, columnFilters },
+-    onSortingChange: (u) => setSorting((prev) => functionalUpdate(u, prev)),
++    // Called from the sort button's click handler, so the event is emitted from an event handler, not during render.
++    onSortingChange: (u) => {
++      const next = functionalUpdate(u, sorting);
++      setSorting(next);
++      for (const change of sortChanges(sorting, next)) onEvent?.({ type: 'sorted', ...change });
++    },
+     onColumnFiltersChange: (u) => setChosen(functionalUpdate(u, columnFilters)),
+   });
+ 
+diff --git a/src/types.ts b/src/types.ts
+index 589a40a..6df398a 100644
+--- a/src/types.ts
++++ b/src/types.ts
+@@ -1,6 +1,6 @@
+ // src/types.ts: the contract between a host and EDZIO Ledger (RFC-001 §5). `PublicClaim` is a hand-written mirror of
+ // EDZIO's public-claims schema until BRO-239 generates it; everything else here is the stable API. Contract 1.1.0
+-// (BRO-240) added `quote`, `status`, and `check` and `shown` on the `filtered` event.
++// (BRO-240) added `quote`, `status`, and `check` and `shown` on the `filtered` event; 1.2.0 added the `sorted` event.
+ export type Verdict = 'PASS' | 'FAIL' | 'UNKNOWN';
+ export type Study = 'euro' | 's3' | 'zalando' | 'tickmill';
+ export type Locale = 'en' | 'pl';
+@@ -18,9 +18,15 @@ export interface PublicClaim {
+   verdict: Verdict;
+ }
+ 
++// The ledger's columns, as `sorted` events name them.
++export type LedgerColumn = 'claim' | 'study' | 'check' | 'source' | 'captured' | 'verdict';
++export type SortDirection = 'asc' | 'desc';
++
+ export type LedgerEvent =
+   | { type: 'mounted'; release: string; ms: number }
+   | { type: 'filtered'; study?: Study; verdict?: Verdict; check?: string; shown: number }
++  // `direction` is null when sorting by `column` is removed.
++  | { type: 'sorted'; column: LedgerColumn; direction: SortDirection | null }
+   | { type: 'error'; message: string };
+ 
+ // `ready` (default) renders the claims; `loading` and `error` let a host show the table's own states while it fetches.

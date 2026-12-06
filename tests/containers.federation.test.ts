@@ -36,12 +36,16 @@ describe.skipIf(!existsSync('dist/react-19/mf-manifest.json'))('built containers
     const m = read('dist/react-19');
     expect(m.name).toBe('edzio_ledger_react19');
     expect(m.exposes.map((e) => e.name).sort()).toEqual(['LedgerTable', 'types']);
-    expect(m.shared.length).toBeGreaterThan(0);
-    for (const s of m.shared) {
-      expect(s.name.startsWith('react')).toBe(true);
+    const react = m.shared.filter((s) => s.name.startsWith('react'));
+    expect(react.length).toBeGreaterThan(0);
+    for (const s of react) {
       expect(s.singleton).toBe(true);
       expect(s.requiredVersion).toBe('^19.3.0');
     }
+    // The only other shared library: lent and borrowed at 2.x, never a singleton, so a 1.x host copy is refused.
+    expect(m.shared.filter((s) => !s.name.startsWith('react'))).toEqual([
+      expect.objectContaining({ name: 'ledger-format', version: '2.0.0', requiredVersion: '^2.0.0', singleton: false }),
+    ]);
     expect(carriesReactDom('dist/react-19')).toBe(false);
     expect(scripts('dist/react-19').length).toBeGreaterThan(0);
   });

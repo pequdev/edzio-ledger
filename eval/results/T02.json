@@ -1,0 +1,30 @@
+{
+  "id": "T02",
+  "predicted": 0.75,
+  "firstTimePass": true,
+  "passed": true,
+  "retries": 0,
+  "humanFixNeeded": false,
+  "cost": 0.855875,
+  "seconds": 147,
+  "stat": " 5 files changed, 73 insertions(+), 7 deletions(-)",
+  "attempts": [
+    {
+      "n": 1,
+      "code": 0,
+      "seconds": 147,
+      "session": "75833a2d-3ca7-46ca-8bdd-210bbe9a8622",
+      "turns": 33,
+      "cost": 0.855875,
+      "models": [
+        "claude-opus-5-5"
+      ],
+      "error": false,
+      "summary": "The filters now have a search box, and `npx -y bun@1.4.5 run quality:gate` passes all the way through: lint, typecheck, tests, build, the container tests, both consumer pages in Chrome at 1440 and 375 with axe, and the release dry run. Nothing is committed.\n\n**How it works** (`src/LedgerTable.tsx`)\n- A text input labelled **Search** / **Szukaj** comes first in the filters. The labels are in `src/strings.ts` under a new `search` key.\n- It keeps only claims whose claim text contains what you type, ignoring case. This uses TanStack's built-in case-insensitive filter on the claim column, so TanStack still does the filtering.\n- The query is stored alongside the study, check and evidence filters, so:\n  - it combines with them;\n  - the count line (\"Showing X of Y claims\") follows it;\n  - the numbers next to each dropdown option follow it too;\n  - **Clear filters** appears when only a search is set, and clears the search as well.\n- The input matches the dropdowns' look (`src/ledger.css`).\n\n**Change you might not expect:** every keystroke in the search sends a `filtered` event to the host, with `shown` counting the search. I didn't add the query text to the event. That would have meant a contract minor bump to 1.2.0, which the task didn't ask for. So a host sees `shown` change while the other fields stay the same.\n\n**Tests** (`src/LedgerTable.test.tsx`): three new tests.\n- A search typed in a different case, combined with the evidence filter. It checks the rows, the count line, the option counts, the events, an empty result and Clear filters.\n- A Polish test with the search on its own.\n- An axe check with a search applied.\n\n**Registry:** `docs/component-registry.md` now describes the filters under `LedgerTable` and lists the new `__search` class.",
+      "gate": true,
+      "acceptance": true,
+      "gateTail": null,
+      "acceptanceTail": null
+    }
+  ]
+}

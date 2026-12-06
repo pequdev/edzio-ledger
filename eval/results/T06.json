@@ -1,0 +1,30 @@
+{
+  "id": "T06",
+  "predicted": 0.9,
+  "firstTimePass": true,
+  "passed": true,
+  "retries": 0,
+  "humanFixNeeded": false,
+  "cost": 0.33598399999999995,
+  "seconds": 71,
+  "stat": " 3 files changed, 27 insertions(+), 4 deletions(-)",
+  "attempts": [
+    {
+      "n": 1,
+      "code": 0,
+      "seconds": 71,
+      "session": "72db92eb-4b60-42c6-b509-68bcf1596eca",
+      "turns": 16,
+      "cost": 0.33598399999999995,
+      "models": [
+        "claude-opus-5-5"
+      ],
+      "error": false,
+      "summary": "`readPointer` now returns null unless `sha256` is exactly 64 lowercase hexadecimal characters, and `npx -y bun@1.4.5 run quality:gate` passes. Nothing is committed.\n\n**Changes**\n- **`src/contract.ts`:** added a `SHA256 = /^[0-9a-f]{64}$/` check to `readPointer`. The other fields are still checked as before. I also added a doc comment noting that `scripts/release.mjs` writes the digest in this form.\n- **`src/contract.test.ts`:** the test pointer's `sha256` was `'abc'`, which is now invalid, so it is 64 hex characters instead. A new test checks that a valid digest is read and that each of these returns null:\n  - too short or too long\n  - uppercase\n  - a non-hex character\n  - a leading space\n  - a trailing newline\n  - a number instead of a string\n- **`docs/component-registry.md`:** the `contract` row now lists when `readPointer` returns null.\n\n**AGENTS.md rules**\n- **Strings:** this change adds no interface text, so `src/strings.ts` is unchanged.\n- **Contract version:** I didn't bump `contract`. `Pointer` lives in `src/contract.ts`, not in `src/types.ts`, which is the API AGENTS.md says the version covers. Pointers from `scripts/release.mjs` are already lowercase hex, so they still pass; the gate's release dry run produced one. A hand-written pointer with an uppercase or truncated digest would now be refused, though.",
+      "gate": true,
+      "acceptance": true,
+      "gateTail": null,
+      "acceptanceTail": null
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+diff --git a/docs/component-registry.md b/docs/component-registry.md
+index f38bd83..6d567e2 100644
+--- a/docs/component-registry.md
++++ b/docs/component-registry.md
+@@ -10,7 +10,7 @@ that adds or changes a part.
+ | `mount` | `src/mount.tsx` | Renders `LedgerTable` with this bundle's React into a host node; one root per node; reports `mounted` once after commit; returns `unmount`. |
+ | `strings` | `src/strings.ts` | Every interface string, `en` and `pl`. Accessible names come from here. |
+ | `ledger-format` | `packages/ledger-format/index.ts` | `formatCaptured(iso, locale)`, `formatCount(n, locale)`. Shared through federation at `^2.0.0`. |
+-| `contract` | `src/contract.ts` | `parse`, `compatible(expected, offered)`, `readPointer(body)`. |
++| `contract` | `src/contract.ts` | `parse`, `compatible(expected, offered)`, `readPointer(body)`, `pointerUrl(base, contract)` (`<base>/contract-<major>.json`, trailing slash on `base` or not; throws on a non-semver contract). |
+ | `sample` | `src/sample.ts` | `sampleClaims` (three synthetic claims: one per verdict, one without a source), `manyClaims(n)`. |
+ | `violations` | `src/axe.ts` | axe-core on a rendered node, for component tests. |
+ 
+diff --git a/src/contract.test.ts b/src/contract.test.ts
+index 0fd58ab..aae3e11 100644
+--- a/src/contract.test.ts
++++ b/src/contract.test.ts
+@@ -1,6 +1,6 @@
+ import { describe, expect, test } from '@rstest/core';
+ 
+-import { compatible, readPointer } from './contract';
++import { compatible, pointerUrl, readPointer } from './contract';
+ 
+ describe('compatible', () => {
+   test('same major loads; an older minor loads with a warning', () => {
+@@ -15,6 +15,22 @@ describe('compatible', () => {
+   });
+ });
+ 
++describe('pointerUrl', () => {
++  test('points at the pointer file for the contract major', () => {
++    expect(pointerUrl('https://x.dev/ledger', '1.4.2')).toBe('https://x.dev/ledger/contract-1.json');
++    expect(pointerUrl('https://x.dev/ledger', '2.0.0-rc.1')).toBe('https://x.dev/ledger/contract-2.json');
++  });
++
++  test('a trailing slash on the base gives the same URL', () => {
++    expect(pointerUrl('https://x.dev/ledger/', '1.4.2')).toBe('https://x.dev/ledger/contract-1.json');
++  });
++
++  test('a contract that is not a semver version throws', () => {
++    expect(() => pointerUrl('https://x.dev/ledger', 'latest')).toThrow(Error);
++    expect(() => pointerUrl('https://x.dev/ledger', '1.4')).toThrow(Error);
++  });
++});
++
+ describe('readPointer', () => {
+   const pointer = { release: '0.1.0', contract: '1.0.0', manifest: '/v0.1.0/mf-manifest.json', sha256: 'abc' };
+ 
+diff --git a/src/contract.ts b/src/contract.ts
+index 2f14b98..2e8e863 100644
+--- a/src/contract.ts
++++ b/src/contract.ts
+@@ -32,6 +32,15 @@ export function compatible(expected: string, offered: string): Compatibility {
+   return { ok: true };
+ }
+ 
++/** The pointer a host follows for `contract`'s major: `<base>/contract-<major>.json`, trailing slash on `base` or not. */
++export function pointerUrl(base: string, contract: string): string {
++  const version = parse(contract);
++  if (!version) {
++    throw new Error(`unreadable contract version: ${contract}`);
++  }
++  return `${base.replace(/\/+$/, '')}/contract-${version[0]}.json`;
++}
++
+ /** A static host may answer a missing file with an HTML page and status 200: the body decides, not the status. */
+ export function readPointer(body: string): Pointer | null {
+   if (/^\s*</.test(body)) {

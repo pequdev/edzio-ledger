@@ -1,0 +1,199 @@
+diff --git a/docs/component-registry.md b/docs/component-registry.md
+index f38bd83..b7921a9 100644
+--- a/docs/component-registry.md
++++ b/docs/component-registry.md
+@@ -6,7 +6,7 @@ that adds or changes a part.
+ ## Components
+ | Part | File | Use |
+ |---|---|---|
+-| `LedgerTable` | `src/LedgerTable.tsx` | The ledger. Props: `claims`, `locale`, `study?` (fixes the study, hides its filter), `status?` (`ready`, `loading`, `error`), `onEvent?`. Columns are module-level TanStack Table v9 definitions; headers and cells render from `strings`. |
++| `LedgerTable` | `src/LedgerTable.tsx` | The ledger. Props: `claims`, `locale`, `study?` (fixes the study, hides its filter), `status?` (`ready`, `loading`, `error`), `onEvent?`. Filters: a search over the claim text (case-insensitive, TanStack `includesString` on the `claim` column) and selects for study, check and evidence; they combine, the count follows them, **Clear filters** clears them all. Columns are module-level TanStack Table v9 definitions; headers and cells render from `strings`. |
+ | `mount` | `src/mount.tsx` | Renders `LedgerTable` with this bundle's React into a host node; one root per node; reports `mounted` once after commit; returns `unmount`. |
+ | `strings` | `src/strings.ts` | Every interface string, `en` and `pl`. Accessible names come from here. |
+ | `ledger-format` | `packages/ledger-format/index.ts` | `formatCaptured(iso, locale)`, `formatCount(n, locale)`. Shared through federation at `^2.0.0`. |
+@@ -28,7 +28,7 @@ Custom properties on `.edzio-ledger`, from pequ.dev's tokens; a host may overrid
+ | `--edzio-font` | Helvetica Neue stack | everything |
+ 
+ ## Class names
+-BEM under `edzio-ledger`: `__filters`, `__filter`, `__clear`, `__count`, `__state`, `__scroll`, `__table`, `__sort`,
++BEM under `edzio-ledger`: `__filters`, `__filter`, `__search` (with `__filter`), `__clear`, `__count`, `__state`, `__scroll`, `__table`, `__sort`,
+ `__arrow`, `__spacer`, `__none`, `__verdict` (with `data-verdict`). Cells carry `data-col` and `data-label`; the
+ card layout (below 56rem of the ledger's width) reads `data-label`.
+ 
+diff --git a/src/LedgerTable.test.tsx b/src/LedgerTable.test.tsx
+index bceb083..ab49fe2 100644
+--- a/src/LedgerTable.test.tsx
++++ b/src/LedgerTable.test.tsx
+@@ -64,6 +64,47 @@ describe('LedgerTable', () => {
+     expect(onEvent).toHaveBeenLastCalledWith({ type: 'filtered', shown: 3 });
+   });
+ 
++  test('search keeps claims whose text contains the query, ignoring case; combines, counts and clears', () => {
++    const onEvent = rs.fn();
++    render(<LedgerTable claims={sampleClaims} locale="en" onEvent={onEvent} />);
++    const search = screen.getByRole('searchbox', { name: 'Search' });
++    fireEvent.change(search, { target: { value: 'SYNTHETIC CLAIM THAT' } });
++    expect(bodyRows()).toHaveLength(2);
++    expect(screen.getByText('Showing 2 of 3 claims')).toBeTruthy();
++    expect(onEvent).toHaveBeenLastCalledWith({ type: 'filtered', shown: 2 });
++    // The selects' option counts follow the search.
++    const evidence = screen.getByLabelText('Evidence');
++    expect(within(evidence).queryByRole('option', { name: /No source/ })).toBeNull();
++    fireEvent.change(evidence, { target: { value: 'FAIL' } });
++    expect(bodyRows()).toHaveLength(1);
++    expect(screen.getByText('Showing 1 of 3 claims')).toBeTruthy();
++    expect(onEvent).toHaveBeenLastCalledWith({ type: 'filtered', verdict: 'FAIL', shown: 1 });
++    fireEvent.change(search, { target: { value: 'passes' } });
++    expect(screen.getByText('No claims match these filters.')).toBeTruthy();
++    expect(screen.getByText('Showing 0 of 3 claims')).toBeTruthy();
++    fireEvent.click(screen.getByRole('button', { name: 'Clear filters' }));
++    expect((search as HTMLInputElement).value).toBe('');
++    expect(bodyRows()).toHaveLength(3);
++    expect(onEvent).toHaveBeenLastCalledWith({ type: 'filtered', shown: 3 });
++  });
++
++  test('search alone shows Clear filters, with a Polish label', () => {
++    render(<LedgerTable claims={sampleClaims} locale="pl" />);
++    expect(screen.queryByRole('button', { name: 'Wyczyść filtry' })).toBeNull();
++    fireEvent.change(screen.getByRole('searchbox', { name: 'Szukaj' }), { target: { value: 'input' } });
++    expect(bodyRows()).toHaveLength(1);
++    expect(screen.getByText('Widoczne: 1 z 3')).toBeTruthy();
++    fireEvent.click(screen.getByRole('button', { name: 'Wyczyść filtry' }));
++    expect(bodyRows()).toHaveLength(3);
++  });
++
++  test('no axe violations with a search applied', async () => {
++    const { container } = render(<LedgerTable claims={sampleClaims} locale="en" />);
++    fireEvent.change(screen.getByRole('searchbox', { name: 'Search' }), { target: { value: 'fails' } });
++    expect(bodyRows()).toHaveLength(1);
++    expect(await violations(container)).toEqual([]);
++  });
++
+   test('filter options follow the other filters, so no combination comes up empty', () => {
+     render(<LedgerTable claims={sampleClaims} locale="en" />);
+     fireEvent.change(screen.getByLabelText('Study'), { target: { value: 's3' } });
+diff --git a/src/LedgerTable.tsx b/src/LedgerTable.tsx
+index fec92f1..6ccf533 100644
+--- a/src/LedgerTable.tsx
++++ b/src/LedgerTable.tsx
+@@ -12,6 +12,7 @@ import {
+   createFilteredRowModel,
+   createSortedRowModel,
+   filterFn_equals,
++  filterFn_includesString,
+   functionalUpdate,
+   rowSortingFeature,
+   type SortingState,
+@@ -39,7 +40,7 @@ type ColumnId = 'claim' | Filtered | 'source' | 'captured';
+ const features = tableFeatures({
+   columnFilteringFeature,
+   filteredRowModel: createFilteredRowModel(),
+-  filterFns: { equals: filterFn_equals },
++  filterFns: { equals: filterFn_equals, includesString: filterFn_includesString },
+   columnFacetingFeature,
+   facetedRowModel: createFacetedRowModel(),
+   facetedUniqueValues: createFacetedUniqueValues(),
+@@ -51,7 +52,7 @@ const features = tableFeatures({
+ const helper = createColumnHelper<typeof features, PublicClaim>();
+ // Headers and cells are rendered below from `strings`, so the columns stay module-level and locale-free.
+ const columns = helper.columns([
+-  helper.accessor('claim', { sortFn: 'text' }),
++  helper.accessor('claim', { filterFn: 'includesString', sortFn: 'text' }),
+   helper.accessor('study', { filterFn: 'equals', sortFn: 'text' }),
+   helper.accessor('check', { filterFn: 'equals', sortFn: 'text' }),
+   helper.accessor((c) => c.source.url ?? '', { id: 'source', sortFn: 'text' }),
+@@ -107,8 +108,15 @@ function cell(col: ColumnId, c: PublicClaim, t: Strings, locale: string): ReactN
+ const ariaSort = (dir: false | 'asc' | 'desc') =>
+   dir === 'asc' ? 'ascending' : dir === 'desc' ? 'descending' : undefined;
+ 
++// The search keeps claims whose text contains the query, ignoring case (as TanStack's includesString does).
+ const matches = (claims: PublicClaim[], filters: ColumnFiltersState) =>
+-  claims.filter((c) => filters.every((f) => c[f.id as Filtered] === f.value)).length;
++  claims.filter((c) =>
++    filters.every((f) =>
++      f.id === 'claim'
++        ? c.claim.toLowerCase().includes(String(f.value).toLowerCase())
++        : c[f.id as Filtered] === f.value,
++    ),
++  ).length;
+ 
+ export function LedgerTable({ claims, locale, study, status = 'ready', onEvent }: LedgerProps) {
+   const t = strings[locale];
+@@ -153,7 +161,7 @@ export function LedgerTable({ claims, locale, study, status = 'ready', onEvent }
+   if (status === 'error') return state(t.error, { role: 'alert', 'data-ledger-state': 'error' });
+   if (claims.length === 0) return state(t.empty, { 'data-ledger-empty': '' });
+ 
+-  const filterValue = (filters: ColumnFiltersState, col: Filtered) =>
++  const filterValue = (filters: ColumnFiltersState, col: Filtered | 'claim') =>
+     filters.find((f) => f.id === col)?.value as string | undefined;
+   const apply = (next: ColumnFiltersState) => {
+     setChosen(next);
+@@ -166,7 +174,7 @@ export function LedgerTable({ claims, locale, study, status = 'ready', onEvent }
+       shown: matches(claims, all),
+     });
+   };
+-  const choose = (col: Filtered, value: string) =>
++  const choose = (col: Filtered | 'claim', value: string) =>
+     apply([...chosen.filter((f) => f.id !== col), ...(value ? [{ id: col, value }] : [])]);
+ 
+   const optionText = (col: Filtered, value: string): string => {
+@@ -204,6 +212,19 @@ export function LedgerTable({ claims, locale, study, status = 'ready', onEvent }
+     );
+   };
+ 
++  const searchId = `${id}-search`;
++  const searchControl = (
++    <div className="edzio-ledger__filter edzio-ledger__search">
++      <label htmlFor={searchId}>{t.search}</label>
++      <input
++        id={searchId}
++        type="search"
++        value={filterValue(columnFilters, 'claim') ?? ''}
++        onChange={(e) => choose('claim', e.target.value)}
++      />
++    </div>
++  );
++
+   const total = matches(claims, withStudy([]));
+   const items = virtual ? virtualizer.getVirtualItems() : [];
+   const first = items[0];
+@@ -290,6 +311,7 @@ export function LedgerTable({ claims, locale, study, status = 'ready', onEvent }
+     <div className="edzio-ledger" lang={locale}>
+       <fieldset className="edzio-ledger__filters">
+         <legend>{t.filters}</legend>
++        {searchControl}
+         {FILTERED.map(filterControl)}
+         {chosen.length > 0 && (
+           <button type="button" className="edzio-ledger__clear" onClick={() => apply([])}>
+diff --git a/src/ledger.css b/src/ledger.css
+index 6d2d21a..76b4321 100644
+--- a/src/ledger.css
++++ b/src/ledger.css
+@@ -62,6 +62,7 @@
+ }
+ 
+ .edzio-ledger select,
++.edzio-ledger input[type="search"],
+ .edzio-ledger__clear {
+   min-height: 2.75rem;
+   padding: 0.5rem 0.75rem;
+diff --git a/src/strings.ts b/src/strings.ts
+index c7b57ad..ccca13a 100644
+--- a/src/strings.ts
++++ b/src/strings.ts
+@@ -12,6 +12,7 @@ export const strings = {
+     captured: 'Captured',
+     verdict: 'Evidence',
+     filters: 'Filter claims',
++    search: 'Search',
+     all: 'All',
+     clear: 'Clear filters',
+     shown: (shown: string, total: string) => `Showing ${shown} of ${total} claims`,
+@@ -39,6 +40,7 @@ export const strings = {
+     captured: 'Zapisano',
+     verdict: 'Dowód',
+     filters: 'Filtruj twierdzenia',
++    search: 'Szukaj',
+     all: 'Wszystkie',
+     clear: 'Wyczyść filtry',
+     shown: (shown: string, total: string) => `Widoczne: ${shown} z ${total}`,

@@ -1,0 +1,31 @@
+{
+  "note": "Probability that Claude Code (headless, unsupervised, Opus 5.5) passes each task on its first attempt: quality gate green and the hidden acceptance test green. Frozen before any run; eval/run.mjs refuses to start if the digest no longer matches the briefs and tests.",
+  "predictor": "Claude Code (Opus 5.5), the session that wrote the tasks, at the owner's request",
+  "frozen_at": "2026-12-06T16:18:18Z",
+  "digest": "ae9a448f50457b07c7718b00f6fdc9618634876d695e3c67619017c710300cff",
+  "tasks": {
+    "T01": 0.85,
+    "T02": 0.75,
+    "T03": 0.7,
+    "T04": 0.75,
+    "T05": 0.9,
+    "T06": 0.9,
+    "T07": 0.7,
+    "T08": 0.75,
+    "T09": 0.85,
+    "T10": 0.8
+  },
+  "why": {
+    "T01": "small render change; the card layout is the only trap",
+    "T02": "a second filter path beside the faceted ones; Clear filters and the count must follow",
+    "T03": "exact Intl output (Polish grouping, '74 %') leaves little room",
+    "T04": "removal must report null; easy to miss the third click",
+    "T05": "pure function, plain spec",
+    "T06": "one regex in one function",
+    "T07": "once per claim means no side effect during render; Biome and React rules both bite",
+    "T08": "many strings, a type change that ripples, dates in German",
+    "T09": "a prop that touches headers, cells and the registry",
+    "T10": "config include change; the gate already passes without it, so it may be skipped"
+  },
+  "predicted_pass_rate": 0.795
+}

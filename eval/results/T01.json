@@ -1,0 +1,38 @@
+{
+  "id": "T01",
+  "predicted": 0.85,
+  "firstTimePass": false,
+  "passed": true,
+  "retries": 1,
+  "humanFixNeeded": false,
+  "cost": 1.4903634,
+  "seconds": 156,
+  "stat": "5 files changed, 57 insertions(+), 4 deletions(-)",
+  "recorded_from": "eval/run.mjs crashed after this task's last check (its diff step named a commit message, 'baseline', instead of a ref; fixed to HEAD). The run was not repeated: outcomes, turns and costs are the runner's own log lines; the feedback, the agent's final report, the model and the wall time come from the agent's session transcript; the diff from the run's copy. Per-attempt duration and the gate tail were not kept.",
+  "attempts": [
+    {
+      "n": 1,
+      "session": "2ae1490c-773b-456a-8a15-299c9439be83",
+      "turns": 30,
+      "cost": 0.6707662,
+      "models": [
+        "claude-opus-5-5"
+      ],
+      "gate": true,
+      "acceptance": false,
+      "acceptanceTail": "T01: a quote equal to the claim is not repeated: expected <q></q> to have a length of +0 but got 1 (the agent had changed the shared sample data so one sample quote differed from its claim)"
+    },
+    {
+      "n": 2,
+      "session": "2ae1490c-773b-456a-8a15-299c9439be83",
+      "turns": 8,
+      "cost": 0.8195972,
+      "models": [
+        "claude-opus-5-5"
+      ],
+      "gate": true,
+      "acceptance": true,
+      "summary": "Restored src/sample.ts (every sample quote equals its claim); the component test for a differing quote now builds its own copy of the samples."
+    }
+  ]
+}

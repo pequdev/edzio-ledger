@@ -1,0 +1,30 @@
+{
+  "id": "T04",
+  "predicted": 0.75,
+  "firstTimePass": true,
+  "passed": true,
+  "retries": 0,
+  "humanFixNeeded": false,
+  "cost": 0.5080384000000001,
+  "seconds": 89,
+  "stat": " 5 files changed, 49 insertions(+), 6 deletions(-)",
+  "attempts": [
+    {
+      "n": 1,
+      "code": 0,
+      "seconds": 89,
+      "session": "224d5168-d7ec-4712-8961-6d04cf34864a",
+      "turns": 20,
+      "cost": 0.5080384000000001,
+      "models": [
+        "claude-opus-5-5"
+      ],
+      "error": false,
+      "summary": "The table now sends `{ type: 'sorted', column, direction }` to `onEvent` every time the sort changes. `npx -y bun@1.4.5 run quality:gate` passes all the way through, including both consumers in Chrome and the release dry run. Nothing is committed.\n\n**Changes:**\n- **`src/types.ts`:** I added the `sorted` event to `LedgerEvent`. Instead of a plain string, `column` has its own type, `LedgerColumn`, listing the six column ids. `direction` is `'asc'`, `'desc'` or `null`.\n- **`package.json`:** the contract goes from `1.1.0` to `1.2.0`, since adding an event is a minor bump under AGENTS.md.\n- **`src/LedgerTable.tsx`:** the event is sent from `onSortingChange`, which runs when a sort button is clicked, so it never fires during render. The table now uses the `LedgerColumn` type for its own column ids.\n- **`src/LedgerTable.test.tsx`:** a new test clicks a column header up, down and off, checking for `asc`, `desc`, then `null`, plus an `aria-sort` check. It then sorts by another column and checks that exactly one event is sent per click.\n- **`docs/component-registry.md`:** the `onEvent` entry now lists the `filtered` and `sorted` events.\n\nNo interface text was added, so `src/strings.ts` is unchanged.\n\n**How changes map to events:**\n- **Switching columns:** sorting by a new column replaces the old sort, and the host gets one event for the new column only. There is no separate `null` for the column that was dropped. `null` is sent only when a click turns sorting off.\n- **Shift-click:** the table already lets you sort by several columns with shift-click. In that case the host gets one event for each column whose direction changed, so one click can send more than one event.",
+      "gate": true,
+      "acceptance": true,
+      "gateTail": null,
+      "acceptanceTail": null
+    }
+  ]
+}

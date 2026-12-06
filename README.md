@@ -3,20 +3,31 @@
 # EDZIO Ledger
 
 A federated interface for the evidence of [EDZIO](https://github.com/pequdev/edzio), the research engine behind the [pequ.dev publications](https://pequ.dev/publications/):
-every public claim with its source, its dates and its verdict (PASS, FAIL, UNKNOWN). It is built and released
+every public claim with its source, its capture date and its evidence (backed, contradicted, no source). It is built
+and released
 on its own, and pequ.dev loads it at runtime through Module Federation, with a versioned contract and a static
 fallback when it can't.
 
 <p align="center"><img src="docs/assets/edzio-header.jpg" alt="A pixel-art researcher in front of a lime card of manifolds, vectors and formulas, one symbol hidden under a magenta bar" width="100%"></p>
 
-Status: scaffold (v0.1.0): both containers build with stubs, tests and CI in place. Design:
+Status: the table (BRO-240): filters, sorting, states and virtualisation on TanStack Table, pequ.dev's tokens,
+WCAG 2.2 AA; two consumers in this repo (a React 19 shell that lends its React, and a plain page without React),
+checked in Chrome at 1440 and 375. Design:
 [RFC-001](docs/rfc-001-edzio-ledger-remote.md). Rules for people and agents: [AGENTS.md](AGENTS.md).
 
 ```bash
 npx bun@1.4.5 install
 npx bun@1.4.5 run dev            # the remote's own page with sample claims
-npx bun@1.4.5 run quality:gate   # lint, typecheck, tests, build, container tests, release dry run
+npx bun@1.4.5 run build && npx bun@1.4.5 run build:shell
+npx bun@1.4.5 run serve          # http://127.0.0.1:3011/ (React 19 shell) and /plain.html (plain host)
+npx bun@1.4.5 run quality:gate   # lint, typecheck, tests, build, container and consumer tests, release dry run
 ```
+
+Agent evaluation: ten frozen tasks run by Claude Code unsupervised, prediction frozen first; 9 of 10 passed
+first time, 10 of 10 within one retry, Brier 0.117. [Results](eval/results.md), [protocol](eval/README.md).
+
+The consumer test drives the installed Chrome (`CHROME_CHANNEL` to pick another); screenshots land in
+`out/consumers/`.
 
 Releases: tag `v<version>` (matching `package.json`) and the release workflow publishes `/v<version>/` and moves
 `/contract-<major>.json` on the `gh-pages` branch, served by GitHub Pages.

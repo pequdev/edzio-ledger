@@ -1,0 +1,30 @@
+{
+  "id": "T05",
+  "predicted": 0.9,
+  "firstTimePass": true,
+  "passed": true,
+  "retries": 0,
+  "humanFixNeeded": false,
+  "cost": 0.2803776,
+  "seconds": 49,
+  "stat": " 3 files changed, 27 insertions(+), 2 deletions(-)",
+  "attempts": [
+    {
+      "n": 1,
+      "code": 0,
+      "seconds": 49,
+      "session": "54ebb372-7583-4b9c-9880-dafa52c5ab03",
+      "turns": 11,
+      "cost": 0.2803776,
+      "models": [
+        "claude-opus-5-5"
+      ],
+      "error": false,
+      "summary": "I added `pointerUrl(base, contract)` to `src/contract.ts`, and `npx -y bun@1.4.5 run quality:gate` passes all the way through. Nothing is committed.\n\n- **The function:** it reads the major version with the existing `parse`, removes any trailing slashes from `base`, and returns `<base>/contract-<major>.json`. Both of your examples return `https://x.dev/ledger/contract-1.json`. If the contract isn't a semver version (for example `latest` or `1.4`), it throws an `Error` with the message `unreadable contract version: <contract>`.\n- **Tests:** `src/contract.test.ts` now covers the major version (including a pre-release like `2.0.0-rc.1`), a base with and without the trailing slash, and the two invalid versions.\n- **Registry:** I added `pointerUrl` to the `contract` row in `docs/component-registry.md`.\n- **Strings:** I left the error message out of `src/strings.ts`. It's a message for developers, not text the interface shows, and the existing messages in `compatible` are written the same way.\n- **Contract version:** I didn't change `contract` in `package.json`. The version-bump rule covers `src/types.ts`, and this change doesn't touch it.\n\n`scripts/release.mjs` still builds the `contract-<major>.json` path itself. It's a plain `.mjs` script, so it can't easily import the TypeScript function, and I left it alone.",
+      "gate": true,
+      "acceptance": true,
+      "gateTail": null,
+      "acceptanceTail": null
+    }
+  ]
+}

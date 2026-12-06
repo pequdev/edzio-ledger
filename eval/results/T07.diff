@@ -1,0 +1,204 @@
+diff --git a/docs/component-registry.md b/docs/component-registry.md
+index f38bd83..f3b9970 100644
+--- a/docs/component-registry.md
++++ b/docs/component-registry.md
+@@ -6,7 +6,7 @@ that adds or changes a part.
+ ## Components
+ | Part | File | Use |
+ |---|---|---|
+-| `LedgerTable` | `src/LedgerTable.tsx` | The ledger. Props: `claims`, `locale`, `study?` (fixes the study, hides its filter), `status?` (`ready`, `loading`, `error`), `onEvent?`. Columns are module-level TanStack Table v9 definitions; headers and cells render from `strings`. |
++| `LedgerTable` | `src/LedgerTable.tsx` | The ledger. Props: `claims`, `locale`, `study?` (fixes the study, hides its filter), `status?` (`ready`, `loading`, `error`), `onEvent?`. Columns are module-level TanStack Table v9 definitions; headers and cells render from `strings`. A source that is not a valid absolute http(s) URL renders as plain text (`__unlinked`) and is reported once per claim as `onEvent({ type: 'error', message })`. |
+ | `mount` | `src/mount.tsx` | Renders `LedgerTable` with this bundle's React into a host node; one root per node; reports `mounted` once after commit; returns `unmount`. |
+ | `strings` | `src/strings.ts` | Every interface string, `en` and `pl`. Accessible names come from here. |
+ | `ledger-format` | `packages/ledger-format/index.ts` | `formatCaptured(iso, locale)`, `formatCount(n, locale)`. Shared through federation at `^2.0.0`. |
+@@ -29,7 +29,7 @@ Custom properties on `.edzio-ledger`, from pequ.dev's tokens; a host may overrid
+ 
+ ## Class names
+ BEM under `edzio-ledger`: `__filters`, `__filter`, `__clear`, `__count`, `__state`, `__scroll`, `__table`, `__sort`,
+-`__arrow`, `__spacer`, `__none`, `__verdict` (with `data-verdict`). Cells carry `data-col` and `data-label`; the
++`__arrow`, `__spacer`, `__none`, `__unlinked`, `__verdict` (with `data-verdict`). Cells carry `data-col` and `data-label`; the
+ card layout (below 56rem of the ledger's width) reads `data-label`.
+ 
+ ## Patterns
+diff --git a/src/LedgerTable.test.tsx b/src/LedgerTable.test.tsx
+index bceb083..d80c261 100644
+--- a/src/LedgerTable.test.tsx
++++ b/src/LedgerTable.test.tsx
+@@ -16,6 +16,22 @@ afterEach(() => {
+ 
+ // The real public export (pequdev/edzio export-public): 25 + 17 + 1 claims, every one backed by its source.
+ const published = [...s3.items, ...tickmill.items, ...zalando.items] as PublicClaim[];
++// Synthetic claims whose source address is not a valid absolute http(s) URL.
++const withSource = (id: string, url: string): PublicClaim => ({
++  id,
++  study: 's3',
++  check: 'sample',
++  claim: `A synthetic claim with the source ${url}`,
++  quote: `A synthetic claim with the source ${url}`,
++  value: 1,
++  unit: null,
++  source: { url, captured: '2026-12-04T12:00:00Z' },
++  verdict: 'PASS',
++});
++const brokenSources = [
++  withSource('sample-relative', 'pequ.dev/edzio'),
++  withSource('sample-script', 'javascript:alert(1)'),
++];
+ const bodyRows = () => within(screen.getByRole('table')).getAllByRole('row').slice(1);
+ 
+ describe('LedgerTable', () => {
+@@ -43,6 +59,48 @@ describe('LedgerTable', () => {
+     expect(screen.getByText('none')).toBeTruthy();
+   });
+ 
++  test('a source that is not a valid URL is plain text, the table still renders, and it is reported once', () => {
++    const onEvent = rs.fn();
++    const claims = [...sampleClaims, ...brokenSources];
++    const { rerender } = render(<LedgerTable claims={claims} locale="en" onEvent={onEvent} />);
++    expect(bodyRows()).toHaveLength(claims.length);
++    expect(screen.getAllByRole('link')).toHaveLength(2);
++    for (const c of brokenSources) {
++      const text = screen.getByText(c.source.url ?? '');
++      expect(text.closest('a')).toBeNull();
++    }
++    const errors = () => onEvent.mock.calls.filter(([e]) => e.type === 'error');
++    expect(errors()).toEqual([
++      [
++        {
++          type: 'error',
++          message: 'Claim sample-relative: the source "pequ.dev/edzio" is not a valid URL; shown as text',
++        },
++      ],
++      [
++        {
++          type: 'error',
++          message: 'Claim sample-script: the source "javascript:alert(1)" is not a valid URL; shown as text',
++        },
++      ],
++    ]);
++    // Re-rendering, sorting and filtering never report the same claim again.
++    rerender(<LedgerTable claims={[...claims]} locale="en" onEvent={onEvent} />);
++    fireEvent.click(screen.getByRole('button', { name: 'Sort by Source' }));
++    fireEvent.change(screen.getByLabelText('Evidence'), { target: { value: 'PASS' } });
++    expect(errors()).toHaveLength(2);
++  });
++
++  test('an invalid source is reported in the reader’s language', () => {
++    const onEvent = rs.fn();
++    render(<LedgerTable claims={brokenSources.slice(0, 1)} locale="pl" onEvent={onEvent} />);
++    expect(onEvent).toHaveBeenCalledWith({
++      type: 'error',
++      message:
++        'Twierdzenie sample-relative: źródło „pequ.dev/edzio” nie jest poprawnym adresem URL; pokazano je jako tekst',
++    });
++  });
++
+   test('capture dates in the reader’s locale, the machine date in datetime', () => {
+     render(<LedgerTable claims={sampleClaims} locale="pl" />);
+     const time = screen.getAllByText(/2026/)[0];
+@@ -129,9 +187,10 @@ describe('LedgerTable', () => {
+     expect(bodyRows()).toHaveLength(VIRTUALISE_FROM - 1);
+   });
+ 
+-  test('no axe violations: table, filtered, Polish, virtualised, states', async () => {
++  test('no axe violations: table, filtered, Polish, virtualised, invalid sources, states', async () => {
+     const cases = [
+       <LedgerTable key="en" claims={published} locale="en" />,
++      <LedgerTable key="invalid" claims={[...sampleClaims, ...brokenSources]} locale="en" />,
+       <LedgerTable key="pl" claims={sampleClaims} locale="pl" study="s3" />,
+       <LedgerTable key="virtual" claims={manyClaims(500)} locale="en" />,
+       <LedgerTable key="loading" claims={[]} locale="pl" status="loading" />,
+diff --git a/src/LedgerTable.tsx b/src/LedgerTable.tsx
+index fec92f1..368048b 100644
+--- a/src/LedgerTable.tsx
++++ b/src/LedgerTable.tsx
+@@ -21,7 +21,7 @@ import {
+ } from '@tanstack/react-table';
+ import { useVirtualizer } from '@tanstack/react-virtual';
+ import { formatCaptured, formatCount } from 'ledger-format';
+-import { type ReactNode, useId, useRef, useState } from 'react';
++import { type ReactNode, useEffect, useId, useRef, useState } from 'react';
+ 
+ import './ledger.css';
+ import { type Strings, strings } from './strings';
+@@ -64,9 +64,25 @@ const columns = helper.columns([
+ 
+ const label = (t: Strings, col: ColumnId): string => t[col];
+ 
++// A source links only when its address parses as an absolute http(s) URL. Anything else (a typo, a relative path,
++// another scheme) is shown as plain text and reported to the host once, so one bad claim never takes the table down.
++function sourceUrl(raw: string): URL | null {
++  let url: URL;
++  try {
++    url = new URL(raw);
++  } catch {
++    return null;
++  }
++  return url.protocol === 'http:' || url.protocol === 'https:' ? url : null;
++}
++
++const invalidSource = (c: PublicClaim): string | null =>
++  c.source.url && sourceUrl(c.source.url) === null ? c.source.url : null;
++
+ function sourceCell(c: PublicClaim, t: Strings): ReactNode {
+   if (!c.source.url) return <span className="edzio-ledger__none">{t.noSource}</span>;
+-  const url = new URL(c.source.url);
++  const url = sourceUrl(c.source.url);
++  if (!url) return <span className="edzio-ledger__unlinked">{c.source.url}</span>;
+   // Break long addresses after a slash, never inside a word.
+   const parts = `${url.hostname}${url.pathname === '/' ? '' : url.pathname.replace(/\/$/, '')}`.split('/');
+   return (
+@@ -116,6 +132,16 @@ export function LedgerTable({ claims, locale, study, status = 'ready', onEvent }
+   const scrollRef = useRef<HTMLElement>(null);
+   const [sorting, setSorting] = useState<SortingState>([]);
+   const [chosen, setChosen] = useState<ColumnFiltersState>([]);
++  // Claim ids whose invalid source has been reported, so each is reported once however often the table renders.
++  const reportedSources = useRef(new Set<string>());
++  useEffect(() => {
++    for (const c of claims) {
++      const raw = invalidSource(c);
++      if (raw === null || reportedSources.current.has(c.id)) continue;
++      reportedSources.current.add(c.id);
++      onEvent?.({ type: 'error', message: t.invalidSource(c.id, raw) });
++    }
++  }, [claims, onEvent, t]);
+   // A study fixed by the host always wins over a study chosen in the filter.
+   const withStudy = (filters: ColumnFiltersState): ColumnFiltersState =>
+     study ? [...filters.filter((f) => f.id !== 'study'), { id: 'study', value: study }] : filters;
+diff --git a/src/ledger.css b/src/ledger.css
+index 6d2d21a..63e1244 100644
+--- a/src/ledger.css
++++ b/src/ledger.css
+@@ -172,6 +172,11 @@
+   color: var(--edzio-muted);
+ }
+ 
++/* A source address that is not a valid URL: shown as text, never a link, free to wrap anywhere. */
++.edzio-ledger__unlinked {
++  overflow-wrap: anywhere;
++}
++
+ .edzio-ledger__verdict {
+   display: inline-block;
+   padding: 0.15rem 0.5rem;
+diff --git a/src/strings.ts b/src/strings.ts
+index c7b57ad..1a59ec9 100644
+--- a/src/strings.ts
++++ b/src/strings.ts
+@@ -22,6 +22,7 @@ export const strings = {
+     loading: 'Loading claims…',
+     error: 'The claims could not be loaded.',
+     noSource: 'none',
++    invalidSource: (id: string, url: string) => `Claim ${id}: the source "${url}" is not a valid URL; shown as text`,
+     verdicts: { PASS: 'Backed', FAIL: 'Contradicted', UNKNOWN: 'No source' } satisfies Record<Verdict, string>,
+     studies: {
+       euro: 'RTV Euro AGD',
+@@ -49,6 +50,8 @@ export const strings = {
+     loading: 'Wczytuję twierdzenia…',
+     error: 'Nie udało się wczytać twierdzeń.',
+     noSource: 'brak',
++    invalidSource: (id: string, url: string) =>
++      `Twierdzenie ${id}: źródło „${url}” nie jest poprawnym adresem URL; pokazano je jako tekst`,
+     verdicts: { PASS: 'Potwierdzone', FAIL: 'Podważone', UNKNOWN: 'Brak źródła' } satisfies Record<Verdict, string>,
+     studies: {
+       euro: 'RTV Euro AGD',

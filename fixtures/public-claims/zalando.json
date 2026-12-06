@@ -1,0 +1,28 @@
+{
+  "study": "zalando",
+  "generated_at": "2026-12-06T15:55:15+00:00",
+  "publication": {
+    "url": "https://pequ.dev/publications/zalando-design-systems/",
+    "pdf": "design-systems-at-scale-benchmark.pdf"
+  },
+  "reviewed": {
+    "by": "owner",
+    "at": "2026-12-06"
+  },
+  "items": [
+    {
+      "id": "zalando:lit-n",
+      "study": "zalando",
+      "check": "literature",
+      "claim": "Next to them sits a register of 23 sources from research, standards and practice, each graded.",
+      "quote": "Next to them sits a register of 23 sources from research, standards and practice, each graded.",
+      "value": 23,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/zalando-design-systems/",
+        "captured": "2026-12-04T12:00:00Z"
+      },
+      "verdict": "PASS"
+    }
+  ]
+}
