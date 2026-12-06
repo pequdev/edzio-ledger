@@ -1,0 +1,69 @@
+{
+  "id": "edzio_ledger",
+  "name": "edzio_ledger",
+  "metaData": {
+    "name": "edzio_ledger",
+    "globalName": "edzio_ledger",
+    "buildInfo": {
+      "buildVersion": "0.2.0",
+      "buildName": "edzio-ledger"
+    },
+    "publicPath": "auto",
+    "remoteEntry": {
+      "name": "embedded.js",
+      "path": "",
+      "type": "global"
+    },
+    "types": {
+      "path": "",
+      "name": "",
+      "zip": "",
+      "api": ""
+    },
+    "pluginVersion": "2.9.7"
+  },
+  "shared": [],
+  "remotes": [],
+  "exposes": [
+    {
+      "path": "./mount",
+      "file": "src/mount.tsx",
+      "id": "edzio_ledger:mount",
+      "name": "mount",
+      "requires": [],
+      "assets": {
+        "js": {
+          "sync": [
+            "static/js/async/__federation_expose_mount.5304552645.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [
+            "static/css/async/__federation_expose_mount.aebed8a19f.css"
+          ],
+          "async": []
+        }
+      }
+    },
+    {
+      "path": "./types",
+      "file": "src/types.ts",
+      "id": "edzio_ledger:types",
+      "name": "types",
+      "requires": [],
+      "assets": {
+        "js": {
+          "sync": [
+            "static/js/async/__federation_expose_types.d464228711.js"
+          ],
+          "async": []
+        },
+        "css": {
+          "sync": [],
+          "async": []
+        }
+      }
+    }
+  ]
+}
