@@ -6,3 +6,4 @@ site/
 .DS_Store
 dist-shell/
 out/
+src/generated/
