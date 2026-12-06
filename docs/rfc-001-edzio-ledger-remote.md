@@ -79,6 +79,12 @@ export function mount(el: HTMLElement, props: MountProps): Unmount;
   (`study` narrowed to the studies the remote has words for, `quote` optional within contract 1.x).
   `src/public-claims.contract.test.ts` runs ajv over `fixtures/public-claims/` and checks that the pointer a
   release writes (`src/pointer.ts`, shared with `scripts/release.mjs`) carries the package's contract.
+- **Evidence and records (contract 1.2.0).** EDZIO's export gives each claim `evidence`: the study records behind
+  it as public metadata (file, path, the file's sha256, the value when it is a number or the claim's own words, the
+  nearest source address); the records stay private. The published sets in `fixtures/public-claims/` are those
+  exports, so a claim's line there is its public record. A host may pass `record`, that line's GitHub address at the
+  release tag; the Source column links each claim there. Claims of one study that share their wording (one sentence
+  stating several values) show as one row with every check and record; counts stay in claims.
 - **Who passes the data.** The host passes `claims` (already in its build as static JSON, prerendered as a
   plain table). The remote never fetches in the MVP, so the remote can't show data the host doesn't have.
   The stretch (B3) moves fetching into the remote with TanStack Query and a protobuf message checked against

@@ -1,6 +1,6 @@
 {
   "study": "zalando",
-  "generated_at": "2026-12-06T15:55:15+00:00",
+  "generated_at": "2026-12-06T21:23:15+00:00",
   "publication": {
     "url": "https://pequ.dev/publications/zalando-design-systems/",
     "pdf": "design-systems-at-scale-benchmark.pdf"
@@ -22,7 +22,15 @@
         "url": "https://pequ.dev/publications/zalando-design-systems/",
         "captured": "2026-12-04T12:00:00Z"
       },
-      "verdict": "PASS"
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "literature.json",
+          "path": "items",
+          "sha256": "4cf5d1cf96eed537e8005c4911007a75fd02226a8adaa6e04b4cb7e4e84b3b23",
+          "count": 23
+        }
+      ]
     }
   ]
 }

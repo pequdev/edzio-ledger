@@ -22,6 +22,8 @@ export const strings = {
     loading: 'Loading claims…',
     error: 'The claims could not be loaded.',
     noSource: 'none',
+    line: (file: string, line: string) => `${file}, line ${line}`,
+    lineShort: (line: string) => `L${line}`,
     verdicts: { PASS: 'Backed', FAIL: 'Contradicted', UNKNOWN: 'No source' } satisfies Record<Verdict, string>,
     studies: {
       euro: 'RTV Euro AGD',
@@ -49,6 +51,8 @@ export const strings = {
     loading: 'Wczytuję twierdzenia…',
     error: 'Nie udało się wczytać twierdzeń.',
     noSource: 'brak',
+    line: (file: string, line: string) => `${file}, wiersz ${line}`,
+    lineShort: (line: string) => `w. ${line}`,
     verdicts: { PASS: 'Potwierdzone', FAIL: 'Podważone', UNKNOWN: 'Brak źródła' } satisfies Record<Verdict, string>,
     studies: {
       euro: 'RTV Euro AGD',

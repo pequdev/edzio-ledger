@@ -1,7 +1,7 @@
 // src/types.ts: the contract between a host and EDZIO Ledger (RFC-001 §5). A claim's shape comes from EDZIO's
 // public-claims schema through generated types (BRO-239, scripts/codegen.mjs); the two refinements below are the
 // remote's API on top of the schema, everything else here is the stable API. Contract 1.1.0 (BRO-240) added the
-// optional `quote` and `status`, and `check` and `shown` on the `filtered` event.
+// optional `quote` and `status`, and `check` and `shown` on the `filtered` event; 1.2.0 the optional `record`.
 import type { PublicClaimRecord } from './generated/public-claims';
 
 export type Verdict = PublicClaimRecord['verdict'];
@@ -15,6 +15,9 @@ export type PublicClaim = Omit<PublicClaimRecord, 'study' | 'quote'> & {
   // The verbatim words of the public edition that state the value. EDZIO's export always carries it; optional
   // so a host still sending the 1.0 shape stays type-compatible within contract 1.x.
   quote?: string;
+  // Contract 1.2.0: the address of this claim's public record (its line in a published claim set on GitHub). The
+  // Source column links there; without it, to the publication.
+  record?: string;
 };
 
 export type LedgerEvent =

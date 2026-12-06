@@ -29,10 +29,11 @@ describe('LedgerTable', () => {
     expect(screen.getByText('Showing 3 of 3 claims')).toBeTruthy();
   });
 
-  test('the published claims: 43 rows, all backed, every source on pequ.dev', () => {
+  test('the published claims: 43 claims in 37 rows (one per wording), all backed, every source on pequ.dev', () => {
     render(<LedgerTable claims={published} locale="en" />);
-    expect(bodyRows()).toHaveLength(43);
-    expect(within(screen.getByRole('table')).getAllByText('Backed')).toHaveLength(43);
+    expect(bodyRows()).toHaveLength(37);
+    expect(screen.getByText('Showing 43 of 43 claims')).toBeTruthy();
+    expect(within(screen.getByRole('table')).getAllByText('Backed')).toHaveLength(37);
     const hosts = new Set(screen.getAllByRole('link').map((a) => new URL(a.getAttribute('href') ?? '').hostname));
     expect([...hosts]).toEqual(['pequ.dev']);
   });
@@ -75,7 +76,8 @@ describe('LedgerTable', () => {
   test('a study fixed by the host hides the study filter and wins', () => {
     render(<LedgerTable claims={published} locale="en" study="tickmill" />);
     expect(screen.queryByLabelText('Study')).toBeNull();
-    expect(bodyRows()).toHaveLength(17);
+    expect(bodyRows()).toHaveLength(15);
+    expect(screen.getByText('Showing 17 of 17 claims')).toBeTruthy();
     expect(screen.getByText('Showing 17 of 17 claims')).toBeTruthy();
   });
 
@@ -142,5 +144,45 @@ describe('LedgerTable', () => {
       expect(await violations(container)).toEqual([]);
       unmount();
     }
+  });
+
+  test('one sentence stating several values is one row with every check, and a check filter finds it', () => {
+    const base = { study: 's3' as const, unit: null, verdict: 'PASS' as const, quote: 'Two numbers: 18 and 12.' };
+    const claims: PublicClaim[] = [
+      {
+        ...base,
+        id: 's3:a',
+        check: 'pages',
+        claim: 'Two numbers: 18 and 12.',
+        value: 18,
+        source: { url: 'https://pequ.dev/p/', captured: '2026-12-04T12:00:00Z' },
+        record: 'https://github.com/pequdev/edzio-ledger/blob/v0.2.0/fixtures/public-claims/s3.json#L12',
+      },
+      {
+        ...base,
+        id: 's3:b',
+        check: 'market',
+        claim: 'Two numbers: 18 and 12.',
+        value: 12,
+        source: { url: 'https://pequ.dev/p/', captured: '2026-12-04T12:00:00Z' },
+        record: 'https://github.com/pequdev/edzio-ledger/blob/v0.2.0/fixtures/public-claims/s3.json#L40',
+      },
+    ];
+    render(<LedgerTable claims={claims} locale="en" />);
+    expect(bodyRows()).toHaveLength(1);
+    expect(screen.getByText('pages, market')).toBeTruthy();
+    expect(screen.getByText('Showing 2 of 2 claims')).toBeTruthy();
+    const links = screen.getAllByRole('link');
+    expect(links.map((a) => a.getAttribute('aria-label'))).toEqual(['s3.json, line 12', 's3.json, line 40']);
+    expect(links[1]?.getAttribute('href')).toMatch(/s3\.json#L40$/);
+    // Option counts come from TanStack's faceting, one value per claim in the row
+    const checks = within(screen.getByLabelText('Check'))
+      .getAllByRole('option')
+      .map((o) => o.textContent);
+    expect(checks).toEqual(['All', 'market (1)', 'pages (1)']);
+    expect(within(screen.getByLabelText('Evidence')).getByRole('option', { name: 'Backed (2)' })).toBeTruthy();
+    fireEvent.change(screen.getByLabelText('Check'), { target: { value: 'market' } });
+    expect(bodyRows()).toHaveLength(1);
+    expect(screen.getByText('Showing 1 of 2 claims')).toBeTruthy();
   });
 });

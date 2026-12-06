@@ -9,7 +9,7 @@
   "engines": {
     "node": ">=22.22"
   },
-  "contract": "1.1.0",
+  "contract": "1.2.0",
   "scripts": {
     "codegen": "node scripts/codegen.mjs",
     "build": "bun run codegen && rsbuild build && rsbuild build --config rsbuild.config.react19.ts",

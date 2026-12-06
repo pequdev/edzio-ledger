@@ -1,6 +1,6 @@
 {
   "study": "s3",
-  "generated_at": "2026-12-06T15:55:14+00:00",
+  "generated_at": "2026-12-06T21:23:14+00:00",
   "publication": {
     "url": "https://pequ.dev/publications/s3-connected-health/",
     "pdf": "connected-health-from-the-outside.pdf"
@@ -22,7 +22,17 @@
         "url": "https://pequ.dev/publications/s3-connected-health/",
         "captured": "2026-12-04T12:00:00Z"
       },
-      "verdict": "PASS"
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "apps.json",
+          "path": "items[id=nightbalance].apple.last_update",
+          "sha256": "c9bef54ddc7fab86abcafa892e4b34fc2045092b3447826e08592a7085af72bb",
+          "value": "2021-10-19",
+          "url": "https://apps.apple.com/gb/app/philips-nightbalance/id1475489612",
+          "captured": "2026-12-02T13:09:37+00:00"
+        }
+      ]
     },
     {
       "id": "s3:me-last-ios",
@@ -36,7 +46,17 @@
         "url": "https://pequ.dev/publications/s3-connected-health/",
         "captured": "2026-12-04T12:00:00Z"
       },
-      "verdict": "PASS"
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "apps.json",
+          "path": "items[id=medisafe].apple.last_update",
+          "sha256": "c9bef54ddc7fab86abcafa892e4b34fc2045092b3447826e08592a7085af72bb",
+          "value": "2026-11-29",
+          "url": "https://apps.apple.com/gb/app/medisafe-pill-reminder/id573916946",
+          "captured": "2026-12-02T13:09:37+00:00"
+        }
+      ]
     },
     {
       "id": "s3:my-last-ios",
@@ -50,7 +70,17 @@
         "url": "https://pequ.dev/publications/s3-connected-health/",
         "captured": "2026-12-04T12:00:00Z"
       },
-      "verdict": "PASS"
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "apps.json",
+          "path": "items[id=mysugr].apple.last_update",
+          "sha256": "c9bef54ddc7fab86abcafa892e4b34fc2045092b3447826e08592a7085af72bb",
+          "value": "2026-11-29",
+          "url": "https://apps.apple.com/gb/app/mysugr-diabetes-tracker-log/id516509211",
+          "captured": "2026-12-02T13:09:37+00:00"
+        }
+      ]
     },
     {
       "id": "s3:hu-last-ios",
@@ -64,7 +94,17 @@
         "url": "https://pequ.dev/publications/s3-connected-health/",
         "captured": "2026-12-04T12:00:00Z"
       },
-      "verdict": "PASS"
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "apps.json",
+          "path": "items[id=huma-care].apple.last_update",
+          "sha256": "c9bef54ddc7fab86abcafa892e4b34fc2045092b3447826e08592a7085af72bb",
+          "value": "2026-11-23",
+          "url": "https://apps.apple.com/gb/app/huma-care/id6504637169",
+          "captured": "2026-12-02T13:09:37+00:00"
+        }
+      ]
     },
     {
       "id": "s3:nb-median-days",
@@ -78,7 +118,17 @@
         "url": "https://pequ.dev/publications/s3-connected-health/",
         "captured": "2026-12-04T12:00:00Z"
       },
-      "verdict": "PASS"
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "apps.json",
+          "path": "items[id=nightbalance].apple.cadence.median_days",
+          "sha256": "c9bef54ddc7fab86abcafa892e4b34fc2045092b3447826e08592a7085af72bb",
+          "value": 286,
+          "url": "https://apps.apple.com/gb/app/philips-nightbalance/id1475489612",
+          "captured": "2026-12-02T13:09:37+00:00"
+        }
+      ]
     },
     {
       "id": "s3:nb-play-rating",
@@ -92,7 +142,17 @@
         "url": "https://pequ.dev/publications/s3-connected-health/",
         "captured": "2026-12-04T12:00:00Z"
       },
-      "verdict": "PASS"
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "apps.json",
+          "path": "items[id=nightbalance].play.rating",
+          "sha256": "c9bef54ddc7fab86abcafa892e4b34fc2045092b3447826e08592a7085af72bb",
+          "value": 3.0,
+          "url": "https://play.google.com/store/apps/details?id=com.philips.src.nightbalance",
+          "captured": "2026-12-02T13:09:37+00:00"
+        }
+      ]
     },
     {
       "id": "s3:nb-play-reviews",
@@ -106,7 +166,17 @@
         "url": "https://pequ.dev/publications/s3-connected-health/",
         "captured": "2026-12-04T12:00:00Z"
       },
-      "verdict": "PASS"
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "apps.json",
+          "path": "items[id=nightbalance].play.reviews",
+          "sha256": "c9bef54ddc7fab86abcafa892e4b34fc2045092b3447826e08592a7085af72bb",
+          "value": "5",
+          "url": "https://play.google.com/store/apps/details?id=com.philips.src.nightbalance",
+          "captured": "2026-12-02T13:09:37+00:00"
+        }
+      ]
     },
     {
       "id": "s3:ms-ios-rating",
@@ -120,7 +190,17 @@
         "url": "https://pequ.dev/publications/s3-connected-health/",
         "captured": "2026-12-04T12:00:00Z"
       },
-      "verdict": "PASS"
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "apps.json",
+          "path": "items[id=medisafe].apple.rating",
+          "sha256": "c9bef54ddc7fab86abcafa892e4b34fc2045092b3447826e08592a7085af72bb",
+          "value": 4.64,
+          "url": "https://apps.apple.com/gb/app/medisafe-pill-reminder/id573916946",
+          "captured": "2026-12-02T13:09:37+00:00"
+        }
+      ]
     },
     {
       "id": "s3:ms-ios-count",
@@ -134,7 +214,17 @@
         "url": "https://pequ.dev/publications/s3-connected-health/",
         "captured": "2026-12-04T12:00:00Z"
       },
-      "verdict": "PASS"
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "apps.json",
+          "path": "items[id=medisafe].apple.rating_count",
+          "sha256": "c9bef54ddc7fab86abcafa892e4b34fc2045092b3447826e08592a7085af72bb",
+          "value": 13483,
+          "url": "https://apps.apple.com/gb/app/medisafe-pill-reminder/id573916946",
+          "captured": "2026-12-02T13:09:37+00:00"
+        }
+      ]
     },
     {
       "id": "s3:ms-play-rating",
@@ -148,7 +238,17 @@
         "url": "https://pequ.dev/publications/s3-connected-health/",
         "captured": "2026-12-04T12:00:00Z"
       },
-      "verdict": "PASS"
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "apps.json",
+          "path": "items[id=medisafe].play.rating",
+          "sha256": "c9bef54ddc7fab86abcafa892e4b34fc2045092b3447826e08592a7085af72bb",
+          "value": 2.5,
+          "url": "https://play.google.com/store/apps/details?id=com.medisafe.android.client",
+          "captured": "2026-12-02T13:09:37+00:00"
+        }
+      ]
     },
     {
       "id": "s3:ms-median-days",
@@ -162,7 +262,17 @@
         "url": "https://pequ.dev/publications/s3-connected-health/",
         "captured": "2026-12-04T12:00:00Z"
       },
-      "verdict": "PASS"
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "apps.json",
+          "path": "items[id=medisafe].apple.cadence.median_days",
+          "sha256": "c9bef54ddc7fab86abcafa892e4b34fc2045092b3447826e08592a7085af72bb",
+          "value": 19.5,
+          "url": "https://apps.apple.com/gb/app/medisafe-pill-reminder/id573916946",
+          "captured": "2026-12-02T13:09:37+00:00"
+        }
+      ]
     },
     {
       "id": "s3:my-median-days",
@@ -176,7 +286,17 @@
         "url": "https://pequ.dev/publications/s3-connected-health/",
         "captured": "2026-12-04T12:00:00Z"
       },
-      "verdict": "PASS"
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "apps.json",
+          "path": "items[id=mysugr].apple.cadence.median_days",
+          "sha256": "c9bef54ddc7fab86abcafa892e4b34fc2045092b3447826e08592a7085af72bb",
+          "value": 12.5,
+          "url": "https://apps.apple.com/gb/app/mysugr-diabetes-tracker-log/id516509211",
+          "captured": "2026-12-02T13:09:37+00:00"
+        }
+      ]
     },
     {
       "id": "s3:hu-median-days",
@@ -190,7 +310,17 @@
         "url": "https://pequ.dev/publications/s3-connected-health/",
         "captured": "2026-12-04T12:00:00Z"
       },
-      "verdict": "PASS"
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "apps.json",
+          "path": "items[id=huma-care].apple.cadence.median_days",
+          "sha256": "c9bef54ddc7fab86abcafa892e4b34fc2045092b3447826e08592a7085af72bb",
+          "value": 22,
+          "url": "https://apps.apple.com/gb/app/huma-care/id6504637169",
+          "captured": "2026-12-02T13:09:37+00:00"
+        }
+      ]
     },
     {
       "id": "s3:nb-mars",
@@ -204,7 +334,15 @@
         "url": "https://pequ.dev/publications/s3-connected-health/",
         "captured": "2026-12-04T12:00:00Z"
       },
-      "verdict": "PASS"
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "rubric-scores.json",
+          "path": "items[target:rubric=nightbalance:mars].result.aggregate.quality",
+          "sha256": "7a5abc996a07257e0ea82285c47225a808d246859b1fad367c1d3094dd8d2b7d",
+          "value": 3.0
+        }
+      ]
     },
     {
       "id": "s3:ms-mars",
@@ -218,7 +356,15 @@
         "url": "https://pequ.dev/publications/s3-connected-health/",
         "captured": "2026-12-04T12:00:00Z"
       },
-      "verdict": "PASS"
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "rubric-scores.json",
+          "path": "items[target:rubric=medisafe:mars].result.aggregate.quality",
+          "sha256": "7a5abc996a07257e0ea82285c47225a808d246859b1fad367c1d3094dd8d2b7d",
+          "value": 3.658
+        }
+      ]
     },
     {
       "id": "s3:my-mars",
@@ -232,7 +378,15 @@
         "url": "https://pequ.dev/publications/s3-connected-health/",
         "captured": "2026-12-04T12:00:00Z"
       },
-      "verdict": "PASS"
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "rubric-scores.json",
+          "path": "items[target:rubric=mysugr:mars].result.aggregate.quality",
+          "sha256": "7a5abc996a07257e0ea82285c47225a808d246859b1fad367c1d3094dd8d2b7d",
+          "value": 3.925
+        }
+      ]
     },
     {
       "id": "s3:hu-mars",
@@ -246,7 +400,15 @@
         "url": "https://pequ.dev/publications/s3-connected-health/",
         "captured": "2026-12-04T12:00:00Z"
       },
-      "verdict": "PASS"
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "rubric-scores.json",
+          "path": "items[target:rubric=huma-care:mars].result.aggregate.quality",
+          "sha256": "7a5abc996a07257e0ea82285c47225a808d246859b1fad367c1d3094dd8d2b7d",
+          "value": 3.708
+        }
+      ]
     },
     {
       "id": "s3:findings-n",
@@ -260,7 +422,15 @@
         "url": "https://pequ.dev/publications/s3-connected-health/",
         "captured": "2026-12-04T12:00:00Z"
       },
-      "verdict": "PASS"
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "findings.json",
+          "path": "items",
+          "sha256": "14a9345960a9f4af40d7aa427cee89bd168b6885a0cf00ac920f449f03c48a60",
+          "count": 10
+        }
+      ]
     },
     {
       "id": "s3:readmore-n",
@@ -274,7 +444,14 @@
         "url": "https://pequ.dev/publications/s3-connected-health/",
         "captured": "2026-12-04T12:00:00Z"
       },
-      "verdict": "PASS"
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "findings.json",
+          "path": "items[id=S3-A11Y-1].evidence[0].note",
+          "sha256": "14a9345960a9f4af40d7aa427cee89bd168b6885a0cf00ac920f449f03c48a60"
+        }
+      ]
     },
     {
       "id": "s3:pages-n",
@@ -288,7 +465,14 @@
         "url": "https://pequ.dev/publications/s3-connected-health/",
         "captured": "2026-12-04T12:00:00Z"
       },
-      "verdict": "PASS"
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "findings.json",
+          "path": "items[id=S3-A11Y-2].evidence[0].note",
+          "sha256": "14a9345960a9f4af40d7aa427cee89bd168b6885a0cf00ac920f449f03c48a60"
+        }
+      ]
     },
     {
       "id": "s3:vendors-n",
@@ -302,7 +486,15 @@
         "url": "https://pequ.dev/publications/s3-connected-health/",
         "captured": "2026-12-04T12:00:00Z"
       },
-      "verdict": "PASS"
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "competitors.json",
+          "path": "items",
+          "sha256": "673e6b18b3f82a655bba89a65464704c669b18beda5b3f78733c5fe09608a126",
+          "count": 12
+        }
+      ]
     },
     {
       "id": "s3:s3-ai-rate",
@@ -316,7 +508,15 @@
         "url": "https://pequ.dev/publications/s3-connected-health/",
         "captured": "2026-12-04T12:00:00Z"
       },
-      "verdict": "PASS"
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "competitors.json",
+          "path": "items[site=s3].attributes.offer․ai.value",
+          "sha256": "673e6b18b3f82a655bba89a65464704c669b18beda5b3f78733c5fe09608a126",
+          "value": 0.72
+        }
+      ]
     },
     {
       "id": "s3:ai-median-others",
@@ -330,7 +530,15 @@
         "url": "https://pequ.dev/publications/s3-connected-health/",
         "captured": "2026-12-04T12:00:00Z"
       },
-      "verdict": "PASS"
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "competitors.json",
+          "path": "items[*].attributes.offer.ai.value",
+          "sha256": "673e6b18b3f82a655bba89a65464704c669b18beda5b3f78733c5fe09608a126",
+          "count": 12
+        }
+      ]
     },
     {
       "id": "s3:decalogue-unknown",
@@ -344,7 +552,15 @@
         "url": "https://pequ.dev/publications/s3-connected-health/",
         "captured": "2026-12-04T12:00:00Z"
       },
-      "verdict": "PASS"
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "rubric-scores.json",
+          "path": "items",
+          "sha256": "7a5abc996a07257e0ea82285c47225a808d246859b1fad367c1d3094dd8d2b7d",
+          "count": 21
+        }
+      ]
     },
     {
       "id": "s3:positioning-since",
@@ -358,7 +574,15 @@
         "url": "https://pequ.dev/publications/s3-connected-health/",
         "captured": "2026-12-04T12:00:00Z"
       },
-      "verdict": "PASS"
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "history.json",
+          "path": "items[page=home].snapshots",
+          "sha256": "1e0dee0fcc94f6db97e9bd3d8b754affec7bcf49321351ffb1366fb5c2585c6e",
+          "count": 10
+        }
+      ]
     }
   ]
 }

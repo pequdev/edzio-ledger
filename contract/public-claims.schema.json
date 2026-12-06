@@ -116,6 +116,58 @@
           "quote": {
             "type": "string",
             "description": "the verbatim words of the public edition that state the value"
+          },
+          "evidence": {
+            "type": "array",
+            "description": "the study records behind the claim, as public metadata; the records stay private",
+            "items": {
+              "type": "object",
+              "required": [
+                "file",
+                "path",
+                "sha256"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "file": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z0-9_.-]+\\.json$",
+                  "description": "a record file in the study folder"
+                },
+                "path": {
+                  "type": "string",
+                  "description": "where the value sits in that file, e.g. items[id=x].apple.last_update"
+                },
+                "sha256": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$",
+                  "description": "the file's sha256 at export"
+                },
+                "value": {
+                  "type": [
+                    "string",
+                    "number",
+                    "boolean",
+                    "null"
+                  ],
+                  "description": "the value at the path, when it is a single value"
+                },
+                "count": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "description": "the size of the list or object at the path"
+                },
+                "url": {
+                  "type": "string",
+                  "pattern": "^https://",
+                  "description": "the nearest source address the record carries"
+                },
+                "captured": {
+                  "type": "string",
+                  "description": "when the study file was captured"
+                }
+              }
+            }
           }
         }
       }
