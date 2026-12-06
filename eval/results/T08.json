@@ -1,0 +1,30 @@
+{
+  "id": "T08",
+  "predicted": 0.75,
+  "firstTimePass": true,
+  "passed": true,
+  "retries": 0,
+  "humanFixNeeded": false,
+  "cost": 0.7249233999999999,
+  "seconds": 122,
+  "stat": " 10 files changed, 76 insertions(+), 16 deletions(-)",
+  "attempts": [
+    {
+      "n": 1,
+      "code": 0,
+      "seconds": 122,
+      "session": "acc3b189-0933-4684-b84e-a74544d2c3b9",
+      "turns": 28,
+      "cost": 0.7249233999999999,
+      "models": [
+        "claude-opus-5-5"
+      ],
+      "error": false,
+      "summary": "German (`de`) is now a third interface language, and `npx -y bun@1.4.5 run quality:gate` passes. That covers Biome, typecheck, 21 unit and component tests, build, the container tests, all 12 Chrome consumer cases and the release dry run. Nothing is committed.\n\n**The German strings** (`src/strings.ts`). The verdict column is **Beleg** (evidence), and its three states are **Belegt** (Backed), **Widerlegt** (Contradicted) and **Keine Quelle** (No source). Like the English and Polish, these describe the state of the evidence, not a pass or fail grade. A claim is \"Aussage\" throughout, for example \"3 von 3 Aussagen angezeigt\" and \"Sortieren nach Beleg\".\n\n**Dates and counts** needed no new code. The table already formats them with `ledger-format` using the locale it's given, so German gives \"4. Dez. 2026\" and \"1.000\".\n\n**Contract.** Adding `de` to `Locale` in `src/types.ts` is an addition to the host contract, so per AGENTS.md I bumped `contract` in `package.json` from 1.1.0 to 1.2.0.\n\n**Tests**\n- A new component test covers German end to end: the column header and sort button names, the verdict words, the \"keine\" for a missing source, dates, counts (including \"1.000\" on 1,000 rows) and the filter option labels.\n- The axe test now includes a German table and a German table with no matching claims.\n- The consumer test runs every check in German too, at both widths, in both consumers (12 cases instead of 8). The React shell has a \"Deutsch\" button, and the plain page accepts `?locale=de`.\n\n**Docs**\n- `docs/component-registry.md`: the `strings` row now lists `de`, the \"new string\" pattern says every locale instead of both, and there is a new \"new locale\" pattern.\n- `AGENTS.md`: the Text rule now says English, Polish and German, with **Beleg** next to Evidence and Dowód.\n- RFC §5: the `locale` example now includes `'de'`.\n\n**Decision for you:** I left the release version at 0.2.0. Releases are immutable, so shipping contract 1.2.0 needs a version bump (for example 0.3.0) when y",
+      "gate": true,
+      "acceptance": true,
+      "gateTail": null,
+      "acceptanceTail": null
+    }
+  ]
+}

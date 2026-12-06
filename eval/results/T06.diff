@@ -1,0 +1,83 @@
+diff --git a/docs/component-registry.md b/docs/component-registry.md
+index f38bd83..38a9129 100644
+--- a/docs/component-registry.md
++++ b/docs/component-registry.md
+@@ -10,7 +10,7 @@ that adds or changes a part.
+ | `mount` | `src/mount.tsx` | Renders `LedgerTable` with this bundle's React into a host node; one root per node; reports `mounted` once after commit; returns `unmount`. |
+ | `strings` | `src/strings.ts` | Every interface string, `en` and `pl`. Accessible names come from here. |
+ | `ledger-format` | `packages/ledger-format/index.ts` | `formatCaptured(iso, locale)`, `formatCount(n, locale)`. Shared through federation at `^2.0.0`. |
+-| `contract` | `src/contract.ts` | `parse`, `compatible(expected, offered)`, `readPointer(body)`. |
++| `contract` | `src/contract.ts` | `parse`, `compatible(expected, offered)`, `readPointer(body)` (null for an HTML page, broken JSON, a missing field, or a `sha256` that is not 64 lowercase hex characters). |
+ | `sample` | `src/sample.ts` | `sampleClaims` (three synthetic claims: one per verdict, one without a source), `manyClaims(n)`. |
+ | `violations` | `src/axe.ts` | axe-core on a rendered node, for component tests. |
+ 
+diff --git a/src/contract.test.ts b/src/contract.test.ts
+index 0fd58ab..a7d9b94 100644
+--- a/src/contract.test.ts
++++ b/src/contract.test.ts
+@@ -16,7 +16,7 @@ describe('compatible', () => {
+ });
+ 
+ describe('readPointer', () => {
+-  const pointer = { release: '0.1.0', contract: '1.0.0', manifest: '/v0.1.0/mf-manifest.json', sha256: 'abc' };
++  const pointer = { release: '0.1.0', contract: '1.0.0', manifest: '/v0.1.0/mf-manifest.json', sha256: 'a'.repeat(64) };
+ 
+   test('a complete pointer is read', () => {
+     expect(readPointer(JSON.stringify(pointer))).toEqual(pointer);
+@@ -30,4 +30,22 @@ describe('readPointer', () => {
+     expect(readPointer('{"release": ')).toBeNull();
+     expect(readPointer(JSON.stringify({ ...pointer, sha256: '' }))).toBeNull();
+   });
++
++  test('a sha256 that is not 64 lowercase hex characters is not a pointer', () => {
++    const hex = '0123456789abcdef'.repeat(4);
++    expect(readPointer(JSON.stringify({ ...pointer, sha256: hex }))).toEqual({ ...pointer, sha256: hex });
++    const invalid = [
++      'abc',
++      hex.slice(1),
++      `${hex}0`,
++      hex.toUpperCase(),
++      `${hex.slice(1)}g`,
++      ` ${hex.slice(1)}`,
++      `${hex}\n`,
++      42,
++    ];
++    for (const sha256 of invalid) {
++      expect(readPointer(JSON.stringify({ ...pointer, sha256 }))).toBeNull();
++    }
++  });
+ });
+diff --git a/src/contract.ts b/src/contract.ts
+index 2f14b98..9f70d83 100644
+--- a/src/contract.ts
++++ b/src/contract.ts
+@@ -9,6 +9,7 @@ export interface Pointer {
+ 
+ export type Compatibility = { ok: true; warning?: string } | { ok: false; reason: string };
+ 
++const SHA256 = /^[0-9a-f]{64}$/;
+ const SEMVER = /^(\d+)\.(\d+)\.(\d+)(?:-[0-9A-Za-z.-]+)?$/;
+ 
+ export function parse(version: string): [number, number, number] | null {
+@@ -32,7 +33,10 @@ export function compatible(expected: string, offered: string): Compatibility {
+   return { ok: true };
+ }
+ 
+-/** A static host may answer a missing file with an HTML page and status 200: the body decides, not the status. */
++/**
++ * A static host may answer a missing file with an HTML page and status 200: the body decides, not the status.
++ * `sha256` must be the manifest digest as 64 lowercase hex characters, as `scripts/release.mjs` writes it.
++ */
+ export function readPointer(body: string): Pointer | null {
+   if (/^\s*</.test(body)) {
+     return null;
+@@ -40,7 +44,8 @@ export function readPointer(body: string): Pointer | null {
+   try {
+     const p = JSON.parse(body) as Partial<Pointer>;
+     const fields = [p.release, p.contract, p.manifest, p.sha256];
+-    return fields.every((f) => typeof f === 'string' && f.length > 0) ? (p as Pointer) : null;
++    const complete = fields.every((f) => typeof f === 'string' && f.length > 0);
++    return complete && typeof p.sha256 === 'string' && SHA256.test(p.sha256) ? (p as Pointer) : null;
+   } catch {
+     return null;
+   }

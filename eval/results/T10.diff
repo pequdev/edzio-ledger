@@ -1,0 +1,72 @@
+diff --git a/docs/component-registry.md b/docs/component-registry.md
+index f38bd83..99dbe70 100644
+--- a/docs/component-registry.md
++++ b/docs/component-registry.md
+@@ -9,7 +9,7 @@ that adds or changes a part.
+ | `LedgerTable` | `src/LedgerTable.tsx` | The ledger. Props: `claims`, `locale`, `study?` (fixes the study, hides its filter), `status?` (`ready`, `loading`, `error`), `onEvent?`. Columns are module-level TanStack Table v9 definitions; headers and cells render from `strings`. |
+ | `mount` | `src/mount.tsx` | Renders `LedgerTable` with this bundle's React into a host node; one root per node; reports `mounted` once after commit; returns `unmount`. |
+ | `strings` | `src/strings.ts` | Every interface string, `en` and `pl`. Accessible names come from here. |
+-| `ledger-format` | `packages/ledger-format/index.ts` | `formatCaptured(iso, locale)`, `formatCount(n, locale)`. Shared through federation at `^2.0.0`. |
++| `ledger-format` | `packages/ledger-format/index.ts` | `formatCaptured(iso, locale)`, `formatCount(n, locale)`. Dates in UTC; an unparseable date is returned as given. Shared through federation at `^2.0.0`. Tests: `packages/ledger-format/index.test.ts` (run by `bun run test`). |
+ | `contract` | `src/contract.ts` | `parse`, `compatible(expected, offered)`, `readPointer(body)`. |
+ | `sample` | `src/sample.ts` | `sampleClaims` (three synthetic claims: one per verdict, one without a source), `manyClaims(n)`. |
+ | `violations` | `src/axe.ts` | axe-core on a rendered node, for component tests. |
+diff --git a/packages/ledger-format/index.test.ts b/packages/ledger-format/index.test.ts
+new file mode 100644
+index 0000000..59c5628
+--- /dev/null
++++ b/packages/ledger-format/index.test.ts
+@@ -0,0 +1,35 @@
++import { describe, expect, test } from '@rstest/core';
++
++import { formatCaptured, formatCount } from './index';
++
++// Intl separates Polish thousands with a no-break space.
++const NBSP = ' ';
++
++describe('formatCaptured', () => {
++  test('a date in English, in UTC so a late capture keeps its day', () => {
++    expect(formatCaptured('2026-03-05', 'en')).toBe('Mar 5, 2026');
++    expect(formatCaptured('2026-03-05T23:30:00Z', 'en')).toBe('Mar 5, 2026');
++  });
++
++  test('a date in Polish', () => {
++    expect(formatCaptured('2026-03-05', 'pl')).toBe('5 mar 2026');
++    expect(formatCaptured('2026-11-30T23:59:59Z', 'pl')).toBe('30 lis 2026');
++  });
++
++  test('an invalid date is returned as given', () => {
++    expect(formatCaptured('not a date', 'en')).toBe('not a date');
++    expect(formatCaptured('', 'pl')).toBe('');
++  });
++});
++
++describe('formatCount', () => {
++  test('a count in English', () => {
++    expect(formatCount(0, 'en')).toBe('0');
++    expect(formatCount(1234567, 'en')).toBe('1,234,567');
++  });
++
++  test('a count in Polish groups from five digits', () => {
++    expect(formatCount(1234, 'pl')).toBe('1234');
++    expect(formatCount(12345, 'pl')).toBe(`12${NBSP}345`);
++  });
++});
+diff --git a/rstest.config.ts b/rstest.config.ts
+index 54ba2db..da49229 100644
+--- a/rstest.config.ts
++++ b/rstest.config.ts
+@@ -1,4 +1,4 @@
+-// rstest.config.ts: unit and component tests in happy-dom (src/**/*.test.ts[x]).
++// rstest.config.ts: unit and component tests in happy-dom (src/**/*.test.ts[x], packages/*/*.test.ts).
+ import { pluginReact } from '@rsbuild/plugin-react';
+ import { defineConfig } from '@rstest/core';
+ 
+@@ -7,6 +7,6 @@ export default defineConfig({
+   globals: true,
+   passWithNoTests: false,
+   testEnvironment: 'happy-dom',
+-  include: ['src/**/*.test.ts', 'src/**/*.test.tsx'],
++  include: ['src/**/*.test.ts', 'src/**/*.test.tsx', 'packages/*/*.test.ts'],
+   plugins: [pluginReact()],
+ });

@@ -1,0 +1,364 @@
+{
+  "study": "s3",
+  "generated_at": "2026-12-06T15:55:14+00:00",
+  "publication": {
+    "url": "https://pequ.dev/publications/s3-connected-health/",
+    "pdf": "connected-health-from-the-outside.pdf"
+  },
+  "reviewed": {
+    "by": "owner",
+    "at": "2026-12-06"
+  },
+  "items": [
+    {
+      "id": "s3:ni-last-ios",
+      "study": "s3",
+      "check": "nightbalance",
+      "claim": "The one public app S3 built, NightBalance, last changed on iOS on 2021-10-19, while the benchmark apps ship every 12.5 to 22 days.",
+      "quote": "The one public app S3 built, NightBalance, last changed on iOS on 2021-10-19, while the benchmark apps ship every 12.5 to 22 days.",
+      "value": "2021-10-19",
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/s3-connected-health/",
+        "captured": "2026-12-04T12:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "s3:me-last-ios",
+      "study": "s3",
+      "check": "medisafe",
+      "claim": "Medisafe's iOS app was last updated on 2026-11-29.",
+      "quote": "Medisafe 3.7 19.5 2026-11-29",
+      "value": "2026-11-29",
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/s3-connected-health/",
+        "captured": "2026-12-04T12:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "s3:my-last-ios",
+      "study": "s3",
+      "check": "mysugr",
+      "claim": "mySugr's iOS app was last updated on 2026-11-29.",
+      "quote": "mySugr 3.9 12.5 2026-11-29",
+      "value": "2026-11-29",
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/s3-connected-health/",
+        "captured": "2026-12-04T12:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "s3:hu-last-ios",
+      "study": "s3",
+      "check": "huma-care",
+      "claim": "Huma Care's iOS app was last updated on 2026-11-23.",
+      "quote": "Huma Care 3.7 22 2026-11-23",
+      "value": "2026-11-23",
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/s3-connected-health/",
+        "captured": "2026-12-04T12:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "s3:nb-median-days",
+      "study": "s3",
+      "check": "nightbalance",
+      "claim": "NightBalance's iOS releases are a median 286 days apart.",
+      "quote": "NightBalance 3.0 286 2021-10-19",
+      "value": 286,
+      "unit": "days",
+      "source": {
+        "url": "https://pequ.dev/publications/s3-connected-health/",
+        "captured": "2026-12-04T12:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "s3:nb-play-rating",
+      "study": "s3",
+      "check": "nightbalance",
+      "claim": "NightBalance has 3.0 stars on Google Play.",
+      "quote": "Its iOS app last changed on 2021-10-19; on Play it has 3.0 stars from 5 reviews.",
+      "value": 3.0,
+      "unit": "stars",
+      "source": {
+        "url": "https://pequ.dev/publications/s3-connected-health/",
+        "captured": "2026-12-04T12:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "s3:nb-play-reviews",
+      "study": "s3",
+      "check": "nightbalance",
+      "claim": "NightBalance's Google Play rating rests on 5 reviews.",
+      "quote": "Its iOS app last changed on 2021-10-19; on Play it has 3.0 stars from 5 reviews.",
+      "value": 5,
+      "unit": "reviews",
+      "source": {
+        "url": "https://pequ.dev/publications/s3-connected-health/",
+        "captured": "2026-12-04T12:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "s3:ms-ios-rating",
+      "study": "s3",
+      "check": "medisafe",
+      "claim": "Medisafe shows that ratings depend on the store: 4.64 on iOS from 13,483 ratings, 2.5 on Play after the move to a subscription.",
+      "quote": "Medisafe shows that ratings depend on the store: 4.64 on iOS from 13,483 ratings, 2.5 on Play after the move to a subscription.",
+      "value": 4.64,
+      "unit": "stars",
+      "source": {
+        "url": "https://pequ.dev/publications/s3-connected-health/",
+        "captured": "2026-12-04T12:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "s3:ms-ios-count",
+      "study": "s3",
+      "check": "medisafe",
+      "claim": "Medisafe shows that ratings depend on the store: 4.64 on iOS from 13,483 ratings, 2.5 on Play after the move to a subscription.",
+      "quote": "Medisafe shows that ratings depend on the store: 4.64 on iOS from 13,483 ratings, 2.5 on Play after the move to a subscription.",
+      "value": 13483,
+      "unit": "ratings",
+      "source": {
+        "url": "https://pequ.dev/publications/s3-connected-health/",
+        "captured": "2026-12-04T12:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "s3:ms-play-rating",
+      "study": "s3",
+      "check": "medisafe",
+      "claim": "Medisafe shows that ratings depend on the store: 4.64 on iOS from 13,483 ratings, 2.5 on Play after the move to a subscription.",
+      "quote": "Medisafe shows that ratings depend on the store: 4.64 on iOS from 13,483 ratings, 2.5 on Play after the move to a subscription.",
+      "value": 2.5,
+      "unit": "stars",
+      "source": {
+        "url": "https://pequ.dev/publications/s3-connected-health/",
+        "captured": "2026-12-04T12:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "s3:ms-median-days",
+      "study": "s3",
+      "check": "medisafe",
+      "claim": "Medisafe's iOS releases are a median 19.5 days apart.",
+      "quote": "Medisafe 3.7 19.5 2026-11-29",
+      "value": 19.5,
+      "unit": "days",
+      "source": {
+        "url": "https://pequ.dev/publications/s3-connected-health/",
+        "captured": "2026-12-04T12:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "s3:my-median-days",
+      "study": "s3",
+      "check": "mysugr",
+      "claim": "mySugr's iOS releases are a median 12.5 days apart.",
+      "quote": "mySugr 3.9 12.5 2026-11-29",
+      "value": 12.5,
+      "unit": "days",
+      "source": {
+        "url": "https://pequ.dev/publications/s3-connected-health/",
+        "captured": "2026-12-04T12:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "s3:hu-median-days",
+      "study": "s3",
+      "check": "huma-care",
+      "claim": "Huma Care's iOS releases are a median 22 days apart.",
+      "quote": "Huma Care 3.7 22 2026-11-23",
+      "value": 22,
+      "unit": "days",
+      "source": {
+        "url": "https://pequ.dev/publications/s3-connected-health/",
+        "captured": "2026-12-04T12:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "s3:nb-mars",
+      "study": "s3",
+      "check": "nightbalance",
+      "claim": "NightBalance scores 3.0 on MARS sections A–D, rated on public screens.",
+      "quote": "NightBalance 3.0 286 2021-10-19",
+      "value": 3.0,
+      "unit": "1–5",
+      "source": {
+        "url": "https://pequ.dev/publications/s3-connected-health/",
+        "captured": "2026-12-04T12:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "s3:ms-mars",
+      "study": "s3",
+      "check": "medisafe",
+      "claim": "Medisafe scores 3.7 on MARS sections A–D, rated on public screens.",
+      "quote": "Medisafe 3.7 19.5 2026-11-29",
+      "value": 3.7,
+      "unit": "1–5",
+      "source": {
+        "url": "https://pequ.dev/publications/s3-connected-health/",
+        "captured": "2026-12-04T12:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "s3:my-mars",
+      "study": "s3",
+      "check": "mysugr",
+      "claim": "mySugr scores 3.9 on MARS sections A–D, rated on public screens.",
+      "quote": "mySugr 3.9 12.5 2026-11-29",
+      "value": 3.9,
+      "unit": "1–5",
+      "source": {
+        "url": "https://pequ.dev/publications/s3-connected-health/",
+        "captured": "2026-12-04T12:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "s3:hu-mars",
+      "study": "s3",
+      "check": "huma-care",
+      "claim": "Huma Care scores 3.7 on MARS sections A–D, rated on public screens.",
+      "quote": "Huma Care 3.7 22 2026-11-23",
+      "value": 3.7,
+      "unit": "1–5",
+      "source": {
+        "url": "https://pequ.dev/publications/s3-connected-health/",
+        "captured": "2026-12-04T12:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "s3:findings-n",
+      "study": "s3",
+      "check": "s3",
+      "claim": "The review of S3 Connected Health's public site produced 10 findings.",
+      "quote": "These 10 findings come from the site review.",
+      "value": 10,
+      "unit": "findings",
+      "source": {
+        "url": "https://pequ.dev/publications/s3-connected-health/",
+        "captured": "2026-12-04T12:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "s3:readmore-n",
+      "study": "s3",
+      "check": "s3",
+      "claim": "S3's site uses “Read More” as link text 71 times.",
+      "quote": "“Read More” 71 times: links that say nothing out of context",
+      "value": 71,
+      "unit": "links",
+      "source": {
+        "url": "https://pequ.dev/publications/s3-connected-health/",
+        "captured": "2026-12-04T12:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "s3:pages-n",
+      "study": "s3",
+      "check": "s3",
+      "claim": "I studied S3 Connected Health from the outside: 18 public pages of its site, 12 vendors in its market and four patient apps, all captured on 2 December 2026.",
+      "quote": "I studied S3 Connected Health from the outside: 18 public pages of its site, 12 vendors in its market and four patient apps, all captured on 2 December 2026.",
+      "value": 18,
+      "unit": "pages",
+      "source": {
+        "url": "https://pequ.dev/publications/s3-connected-health/",
+        "captured": "2026-12-04T12:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "s3:vendors-n",
+      "study": "s3",
+      "check": "market",
+      "claim": "I studied S3 Connected Health from the outside: 18 public pages of its site, 12 vendors in its market and four patient apps, all captured on 2 December 2026.",
+      "quote": "I studied S3 Connected Health from the outside: 18 public pages of its site, 12 vendors in its market and four patient apps, all captured on 2 December 2026.",
+      "value": 12,
+      "unit": "vendors",
+      "source": {
+        "url": "https://pequ.dev/publications/s3-connected-health/",
+        "captured": "2026-12-04T12:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "s3:s3-ai-rate",
+      "study": "s3",
+      "check": "s3",
+      "claim": "The field talks AI and speed; S3's copy does not: AI comes up 0.7 times per 1,000 words, against a median of 4.4 for the other vendors.",
+      "quote": "The field talks AI and speed; S3's copy does not: AI comes up 0.7 times per 1,000 words, against a median of 4.4 for the other vendors.",
+      "value": 0.72,
+      "unit": "per 1,000 words",
+      "source": {
+        "url": "https://pequ.dev/publications/s3-connected-health/",
+        "captured": "2026-12-04T12:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "s3:ai-median-others",
+      "study": "s3",
+      "check": "market",
+      "claim": "The field talks AI and speed; S3's copy does not: AI comes up 0.7 times per 1,000 words, against a median of 4.4 for the other vendors.",
+      "quote": "The field talks AI and speed; S3's copy does not: AI comes up 0.7 times per 1,000 words, against a median of 4.4 for the other vendors.",
+      "value": 4.4,
+      "unit": "per 1,000 words",
+      "source": {
+        "url": "https://pequ.dev/publications/s3-connected-health/",
+        "captured": "2026-12-04T12:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "s3:decalogue-unknown",
+      "study": "s3",
+      "check": "benchmark",
+      "claim": "On public screens, 93% of the verdicts are UNKNOWN, and that is the result: a store page cannot show whether doses add up or whether an insulin recommendation can be overridden.",
+      "quote": "On public screens, 93% of the verdicts are UNKNOWN, and that is the result: a store page cannot show whether doses add up or whether an insulin recommendation can be overridden.",
+      "value": 0.93,
+      "unit": "share",
+      "source": {
+        "url": "https://pequ.dev/publications/s3-connected-health/",
+        "captured": "2026-12-04T12:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "s3:positioning-since",
+      "study": "s3",
+      "check": "s3",
+      "claim": "The home page has said 'The specialist digital health partner for life sciences companies' since 2022.",
+      "quote": "The home page has said 'The specialist digital health partner for life sciences companies' since 2022.",
+      "value": 2022,
+      "unit": "year",
+      "source": {
+        "url": "https://pequ.dev/publications/s3-connected-health/",
+        "captured": "2026-12-04T12:00:00Z"
+      },
+      "verdict": "PASS"
+    }
+  ]
+}

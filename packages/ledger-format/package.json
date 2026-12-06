@@ -1,0 +1,10 @@
+{
+  "name": "ledger-format",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Dates and counts for EDZIO Ledger. Shared through Module Federation; the skew test (BRO-240) offers a 1.x copy from the shell, which the remote must refuse.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./index.ts",
+  "types": "./index.ts"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "T09",
+  "predicted": 0.85,
+  "firstTimePass": true,
+  "passed": true,
+  "retries": 0,
+  "humanFixNeeded": false,
+  "cost": 0.611613,
+  "seconds": 109,
+  "stat": " 7 files changed, 76 insertions(+), 7 deletions(-)",
+  "attempts": [
+    {
+      "n": 1,
+      "code": 0,
+      "seconds": 109,
+      "session": "e2d1558a-0ced-4e13-b7db-60112793c853",
+      "turns": 29,
+      "cost": 0.611613,
+      "models": [
+        "claude-opus-5-5"
+      ],
+      "error": false,
+      "summary": "`LedgerTable` and `mount` now take an optional `compact` prop, and `npx -y bun@1.4.5 run quality:gate` passes. With `compact` true, the Check and Source columns are gone from both the table and the card layout. Their headers, cells and card labels are not rendered at all. Nothing is committed.\n\n- **How it works** (`src/LedgerTable.tsx`): the column definitions stay at module level. A set of hidden columns (`check`, `source`) is removed from the header list before rendering, and because body cells and spacer rows are built from that same list, the cells and the spacer width follow. `compact` defaults to `false`.\n- **What still shows:** filtering (including the Check filter), sorting, the live count and the states. I read \"everything else stays\" as covering the Check filter, since a filter isn't a column.\n- **Caption:** I added a compact caption string, because the normal one says \"with source\" and Source is no longer shown. It's in `src/strings.ts` in English and Polish (\"…with capture date and evidence\" / \"…z datą zapisu i dowodem\").\n- **Contract:** I added the prop to `LedgerProps` in `src/types.ts`, and `mount` gets it through `MountProps`. Adding a prop is a minor bump under AGENTS.md, so `package.json`'s `contract` went from 1.1.0 to 1.2.0, and the release dry run now shows 1.2.0.\n- **Tests:**\n  - `src/LedgerTable.test.tsx` checks that no Check or Source header or cell appears, that each row has four cells, that the filters, sorting and count still work, and that switching `compact` off brings the columns back.\n  - It also covers the Polish caption, a large table (rows rendered only as they scroll into view) where the spacer rows span four columns, and two compact cases added to the axe accessibility test.\n  - `src/mount.test.tsx` checks that `compact` reaches the table through `mount` and that calling `mount` again without it brings the columns back.\n- **Registry:** `docs/component-registry.md` lists the new `compact?` prop.\n\nThe Chrome check of the two real co",
+      "gate": true,
+      "acceptance": true,
+      "gateTail": null,
+      "acceptanceTail": null
+    }
+  ]
+}

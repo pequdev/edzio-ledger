@@ -1,0 +1,254 @@
+/* src/ledger.css: EDZIO Ledger's look, from pequ.dev's tokens (bro src/helper/tokens.json). Every value is a custom
+   property a host may override on .edzio-ledger. One meaning per verdict colour, and every verdict also in words.
+   Below 56rem of the ledger's own width, rows become cards labelled from data-label. */
+.edzio-ledger {
+  --edzio-ink: rgb(12 12 12);
+  --edzio-paper: rgb(255 255 255);
+  --edzio-muted: rgb(84 84 84);
+  --edzio-rule: rgb(12 12 12 / 0.16);
+  --edzio-primary: rgb(217 28 92);
+  --edzio-secondary: rgb(214 222 35);
+  --edzio-focus: var(--edzio-primary);
+  --edzio-font: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  container-type: inline-size;
+  color: var(--edzio-ink);
+  background: var(--edzio-paper);
+  font: 400 1rem / 1.45 var(--edzio-font);
+}
+
+.edzio-ledger *,
+.edzio-ledger *::before {
+  box-sizing: border-box;
+}
+
+.edzio-ledger :focus-visible {
+  outline: 3px solid var(--edzio-focus);
+  outline-offset: 2px;
+}
+
+.edzio-ledger a {
+  color: inherit;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  overflow-wrap: break-word;
+}
+
+.edzio-ledger__filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 0.75rem 1rem;
+  margin: 0 0 0.75rem;
+  padding: 0;
+  border: 0;
+}
+
+.edzio-ledger__filters legend {
+  float: left;
+  width: 100%;
+  margin-bottom: 0.25rem;
+  font-weight: 700;
+}
+
+.edzio-ledger__filter {
+  display: grid;
+  gap: 0.25rem;
+  min-width: 10rem;
+}
+
+.edzio-ledger__filter label {
+  font-size: 0.875rem;
+  color: var(--edzio-muted);
+}
+
+.edzio-ledger select,
+.edzio-ledger__clear {
+  min-height: 2.75rem;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--edzio-ink);
+  border-radius: 0;
+  background: var(--edzio-paper);
+  color: var(--edzio-ink);
+  font: inherit;
+}
+
+.edzio-ledger__clear {
+  cursor: pointer;
+}
+
+.edzio-ledger__count {
+  margin: 0 0 0.5rem;
+  font-size: 0.875rem;
+  color: var(--edzio-muted);
+}
+
+.edzio-ledger__state {
+  margin: 0;
+  padding: 1.5rem 0;
+}
+
+.edzio-ledger__scroll {
+  max-height: 70vh;
+  overflow: auto;
+  border-block: 1px solid var(--edzio-rule);
+}
+
+.edzio-ledger__table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.edzio-ledger__table caption {
+  padding-bottom: 0.5rem;
+  text-align: start;
+  font-size: 0.875rem;
+  color: var(--edzio-muted);
+}
+
+.edzio-ledger__table th,
+.edzio-ledger__table td {
+  padding: 0.75rem 0.75rem 0.75rem 0;
+  border-bottom: 1px solid var(--edzio-rule);
+  text-align: start;
+  vertical-align: top;
+}
+
+.edzio-ledger__table tbody th {
+  font-weight: 400;
+  min-width: 18rem;
+}
+
+.edzio-ledger__table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  padding: 0;
+  background: var(--edzio-paper);
+  border-bottom: 2px solid var(--edzio-ink);
+  white-space: nowrap;
+}
+
+.edzio-ledger__sort {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 2.75rem;
+  padding: 0 0.75rem 0 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.edzio-ledger__arrow {
+  width: 0.6rem;
+  height: 0.6rem;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  opacity: 0.3;
+  transform: rotate(45deg) translate(-2px, -2px);
+}
+
+.edzio-ledger__arrow[data-dir] {
+  opacity: 1;
+}
+
+.edzio-ledger__arrow[data-dir="asc"] {
+  transform: rotate(-135deg) translate(-2px, -2px);
+}
+
+.edzio-ledger__spacer td {
+  padding: 0;
+  border: 0;
+}
+
+.edzio-ledger__table td[data-col="captured"] {
+  white-space: nowrap;
+}
+
+.edzio-ledger__none {
+  color: var(--edzio-muted);
+}
+
+.edzio-ledger__verdict {
+  display: inline-block;
+  padding: 0.15rem 0.5rem;
+  border: 1px solid var(--edzio-ink);
+  font-size: 0.875rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.edzio-ledger__verdict[data-verdict="PASS"] {
+  background: var(--edzio-secondary);
+  color: var(--edzio-ink);
+}
+
+.edzio-ledger__verdict[data-verdict="FAIL"] {
+  background: var(--edzio-primary);
+  border-color: var(--edzio-primary);
+  color: var(--edzio-paper);
+}
+
+.edzio-ledger__verdict[data-verdict="UNKNOWN"] {
+  border-style: dashed;
+  background: var(--edzio-paper);
+  color: var(--edzio-ink);
+}
+
+@container (max-width: 56rem) {
+  .edzio-ledger__filter {
+    flex: 1 1 100%;
+  }
+
+  .edzio-ledger__table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .edzio-ledger__table tbody tr:not(.edzio-ledger__spacer) {
+    display: grid;
+    grid-template-columns: minmax(5.5rem, auto) 1fr;
+    gap: 0.25rem 0.75rem;
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--edzio-rule);
+  }
+
+  /* Each cell spans the card and lines its label up with the others through subgrid (keeps cell semantics, unlike
+     display: contents). */
+  .edzio-ledger__table tbody td {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: subgrid;
+    align-items: baseline;
+    padding: 0;
+    border: 0;
+  }
+
+  .edzio-ledger__table tbody th {
+    min-width: 0;
+  }
+
+  .edzio-ledger__table tbody th[data-col="claim"] {
+    display: block;
+    grid-column: 1 / -1;
+    padding: 0 0 0.5rem;
+    border: 0;
+  }
+
+  .edzio-ledger__table tbody td::before {
+    content: attr(data-label);
+    color: var(--edzio-muted);
+    font-size: 0.875rem;
+  }
+
+  .edzio-ledger__table tbody td > * {
+    justify-self: start;
+  }
+}

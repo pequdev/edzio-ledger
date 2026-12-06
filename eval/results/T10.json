@@ -1,0 +1,30 @@
+{
+  "id": "T10",
+  "predicted": 0.8,
+  "firstTimePass": true,
+  "passed": true,
+  "retries": 0,
+  "humanFixNeeded": false,
+  "cost": 0.3309232,
+  "seconds": 61,
+  "stat": " 3 files changed, 38 insertions(+), 3 deletions(-)",
+  "attempts": [
+    {
+      "n": 1,
+      "code": 0,
+      "seconds": 61,
+      "session": "7d23de9a-9e16-4ebe-b12d-c9f46046c21a",
+      "turns": 14,
+      "cost": 0.3309232,
+      "models": [
+        "claude-opus-5-5"
+      ],
+      "error": false,
+      "summary": "`packages/ledger-format` now has tests, `bun run test` runs them, and `npx -y bun@1.4.5 run quality:gate` passes all the way through. Nothing is committed.\n\n**What changed**\n- **`packages/ledger-format/index.test.ts`** (new), written in the same style as `src/contract.test.ts`:\n  - `formatCaptured` in English: `2026-03-05` becomes `Mar 5, 2026`, and `23:30Z` on the same day still gives that day, which checks the UTC handling.\n  - `formatCaptured` in Polish: `5 mar 2026` and `30 lis 2026`.\n  - An invalid date (`'not a date'`, and also `''`) comes back exactly as given.\n  - `formatCount` in English: `0` and `1,234,567`. In Polish: `1234` stays ungrouped, while `12345` becomes `12 345` with a no-break space between the groups.\n- **`rstest.config.ts`**: the unit config now also picks up `packages/*/*.test.ts`, and its header comment says so.\n- **`docs/component-registry.md`**: the `ledger-format` entry now says dates are in UTC, that an invalid date is returned as given, and where the tests live.\n\n**AGENTS.md rules**: the change adds no interface text, so `strings.ts` is unchanged. The tests contain no sleeps, `.only`, skips, `any`, `@ts-ignore` or non-null assertions.\n\nThe expected strings are exact `Intl` output, so a future Node/ICU update that changes Polish month abbreviations or number grouping would break these tests.",
+      "gate": true,
+      "acceptance": true,
+      "gateTail": null,
+      "acceptanceTail": null
+    }
+  ]
+}

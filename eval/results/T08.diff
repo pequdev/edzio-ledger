@@ -1,0 +1,244 @@
+diff --git a/AGENTS.md b/AGENTS.md
+index 55c67b9..3bf2a4c 100644
+--- a/AGENTS.md
++++ b/AGENTS.md
+@@ -26,8 +26,9 @@ Federation host that lends React and offers `ledger-format` 1.4.0 for the skew t
+ - **Availability is not the HTTP status.** A static host can answer a missing file with HTML and 200; read the
+   body (`readPointer` in `src/contract.ts`).
+ - **Data:** only public claims. The sample claims in `src/sample.ts` are synthetic; never add research data here.
+-- **Text:** interface strings live in `src/strings.ts`, in English and Polish. Accessible names come from there.
+-  The verdict column is **Evidence** / **Dowód** (Backed, Contradicted, No source): the evidence state of a
++- **Text:** interface strings live in `src/strings.ts`, in English, Polish and German. Accessible names come from
++  there. The verdict column is **Evidence** / **Dowód** / **Beleg** (Backed, Contradicted, No source): the evidence
++  state of a
+   number, never a score a company passed or failed.
+ - **Look:** `src/ledger.css`, from pequ.dev's tokens as `--edzio-*` custom properties a host may override. One
+   meaning per verdict colour, and every verdict also in words. Rows become cards below 56rem of the ledger's
+diff --git a/docs/component-registry.md b/docs/component-registry.md
+index f38bd83..d241ade 100644
+--- a/docs/component-registry.md
++++ b/docs/component-registry.md
+@@ -8,7 +8,7 @@ that adds or changes a part.
+ |---|---|---|
+ | `LedgerTable` | `src/LedgerTable.tsx` | The ledger. Props: `claims`, `locale`, `study?` (fixes the study, hides its filter), `status?` (`ready`, `loading`, `error`), `onEvent?`. Columns are module-level TanStack Table v9 definitions; headers and cells render from `strings`. |
+ | `mount` | `src/mount.tsx` | Renders `LedgerTable` with this bundle's React into a host node; one root per node; reports `mounted` once after commit; returns `unmount`. |
+-| `strings` | `src/strings.ts` | Every interface string, `en` and `pl`. Accessible names come from here. |
++| `strings` | `src/strings.ts` | Every interface string, `en`, `pl` and `de` (the `Locale` type). Accessible names come from here. |
+ | `ledger-format` | `packages/ledger-format/index.ts` | `formatCaptured(iso, locale)`, `formatCount(n, locale)`. Shared through federation at `^2.0.0`. |
+ | `contract` | `src/contract.ts` | `parse`, `compatible(expected, offered)`, `readPointer(body)`. |
+ | `sample` | `src/sample.ts` | `sampleClaims` (three synthetic claims: one per verdict, one without a source), `manyClaims(n)`. |
+@@ -33,7 +33,9 @@ BEM under `edzio-ledger`: `__filters`, `__filter`, `__clear`, `__count`, `__stat
+ card layout (below 56rem of the ledger's width) reads `data-label`.
+ 
+ ## Patterns
+-- A new string: add it to both locales in `strings.ts`; never write interface text in a component.
++- A new string: add it to every locale in `strings.ts`; never write interface text in a component.
++- A new locale: add it to `Locale` in `src/types.ts` (a contract minor bump), give every string a version in
++  `strings.ts`, a component test with axe, a button in the shell, and a case in `scripts/consumers.mjs`.
+ - A new column: add the accessor to `columns` (module level), its label key to `strings`, its cell to `cell()`.
+ - A new event: add it to `LedgerEvent` in `src/types.ts` (a contract minor bump) and emit it from an event handler
+   or an effect, never during render.
+diff --git a/docs/rfc-001-edzio-ledger-remote.md b/docs/rfc-001-edzio-ledger-remote.md
+index 47dfc47..a08a43c 100644
+--- a/docs/rfc-001-edzio-ledger-remote.md
++++ b/docs/rfc-001-edzio-ledger-remote.md
+@@ -62,7 +62,7 @@ that the public PDFs don't already state.
+ // ./types (generated types, then hand-written API)
+ export interface MountProps {
+   claims: PublicClaim[];          // generated from EDZIO's claim schema
+-  locale: 'en' | 'pl';
++  locale: 'en' | 'pl' | 'de';         // 'de' added in contract 1.2.0
+   study?: 'euro' | 's3' | 'zalando' | 'tickmill';
+   onEvent?: (e: LedgerEvent) => void;   // mounted, filtered, error: the host's telemetry hook
+ }
+diff --git a/package.json b/package.json
+index b06c1f7..df3ad2f 100644
+--- a/package.json
++++ b/package.json
+@@ -9,7 +9,7 @@
+   "engines": {
+     "node": ">=22.22"
+   },
+-  "contract": "1.1.0",
++  "contract": "1.2.0",
+   "scripts": {
+     "build": "rsbuild build && rsbuild build --config rsbuild.config.react19.ts",
+     "build:shell": "rsbuild build --config rsbuild.config.shell.ts",
+diff --git a/scripts/consumers.mjs b/scripts/consumers.mjs
+index be77f91..92079be 100644
+--- a/scripts/consumers.mjs
++++ b/scripts/consumers.mjs
+@@ -1,5 +1,5 @@
+ // scripts/consumers.mjs: both consumers in the installed Chrome (BRO-240). Serves dist/ and dist-shell/, then for the
+-// React 19 shell and the plain host, at 1440 and 375 wide, in English and Polish: all 43 published claims render, no
++// React 19 shell and the plain host, at 1440 and 375 wide, in English, Polish and German: all 43 published claims render, no
+ // sideways scroll, rows are a table at 1440 and cards at 375, and axe (WCAG 2.2 AA, colour contrast included) finds
+ // nothing. The shell also proves the skew: it offers ledger-format 1.4.0, the remote refuses it and uses its own 2.x.
+ // Screenshots go to out/consumers/. Needs `bun run build` and `bun run build:shell` first.
+@@ -24,7 +24,7 @@ const check = (name, ok, detail = '') => {
+ 
+ const cases = [];
+ for (const width of [1440, 375]) {
+-  for (const locale of ['en', 'pl']) {
++  for (const locale of ['en', 'pl', 'de']) {
+     cases.push({ consumer: 'shell', width, locale, url: '/' });
+     cases.push({ consumer: 'plain', width, locale, url: `/plain.html?locale=${locale}` });
+   }
+@@ -38,7 +38,8 @@ try {
+     page.on('console', (m) => logs.push(m.text()));
+     page.on('pageerror', (e) => logs.push(`pageerror: ${e.message}`));
+     await page.goto(`http://127.0.0.1:${PORT}${c.url}`);
+-    if (c.consumer === 'shell' && c.locale === 'pl') await page.getByRole('button', { name: 'Polski' }).click();
++    const language = { pl: 'Polski', de: 'Deutsch' }[c.locale];
++    if (c.consumer === 'shell' && language) await page.getByRole('button', { name: language }).click();
+     await page
+       .locator('[data-ledger] tbody tr')
+       .nth(CLAIMS - 1)
+diff --git a/shell/bootstrap.tsx b/shell/bootstrap.tsx
+index 45e93a4..5f829ba 100644
+--- a/shell/bootstrap.tsx
++++ b/shell/bootstrap.tsx
+@@ -28,6 +28,13 @@ const LedgerTable = lazy(async () => {
+   return { default: mod.LedgerTable };
+ });
+ 
++// Each language named in itself, so a reader finds their own.
++const LANGUAGES: ReadonlyArray<readonly [Locale, string]> = [
++  ['en', 'English'],
++  ['pl', 'Polski'],
++  ['de', 'Deutsch'],
++];
++
+ function Shell() {
+   const [locale, setLocale] = useState<Locale>('en');
+   return (
+@@ -39,9 +46,9 @@ function Shell() {
+       </p>
+       <fieldset className="shell__locale">
+         <legend>Language</legend>
+-        {(['en', 'pl'] as const).map((l) => (
++        {LANGUAGES.map(([l, name]) => (
+           <button key={l} type="button" aria-pressed={locale === l} onClick={() => setLocale(l)}>
+-            {l === 'en' ? 'English' : 'Polski'}
++            {name}
+           </button>
+         ))}
+       </fieldset>
+diff --git a/shell/public/plain.html b/shell/public/plain.html
+index 9521e22..1668418 100644
+--- a/shell/public/plain.html
++++ b/shell/public/plain.html
+@@ -41,7 +41,8 @@
+         const sets = await Promise.all(
+           ['s3', 'tickmill', 'zalando'].map(async (s) => (await fetch(`/fixtures/public-claims/${s}.json`)).json()),
+         );
+-        const locale = new URLSearchParams(location.search).get('locale') === 'pl' ? 'pl' : 'en';
++        const asked = new URLSearchParams(location.search).get('locale');
++        const locale = ['pl', 'de'].includes(asked) ? asked : 'en';
+         mount(document.getElementById('ledger'), { claims: sets.flatMap((s) => s.items), locale, onEvent: log });
+       } catch (err) {
+         document.getElementById('ledger').innerHTML = '<p role="alert">The ledger could not be loaded.</p>';
+diff --git a/src/LedgerTable.test.tsx b/src/LedgerTable.test.tsx
+index bceb083..1756651 100644
+--- a/src/LedgerTable.test.tsx
++++ b/src/LedgerTable.test.tsx
+@@ -51,6 +51,24 @@ describe('LedgerTable', () => {
+     expect(time?.textContent).toMatch(/gru/);
+   });
+ 
++  test('German: evidence in words, dates and counts in the German locale', () => {
++    render(<LedgerTable claims={sampleClaims} locale="de" />);
++    const header = screen.getByRole('columnheader', { name: /Beleg/ });
++    expect(within(header).getByRole('button', { name: 'Sortieren nach Beleg' })).toBeTruthy();
++    for (const word of ['Belegt', 'Widerlegt', 'Keine Quelle']) {
++      expect(within(screen.getByRole('table')).getByText(word)).toBeTruthy();
++    }
++    expect(screen.getByText('keine')).toBeTruthy();
++    expect(screen.getByText('3 von 3 Aussagen angezeigt')).toBeTruthy();
++    const time = screen.getAllByText(/2026/)[0];
++    expect(time?.getAttribute('datetime')).toBe('2026-12-04T12:00:00Z');
++    expect(time?.textContent).toMatch(/^4\. Dez\.? 2026$/);
++    expect(within(screen.getByLabelText('Beleg')).getByRole('option', { name: 'Widerlegt (1)' })).toBeTruthy();
++    cleanup();
++    render(<LedgerTable claims={manyClaims(1000)} locale="de" />);
++    expect(screen.getByText('1.000 von 1.000 Aussagen angezeigt')).toBeTruthy();
++  });
++
+   test('filters by evidence, reports it, counts the options, and clears', () => {
+     const onEvent = rs.fn();
+     render(<LedgerTable claims={sampleClaims} locale="en" onEvent={onEvent} />);
+@@ -129,10 +147,12 @@ describe('LedgerTable', () => {
+     expect(bodyRows()).toHaveLength(VIRTUALISE_FROM - 1);
+   });
+ 
+-  test('no axe violations: table, filtered, Polish, virtualised, states', async () => {
++  test('no axe violations: table, filtered, Polish, German, virtualised, states', async () => {
+     const cases = [
+       <LedgerTable key="en" claims={published} locale="en" />,
+       <LedgerTable key="pl" claims={sampleClaims} locale="pl" study="s3" />,
++      <LedgerTable key="de" claims={sampleClaims} locale="de" />,
++      <LedgerTable key="de-empty" claims={sampleClaims} locale="de" study="euro" />,
+       <LedgerTable key="virtual" claims={manyClaims(500)} locale="en" />,
+       <LedgerTable key="loading" claims={[]} locale="pl" status="loading" />,
+       <LedgerTable key="error" claims={[]} locale="en" status="error" />,
+diff --git a/src/strings.ts b/src/strings.ts
+index c7b57ad..8a87c15 100644
+--- a/src/strings.ts
++++ b/src/strings.ts
+@@ -1,4 +1,4 @@
+-// src/strings.ts: interface text, English and Polish. Accessible names come from here, never hard-coded. The verdict
++// src/strings.ts: interface text, English, Polish and German. Accessible names come from here, never hard-coded. The verdict
+ // column reads as evidence (is the number backed by its source?), not as a score a company passed or failed.
+ import type { Locale, Study, Verdict } from './types';
+ 
+@@ -57,6 +57,33 @@ export const strings = {
+       tickmill: 'Tickmill',
+     } satisfies Record<Study, string>,
+   },
++  de: {
++    caption: 'Öffentliche Aussagen aus den EDZIO-Studien mit Quelle, Erfassungsdatum und Beleg',
++    claim: 'Aussage',
++    study: 'Studie',
++    check: 'Prüfung',
++    source: 'Quelle',
++    captured: 'Erfasst',
++    verdict: 'Beleg',
++    filters: 'Aussagen filtern',
++    all: 'Alle',
++    clear: 'Filter zurücksetzen',
++    shown: (shown: string, total: string) => `${shown} von ${total} Aussagen angezeigt`,
++    sortBy: (column: string) => `Sortieren nach ${column}`,
++    region: 'Aussagen, scrollbare Liste',
++    empty: 'Keine Aussagen vorhanden.',
++    noMatch: 'Keine Aussage passt zu diesen Filtern.',
++    loading: 'Aussagen werden geladen…',
++    error: 'Die Aussagen konnten nicht geladen werden.',
++    noSource: 'keine',
++    verdicts: { PASS: 'Belegt', FAIL: 'Widerlegt', UNKNOWN: 'Keine Quelle' } satisfies Record<Verdict, string>,
++    studies: {
++      euro: 'RTV Euro AGD',
++      s3: 'S3 Connected Health',
++      zalando: 'Zalando',
++      tickmill: 'Tickmill',
++    } satisfies Record<Study, string>,
++  },
+ } as const satisfies Record<Locale, unknown>;
+ 
+ export type Strings = (typeof strings)[Locale];
+diff --git a/src/types.ts b/src/types.ts
+index 589a40a..4116a00 100644
+--- a/src/types.ts
++++ b/src/types.ts
+@@ -1,9 +1,10 @@
+ // src/types.ts: the contract between a host and EDZIO Ledger (RFC-001 §5). `PublicClaim` is a hand-written mirror of
+ // EDZIO's public-claims schema until BRO-239 generates it; everything else here is the stable API. Contract 1.1.0
+-// (BRO-240) added `quote`, `status`, and `check` and `shown` on the `filtered` event.
++// (BRO-240) added `quote`, `status`, and `check` and `shown` on the `filtered` event. Contract 1.2.0 added the `de`
++// locale.
+ export type Verdict = 'PASS' | 'FAIL' | 'UNKNOWN';
+ export type Study = 'euro' | 's3' | 'zalando' | 'tickmill';
+-export type Locale = 'en' | 'pl';
++export type Locale = 'en' | 'pl' | 'de';
+ 
+ export interface PublicClaim {
+   id: string;

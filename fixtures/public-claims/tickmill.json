@@ -1,0 +1,252 @@
+{
+  "study": "tickmill",
+  "generated_at": "2026-12-06T15:55:16+00:00",
+  "publication": {
+    "url": "https://pequ.dev/publications/tickmill/",
+    "pdf": "cost-and-risk-before-money-moves.pdf"
+  },
+  "reviewed": {
+    "by": "owner",
+    "at": "2026-12-06"
+  },
+  "items": [
+    {
+      "id": "tickmill:lit-n",
+      "study": "tickmill",
+      "check": "literature",
+      "claim": "The literature register holds 17 graded sources: the rules themselves, studies of retail trading behaviour and of how people read risk.",
+      "quote": "The literature register holds 17 graded sources: the rules themselves, studies of retail trading behaviour and of how people read risk.",
+      "value": 17,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/tickmill/",
+        "captured": "2026-12-05T12:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "tickmill:pages-n",
+      "study": "tickmill",
+      "check": "disclosure",
+      "claim": "I captured 60 page views at 1440 and 375 pixels wide, in Polish locale and Warsaw time, with screenshots, HTML, accessibility trees, computed styles and axe, all hashed.",
+      "quote": "I captured 60 page views at 1440 and 375 pixels wide, in Polish locale and Warsaw time, with screenshots, HTML, accessibility trees, computed styles and axe, all hashed.",
+      "value": 60,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/tickmill/",
+        "captured": "2026-12-05T12:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "tickmill:eu-loss",
+      "study": "tickmill",
+      "check": "Tickmill Europe",
+      "claim": "Tickmill Europe's risk warning on the Polish home page states that 74% of retail accounts lose money.",
+      "quote": "On the Polish home page it reads 74% and sits in a sticky bar.",
+      "value": "74",
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/tickmill/",
+        "captured": "2026-12-05T12:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "tickmill:tm-ratio",
+      "study": "tickmill",
+      "check": "Tickmill /eu/pl",
+      "claim": "The bar is set at 0.78 of the page's body text on the Polish home page on desktop, and smaller than body text on 39 of 58 views.",
+      "quote": "The bar is set at 0.78 of the page's body text on the Polish home page on desktop, and smaller than body text on 39 of 58 views.",
+      "value": 0.78,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/tickmill/",
+        "captured": "2026-12-05T12:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "tickmill:tm-ratio-min",
+      "study": "tickmill",
+      "check": "Tickmill",
+      "claim": "The warning is set smaller than the body text on 39 of 58 page views, down to 0.67 of it on phones, where the EU rule asks for a font at least equal to the predominant one.",
+      "quote": "The warning is set smaller than the body text on 39 of 58 page views, down to 0.67 of it on phones, where the EU rule asks for a font at least equal to the predominant one.",
+      "value": 0.67,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/tickmill/",
+        "captured": "2026-12-05T12:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "tickmill:tm-size-fail",
+      "study": "tickmill",
+      "check": "Tickmill",
+      "claim": "The warning is set smaller than the body text on 39 of 58 page views, down to 0.67 of it on phones, where the EU rule asks for a font at least equal to the predominant one.",
+      "quote": "The warning is set smaller than the body text on 39 of 58 page views, down to 0.67 of it on phones, where the EU rule asks for a font at least equal to the predominant one.",
+      "value": 39,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/tickmill/",
+        "captured": "2026-12-05T12:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "tickmill:tm-www",
+      "study": "tickmill",
+      "check": "Tickmill",
+      "claim": "The warning is set smaller than the body text on 39 of 58 page views, down to 0.67 of it on phones, where the EU rule asks for a font at least equal to the predominant one.",
+      "quote": "The warning is set smaller than the body text on 39 of 58 page views, down to 0.67 of it on phones, where the EU rule asks for a font at least equal to the predominant one.",
+      "value": 58,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/tickmill/",
+        "captured": "2026-12-05T12:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "tickmill:losses",
+      "study": "tickmill",
+      "check": "peers",
+      "claim": "The loss figures in the peer set run from 55% to 82% of retail accounts.",
+      "quote": "The loss figures in the peer set run from 55% to 82% of retail accounts.",
+      "value": [55, 82],
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/tickmill/",
+        "captured": "2026-12-05T12:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "tickmill:registered",
+      "study": "tickmill",
+      "check": "Tickmill",
+      "claim": "Tickmill's home page counts 1.3M registered accounts.",
+      "quote": "Tickmill's home page counts 1.3M registered accounts.",
+      "value": "1.3M registered accounts",
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/tickmill/",
+        "captured": "2026-12-05T12:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "tickmill:fscs",
+      "study": "tickmill",
+      "check": "Tickmill",
+      "claim": "Tickmill Europe's home page shows '£85,000 FSCS protection', which belongs to the UK entity only.",
+      "quote": "C7: £85,000 FSCS protection: UK entity only; shown on the CySEC entity's home page.",
+      "value": "£85,000 FSCS protection",
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/tickmill/",
+        "captured": "2026-12-05T12:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "tickmill:lloyds",
+      "study": "tickmill",
+      "check": "Tickmill",
+      "claim": "The first belongs to the UK entity; Tickmill Europe's own safety page names the Investor Compensation Fund of Cyprus and insurance with Lloyd's from €20,000 to €1,000,000.",
+      "quote": "The first belongs to the UK entity; Tickmill Europe's own safety page names the Investor Compensation Fund of Cyprus and insurance with Lloyd's from €20,000 to €1,000,000.",
+      "value": "Tickmill Europe's safety-of-funds page: insurance with Lloyd's from €20,000 to €1,000,000",
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/tickmill/",
+        "captured": "2026-12-05T12:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "tickmill:b4-peers",
+      "study": "tickmill",
+      "check": "peers",
+      "claim": "Of the 8 peer cost pages I read, none states a EUR/USD swap with its unit, and only 2 state a typical spread.",
+      "quote": "Of the 8 peer cost pages I read, none states a EUR/USD swap with its unit, and only 2 state a typical spread.",
+      "value": 2,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/tickmill/",
+        "captured": "2026-12-05T12:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "tickmill:palette",
+      "study": "tickmill",
+      "check": "client area",
+      "claim": "A second build carries the cost, calculator and calendar pages, and the client area shares only 0.115 of the site's palette: a separate product to the eye.",
+      "quote": "A second build carries the cost, calculator and calendar pages, and the client area shares only 0.115 of the site's palette: a separate product to the eye.",
+      "value": 0.115,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/tickmill/",
+        "captured": "2026-12-05T12:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "tickmill:copy-tm",
+      "study": "tickmill",
+      "check": "Tickmill",
+      "claim": "Without the mandated warning and the legal footer, Tickmill's Polish home page uses more risk words than promise words (ratio 0.88).",
+      "quote": "Without the mandated warning and the legal footer, Tickmill's Polish home page uses more risk words than promise words (ratio 0.88).",
+      "value": 0.88,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/tickmill/",
+        "captured": "2026-12-05T12:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "tickmill:copy-xtb",
+      "study": "tickmill",
+      "check": "XTB",
+      "claim": "XTB's Polish home page uses more promise words than risk words (ratio 3.17).",
+      "quote": "XTB's runs the other way (3.17).",
+      "value": 3.17,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/tickmill/",
+        "captured": "2026-12-05T12:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "tickmill:ig-spread",
+      "study": "tickmill",
+      "check": "IG",
+      "claim": "IG states a typical EUR/USD spread: minimum 0.8, average 0.93.",
+      "quote": "IG: minimum 0.8, average 0.93",
+      "value": "minimum 0.8, average 0.93",
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/tickmill/",
+        "captured": "2026-12-05T12:00:00Z"
+      },
+      "verdict": "PASS"
+    },
+    {
+      "id": "tickmill:pp-spread",
+      "study": "tickmill",
+      "check": "Pepperstone",
+      "claim": "Pepperstone states typical EUR/USD spreads per account: Razor minimum 0, average 0.1; Standard minimum 1, average 1.1.",
+      "quote": "Pepperstone: Razor: minimum 0, average 0.1; Standard: minimum 1, average 1.1",
+      "value": "Razor: minimum 0, average 0.1; Standard: minimum 1, average 1.1; Razor commission by account currency and lot size",
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/tickmill/",
+        "captured": "2026-12-05T12:00:00Z"
+      },
+      "verdict": "PASS"
+    }
+  ]
+}

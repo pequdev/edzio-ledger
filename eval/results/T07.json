@@ -1,0 +1,30 @@
+{
+  "id": "T07",
+  "predicted": 0.7,
+  "firstTimePass": true,
+  "passed": true,
+  "retries": 0,
+  "humanFixNeeded": false,
+  "cost": 0.6105781999999998,
+  "seconds": 108,
+  "stat": " 5 files changed, 98 insertions(+), 5 deletions(-)",
+  "attempts": [
+    {
+      "n": 1,
+      "code": 0,
+      "seconds": 108,
+      "session": "65883315-92d9-4e41-b227-6f62a4078d59",
+      "turns": 26,
+      "cost": 0.6105781999999998,
+      "models": [
+        "claude-opus-5-5"
+      ],
+      "error": false,
+      "summary": "A claim with a bad `source.url` no longer crashes the table. The source shows as plain text with no link, the other rows render normally, and the host gets one `{ type: 'error', message }` per such claim through `onEvent`. The full `quality:gate` passes, including both consumers in Chrome at 1440 and 375 with axe, and the release dry run. Nothing is committed.\n\n**What changed**\n- **`src/LedgerTable.tsx`:**\n  - The source cell now checks the address before making a link. Only absolute `http:` and `https:` addresses become links; anything else is shown as text in a new `edzio-ledger__unlinked` span.\n  - The report is sent from a `useEffect`, as AGENTS.md requires (never during render). It keeps a list of claim ids already reported, so re-renders, sorting, filtering or a new `claims` array never report the same claim twice.\n  - Empty or `null` sources still show \"none\" and aren't reported.\n- **`src/strings.ts`:** the error message is in English and Polish, follows `locale`, and names the claim id and the bad address.\n- **`src/ledger.css`:** `.edzio-ledger__unlinked` lets a long bad address wrap anywhere so it can't widen the table.\n- **`docs/component-registry.md`:** the `LedgerTable` entry describes the new behaviour, and `__unlinked` is added to the class names.\n- **`src/LedgerTable.test.tsx`:** new tests check that the table still renders every row with no link for the bad sources, that the error goes out once per claim (also after a re-render, a sort and a filter), and that the Polish message is used. The axe test now includes a table with bad sources.\n\n**Decision for you:** I count addresses that parse but use another scheme, such as `javascript:alert(1)`, as invalid too. Linking them would be a security risk, and the old code would have made them clickable. If you only want \"doesn't parse\" to count, the check is the `sourceUrl` function in `LedgerTable.tsx`.\n\nThe `onEvent` contract is unchanged (the `error` event already existed), so the contract version stays at",
+      "gate": true,
+      "acceptance": true,
+      "gateTail": null,
+      "acceptanceTail": null
+    }
+  ]
+}

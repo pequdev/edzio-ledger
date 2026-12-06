@@ -1,0 +1,140 @@
+diff --git a/docs/component-registry.md b/docs/component-registry.md
+index f38bd83..4092207 100644
+--- a/docs/component-registry.md
++++ b/docs/component-registry.md
+@@ -9,7 +9,7 @@ that adds or changes a part.
+ | `LedgerTable` | `src/LedgerTable.tsx` | The ledger. Props: `claims`, `locale`, `study?` (fixes the study, hides its filter), `status?` (`ready`, `loading`, `error`), `onEvent?`. Columns are module-level TanStack Table v9 definitions; headers and cells render from `strings`. |
+ | `mount` | `src/mount.tsx` | Renders `LedgerTable` with this bundle's React into a host node; one root per node; reports `mounted` once after commit; returns `unmount`. |
+ | `strings` | `src/strings.ts` | Every interface string, `en` and `pl`. Accessible names come from here. |
+-| `ledger-format` | `packages/ledger-format/index.ts` | `formatCaptured(iso, locale)`, `formatCount(n, locale)`. Shared through federation at `^2.0.0`. |
++| `ledger-format` | `packages/ledger-format/index.ts` | `formatCaptured(iso, locale)`, `formatCount(n, locale)`, `formatValue(value, unit, locale)` (numbers via `Intl.NumberFormat` with the unit after a space, lists joined with ", ", booleans as yes/no or tak/nie, `null` as "—", strings unchanged; its yes/no words live in the package, which never imports from the app). Shared through federation at `^2.0.0`. |
+ | `contract` | `src/contract.ts` | `parse`, `compatible(expected, offered)`, `readPointer(body)`. |
+ | `sample` | `src/sample.ts` | `sampleClaims` (three synthetic claims: one per verdict, one without a source), `manyClaims(n)`. |
+ | `violations` | `src/axe.ts` | axe-core on a rendered node, for component tests. |
+diff --git a/packages/ledger-format/index.test.ts b/packages/ledger-format/index.test.ts
+new file mode 100644
+index 0000000..d7292a3
+--- /dev/null
++++ b/packages/ledger-format/index.test.ts
+@@ -0,0 +1,44 @@
++import { describe, expect, test } from '@rstest/core';
++
++import { formatCount, formatValue } from './index';
++
++describe('formatValue', () => {
++  test('numbers in the reader locale, with the unit after a space', () => {
++    expect(formatValue(1234.5, 'kg', 'en')).toBe('1,234.5 kg');
++    expect(formatValue(1234.5, 'kg', 'pl')).toBe(`${new Intl.NumberFormat('pl').format(1234.5)} kg`);
++    expect(formatValue(1234.5, 'kg', 'pl')).toMatch(/^1\s?234,5 kg$/u);
++    expect(formatValue(0, '%', 'en')).toBe('0 %');
++  });
++
++  test('numbers without a unit', () => {
++    expect(formatValue(42, undefined, 'en')).toBe('42');
++    expect(formatValue(42, null, 'pl')).toBe('42');
++    expect(formatValue(42, '', 'en')).toBe('42');
++  });
++
++  test('booleans in the reader language, never with a unit', () => {
++    expect(formatValue(true, null, 'en')).toBe('yes');
++    expect(formatValue(false, null, 'en')).toBe('no');
++    expect(formatValue(true, null, 'pl')).toBe('tak');
++    expect(formatValue(false, null, 'pl-PL')).toBe('nie');
++    expect(formatValue(true, 'kg', 'en')).toBe('yes');
++  });
++
++  test('null as an em dash, strings unchanged', () => {
++    expect(formatValue(null, 'kg', 'en')).toBe('—');
++    expect(formatValue('ISO 13485', 'kg', 'pl')).toBe('ISO 13485');
++    expect(formatValue('', null, 'en')).toBe('');
++  });
++
++  test('lists joined with ", ", each item formatted the same way', () => {
++    expect(formatValue([1000, 2.5], 'ms', 'en')).toBe('1,000 ms, 2.5 ms');
++    expect(formatValue([true, false, null, 'CE'], null, 'pl')).toBe('tak, nie, —, CE');
++    expect(formatValue([], 'kg', 'en')).toBe('');
++  });
++});
++
++describe('formatCount', () => {
++  test('counts in the reader locale', () => {
++    expect(formatCount(12000, 'en')).toBe('12,000');
++  });
++});
+diff --git a/packages/ledger-format/index.ts b/packages/ledger-format/index.ts
+index 0e53439..6a8cf71 100644
+--- a/packages/ledger-format/index.ts
++++ b/packages/ledger-format/index.ts
+@@ -1,4 +1,4 @@
+-// packages/ledger-format: dates and counts in the reader's locale. 2.x takes the locale; 1.x (the shell's skew copy)
++// packages/ledger-format: dates, counts and claim values in the reader's locale. 2.x takes the locale; 1.x (the shell's skew copy)
+ // took none and printed ISO dates, so a remote that accepted 1.x would break, which is what the skew test checks.
+ export const VERSION = '2.0.0';
+ 
+@@ -17,5 +17,47 @@ export function formatCaptured(iso: string, locale: string): string {
+ }
+ 
+ export function formatCount(n: number, locale: string): string {
+-  return new Intl.NumberFormat(locale).format(n);
++  return numberFormat(locale).format(n);
++}
++
++// A claim's value: a number, text, a yes/no, nothing (null), or a list of these.
++export type Value = number | string | boolean | null | readonly Value[];
++
++// The words for a yes/no value. This package is shared through federation and never imports from the app, so these
++// two words live here rather than in src/strings.ts. English unless the reader's language is Polish.
++const booleans = {
++  en: { yes: 'yes', no: 'no' },
++  pl: { yes: 'tak', no: 'nie' },
++} as const;
++
++const numbers = new Map<string, Intl.NumberFormat>();
++
++function numberFormat(locale: string): Intl.NumberFormat {
++  let format = numbers.get(locale);
++  if (!format) {
++    format = new Intl.NumberFormat(locale);
++    numbers.set(locale, format);
++  }
++  return format;
++}
++
++function language(locale: string): keyof typeof booleans {
++  return locale.toLowerCase().split(/[-_]/)[0] === 'pl' ? 'pl' : 'en';
++}
++
++function isList(value: Value): value is readonly Value[] {
++  return Array.isArray(value);
++}
++
++// A value as the reader writes it: numbers in their locale with the unit after a space (when there is one), lists
++// joined with ", " item by item, yes/no in their language, null as an em dash (—), text unchanged.
++export function formatValue(value: Value, unit: string | null | undefined, locale: string): string {
++  if (value === null) return '—';
++  if (isList(value)) return value.map((item) => formatValue(item, unit, locale)).join(', ');
++  if (typeof value === 'boolean') return booleans[language(locale)][value ? 'yes' : 'no'];
++  if (typeof value === 'number') {
++    const n = numberFormat(locale).format(value);
++    return unit ? `${n} ${unit}` : n;
++  }
++  return value;
+ }
+diff --git a/rstest.config.ts b/rstest.config.ts
+index 54ba2db..0ea16ac 100644
+--- a/rstest.config.ts
++++ b/rstest.config.ts
+@@ -1,4 +1,4 @@
+-// rstest.config.ts: unit and component tests in happy-dom (src/**/*.test.ts[x]).
++// rstest.config.ts: unit and component tests in happy-dom (src/**/*.test.ts[x], packages/**/*.test.ts).
+ import { pluginReact } from '@rsbuild/plugin-react';
+ import { defineConfig } from '@rstest/core';
+ 
+@@ -7,6 +7,6 @@ export default defineConfig({
+   globals: true,
+   passWithNoTests: false,
+   testEnvironment: 'happy-dom',
+-  include: ['src/**/*.test.ts', 'src/**/*.test.tsx'],
++  include: ['src/**/*.test.ts', 'src/**/*.test.tsx', 'packages/**/*.test.ts'],
+   plugins: [pluginReact()],
+ });

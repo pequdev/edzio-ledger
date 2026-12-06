@@ -106,7 +106,8 @@ export function mount(el: HTMLElement, props: MountProps): Unmount;
 | Unit | filters, sorting, formatting, verdict logic | Rstest | remote CI on every push | < 10 s |
 | Component | table, filters, empty and error states; axe on each | Rstest (happy-dom), axe-core | remote CI | < 30 s |
 | Contract | exported claims valid in `jsonschema` and `ajv`; generated types compile against fixtures; pointer `contract` matches the package | pytest (EDZIO), Rstest, `tsc` | host CI and remote CI | < 20 s |
-| Federation | both containers built for real; `./mount` against a React 16 share scope that fails if consumed; `./LedgerTable` against a React 19 host sharing one React; the skew test (host offers lib 1.x, remote needs 2.x → own copy, logged) | Rstest federation config | remote CI | < 60 s |
+| Federation | both containers built for real: names, exposes, who owns React, ASCII bundles, `ledger-format` shared at `^2.0.0` and not a singleton | Rstest federation config | remote CI | < 60 s |
+| Consumers | the React 19 shell (`shell/`, lends one React) and the plain host (no React) in Chrome at 1440 and 375, en and pl: every published claim, no sideways scroll, axe with colour contrast; the skew test (the shell offers `ledger-format` 1.4.0, the remote needs 2.x → own copy, read from the share scope and logged) | Playwright (`scripts/consumers.mjs`) | remote CI | < 60 s |
 | End to end | host + remote in Chrome at 1440 and 375: up, down, slow, broken, contract mismatch | Playwright | pre-production: the remote's preview deploy against a local host build | < 3 min |
 | Real broken release | a deliberately broken build at `/v0.0.0-broken/` with a pointer the live host is aimed at in a preview; the refusal recorded | Playwright, recorded | pre-production, once per contract major | manual trigger |
 | Synthetic check | live pequ.dev: mounted?, which release, how long | scheduled GitHub Actions + Playwright, opens an issue on failure; runbook in the repo | production, every 6 h | < 2 min |
@@ -123,7 +124,7 @@ The remote is built mostly by Claude Code, under rules it can check by itself:
 
 **Measured evaluation:** 10 frozen tasks, a pass rate predicted and
 frozen before the runs, per task first-time pass, retries and human fixes, a Brier score. Results are
-published whatever they are.
+published whatever they are: [eval/results.md](../eval/results.md) (BRO-240: 9 of 10 first time, predicted 79.5%).
 
 ## 9. Rollback and failure
 
@@ -142,8 +143,9 @@ synthetic check, not real-user monitoring. The bridge choice is credited to its 
 ## 11. Open questions
 
 1. RTV EURO AGD: build a public claim set from the Polish report's stated numbers, or show three studies.
-2. The TypeScript shell: a page in the remote's own Pages site, or a separate tiny repo? (Proposed: in the
-   remote's repo under `shell/`, deployed beside it.)
+2. ~~The TypeScript shell: a page in the remote's own Pages site, or a separate tiny repo?~~ Settled in BRO-240:
+   in this repo under `shell/`, built into `dist-shell/` and served beside `dist/` by `scripts/serve.mjs`; not
+   released.
 3. The pointer, the manifest and the containers are served from the remote's own Pages site, so they are
    cross-origin for pequ.dev. GitHub Pages is expected to allow cross-origin GET; to verify before
    anything depends on it.
