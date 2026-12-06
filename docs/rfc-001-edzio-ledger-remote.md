@@ -1,0 +1,149 @@
+# RFC-001: EDZIO Ledger, a federated remote for pequ.dev
+
+Status: **draft** (6 December 2026). Host: [pequ.dev](https://pequ.dev). Engine: EDZIO, the research engine
+behind the [pequ.dev publications](https://pequ.dev/publications/).
+
+## 1. Problem
+
+pequ.dev ("the host") is a static React 16 + MUI v4 site built by Vite and deployed to GitHub
+Pages. EDZIO's four publications state numbers that come from an evidence ledger, but a reader can't browse
+that ledger: each claim with its source, its dates and its verdict (PASS, FAIL, UNKNOWN).
+
+We want one interface that:
+- ships and rolls back **independently** of the host;
+- is written in TypeScript on a current React, while the host stays on React 16;
+- never breaks the host page when it is missing, slow, broken or incompatible;
+- is held to a **contract** that can't drift from EDZIO's JSON Schemas.
+
+Non-goals: a framework, a server, authentication, person-level data, anything from `data/research/*`
+that the public PDFs don't already state.
+
+## 2. Constraints
+
+| Constraint | Source |
+|---|---|
+| Host React 16, no upgrade in this work | the host's MUI v4 peer range |
+| Static hosting only, no server | GitHub Pages |
+| Content is prerendered for crawlers; client-only parts are skipped in the snapshot | the host's prerender step |
+| Third-party requests never gate rendering | the host's rules |
+| One contract: EDZIO's JSON Schemas are the source of truth | EDZIO's schemas and contract map |
+| Public claims only: what the published reports already state; three of the four studies have a public claim set | EDZIO's report claims |
+
+## 3. Options
+
+| | Option | For | Against |
+|---|---|---|---|
+| A | **iframe** of a separately deployed page | total isolation, any stack | no shared styling or height, poor a11y and focus flow, no SEO for the content, a second scroll context |
+| B | **Build-time package** (npm) consumed by the host | simplest, typed | releases only with the host: no independent deploy; React 19 code can't run in a React 16 tree |
+| C | **Module Federation, React shared as a singleton** | one React, smallest bundle | impossible across React 16 and 19; a singleton mismatch fails at runtime |
+| D | **Module Federation, framework-agnostic `mount(el, props) → unmount`**, the remote owns its React | independent deploy, isolates React versions, typed contract, a real failure surface to test | the remote ships its own React (about 60 kB gzip); two React trees on one page |
+
+## 4. Decision
+
+**D for the host, plus a second container that shares React for same-major consumers.**
+
+- One build ships **two containers**, because `shared` is set per container, not per exposed module:
+  - `edzio_ledger` at `/v<semver>/embedded.js`: exposes `./mount` and `./types`, `shared: {}`. For pequ.dev
+    (React 16) and any host on another major.
+  - `edzio_ledger_react19` at `/v<semver>/react-19/embedded.js`: exposes `./LedgerTable` and `./types`;
+    `react`, `react-dom`, `react/jsx-runtime`, `react-dom/client` are consumed from the host as strict
+    singletons (`import: false`, `requiredVersion` on React 19). For a TypeScript shell on React 19, in this repo.
+- **Prior art:** Redpanda Console ships the same split (`rp_console` with `./BridgeApp`, a React 19 root in a
+  React 18 host, `shared: {}`, and `rp_console_react19` with React consumed as a singleton;
+  `frontend/src/federation/README.md` and `module-federation.config.ts`, read 6 Dec 2026, BSL, nothing
+  copied). Their README also documents two traps this RFC adopts as rules (§6).
+- Stack, close to Redpanda Console's public frontend, whose federation work is the closest prior art: React 19,
+  TypeScript strict, Bun, Rsbuild with `@module-federation/rsbuild-plugin` and `@module-federation/bridge-react`,
+  Rstest, TanStack Table and Virtual (Query in the stretch), Tailwind 4 with pequ.dev's design tokens, Biome, axe-core.
+
+## 5. The contract
+
+```ts
+// ./types (generated types, then hand-written API)
+export interface MountProps {
+  claims: PublicClaim[];          // generated from EDZIO's claim schema
+  locale: 'en' | 'pl';
+  study?: 'euro' | 's3' | 'zalando' | 'tickmill';
+  onEvent?: (e: LedgerEvent) => void;   // mounted, filtered, error: the host's telemetry hook
+}
+export type Unmount = () => void;
+export function mount(el: HTMLElement, props: MountProps): Unmount;
+```
+
+- **Types come from the schema.** EDZIO's JSON Schema for a public claim → TypeScript types at build time.
+  A contract test validates the exported claims with both Python `jsonschema` and `ajv` (EDZIO's existing
+  rule) and type-checks a fixture against the generated types.
+- **Who passes the data.** The host passes `claims` (already in its build as static JSON, prerendered as a
+  plain table). The remote never fetches in the MVP, so the remote can't show data the host doesn't have.
+  The stretch (B3) moves fetching into the remote with TanStack Query and a protobuf message checked against
+  the same schema.
+- **Versioning.** The contract is semver, separate from the release version. Major = a breaking change to
+  `MountProps` or the claim shape. The host declares the contract major it speaks.
+
+## 6. Release path and loading
+
+- Every release is immutable at `/v<semver>/` (both containers and their `mf-manifest.json`).
+- One **pointer file per contract major**, `/contract-1.json`:
+  `{ "release": "1.4.2", "contract": "1.3.0", "manifest": "/v1.4.2/mf-manifest.json", "sha256": "…" }`.
+- The host fetches the pointer (2 s timeout), checks `contract` against its own major, then the manifest,
+  then loads the entry. Rollback = repoint. A `CHANGELOG.md` records each release and each repoint.
+- **Rule 1, availability is not the HTTP status.** A static host can answer a missing file with an HTML page
+  and 200. The host treats HTML content, a manifest that doesn't parse, a missing container global, an
+  incompatible share scope or a failed module load as *unavailable*. (Learnt from Redpanda Console's README.)
+- **Rule 2, check before executing.** The pointer and the manifest are read and checked before any remote
+  script runs.
+- **Fallback.** Any failure, a timeout (5 s total) or an error thrown inside the remote → an error boundary
+  and the host's own static table of the same claims (built and prerendered by the host). The page reads
+  the same with or without the remote; the remote adds filtering, sorting and virtualisation.
+- **State for tests and the synthetic check.** The host's mount node carries
+  `data-remote-state="loading|mounted|fallback"`, `data-remote-release`, `data-remote-ms`.
+- **Prerender.** The remote never loads under `isPrerender()`; the snapshot holds the static table.
+
+## 7. Tests: what, where, budget
+
+| Level | What | Tool | Runs in | Budget |
+|---|---|---|---|---|
+| Unit | filters, sorting, formatting, verdict logic | Rstest | remote CI on every push | < 10 s |
+| Component | table, filters, empty and error states; axe on each | Rstest (happy-dom), axe-core | remote CI | < 30 s |
+| Contract | exported claims valid in `jsonschema` and `ajv`; generated types compile against fixtures; pointer `contract` matches the package | pytest (EDZIO), Rstest, `tsc` | host CI and remote CI | < 20 s |
+| Federation | both containers built for real; `./mount` against a React 16 share scope that fails if consumed; `./LedgerTable` against a React 19 host sharing one React; the skew test (host offers lib 1.x, remote needs 2.x → own copy, logged) | Rstest federation config | remote CI | < 60 s |
+| End to end | host + remote in Chrome at 1440 and 375: up, down, slow, broken, contract mismatch | Playwright | pre-production: the remote's preview deploy against a local host build | < 3 min |
+| Real broken release | a deliberately broken build at `/v0.0.0-broken/` with a pointer the live host is aimed at in a preview; the refusal recorded | Playwright, recorded | pre-production, once per contract major | manual trigger |
+| Synthetic check | live pequ.dev: mounted?, which release, how long | scheduled GitHub Actions + Playwright, opens an issue on failure; runbook in the repo | production, every 6 h | < 2 min |
+
+Lint policy as Redpanda Console does it: no real-time waits or polling loops in tests, no wall clock, no
+unreasoned skips, reasons on every suppression, no `@ts-ignore`.
+
+## 8. Agents
+
+The remote is built mostly by Claude Code, under rules it can check by itself:
+- `AGENTS.md` (stack, contract, the rules in §6 and §7, what not to touch: generated types);
+- a small component registry with tokens, so UI work composes rather than invents;
+- gates: `tsc`, Biome, the lint policy, Rstest, axe, visual snapshots.
+
+**Measured evaluation:** 10 frozen tasks, a pass rate predicted and
+frozen before the runs, per task first-time pass, retries and human fixes, a Brier score. Results are
+published whatever they are.
+
+## 9. Rollback and failure
+
+| Failure | What the reader sees | What recovers it |
+|---|---|---|
+| Remote host down, slow | the static table | nothing needed; the synthetic check opens an issue |
+| Bad release | the static table (contract or load failure) or a broken table (logic bug) | repoint `/contract-1.json` to the last good release |
+| Breaking contract change | the static table, a console warning | publish under `/contract-2.json`; the host moves when it is ready |
+| Host bug in the loader | the static table | the host's own release and rollback |
+
+## 10. Wording rules
+
+"Deployed and loaded on pequ.dev", never "running in production at scale". The synthetic check is a
+synthetic check, not real-user monitoring. The bridge choice is credited to its prior art.
+
+## 11. Open questions
+
+1. RTV EURO AGD: build a public claim set from the Polish report's stated numbers, or show three studies.
+2. The TypeScript shell: a page in the remote's own Pages site, or a separate tiny repo? (Proposed: in the
+   remote's repo under `shell/`, deployed beside it.)
+3. The pointer, the manifest and the containers are served from the remote's own Pages site, so they are
+   cross-origin for pequ.dev. GitHub Pages is expected to allow cross-origin GET; to verify before
+   anything depends on it.
