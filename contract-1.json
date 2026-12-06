@@ -1,0 +1,7 @@
+{
+  "release": "0.1.0",
+  "contract": "1.0.0",
+  "manifest": "v0.1.0/mf-manifest.json",
+  "react19Manifest": "v0.1.0/react-19/mf-manifest.json",
+  "sha256": "d13e2d2dd96cff5c72aada161387d42efc013b722e256997945303fbffb8be31"
+}
