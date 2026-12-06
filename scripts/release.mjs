@@ -3,9 +3,9 @@
 //   site/contract-<major>.json  the pointer a host follows: release, contract, manifest, sha256 of the manifest
 // With --pages <dir> it merges into a checkout of the gh-pages branch instead, and refuses to overwrite a release
 // that is already published (a release is never changed; a fix is a new version). --dry-run checks and prints.
-import { createHash } from 'node:crypto';
 import { cpSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { pointerFile, pointerFor } from '../src/pointer.ts';
 
 const args = process.argv.slice(2);
 const dry = args.includes('--dry-run');
@@ -15,7 +15,7 @@ const out = pagesAt >= 0 ? args[pagesAt + 1] : 'site';
 const pkg = JSON.parse(readFileSync('package.json', 'utf8'));
 const release = pkg.version;
 const contract = pkg.contract;
-const major = contract.split('.')[0];
+const file = pointerFile(contract);
 
 for (const f of [
   'dist/mf-manifest.json',
@@ -35,25 +35,18 @@ if (existsSync(target)) {
   process.exit(1);
 }
 
-const manifest = readFileSync('dist/mf-manifest.json');
-const pointer = {
-  release,
-  contract,
-  manifest: `v${release}/mf-manifest.json`,
-  react19Manifest: `v${release}/react-19/mf-manifest.json`,
-  sha256: createHash('sha256').update(manifest).digest('hex'),
-};
+const pointer = pointerFor(pkg, readFileSync('dist/mf-manifest.json'));
 
 if (dry) {
-  console.log(`release (dry run): ${target}, contract-${major}.json →`, JSON.stringify(pointer));
+  console.log(`release (dry run): ${target}, ${file} →`, JSON.stringify(pointer));
   process.exit(0);
 }
 
 mkdirSync(target, { recursive: true });
 cpSync('dist', target, { recursive: true });
-writeFileSync(join(out, `contract-${major}.json`), `${JSON.stringify(pointer, null, 2)}\n`);
+writeFileSync(join(out, file), `${JSON.stringify(pointer, null, 2)}\n`);
 writeFileSync(join(out, '.nojekyll'), '');
 const log = join(out, 'CHANGELOG.md');
 const line = `- v${release} (contract ${contract}), ${new Date().toISOString().slice(0, 10)}\n`;
 writeFileSync(log, (existsSync(log) ? readFileSync(log, 'utf8') : '# Releases\n\n') + line);
-console.log(`release: ${target} and contract-${major}.json written`);
+console.log(`release: ${target} and ${file} written`);

@@ -72,7 +72,13 @@ export function mount(el: HTMLElement, props: MountProps): Unmount;
 
 - **Types come from the schema.** EDZIO's JSON Schema for a public claim → TypeScript types at build time.
   A contract test validates the exported claims with both Python `jsonschema` and `ajv` (EDZIO's existing
-  rule) and type-checks a fixture against the generated types.
+  rule) and type-checks a fixture against the generated types. Built in BRO-239: `contract/` holds the schema
+  copied verbatim from pequdev/edzio with its commit and sha256 (`contract/source.json`); `scripts/codegen.mjs`
+  (run by `build`, `type:check` and `test`) writes `src/generated/public-claims.ts` and the fixtures as
+  `satisfies PublicClaimSet`; `PublicClaim` in `src/types.ts` is the generated record with two refinements
+  (`study` narrowed to the studies the remote has words for, `quote` optional within contract 1.x).
+  `src/public-claims.contract.test.ts` runs ajv over `fixtures/public-claims/` and checks that the pointer a
+  release writes (`src/pointer.ts`, shared with `scripts/release.mjs`) carries the package's contract.
 - **Who passes the data.** The host passes `claims` (already in its build as static JSON, prerendered as a
   plain table). The remote never fetches in the MVP, so the remote can't show data the host doesn't have.
   The stretch (B3) moves fetching into the remote with TanStack Query and a protobuf message checked against

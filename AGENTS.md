@@ -40,7 +40,10 @@ Federation host that lends React and offers `ledger-format` 1.4.0 for the skew t
 - **Tests:** no sleeps, no real-time waits, no polling loops, no `.only`, no unexplained skips; no `@ts-ignore`,
   no `any`, no non-null assertions.
 - **Stable keys:** React keys come from data ids, never from indexes of dynamic lists or generated ids.
-- **Generated code** (BRO-239: types from EDZIO's schema) is never edited by hand.
+- **Generated code** is never edited by hand: `src/generated/` (gitignored) comes from `scripts/codegen.mjs`
+  (BRO-239), which `build`, `type:check` and `test` run. The schema in `contract/` is a verbatim copy from
+  pequdev/edzio, checked against the sha256 in `contract/source.json`; take a new one with
+  `node scripts/codegen.mjs --sync ../edzio`, never by editing it.
 
 ## Gates (run before every commit)
 ```bash

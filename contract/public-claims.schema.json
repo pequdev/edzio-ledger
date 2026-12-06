@@ -1,0 +1,124 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://pequ.dev/schemas/research/public-claims.schema.json",
+  "title": "Public claim set (pequdev/edzio#1): the reviewed claims of one study's public edition, as consumers such as EDZIO Ledger read them",
+  "type": "object",
+  "required": [
+    "study",
+    "generated_at",
+    "publication",
+    "reviewed",
+    "items"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "study": {
+      "type": "string"
+    },
+    "generated_at": {
+      "type": "string"
+    },
+    "publication": {
+      "type": "object",
+      "required": [
+        "url",
+        "pdf"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "url": {
+          "type": "string",
+          "pattern": "^https://"
+        },
+        "pdf": {
+          "type": "string",
+          "description": "the public edition, relative to the study's documents/public/",
+          "pattern": "^[^/\\\\]+\\.pdf$"
+        }
+      }
+    },
+    "reviewed": {
+      "type": "object"
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "study",
+          "check",
+          "claim",
+          "value",
+          "unit",
+          "source",
+          "verdict",
+          "quote"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+:[A-Za-z0-9_.-]+$"
+          },
+          "study": {
+            "type": "string"
+          },
+          "check": {
+            "type": "string"
+          },
+          "claim": {
+            "type": "string",
+            "description": "the claim as shown: the reviewer's wording, or the quote itself"
+          },
+          "value": {
+            "type": [
+              "string",
+              "number",
+              "integer",
+              "boolean",
+              "array",
+              "null"
+            ]
+          },
+          "unit": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "source": {
+            "type": "object",
+            "required": [
+              "url",
+              "captured"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "url": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "captured": {
+                "type": "string"
+              }
+            }
+          },
+          "verdict": {
+            "enum": [
+              "PASS",
+              "FAIL",
+              "UNKNOWN"
+            ]
+          },
+          "quote": {
+            "type": "string",
+            "description": "the verbatim words of the public edition that state the value"
+          }
+        }
+      }
+    }
+  }
+}
