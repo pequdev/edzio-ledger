@@ -1,6 +1,6 @@
 {
   "study": "tickmill",
-  "generated_at": "2026-12-06T15:55:16+00:00",
+  "generated_at": "2026-12-06T21:23:16+00:00",
   "publication": {
     "url": "https://pequ.dev/publications/tickmill/",
     "pdf": "cost-and-risk-before-money-moves.pdf"
@@ -22,7 +22,15 @@
         "url": "https://pequ.dev/publications/tickmill/",
         "captured": "2026-12-05T12:00:00Z"
       },
-      "verdict": "PASS"
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "literature.json",
+          "path": "items",
+          "sha256": "62d5dc09efb85a1840a4ddb6549db2b820d6c09dd631a782c5afcdaf84a091d7",
+          "count": 17
+        }
+      ]
     },
     {
       "id": "tickmill:pages-n",
@@ -36,7 +44,15 @@
         "url": "https://pequ.dev/publications/tickmill/",
         "captured": "2026-12-05T12:00:00Z"
       },
-      "verdict": "PASS"
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "disclosure.json",
+          "path": "items",
+          "sha256": "0b37386240db6b3d085fcf6ca09850d8116c58549c5f96de7aab1e9b8a4d8277",
+          "count": 60
+        }
+      ]
     },
     {
       "id": "tickmill:eu-loss",
@@ -50,7 +66,16 @@
         "url": "https://pequ.dev/publications/tickmill/",
         "captured": "2026-12-05T12:00:00Z"
       },
-      "verdict": "PASS"
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "disclosure.json",
+          "path": "items[0].values.loss",
+          "sha256": "0b37386240db6b3d085fcf6ca09850d8116c58549c5f96de7aab1e9b8a4d8277",
+          "value": "74",
+          "url": "https://www.tickmill.com/eu"
+        }
+      ]
     },
     {
       "id": "tickmill:tm-ratio",
@@ -64,7 +89,15 @@
         "url": "https://pequ.dev/publications/tickmill/",
         "captured": "2026-12-05T12:00:00Z"
       },
-      "verdict": "PASS"
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "benchmark.json",
+          "path": "items[firm=tickmill].values.size_ratio",
+          "sha256": "f7f0ccf1e4923c02c7b9d935a489808fe9df9dd8cca570cb5dcf266062e0399f",
+          "value": 0.78
+        }
+      ]
     },
     {
       "id": "tickmill:tm-ratio-min",
@@ -78,7 +111,15 @@
         "url": "https://pequ.dev/publications/tickmill/",
         "captured": "2026-12-05T12:00:00Z"
       },
-      "verdict": "PASS"
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "disclosure.json",
+          "path": "items",
+          "sha256": "0b37386240db6b3d085fcf6ca09850d8116c58549c5f96de7aab1e9b8a4d8277",
+          "count": 60
+        }
+      ]
     },
     {
       "id": "tickmill:tm-size-fail",
@@ -92,7 +133,15 @@
         "url": "https://pequ.dev/publications/tickmill/",
         "captured": "2026-12-05T12:00:00Z"
       },
-      "verdict": "PASS"
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "disclosure.json",
+          "path": "items",
+          "sha256": "0b37386240db6b3d085fcf6ca09850d8116c58549c5f96de7aab1e9b8a4d8277",
+          "count": 60
+        }
+      ]
     },
     {
       "id": "tickmill:tm-www",
@@ -106,7 +155,15 @@
         "url": "https://pequ.dev/publications/tickmill/",
         "captured": "2026-12-05T12:00:00Z"
       },
-      "verdict": "PASS"
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "disclosure.json",
+          "path": "items",
+          "sha256": "0b37386240db6b3d085fcf6ca09850d8116c58549c5f96de7aab1e9b8a4d8277",
+          "count": 60
+        }
+      ]
     },
     {
       "id": "tickmill:losses",
@@ -120,7 +177,15 @@
         "url": "https://pequ.dev/publications/tickmill/",
         "captured": "2026-12-05T12:00:00Z"
       },
-      "verdict": "PASS"
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "market.json",
+          "path": "loss_rates",
+          "sha256": "bd8abd3fbc93949f6285203fbc511c4936d39520b11aba618d6d43cc4edb48b1",
+          "count": 11
+        }
+      ]
     },
     {
       "id": "tickmill:registered",
@@ -134,7 +199,15 @@
         "url": "https://pequ.dev/publications/tickmill/",
         "captured": "2026-12-05T12:00:00Z"
       },
-      "verdict": "PASS"
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "market.json",
+          "path": "claims[id=C1].text",
+          "sha256": "bd8abd3fbc93949f6285203fbc511c4936d39520b11aba618d6d43cc4edb48b1",
+          "value": "1.3M registered accounts"
+        }
+      ]
     },
     {
       "id": "tickmill:fscs",
@@ -148,7 +221,15 @@
         "url": "https://pequ.dev/publications/tickmill/",
         "captured": "2026-12-05T12:00:00Z"
       },
-      "verdict": "PASS"
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "market.json",
+          "path": "claims[id=C7].text",
+          "sha256": "bd8abd3fbc93949f6285203fbc511c4936d39520b11aba618d6d43cc4edb48b1",
+          "value": "£85,000 FSCS protection"
+        }
+      ]
     },
     {
       "id": "tickmill:lloyds",
@@ -162,7 +243,15 @@
         "url": "https://pequ.dev/publications/tickmill/",
         "captured": "2026-12-05T12:00:00Z"
       },
-      "verdict": "PASS"
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "market.json",
+          "path": "claims[id=C8].against",
+          "sha256": "bd8abd3fbc93949f6285203fbc511c4936d39520b11aba618d6d43cc4edb48b1",
+          "value": "Tickmill Europe's safety-of-funds page: insurance with Lloyd's from €20,000 to €1,000,000"
+        }
+      ]
     },
     {
       "id": "tickmill:b4-peers",
@@ -176,7 +265,15 @@
         "url": "https://pequ.dev/publications/tickmill/",
         "captured": "2026-12-05T12:00:00Z"
       },
-      "verdict": "PASS"
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "benchmark.json",
+          "path": "items",
+          "sha256": "f7f0ccf1e4923c02c7b9d935a489808fe9df9dd8cca570cb5dcf266062e0399f",
+          "count": 10
+        }
+      ]
     },
     {
       "id": "tickmill:palette",
@@ -190,7 +287,15 @@
         "url": "https://pequ.dev/publications/tickmill/",
         "captured": "2026-12-05T12:00:00Z"
       },
-      "verdict": "PASS"
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "tokens.json",
+          "path": "surfaces",
+          "sha256": "aa7bba983d3bbb8895aaf525fc2e976beafe4b6c9e645c367853644dec45baf4",
+          "count": 60
+        }
+      ]
     },
     {
       "id": "tickmill:copy-tm",
@@ -204,7 +309,15 @@
         "url": "https://pequ.dev/publications/tickmill/",
         "captured": "2026-12-05T12:00:00Z"
       },
-      "verdict": "PASS"
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "copy.json",
+          "path": "items[firm=tickmill].promise_to_risk",
+          "sha256": "b7414d8d491c5658c08601837c93a6f91dc335762d6d54664e69c8d8d72ab307",
+          "value": 0.88
+        }
+      ]
     },
     {
       "id": "tickmill:copy-xtb",
@@ -218,7 +331,15 @@
         "url": "https://pequ.dev/publications/tickmill/",
         "captured": "2026-12-05T12:00:00Z"
       },
-      "verdict": "PASS"
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "copy.json",
+          "path": "items[firm=xtb].promise_to_risk",
+          "sha256": "b7414d8d491c5658c08601837c93a6f91dc335762d6d54664e69c8d8d72ab307",
+          "value": 3.17
+        }
+      ]
     },
     {
       "id": "tickmill:ig-spread",
@@ -232,7 +353,15 @@
         "url": "https://pequ.dev/publications/tickmill/",
         "captured": "2026-12-05T12:00:00Z"
       },
-      "verdict": "PASS"
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "benchmark.json",
+          "path": "items[firm=ig].values.eurusd",
+          "sha256": "f7f0ccf1e4923c02c7b9d935a489808fe9df9dd8cca570cb5dcf266062e0399f",
+          "value": "minimum 0.8, average 0.93"
+        }
+      ]
     },
     {
       "id": "tickmill:pp-spread",
@@ -246,7 +375,15 @@
         "url": "https://pequ.dev/publications/tickmill/",
         "captured": "2026-12-05T12:00:00Z"
       },
-      "verdict": "PASS"
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "benchmark.json",
+          "path": "items[firm=pepperstone].values.eurusd",
+          "sha256": "f7f0ccf1e4923c02c7b9d935a489808fe9df9dd8cca570cb5dcf266062e0399f",
+          "value": "Razor: minimum 0, average 0.1; Standard: minimum 1, average 1.1; Razor commission by account currency and lot size"
+        }
+      ]
     }
   ]
 }

@@ -1,11 +1,15 @@
-/* src/ledger.css: EDZIO Ledger's look, from pequ.dev's tokens (bro src/helper/tokens.json). Every value is a custom
-   property a host may override on .edzio-ledger. One meaning per verdict colour, and every verdict also in words.
-   Below 56rem of the ledger's own width, rows become cards labelled from data-label. */
+/* src/ledger.css: EDZIO Ledger's look, from pequ.dev's tokens (bro src/helper/tokens.json) and pequ.dev's data tables
+   (bro components/DataTable, after the project metrics): a dark header row in small capitals, light alternating rows,
+   cells at 1rem. Every value is a custom property a host may override on .edzio-ledger. One meaning per verdict
+   colour, and every verdict also in words. Below 56rem of the ledger's own width, rows become cards labelled from
+   data-label, as pequ.dev's tables do on phones. */
 .edzio-ledger {
   --edzio-ink: rgb(12 12 12);
   --edzio-paper: rgb(255 255 255);
   --edzio-muted: rgb(84 84 84);
-  --edzio-rule: rgb(12 12 12 / 0.16);
+  --edzio-rule: rgb(217 217 217);
+  --edzio-head: rgb(12 12 12 / 0.85);
+  --edzio-stripe: rgb(217 217 217 / 0.25);
   --edzio-primary: rgb(217 28 92);
   --edzio-secondary: rgb(214 222 35);
   --edzio-focus: var(--edzio-primary);
@@ -28,9 +32,16 @@
 
 .edzio-ledger a {
   color: inherit;
-  text-decoration-thickness: 1px;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--edzio-secondary);
+  text-decoration-thickness: 2px;
   text-underline-offset: 0.2em;
   overflow-wrap: break-word;
+}
+
+.edzio-ledger a:hover {
+  background: var(--edzio-secondary);
 }
 
 .edzio-ledger__filters {
@@ -107,10 +118,16 @@
 
 .edzio-ledger__table th,
 .edzio-ledger__table td {
-  padding: 0.75rem 0.75rem 0.75rem 0;
+  padding: 1rem;
   border-bottom: 1px solid var(--edzio-rule);
   text-align: start;
   vertical-align: top;
+  font-size: 1rem;
+  line-height: 1.45;
+}
+
+.edzio-ledger__table tbody tr:nth-of-type(even) > * {
+  background: var(--edzio-stripe);
 }
 
 .edzio-ledger__table tbody th {
@@ -123,8 +140,9 @@
   top: 0;
   z-index: 1;
   padding: 0;
-  background: var(--edzio-paper);
-  border-bottom: 2px solid var(--edzio-ink);
+  border-bottom: 0;
+  background: var(--edzio-head);
+  color: var(--edzio-paper);
   white-space: nowrap;
 }
 
@@ -133,13 +151,22 @@
   align-items: center;
   gap: 0.35rem;
   min-height: 2.75rem;
-  padding: 0 0.75rem 0 0;
+  width: 100%;
+  padding: 0 1rem;
   border: 0;
   background: none;
   color: inherit;
   font: inherit;
-  font-weight: 700;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1rem;
+  text-transform: uppercase;
   cursor: pointer;
+}
+
+.edzio-ledger__sort:focus-visible {
+  outline-color: var(--edzio-secondary);
+  outline-offset: -3px;
 }
 
 .edzio-ledger__arrow {
@@ -164,8 +191,25 @@
   border: 0;
 }
 
-.edzio-ledger__table td[data-col="captured"] {
+.edzio-ledger__table td[data-col="captured"],
+.edzio-ledger__table td[data-col="study"] {
   white-space: nowrap;
+}
+
+.edzio-ledger__sources,
+.edzio-ledger__verdicts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.5rem;
+}
+
+.edzio-ledger__record,
+.edzio-ledger__date {
+  white-space: nowrap;
+}
+
+.edzio-ledger__file {
+  color: var(--edzio-muted);
 }
 
 .edzio-ledger__none {
@@ -215,9 +259,18 @@
   .edzio-ledger__table tbody tr:not(.edzio-ledger__spacer) {
     display: grid;
     grid-template-columns: minmax(5.5rem, auto) 1fr;
-    gap: 0.25rem 0.75rem;
-    padding: 1rem 0;
+    gap: 0.5rem 0.75rem;
+    margin-bottom: 1rem;
+    padding: 1rem;
     border-bottom: 1px solid var(--edzio-rule);
+  }
+
+  .edzio-ledger__table tbody tr:nth-of-type(even) {
+    background: var(--edzio-stripe);
+  }
+
+  .edzio-ledger__table tbody tr:nth-of-type(even) > * {
+    background: none;
   }
 
   /* Each cell spans the card and lines its label up with the others through subgrid (keeps cell semantics, unlike
@@ -242,13 +295,21 @@
     border: 0;
   }
 
+  /* The column name as a label, since the header row is hidden: pequ.dev's small capitals */
   .edzio-ledger__table tbody td::before {
     content: attr(data-label);
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.1rem;
+    text-transform: uppercase;
     color: var(--edzio-muted);
-    font-size: 0.875rem;
   }
 
   .edzio-ledger__table tbody td > * {
     justify-self: start;
+  }
+
+  .edzio-ledger__record {
+    white-space: normal;
   }
 }

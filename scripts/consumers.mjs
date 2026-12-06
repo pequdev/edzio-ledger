@@ -1,5 +1,6 @@
 // scripts/consumers.mjs: both consumers in the installed Chrome (BRO-240). Serves dist/ and dist-shell/, then for the
-// React 19 shell and the plain host, at 1440 and 375 wide, in English and Polish: all 43 published claims render, no
+// React 19 shell and the plain host, at 1440 and 375 wide, in English and Polish: all 43 published claims render (37
+// rows, one per wording), no
 // sideways scroll, rows are a table at 1440 and cards at 375, and axe (WCAG 2.2 AA, colour contrast included) finds
 // nothing. The shell also proves the skew: it offers ledger-format 1.4.0, the remote refuses it and uses its own 2.x.
 // Screenshots go to out/consumers/. Needs `bun run build` and `bun run build:shell` first.
@@ -10,6 +11,8 @@ import { serve } from './serve.mjs';
 
 const PORT = Number(process.env.CONSUMERS_PORT ?? 3012);
 const CLAIMS = 43;
+const ROWS = 37; // claims sharing a sentence show as one row
+const TICKMILL_ROWS = 15;
 const OUT = 'out/consumers';
 const axeSource = await readFile('node_modules/axe-core/axe.min.js', 'utf8');
 
@@ -41,11 +44,13 @@ try {
     if (c.consumer === 'shell' && c.locale === 'pl') await page.getByRole('button', { name: 'Polski' }).click();
     await page
       .locator('[data-ledger] tbody tr')
-      .nth(CLAIMS - 1)
+      .nth(ROWS - 1)
       .waitFor();
 
     const rows = await page.locator('[data-ledger] tbody tr').count();
-    check(`${name}: ${CLAIMS} claims`, rows === CLAIMS, `${rows} rows`);
+    check(`${name}: ${CLAIMS} claims in ${ROWS} rows`, rows === ROWS, `${rows} rows`);
+    const count = await page.locator('.edzio-ledger__count').textContent();
+    check(`${name}: count says ${CLAIMS} claims`, (count ?? '').includes(`${CLAIMS} `), count ?? '');
     const lang = await page.locator('.edzio-ledger').getAttribute('lang');
     check(`${name}: interface in ${c.locale}`, lang === c.locale, `lang=${lang}`);
     const { scroll, inner, display } = await page.evaluate(() => ({
@@ -88,7 +93,7 @@ try {
     if (c.width === 1440 && c.locale === 'en') {
       await page.getByLabel('Study', { exact: true }).selectOption('tickmill');
       const filtered = await page.locator('[data-ledger] tbody tr').count();
-      check(`${name}: study filter`, filtered === 17, `${filtered} rows`);
+      check(`${name}: study filter`, filtered === TICKMILL_ROWS, `${filtered} rows`);
       await page.getByRole('button', { name: 'Sort by Claim' }).focus();
       await page.keyboard.press('Enter');
       const sort = await page.getByRole('columnheader', { name: /Claim/ }).getAttribute('aria-sort');
