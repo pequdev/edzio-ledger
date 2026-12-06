@@ -1,0 +1,43 @@
+{
+  "name": "edzio-ledger",
+  "version": "0.1.0",
+  "private": true,
+  "description": "EDZIO Ledger: a federated interface for the evidence behind the pequ.dev publications",
+  "license": "MIT",
+  "type": "module",
+  "packageManager": "bun@1.4.5",
+  "engines": {
+    "node": ">=22.22"
+  },
+  "contract": "1.0.0",
+  "scripts": {
+    "build": "rsbuild build && rsbuild build --config rsbuild.config.react19.ts",
+    "dev": "rsbuild dev",
+    "type:check": "tsc --noEmit -p tsconfig.json",
+    "lint": "biome check .",
+    "lint:fix": "biome check --write .",
+    "test": "rstest",
+    "test:federation": "rstest --config rstest.config.federation.ts",
+    "release": "node scripts/release.mjs",
+    "quality:gate": "bun run lint && bun run type:check && bun run test && bun run build && bun run test:federation && bun run release -- --dry-run"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.10",
+    "@module-federation/rsbuild-plugin": "2.9.7",
+    "@rsbuild/core": "2.3.8",
+    "@rsbuild/plugin-react": "2.1.1",
+    "@rstest/core": "0.12.6",
+    "@testing-library/dom": "10.4.2",
+    "@testing-library/react": "16.3.3",
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "axe-core": "4.14.1",
+    "happy-dom": "21.0.4",
+    "typescript": "7.0.2"
+  }
+}

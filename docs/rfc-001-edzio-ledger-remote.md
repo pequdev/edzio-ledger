@@ -84,7 +84,7 @@ export function mount(el: HTMLElement, props: MountProps): Unmount;
 
 - Every release is immutable at `/v<semver>/` (both containers and their `mf-manifest.json`).
 - One **pointer file per contract major**, `/contract-1.json`:
-  `{ "release": "1.4.2", "contract": "1.3.0", "manifest": "/v1.4.2/mf-manifest.json", "sha256": "…" }`.
+  `{ "release": "1.4.2", "contract": "1.3.0", "manifest": "v1.4.2/mf-manifest.json", "react19Manifest": "v1.4.2/react-19/mf-manifest.json", "sha256": "…" }`, paths relative to the pointer.
 - The host fetches the pointer (2 s timeout), checks `contract` against its own major, then the manifest,
   then loads the entry. Rollback = repoint. A `CHANGELOG.md` records each release and each repoint.
 - **Rule 1, availability is not the HTTP status.** A static host can answer a missing file with an HTML page
