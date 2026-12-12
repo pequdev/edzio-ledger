@@ -1,7 +1,8 @@
 // src/types.ts: the contract between a host and EDZIO Ledger (RFC-001 §5). A claim's shape comes from EDZIO's
 // public-claims schema through generated types (BRO-239, scripts/codegen.mjs); the two refinements below are the
 // remote's API on top of the schema, everything else here is the stable API. Contract 1.1.0 (BRO-240) added the
-// optional `quote` and `status`, and `check` and `shown` on the `filtered` event; 1.2.0 the optional `record`.
+// optional `quote` and `status`, and `check` and `shown` on the `filtered` event; 1.2.0 the optional `record`;
+// 1.3.0 the `federation` study.
 import type { PublicClaimRecord } from './generated/public-claims';
 
 export type Verdict = PublicClaimRecord['verdict'];
