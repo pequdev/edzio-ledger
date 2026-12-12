@@ -7,7 +7,7 @@ import type { PublicClaimRecord } from './generated/public-claims';
 export type Verdict = PublicClaimRecord['verdict'];
 // The studies the remote has words for. The schema allows any study id; a claim from another study is not part of
 // contract 1.x.
-export type Study = 'euro' | 's3' | 'zalando' | 'tickmill';
+export type Study = 'euro' | 's3' | 'zalando' | 'tickmill' | 'federation';
 export type Locale = 'en' | 'pl';
 
 export type PublicClaim = Omit<PublicClaimRecord, 'study' | 'quote'> & {
