@@ -63,7 +63,7 @@ that the public PDFs don't already state.
 export interface MountProps {
   claims: PublicClaim[];          // generated from EDZIO's claim schema
   locale: 'en' | 'pl';
-  study?: 'euro' | 's3' | 'zalando' | 'tickmill';
+  study?: 'euro' | 's3' | 'zalando' | 'tickmill' | 'federation';
   onEvent?: (e: LedgerEvent) => void;   // mounted, filtered, error: the host's telemetry hook
 }
 export type Unmount = () => void;

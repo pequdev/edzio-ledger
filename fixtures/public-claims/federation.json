@@ -1,0 +1,1070 @@
+{
+  "study": "federation",
+  "generated_at": "2026-12-12T08:37:56+00:00",
+  "publication": {
+    "url": "https://pequ.dev/publications/when-a-remote-fails/",
+    "pdf": "when-a-remote-fails.pdf"
+  },
+  "reviewed": {
+    "by": "owner",
+    "at": "2026-12-12"
+  },
+  "items": [
+    {
+      "id": "federation:corpus-items",
+      "study": "federation",
+      "check": "corpus",
+      "claim": "Part 1 reads 6,212 public issues and discussions from 9 Module Federation and micro-frontend repositories and labels each with a ten-class failure codebook.",
+      "quote": "Part 1 reads 6,212 public issues and discussions from 9 Module Federation and micro-frontend repositories and labels each with a ten-class failure codebook.",
+      "value": 6212,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "corpus.json",
+          "path": "counts.items",
+          "sha256": "6061bd17297dc5047e092da952dc24dc2af4ee48f2aca3517107bbd081762027",
+          "value": 6212
+        }
+      ]
+    },
+    {
+      "id": "federation:corpus-repos",
+      "study": "federation",
+      "check": "corpus",
+      "claim": "Part 1 reads 6,212 public issues and discussions from 9 Module Federation and micro-frontend repositories and labels each with a ten-class failure codebook.",
+      "quote": "Part 1 reads 6,212 public issues and discussions from 9 Module Federation and micro-frontend repositories and labels each with a ten-class failure codebook.",
+      "value": 9,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "corpus.json",
+          "path": "repos",
+          "sha256": "6061bd17297dc5047e092da952dc24dc2af4ee48f2aca3517107bbd081762027",
+          "count": 9
+        }
+      ]
+    },
+    {
+      "id": "federation:corpus-issues",
+      "study": "federation",
+      "check": "corpus",
+      "claim": "The corpus holds 5,479 issues and 733 discussions; the published data keeps no authors and no text.",
+      "quote": "The corpus holds 5,479 issues and 733 discussions; the published data keeps no authors and no text.",
+      "value": 5479,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "corpus.json",
+          "path": "counts.by_kind.issue",
+          "sha256": "6061bd17297dc5047e092da952dc24dc2af4ee48f2aca3517107bbd081762027",
+          "value": 5479
+        }
+      ]
+    },
+    {
+      "id": "federation:corpus-discussions",
+      "study": "federation",
+      "check": "corpus",
+      "claim": "The corpus holds 5,479 issues and 733 discussions; the published data keeps no authors and no text.",
+      "quote": "The corpus holds 5,479 issues and 733 discussions; the published data keeps no authors and no text.",
+      "value": 733,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "corpus.json",
+          "path": "counts.by_kind.discussion",
+          "sha256": "6061bd17297dc5047e092da952dc24dc2af4ee48f2aca3517107bbd081762027",
+          "value": 733
+        }
+      ]
+    },
+    {
+      "id": "federation:class-not-a-failure",
+      "study": "federation",
+      "check": "taxonomy",
+      "claim": "Each item has one primary class from a frozen codebook, or not-a-failure (1,828) or UNKNOWN (251).",
+      "quote": "Each item has one primary class from a frozen codebook, or not-a-failure (1,828) or UNKNOWN (251).",
+      "value": 1828,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "taxonomy.json",
+          "path": "counts[class=not-a-failure].reports",
+          "sha256": "035a37ecf96121bb34030756ecd478c480de6f0b05557650232989c64872b474",
+          "value": 1828
+        }
+      ]
+    },
+    {
+      "id": "federation:class-UNKNOWN",
+      "study": "federation",
+      "check": "taxonomy",
+      "claim": "Each item has one primary class from a frozen codebook, or not-a-failure (1,828) or UNKNOWN (251).",
+      "quote": "Each item has one primary class from a frozen codebook, or not-a-failure (1,828) or UNKNOWN (251).",
+      "value": 251,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "taxonomy.json",
+          "path": "counts[class=UNKNOWN].reports",
+          "sha256": "035a37ecf96121bb34030756ecd478c480de6f0b05557650232989c64872b474",
+          "value": 251
+        }
+      ]
+    },
+    {
+      "id": "federation:failure-reports",
+      "study": "federation",
+      "check": "taxonomy",
+      "claim": "Shares below are of the 4,133 failure reports.",
+      "quote": "Shares below are of the 4,133 failure reports.",
+      "value": 4133,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "derived.json",
+          "path": "failure_reports",
+          "sha256": "7513f87db1655942e4e70783f46196ff81176209ce12a01e9de9ebbaf33faea6",
+          "value": 4133
+        }
+      ]
+    },
+    {
+      "id": "federation:top2-share",
+      "study": "federation",
+      "check": "taxonomy",
+      "claim": "Developer workflow (C10) and build interop (C7) together make 63.9% of the failure reports.",
+      "quote": "Developer workflow (C10) and build interop (C7) together make 63.9% of the failure reports.",
+      "value": 63.9,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "derived.json",
+          "path": "top2_share",
+          "sha256": "7513f87db1655942e4e70783f46196ff81176209ce12a01e9de9ebbaf33faea6",
+          "value": 0.6392
+        }
+      ]
+    },
+    {
+      "id": "federation:agree-share",
+      "study": "federation",
+      "check": "agreement",
+      "claim": "A second reading of a 15.0% sample, 925 items stratified by repository, gives a Cohen's kappa of 0.794 (83.5% raw agreement) against a floor of 0.6.",
+      "quote": "A second reading of a 15.0% sample, 925 items stratified by repository, gives a Cohen's kappa of 0.794 (83.5% raw agreement) against a floor of 0.6.",
+      "value": 15.0,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "agreement.json",
+          "path": "sample.share",
+          "sha256": "e21fb2de5b52651b8b5ec7a2aa29e8a63bf16ac19e39bbdabd28879ce34735f7",
+          "value": 0.15
+        }
+      ]
+    },
+    {
+      "id": "federation:agree-units",
+      "study": "federation",
+      "check": "agreement",
+      "claim": "A second reading of a 15.0% sample, 925 items stratified by repository, gives a Cohen's kappa of 0.794 (83.5% raw agreement) against a floor of 0.6.",
+      "quote": "A second reading of a 15.0% sample, 925 items stratified by repository, gives a Cohen's kappa of 0.794 (83.5% raw agreement) against a floor of 0.6.",
+      "value": 925,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "agreement.json",
+          "path": "runs[0].units",
+          "sha256": "e21fb2de5b52651b8b5ec7a2aa29e8a63bf16ac19e39bbdabd28879ce34735f7",
+          "value": 925
+        }
+      ]
+    },
+    {
+      "id": "federation:agree-kappa",
+      "study": "federation",
+      "check": "agreement",
+      "claim": "A second reading of a 15.0% sample, 925 items stratified by repository, gives a Cohen's kappa of 0.794 (83.5% raw agreement) against a floor of 0.6.",
+      "quote": "A second reading of a 15.0% sample, 925 items stratified by repository, gives a Cohen's kappa of 0.794 (83.5% raw agreement) against a floor of 0.6.",
+      "value": 0.794,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "agreement.json",
+          "path": "runs[0].kappa",
+          "sha256": "e21fb2de5b52651b8b5ec7a2aa29e8a63bf16ac19e39bbdabd28879ce34735f7",
+          "value": 0.794
+        }
+      ]
+    },
+    {
+      "id": "federation:agree-raw",
+      "study": "federation",
+      "check": "agreement",
+      "claim": "A second reading of a 15.0% sample, 925 items stratified by repository, gives a Cohen's kappa of 0.794 (83.5% raw agreement) against a floor of 0.6.",
+      "quote": "A second reading of a 15.0% sample, 925 items stratified by repository, gives a Cohen's kappa of 0.794 (83.5% raw agreement) against a floor of 0.6.",
+      "value": 83.5,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "agreement.json",
+          "path": "runs[0].agreement",
+          "sha256": "e21fb2de5b52651b8b5ec7a2aa29e8a63bf16ac19e39bbdabd28879ce34735f7",
+          "value": 0.835
+        }
+      ]
+    },
+    {
+      "id": "federation:agree-floor",
+      "study": "federation",
+      "check": "agreement",
+      "claim": "A second reading of a 15.0% sample, 925 items stratified by repository, gives a Cohen's kappa of 0.794 (83.5% raw agreement) against a floor of 0.6.",
+      "quote": "A second reading of a 15.0% sample, 925 items stratified by repository, gives a Cohen's kappa of 0.794 (83.5% raw agreement) against a floor of 0.6.",
+      "value": 0.6,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "agreement.json",
+          "path": "runs[0].floor",
+          "sha256": "e21fb2de5b52651b8b5ec7a2aa29e8a63bf16ac19e39bbdabd28879ce34735f7",
+          "value": 0.6
+        }
+      ]
+    },
+    {
+      "id": "federation:agree-c6",
+      "study": "federation",
+      "check": "agreement",
+      "claim": "One class is weak: C6, a runtime error inside a remote, reaches a kappa of 0.327 on 15 items.",
+      "quote": "One class is weak: C6, a runtime error inside a remote, reaches a kappa of 0.327 on 15 items.",
+      "value": 0.327,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "agreement.json",
+          "path": "runs[0].per_class.C6.kappa",
+          "sha256": "e21fb2de5b52651b8b5ec7a2aa29e8a63bf16ac19e39bbdabd28879ce34735f7",
+          "value": 0.327
+        }
+      ]
+    },
+    {
+      "id": "federation:agree-c6-units",
+      "study": "federation",
+      "check": "agreement",
+      "claim": "One class is weak: C6, a runtime error inside a remote, reaches a kappa of 0.327 on 15 items.",
+      "quote": "One class is weak: C6, a runtime error inside a remote, reaches a kappa of 0.327 on 15 items.",
+      "value": 15,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "agreement.json",
+          "path": "runs[0].per_class.C6.units",
+          "sha256": "e21fb2de5b52651b8b5ec7a2aa29e8a63bf16ac19e39bbdabd28879ce34735f7",
+          "value": 15
+        }
+      ]
+    },
+    {
+      "id": "federation:runs-n",
+      "study": "federation",
+      "check": "faults",
+      "claim": "Part 2 injects the runtime classes into a public testbed: 11 fault variants against four host patterns at two widths, 5 runs per cell, 440 runs in all.",
+      "quote": "Part 2 injects the runtime classes into a public testbed: 11 fault variants against four host patterns at two widths, 5 runs per cell, 440 runs in all.",
+      "value": 440,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "runs.json",
+          "path": "runs",
+          "sha256": "416d6fd11b70fd146a10640792d23346402bc14af583ae70fbc6461a18672687",
+          "count": 440
+        }
+      ]
+    },
+    {
+      "id": "federation:variants-n",
+      "study": "federation",
+      "check": "faults",
+      "claim": "Part 2 injects the runtime classes into a public testbed: 11 fault variants against four host patterns at two widths, 5 runs per cell, 440 runs in all.",
+      "quote": "Part 2 injects the runtime classes into a public testbed: 11 fault variants against four host patterns at two widths, 5 runs per cell, 440 runs in all.",
+      "value": 11,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "faults.json",
+          "path": "variants",
+          "sha256": "741f702ec02725565abe9d6d4c887a699a0cda7576bad6cad677fa5ac4f8042e",
+          "count": 11
+        }
+      ]
+    },
+    {
+      "id": "federation:per-cell",
+      "study": "federation",
+      "check": "faults",
+      "claim": "Part 2 injects the runtime classes into a public testbed: 11 fault variants against four host patterns at two widths, 5 runs per cell, 440 runs in all.",
+      "quote": "Part 2 injects the runtime classes into a public testbed: 11 fault variants against four host patterns at two widths, 5 runs per cell, 440 runs in all.",
+      "value": 5,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "faults.json",
+          "path": "protocol.runs_per_cell",
+          "sha256": "741f702ec02725565abe9d6d4c887a699a0cda7576bad6cad677fa5ac4f8042e",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "id": "federation:budget-s",
+      "study": "federation",
+      "check": "faults",
+      "claim": "A cell passes when the host stays up, the slot shows something usable within 5 s and nothing is thrown outside the boundary.",
+      "quote": "A cell passes when the host stays up, the slot shows something usable within 5 s and nothing is thrown outside the boundary.",
+      "value": 5,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "faults.json",
+          "path": "protocol.budget_ms",
+          "sha256": "741f702ec02725565abe9d6d4c887a699a0cda7576bad6cad677fa5ac4f8042e",
+          "value": 5000
+        }
+      ]
+    },
+    {
+      "id": "federation:P0-FAIL",
+      "study": "federation",
+      "check": "faults",
+      "claim": "Without a guard, and with an error boundary alone, 12 of 22 cells fail.",
+      "quote": "Without a guard, and with an error boundary alone, 12 of 22 cells fail.",
+      "value": 12,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "faults.json",
+          "path": "summary.P0.FAIL",
+          "sha256": "741f702ec02725565abe9d6d4c887a699a0cda7576bad6cad677fa5ac4f8042e",
+          "value": 12
+        }
+      ]
+    },
+    {
+      "id": "federation:P1-FAIL",
+      "study": "federation",
+      "check": "faults",
+      "claim": "Without a guard, and with an error boundary alone, 12 of 22 cells fail.",
+      "quote": "Without a guard, and with an error boundary alone, 12 of 22 cells fail.",
+      "value": 12,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "faults.json",
+          "path": "summary.P1.FAIL",
+          "sha256": "741f702ec02725565abe9d6d4c887a699a0cda7576bad6cad677fa5ac4f8042e",
+          "value": 12
+        }
+      ]
+    },
+    {
+      "id": "federation:P2-PASS",
+      "study": "federation",
+      "check": "faults",
+      "claim": "P0 and P1 fail 12 cells each, and P2 and P3 pass all 22.",
+      "quote": "P0 and P1 fail 12 cells each, and P2 and P3 pass all 22.",
+      "value": 22,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "faults.json",
+          "path": "summary.P2.PASS",
+          "sha256": "741f702ec02725565abe9d6d4c887a699a0cda7576bad6cad677fa5ac4f8042e",
+          "value": 22
+        }
+      ]
+    },
+    {
+      "id": "federation:P3-PASS",
+      "study": "federation",
+      "check": "faults",
+      "claim": "P0 and P1 fail 12 cells each, and P2 and P3 pass all 22.",
+      "quote": "P0 and P1 fail 12 cells each, and P2 and P3 pass all 22.",
+      "value": 22,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "faults.json",
+          "path": "summary.P3.PASS",
+          "sha256": "741f702ec02725565abe9d6d4c887a699a0cda7576bad6cad677fa5ac4f8042e",
+          "value": 22
+        }
+      ]
+    },
+    {
+      "id": "federation:P0-checks",
+      "study": "federation",
+      "check": "decalogue",
+      "claim": "Ten checks, the Federation Resilience Decalogue, separate the patterns: 0, 2, 7 and 9 of 10 hold.",
+      "quote": "Ten checks, the Federation Resilience Decalogue, separate the patterns: 0, 2, 7 and 9 of 10 hold.",
+      "value": 0,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "derived.json",
+          "path": "passes.P0",
+          "sha256": "7513f87db1655942e4e70783f46196ff81176209ce12a01e9de9ebbaf33faea6",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "federation:P1-checks",
+      "study": "federation",
+      "check": "decalogue",
+      "claim": "Ten checks, the Federation Resilience Decalogue, separate the patterns: 0, 2, 7 and 9 of 10 hold.",
+      "quote": "Ten checks, the Federation Resilience Decalogue, separate the patterns: 0, 2, 7 and 9 of 10 hold.",
+      "value": 2,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "derived.json",
+          "path": "passes.P1",
+          "sha256": "7513f87db1655942e4e70783f46196ff81176209ce12a01e9de9ebbaf33faea6",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "id": "federation:P2-checks",
+      "study": "federation",
+      "check": "decalogue",
+      "claim": "Ten checks, the Federation Resilience Decalogue, separate the patterns: 0, 2, 7 and 9 of 10 hold.",
+      "quote": "Ten checks, the Federation Resilience Decalogue, separate the patterns: 0, 2, 7 and 9 of 10 hold.",
+      "value": 7,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "derived.json",
+          "path": "passes.P2",
+          "sha256": "7513f87db1655942e4e70783f46196ff81176209ce12a01e9de9ebbaf33faea6",
+          "value": 7
+        }
+      ]
+    },
+    {
+      "id": "federation:P3-checks",
+      "study": "federation",
+      "check": "decalogue",
+      "claim": "Ten checks, the Federation Resilience Decalogue, separate the patterns: 0, 2, 7 and 9 of 10 hold.",
+      "quote": "Ten checks, the Federation Resilience Decalogue, separate the patterns: 0, 2, 7 and 9 of 10 hold.",
+      "value": 9,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "derived.json",
+          "path": "passes.P3",
+          "sha256": "7513f87db1655942e4e70783f46196ff81176209ce12a01e9de9ebbaf33faea6",
+          "value": 9
+        }
+      ]
+    },
+    {
+      "id": "federation:runbook-n",
+      "study": "federation",
+      "check": "faults",
+      "claim": "The production signals end in 8 alerts, one per failure reason.",
+      "quote": "The production signals end in 8 alerts, one per failure reason.",
+      "value": 8,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "faults.json",
+          "path": "runbook",
+          "sha256": "741f702ec02725565abe9d6d4c887a699a0cda7576bad6cad677fa5ac4f8042e",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "id": "federation:class-C10",
+      "study": "federation",
+      "check": "taxonomy",
+      "claim": "C10 (Tooling and developer experience): 1,485 failure reports.",
+      "quote": "C10 Tooling and developer experience 1,485 35.9%",
+      "value": 1485,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "taxonomy.json",
+          "path": "counts[class=C10].reports",
+          "sha256": "035a37ecf96121bb34030756ecd478c480de6f0b05557650232989c64872b474",
+          "value": 1485
+        }
+      ]
+    },
+    {
+      "id": "federation:share-C10",
+      "study": "federation",
+      "check": "taxonomy",
+      "claim": "C10 (Tooling and developer experience): 35.9% of the failure reports.",
+      "quote": "C10 Tooling and developer experience 1,485 35.9%",
+      "value": 35.9,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "taxonomy.json",
+          "path": "counts[class=C10].share",
+          "sha256": "035a37ecf96121bb34030756ecd478c480de6f0b05557650232989c64872b474",
+          "value": 0.3593
+        }
+      ]
+    },
+    {
+      "id": "federation:class-C7",
+      "study": "federation",
+      "check": "taxonomy",
+      "claim": "C7 (Build and bundler interop): 1,157 failure reports.",
+      "quote": "C7 Build and bundler interop 1,157 28.0%",
+      "value": 1157,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "taxonomy.json",
+          "path": "counts[class=C7].reports",
+          "sha256": "035a37ecf96121bb34030756ecd478c480de6f0b05557650232989c64872b474",
+          "value": 1157
+        }
+      ]
+    },
+    {
+      "id": "federation:share-C7",
+      "study": "federation",
+      "check": "taxonomy",
+      "claim": "C7 (Build and bundler interop): 28.0% of the failure reports.",
+      "quote": "C7 Build and bundler interop 1,157 28.0%",
+      "value": 28.0,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "taxonomy.json",
+          "path": "counts[class=C7].share",
+          "sha256": "035a37ecf96121bb34030756ecd478c480de6f0b05557650232989c64872b474",
+          "value": 0.2799
+        }
+      ]
+    },
+    {
+      "id": "federation:class-C3",
+      "study": "federation",
+      "check": "taxonomy",
+      "claim": "C3 (Shared singleton skew): 678 failure reports.",
+      "quote": "C3 Shared singleton skew 678 16.4%",
+      "value": 678,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "taxonomy.json",
+          "path": "counts[class=C3].reports",
+          "sha256": "035a37ecf96121bb34030756ecd478c480de6f0b05557650232989c64872b474",
+          "value": 678
+        }
+      ]
+    },
+    {
+      "id": "federation:share-C3",
+      "study": "federation",
+      "check": "taxonomy",
+      "claim": "C3 (Shared singleton skew): 16.4% of the failure reports.",
+      "quote": "C3 Shared singleton skew 678 16.4%",
+      "value": 16.4,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "taxonomy.json",
+          "path": "counts[class=C3].share",
+          "sha256": "035a37ecf96121bb34030756ecd478c480de6f0b05557650232989c64872b474",
+          "value": 0.164
+        }
+      ]
+    },
+    {
+      "id": "federation:class-C1",
+      "study": "federation",
+      "check": "taxonomy",
+      "claim": "C1 (Remote unavailable): 288 failure reports.",
+      "quote": "C1 Remote unavailable 288 7.0%",
+      "value": 288,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "taxonomy.json",
+          "path": "counts[class=C1].reports",
+          "sha256": "035a37ecf96121bb34030756ecd478c480de6f0b05557650232989c64872b474",
+          "value": 288
+        }
+      ]
+    },
+    {
+      "id": "federation:share-C1",
+      "study": "federation",
+      "check": "taxonomy",
+      "claim": "C1 (Remote unavailable): 7.0% of the failure reports.",
+      "quote": "C1 Remote unavailable 288 7.0%",
+      "value": 7.0,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "taxonomy.json",
+          "path": "counts[class=C1].share",
+          "sha256": "035a37ecf96121bb34030756ecd478c480de6f0b05557650232989c64872b474",
+          "value": 0.0697
+        }
+      ]
+    },
+    {
+      "id": "federation:class-C8",
+      "study": "federation",
+      "check": "taxonomy",
+      "claim": "C8 (Routing and state across boundaries): 153 failure reports.",
+      "quote": "C8 Routing and state across boundaries 153 3.7%",
+      "value": 153,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "taxonomy.json",
+          "path": "counts[class=C8].reports",
+          "sha256": "035a37ecf96121bb34030756ecd478c480de6f0b05557650232989c64872b474",
+          "value": 153
+        }
+      ]
+    },
+    {
+      "id": "federation:share-C8",
+      "study": "federation",
+      "check": "taxonomy",
+      "claim": "C8 (Routing and state across boundaries): 3.7% of the failure reports.",
+      "quote": "C8 Routing and state across boundaries 153 3.7%",
+      "value": 3.7,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "taxonomy.json",
+          "path": "counts[class=C8].share",
+          "sha256": "035a37ecf96121bb34030756ecd478c480de6f0b05557650232989c64872b474",
+          "value": 0.037
+        }
+      ]
+    },
+    {
+      "id": "federation:class-C9",
+      "study": "federation",
+      "check": "taxonomy",
+      "claim": "C9 (Performance): 128 failure reports.",
+      "quote": "C9 Performance 128 3.1%",
+      "value": 128,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "taxonomy.json",
+          "path": "counts[class=C9].reports",
+          "sha256": "035a37ecf96121bb34030756ecd478c480de6f0b05557650232989c64872b474",
+          "value": 128
+        }
+      ]
+    },
+    {
+      "id": "federation:share-C9",
+      "study": "federation",
+      "check": "taxonomy",
+      "claim": "C9 (Performance): 3.1% of the failure reports.",
+      "quote": "C9 Performance 128 3.1%",
+      "value": 3.1,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "taxonomy.json",
+          "path": "counts[class=C9].share",
+          "sha256": "035a37ecf96121bb34030756ecd478c480de6f0b05557650232989c64872b474",
+          "value": 0.031
+        }
+      ]
+    },
+    {
+      "id": "federation:class-C2",
+      "study": "federation",
+      "check": "taxonomy",
+      "claim": "C2 (Stale chunk after deploy): 81 failure reports.",
+      "quote": "C2 Stale chunk after deploy 81 2.0%",
+      "value": 81,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "taxonomy.json",
+          "path": "counts[class=C2].reports",
+          "sha256": "035a37ecf96121bb34030756ecd478c480de6f0b05557650232989c64872b474",
+          "value": 81
+        }
+      ]
+    },
+    {
+      "id": "federation:share-C2",
+      "study": "federation",
+      "check": "taxonomy",
+      "claim": "C2 (Stale chunk after deploy): 2.0% of the failure reports.",
+      "quote": "C2 Stale chunk after deploy 81 2.0%",
+      "value": 2.0,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "taxonomy.json",
+          "path": "counts[class=C2].share",
+          "sha256": "035a37ecf96121bb34030756ecd478c480de6f0b05557650232989c64872b474",
+          "value": 0.0196
+        }
+      ]
+    },
+    {
+      "id": "federation:class-C5",
+      "study": "federation",
+      "check": "taxonomy",
+      "claim": "C5 (Style and design-system skew): 76 failure reports.",
+      "quote": "C5 Style and design-system skew 76 1.8%",
+      "value": 76,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "taxonomy.json",
+          "path": "counts[class=C5].reports",
+          "sha256": "035a37ecf96121bb34030756ecd478c480de6f0b05557650232989c64872b474",
+          "value": 76
+        }
+      ]
+    },
+    {
+      "id": "federation:share-C5",
+      "study": "federation",
+      "check": "taxonomy",
+      "claim": "C5 (Style and design-system skew): 1.8% of the failure reports.",
+      "quote": "C5 Style and design-system skew 76 1.8%",
+      "value": 1.8,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "taxonomy.json",
+          "path": "counts[class=C5].share",
+          "sha256": "035a37ecf96121bb34030756ecd478c480de6f0b05557650232989c64872b474",
+          "value": 0.0184
+        }
+      ]
+    },
+    {
+      "id": "federation:class-C6",
+      "study": "federation",
+      "check": "taxonomy",
+      "claim": "C6 (Runtime error inside a remote): 52 failure reports.",
+      "quote": "C6 Runtime error inside a remote 52 1.3%",
+      "value": 52,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "taxonomy.json",
+          "path": "counts[class=C6].reports",
+          "sha256": "035a37ecf96121bb34030756ecd478c480de6f0b05557650232989c64872b474",
+          "value": 52
+        }
+      ]
+    },
+    {
+      "id": "federation:share-C6",
+      "study": "federation",
+      "check": "taxonomy",
+      "claim": "C6 (Runtime error inside a remote): 1.3% of the failure reports.",
+      "quote": "C6 Runtime error inside a remote 52 1.3%",
+      "value": 1.3,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "taxonomy.json",
+          "path": "counts[class=C6].share",
+          "sha256": "035a37ecf96121bb34030756ecd478c480de6f0b05557650232989c64872b474",
+          "value": 0.0126
+        }
+      ]
+    },
+    {
+      "id": "federation:class-C4",
+      "study": "federation",
+      "check": "taxonomy",
+      "claim": "C4 (Contract drift): 35 failure reports.",
+      "quote": "C4 Contract drift 35 0.9%",
+      "value": 35,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "taxonomy.json",
+          "path": "counts[class=C4].reports",
+          "sha256": "035a37ecf96121bb34030756ecd478c480de6f0b05557650232989c64872b474",
+          "value": 35
+        }
+      ]
+    },
+    {
+      "id": "federation:share-C4",
+      "study": "federation",
+      "check": "taxonomy",
+      "claim": "C4 (Contract drift): 0.9% of the failure reports.",
+      "quote": "C4 Contract drift 35 0.9%",
+      "value": 0.9,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/when-a-remote-fails/",
+        "captured": "2026-12-12T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "taxonomy.json",
+          "path": "counts[class=C4].share",
+          "sha256": "035a37ecf96121bb34030756ecd478c480de6f0b05557650232989c64872b474",
+          "value": 0.0085
+        }
+      ]
+    }
+  ]
+}

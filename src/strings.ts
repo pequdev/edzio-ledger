@@ -30,6 +30,7 @@ export const strings = {
       s3: 'S3 Connected Health',
       zalando: 'Zalando',
       tickmill: 'Tickmill',
+      federation: 'Federated frontends',
     } satisfies Record<Study, string>,
   },
   pl: {
@@ -59,6 +60,7 @@ export const strings = {
       s3: 'S3 Connected Health',
       zalando: 'Zalando',
       tickmill: 'Tickmill',
+      federation: 'Frontendy federacyjne',
     } satisfies Record<Study, string>,
   },
 } as const satisfies Record<Locale, unknown>;
