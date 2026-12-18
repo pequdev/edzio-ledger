@@ -1,6 +1,6 @@
 {
  "study": "1global",
- "generated_at": "2026-12-18T03:13:24+00:00",
+ "generated_at": "2026-12-18T03:21:04+00:00",
  "publication": {
   "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
   "pdf": "enterprise-mobile-portals.pdf"
@@ -27,7 +27,7 @@
     {
      "file": "derived.json",
      "path": "capabilities",
-     "sha256": "92c701b98bf8778bdf7043627fe3688eb7914cf2c44c76e36453fd008a9d9600",
+     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
      "value": 14
     }
    ]
@@ -49,7 +49,7 @@
     {
      "file": "derived.json",
      "path": "pages_read",
-     "sha256": "92c701b98bf8778bdf7043627fe3688eb7914cf2c44c76e36453fd008a9d9600",
+     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
      "value": 29
     }
    ]
@@ -71,7 +71,7 @@
     {
      "file": "derived.json",
      "path": "api_pages",
-     "sha256": "92c701b98bf8778bdf7043627fe3688eb7914cf2c44c76e36453fd008a9d9600",
+     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
      "value": 22
     }
    ]
@@ -93,7 +93,7 @@
     {
      "file": "derived.json",
      "path": "api_recipes",
-     "sha256": "92c701b98bf8778bdf7043627fe3688eb7914cf2c44c76e36453fd008a9d9600",
+     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
      "value": 12
     }
    ]
@@ -115,7 +115,7 @@
     {
      "file": "derived.json",
      "path": "usage_threshold_pct",
-     "sha256": "92c701b98bf8778bdf7043627fe3688eb7914cf2c44c76e36453fd008a9d9600",
+     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
      "value": 80
     }
    ]
@@ -137,7 +137,7 @@
     {
      "file": "derived.json",
      "path": "audit_pages",
-     "sha256": "92c701b98bf8778bdf7043627fe3688eb7914cf2c44c76e36453fd008a9d9600",
+     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
      "value": 12
     }
    ]
@@ -159,7 +159,7 @@
     {
      "file": "derived.json",
      "path": "audit_loads",
-     "sha256": "92c701b98bf8778bdf7043627fe3688eb7914cf2c44c76e36453fd008a9d9600",
+     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
      "value": 24
     }
    ]
@@ -181,7 +181,7 @@
     {
      "file": "derived.json",
      "path": "z_1global.scale",
-     "sha256": "92c701b98bf8778bdf7043627fe3688eb7914cf2c44c76e36453fd008a9d9600",
+     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
      "value": 2.4
     }
    ]
@@ -203,7 +203,7 @@
     {
      "file": "derived.json",
      "path": "z_1global.technical",
-     "sha256": "92c701b98bf8778bdf7043627fe3688eb7914cf2c44c76e36453fd008a9d9600",
+     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
      "value": 1.7
     }
    ]
@@ -225,7 +225,7 @@
     {
      "file": "derived.json",
      "path": "z_1global.superlative",
-     "sha256": "92c701b98bf8778bdf7043627fe3688eb7914cf2c44c76e36453fd008a9d9600",
+     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
      "value": 1.5
     }
    ]
@@ -247,7 +247,7 @@
     {
      "file": "derived.json",
      "path": "z_1global.control",
-     "sha256": "92c701b98bf8778bdf7043627fe3688eb7914cf2c44c76e36453fd008a9d9600",
+     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
      "value": -0.6
     }
    ]
@@ -269,7 +269,7 @@
     {
      "file": "derived.json",
      "path": "z_1global.cost",
-     "sha256": "92c701b98bf8778bdf7043627fe3688eb7914cf2c44c76e36453fd008a9d9600",
+     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
      "value": -0.5
     }
    ]
@@ -278,8 +278,8 @@
    "id": "1global:tasks-coded",
    "study": "1global",
    "check": "help-pages",
-   "claim": "On 18 December I read up to 25 help articles per provider, linked from its business pages, and coded 9 admin tasks: provision, assign, monitor, alert, bill, report, secure, change and integrate.",
-   "quote": "On 18 December I read up to 25 help articles per provider, linked from its business pages, and coded 9 admin tasks: provision, assign, monitor, alert, bill, report, secure, change and integrate.",
+   "claim": "On 18 December I read up to 26 help articles per provider, linked from its business pages, and coded 9 admin tasks: provision, assign, monitor, alert, bill, report, secure, change and integrate.",
+   "quote": "On 18 December I read up to 26 help articles per provider, linked from its business pages, and coded 9 admin tasks: provision, assign, monitor, alert, bill, report, secure, change and integrate.",
    "value": 9,
    "unit": null,
    "source": {
@@ -291,7 +291,7 @@
     {
      "file": "derived.json",
      "path": "w2_tasks_coded",
-     "sha256": "92c701b98bf8778bdf7043627fe3688eb7914cf2c44c76e36453fd008a9d9600",
+     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
      "value": 9
     }
    ]
@@ -313,7 +313,7 @@
     {
      "file": "derived.json",
      "path": "w2_help_pages.1GLOBAL",
-     "sha256": "92c701b98bf8778bdf7043627fe3688eb7914cf2c44c76e36453fd008a9d9600",
+     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
      "value": 26
     }
    ]
@@ -335,7 +335,7 @@
     {
      "file": "derived.json",
      "path": "w2_tasks_documented.1GLOBAL",
-     "sha256": "92c701b98bf8778bdf7043627fe3688eb7914cf2c44c76e36453fd008a9d9600",
+     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
      "value": 5
     }
    ]
@@ -344,8 +344,8 @@
    "id": "1global:decalogue-1global",
    "study": "1global",
    "check": "decalogue-1global",
-   "claim": "emnify passes 8 of 10 and 1GLOBAL 7.",
-   "quote": "emnify passes 8 of 10 and 1GLOBAL 7.",
+   "claim": "emnify passes 8 of 10 and 1GLOBAL 7",
+   "quote": "emnify passes 8 of 10 and 1GLOBAL 7",
    "value": 7,
    "unit": null,
    "source": {
@@ -357,7 +357,7 @@
     {
      "file": "derived.json",
      "path": "w2_decalogue_pass.1GLOBAL",
-     "sha256": "92c701b98bf8778bdf7043627fe3688eb7914cf2c44c76e36453fd008a9d9600",
+     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
      "value": 7
     }
    ]
@@ -366,8 +366,8 @@
    "id": "1global:decalogue-emnify",
    "study": "1global",
    "check": "decalogue-emnify",
-   "claim": "emnify passes 8 of 10 and 1GLOBAL 7.",
-   "quote": "emnify passes 8 of 10 and 1GLOBAL 7.",
+   "claim": "emnify passes 8 of 10 and 1GLOBAL 7",
+   "quote": "emnify passes 8 of 10 and 1GLOBAL 7",
    "value": 8,
    "unit": null,
    "source": {
@@ -379,7 +379,7 @@
     {
      "file": "derived.json",
      "path": "w2_decalogue_pass.emnify",
-     "sha256": "92c701b98bf8778bdf7043627fe3688eb7914cf2c44c76e36453fd008a9d9600",
+     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
      "value": 8
     }
    ]
@@ -401,7 +401,7 @@
     {
      "file": "derived.json",
      "path": "w2_readiness_checks",
-     "sha256": "92c701b98bf8778bdf7043627fe3688eb7914cf2c44c76e36453fd008a9d9600",
+     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
      "value": 9
     }
    ]
@@ -423,7 +423,7 @@
     {
      "file": "derived.json",
      "path": "w2_readiness_review_failed",
-     "sha256": "92c701b98bf8778bdf7043627fe3688eb7914cf2c44c76e36453fd008a9d9600",
+     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
      "value": 8
     }
    ]
@@ -445,7 +445,7 @@
     {
      "file": "derived.json",
      "path": "w2_a11y.answered",
-     "sha256": "92c701b98bf8778bdf7043627fe3688eb7914cf2c44c76e36453fd008a9d9600",
+     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
      "value": 24
     }
    ]
@@ -454,8 +454,8 @@
    "id": "1global:a11y-target-size-pages",
    "study": "1global",
    "check": "a11y-1global",
-   "claim": "Touch targets too small appear on all 12, from two shared components, a link style and the country selector, so two fixes would reach them all.",
-   "quote": "Touch targets too small appear on all 12, from two shared components, a link style and the country selector, so two fixes would reach them all.",
+   "claim": "Touch targets too small appear on all 12.",
+   "quote": "Touch targets too small appear on all 12.",
    "value": 12,
    "unit": null,
    "source": {
@@ -467,7 +467,7 @@
     {
      "file": "derived.json",
      "path": "w2_a11y_rules_pages.target-size",
-     "sha256": "92c701b98bf8778bdf7043627fe3688eb7914cf2c44c76e36453fd008a9d9600",
+     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
      "value": 12
     }
    ]
@@ -489,7 +489,7 @@
     {
      "file": "derived.json",
      "path": "w2_a11y_rules_pages.color-contrast",
-     "sha256": "92c701b98bf8778bdf7043627fe3688eb7914cf2c44c76e36453fd008a9d9600",
+     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
      "value": 3
     }
    ]
@@ -511,7 +511,7 @@
     {
      "file": "derived.json",
      "path": "w2_a11y.statements",
-     "sha256": "92c701b98bf8778bdf7043627fe3688eb7914cf2c44c76e36453fd008a9d9600",
+     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
      "value": 2
     }
    ]
@@ -533,7 +533,7 @@
     {
      "file": "derived.json",
      "path": "w2_funnel_clicks.1GLOBAL",
-     "sha256": "92c701b98bf8778bdf7043627fe3688eb7914cf2c44c76e36453fd008a9d9600",
+     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
      "value": 0
     }
    ]
@@ -555,7 +555,7 @@
     {
      "file": "derived.json",
      "path": "w2_funnel_required.1GLOBAL",
-     "sha256": "92c701b98bf8778bdf7043627fe3688eb7914cf2c44c76e36453fd008a9d9600",
+     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
      "value": 6
     }
    ]
