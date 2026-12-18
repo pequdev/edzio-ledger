@@ -1,6 +1,6 @@
 {
  "study": "1global",
- "generated_at": "2026-12-18T03:21:04+00:00",
+ "generated_at": "2026-12-18T03:32:06+00:00",
  "publication": {
   "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
   "pdf": "enterprise-mobile-portals.pdf"
@@ -20,7 +20,7 @@
    "unit": null,
    "source": {
     "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-15T12:00:00Z"
+    "captured": "2026-12-15T14:00:01Z"
    },
    "verdict": "PASS",
    "evidence": [
@@ -42,7 +42,7 @@
    "unit": null,
    "source": {
     "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-15T12:00:00Z"
+    "captured": "2026-12-15T14:00:01Z"
    },
    "verdict": "PASS",
    "evidence": [
@@ -64,7 +64,7 @@
    "unit": null,
    "source": {
     "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-15T12:00:00Z"
+    "captured": "2026-12-15T14:00:01Z"
    },
    "verdict": "PASS",
    "evidence": [
@@ -86,7 +86,7 @@
    "unit": null,
    "source": {
     "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-15T12:00:00Z"
+    "captured": "2026-12-15T14:00:01Z"
    },
    "verdict": "PASS",
    "evidence": [
@@ -108,7 +108,7 @@
    "unit": "%",
    "source": {
     "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-18T12:00:00Z"
+    "captured": "2026-12-18T02:51:09Z"
    },
    "verdict": "PASS",
    "evidence": [
@@ -130,7 +130,7 @@
    "unit": null,
    "source": {
     "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-15T12:00:00Z"
+    "captured": "2026-12-15T14:00:01Z"
    },
    "verdict": "PASS",
    "evidence": [
@@ -152,7 +152,7 @@
    "unit": null,
    "source": {
     "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-15T12:00:00Z"
+    "captured": "2026-12-15T14:00:01Z"
    },
    "verdict": "PASS",
    "evidence": [
@@ -174,7 +174,7 @@
    "unit": null,
    "source": {
     "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-15T12:00:00Z"
+    "captured": "2026-12-15T14:00:01Z"
    },
    "verdict": "PASS",
    "evidence": [
@@ -196,7 +196,7 @@
    "unit": null,
    "source": {
     "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-15T12:00:00Z"
+    "captured": "2026-12-15T14:00:01Z"
    },
    "verdict": "PASS",
    "evidence": [
@@ -218,7 +218,7 @@
    "unit": null,
    "source": {
     "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-15T12:00:00Z"
+    "captured": "2026-12-15T14:00:01Z"
    },
    "verdict": "PASS",
    "evidence": [
@@ -240,7 +240,7 @@
    "unit": null,
    "source": {
     "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-15T12:00:00Z"
+    "captured": "2026-12-15T14:00:01Z"
    },
    "verdict": "PASS",
    "evidence": [
@@ -262,7 +262,7 @@
    "unit": null,
    "source": {
     "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-15T12:00:00Z"
+    "captured": "2026-12-15T14:00:01Z"
    },
    "verdict": "PASS",
    "evidence": [
@@ -284,7 +284,7 @@
    "unit": null,
    "source": {
     "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-18T12:00:00Z"
+    "captured": "2026-12-18T02:51:09Z"
    },
    "verdict": "PASS",
    "evidence": [
@@ -306,7 +306,7 @@
    "unit": null,
    "source": {
     "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-18T12:00:00Z"
+    "captured": "2026-12-18T02:51:09Z"
    },
    "verdict": "PASS",
    "evidence": [
@@ -328,7 +328,7 @@
    "unit": null,
    "source": {
     "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-18T12:00:00Z"
+    "captured": "2026-12-18T02:51:09Z"
    },
    "verdict": "PASS",
    "evidence": [
@@ -350,7 +350,7 @@
    "unit": null,
    "source": {
     "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-18T12:00:00Z"
+    "captured": "2026-12-18T02:51:09Z"
    },
    "verdict": "PASS",
    "evidence": [
@@ -372,7 +372,7 @@
    "unit": null,
    "source": {
     "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-18T12:00:00Z"
+    "captured": "2026-12-18T02:51:09Z"
    },
    "verdict": "PASS",
    "evidence": [
@@ -394,7 +394,7 @@
    "unit": null,
    "source": {
     "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-18T12:00:00Z"
+    "captured": "2026-12-18T02:51:09Z"
    },
    "verdict": "PASS",
    "evidence": [
@@ -416,7 +416,7 @@
    "unit": null,
    "source": {
     "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-18T12:00:00Z"
+    "captured": "2026-12-18T02:51:09Z"
    },
    "verdict": "PASS",
    "evidence": [
@@ -438,7 +438,7 @@
    "unit": null,
    "source": {
     "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-18T12:00:00Z"
+    "captured": "2026-12-18T02:51:09Z"
    },
    "verdict": "PASS",
    "evidence": [
@@ -460,7 +460,7 @@
    "unit": null,
    "source": {
     "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-18T12:00:00Z"
+    "captured": "2026-12-18T02:51:09Z"
    },
    "verdict": "PASS",
    "evidence": [
@@ -482,7 +482,7 @@
    "unit": null,
    "source": {
     "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-18T12:00:00Z"
+    "captured": "2026-12-18T02:51:09Z"
    },
    "verdict": "PASS",
    "evidence": [
@@ -504,7 +504,7 @@
    "unit": null,
    "source": {
     "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-18T12:00:00Z"
+    "captured": "2026-12-18T02:51:09Z"
    },
    "verdict": "PASS",
    "evidence": [
@@ -526,7 +526,7 @@
    "unit": null,
    "source": {
     "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-18T12:00:00Z"
+    "captured": "2026-12-18T02:51:09Z"
    },
    "verdict": "PASS",
    "evidence": [
@@ -548,7 +548,7 @@
    "unit": null,
    "source": {
     "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-18T12:00:00Z"
+    "captured": "2026-12-18T02:51:09Z"
    },
    "verdict": "PASS",
    "evidence": [
