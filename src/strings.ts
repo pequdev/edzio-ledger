@@ -31,6 +31,7 @@ export const strings = {
       zalando: 'Zalando',
       tickmill: 'Tickmill',
       federation: 'Federated frontends',
+      '1global': 'Enterprise mobile portals',
     } satisfies Record<Study, string>,
   },
   pl: {
@@ -61,6 +62,7 @@ export const strings = {
       zalando: 'Zalando',
       tickmill: 'Tickmill',
       federation: 'Frontendy federacyjne',
+      '1global': 'Portale mobilne dla firm',
     } satisfies Record<Study, string>,
   },
 } as const satisfies Record<Locale, unknown>;

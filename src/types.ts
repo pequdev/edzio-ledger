@@ -2,13 +2,13 @@
 // public-claims schema through generated types (BRO-239, scripts/codegen.mjs); the two refinements below are the
 // remote's API on top of the schema, everything else here is the stable API. Contract 1.1.0 (BRO-240) added the
 // optional `quote` and `status`, and `check` and `shown` on the `filtered` event; 1.2.0 the optional `record`;
-// 1.3.0 the `federation` study.
+// 1.3.0 the `federation` study; 1.4.0 the `1global` study.
 import type { PublicClaimRecord } from './generated/public-claims';
 
 export type Verdict = PublicClaimRecord['verdict'];
 // The studies the remote has words for. The schema allows any study id; a claim from another study is not part of
 // contract 1.x.
-export type Study = 'euro' | 's3' | 'zalando' | 'tickmill' | 'federation';
+export type Study = 'euro' | 's3' | 'zalando' | 'tickmill' | 'federation' | '1global';
 export type Locale = 'en' | 'pl';
 
 export type PublicClaim = Omit<PublicClaimRecord, 'study' | 'quote'> & {
