@@ -1,564 +1,564 @@
 {
- "study": "1global",
- "generated_at": "2026-12-18T03:32:06+00:00",
- "publication": {
-  "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-  "pdf": "enterprise-mobile-portals.pdf"
- },
- "reviewed": {
-  "by": "owner",
-  "at": "2026-12-18"
- },
- "items": [
-  {
-   "id": "1global:capabilities",
-   "study": "1global",
-   "check": "study",
-   "claim": "Of the 14 capabilities, Jamf and Intune share a row, and orders (SIM swap, suspend) and a trial are left out, since no match held up against its quote.",
-   "quote": "Of the 14 capabilities, Jamf and Intune share a row, and orders (SIM swap, suspend) and a trial are left out, since no match held up against its quote.",
-   "value": 14,
-   "unit": null,
-   "source": {
+  "study": "1global",
+  "generated_at": "2026-12-18T03:32:06+00:00",
+  "publication": {
     "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-15T14:00:01Z"
-   },
-   "verdict": "PASS",
-   "evidence": [
-    {
-     "file": "derived.json",
-     "path": "capabilities",
-     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
-     "value": 14
-    }
-   ]
+    "pdf": "enterprise-mobile-portals.pdf"
   },
-  {
-   "id": "1global:pages-read",
-   "study": "1global",
-   "check": "study",
-   "claim": "I read each provider's business page and up to 4 linked pages, 29 in all, and checked every match against its quote.",
-   "quote": "I read each provider's business page and up to 4 linked pages, 29 in all, and checked every match against its quote.",
-   "value": 29,
-   "unit": null,
-   "source": {
-    "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-15T14:00:01Z"
-   },
-   "verdict": "PASS",
-   "evidence": [
-    {
-     "file": "derived.json",
-     "path": "pages_read",
-     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
-     "value": 29
-    }
-   ]
+  "reviewed": {
+    "by": "owner",
+    "at": "2026-12-18"
   },
-  {
-   "id": "1global:api-pages",
-   "study": "1global",
-   "check": "connect-api",
-   "claim": "1GLOBAL publishes one API, Connect, in 22 pages: an overview, the platform and 12 recipes.",
-   "quote": "1GLOBAL publishes one API, Connect, in 22 pages: an overview, the platform and 12 recipes.",
-   "value": 22,
-   "unit": null,
-   "source": {
-    "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-15T14:00:01Z"
-   },
-   "verdict": "PASS",
-   "evidence": [
+  "items": [
     {
-     "file": "derived.json",
-     "path": "api_pages",
-     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
-     "value": 22
-    }
-   ]
-  },
-  {
-   "id": "1global:api-recipes",
-   "study": "1global",
-   "check": "connect-api",
-   "claim": "1GLOBAL publishes one API, Connect, in 22 pages: an overview, the platform and 12 recipes.",
-   "quote": "1GLOBAL publishes one API, Connect, in 22 pages: an overview, the platform and 12 recipes.",
-   "value": 12,
-   "unit": null,
-   "source": {
-    "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-15T14:00:01Z"
-   },
-   "verdict": "PASS",
-   "evidence": [
+      "id": "1global:capabilities",
+      "study": "1global",
+      "check": "study",
+      "claim": "Of the 14 capabilities, Jamf and Intune share a row, and orders (SIM swap, suspend) and a trial are left out, since no match held up against its quote.",
+      "quote": "Of the 14 capabilities, Jamf and Intune share a row, and orders (SIM swap, suspend) and a trial are left out, since no match held up against its quote.",
+      "value": 14,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
+        "captured": "2026-12-15T14:00:01Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "derived.json",
+          "path": "capabilities",
+          "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
+          "value": 14
+        }
+      ]
+    },
     {
-     "file": "derived.json",
-     "path": "api_recipes",
-     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
-     "value": 12
-    }
-   ]
-  },
-  {
-   "id": "1global:usage-threshold",
-   "study": "1global",
-   "check": "connect-api",
-   "claim": "Its notifications include USAGE_THRESHOLD, sent at a fixed 80% of a plan, through a webhook registered per SIM.",
-   "quote": "Its notifications include USAGE_THRESHOLD, sent at a fixed 80% of a plan, through a webhook registered per SIM.",
-   "value": 80,
-   "unit": "%",
-   "source": {
-    "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-18T02:51:09Z"
-   },
-   "verdict": "PASS",
-   "evidence": [
+      "id": "1global:pages-read",
+      "study": "1global",
+      "check": "study",
+      "claim": "I read each provider's business page and up to 4 linked pages, 29 in all, and checked every match against its quote.",
+      "quote": "I read each provider's business page and up to 4 linked pages, 29 in all, and checked every match against its quote.",
+      "value": 29,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
+        "captured": "2026-12-15T14:00:01Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "derived.json",
+          "path": "pages_read",
+          "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
+          "value": 29
+        }
+      ]
+    },
     {
-     "file": "derived.json",
-     "path": "usage_threshold_pct",
-     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
-     "value": 80
-    }
-   ]
-  },
-  {
-   "id": "1global:audit-pages",
-   "study": "1global",
-   "check": "page-audit",
-   "claim": "I loaded 12 of 1GLOBAL's enterprise pages at 1440 and 375 pixels wide, 24 loads, on 15 and again on 18 December, when all 24 answered.",
-   "quote": "I loaded 12 of 1GLOBAL's enterprise pages at 1440 and 375 pixels wide, 24 loads, on 15 and again on 18 December, when all 24 answered.",
-   "value": 12,
-   "unit": null,
-   "source": {
-    "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-15T14:00:01Z"
-   },
-   "verdict": "PASS",
-   "evidence": [
+      "id": "1global:api-pages",
+      "study": "1global",
+      "check": "connect-api",
+      "claim": "1GLOBAL publishes one API, Connect, in 22 pages: an overview, the platform and 12 recipes.",
+      "quote": "1GLOBAL publishes one API, Connect, in 22 pages: an overview, the platform and 12 recipes.",
+      "value": 22,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
+        "captured": "2026-12-15T14:00:01Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "derived.json",
+          "path": "api_pages",
+          "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
+          "value": 22
+        }
+      ]
+    },
     {
-     "file": "derived.json",
-     "path": "audit_pages",
-     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
-     "value": 12
-    }
-   ]
-  },
-  {
-   "id": "1global:audit-loads",
-   "study": "1global",
-   "check": "page-audit",
-   "claim": "I loaded 12 of 1GLOBAL's enterprise pages at 1440 and 375 pixels wide, 24 loads, on 15 and again on 18 December, when all 24 answered.",
-   "quote": "I loaded 12 of 1GLOBAL's enterprise pages at 1440 and 375 pixels wide, 24 loads, on 15 and again on 18 December, when all 24 answered.",
-   "value": 24,
-   "unit": null,
-   "source": {
-    "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-15T14:00:01Z"
-   },
-   "verdict": "PASS",
-   "evidence": [
+      "id": "1global:api-recipes",
+      "study": "1global",
+      "check": "connect-api",
+      "claim": "1GLOBAL publishes one API, Connect, in 22 pages: an overview, the platform and 12 recipes.",
+      "quote": "1GLOBAL publishes one API, Connect, in 22 pages: an overview, the platform and 12 recipes.",
+      "value": 12,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
+        "captured": "2026-12-15T14:00:01Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "derived.json",
+          "path": "api_recipes",
+          "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
+          "value": 12
+        }
+      ]
+    },
     {
-     "file": "derived.json",
-     "path": "audit_loads",
-     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
-     "value": 24
-    }
-   ]
-  },
-  {
-   "id": "1global:z-scale",
-   "study": "1global",
-   "check": "voice-1global",
-   "claim": "1GLOBAL leads on claims of scale (+2.4), technical terms (+1.7) and superlatives (+1.5).",
-   "quote": "1GLOBAL leads on claims of scale (+2.4), technical terms (+1.7) and superlatives (+1.5).",
-   "value": 2.4,
-   "unit": null,
-   "source": {
-    "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-15T14:00:01Z"
-   },
-   "verdict": "PASS",
-   "evidence": [
+      "id": "1global:usage-threshold",
+      "study": "1global",
+      "check": "connect-api",
+      "claim": "Its notifications include USAGE_THRESHOLD, sent at a fixed 80% of a plan, through a webhook registered per SIM.",
+      "quote": "Its notifications include USAGE_THRESHOLD, sent at a fixed 80% of a plan, through a webhook registered per SIM.",
+      "value": 80,
+      "unit": "%",
+      "source": {
+        "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
+        "captured": "2026-12-18T02:51:09Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "derived.json",
+          "path": "usage_threshold_pct",
+          "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
+          "value": 80
+        }
+      ]
+    },
     {
-     "file": "derived.json",
-     "path": "z_1global.scale",
-     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
-     "value": 2.4
-    }
-   ]
-  },
-  {
-   "id": "1global:z-technical",
-   "study": "1global",
-   "check": "voice-1global",
-   "claim": "1GLOBAL leads on claims of scale (+2.4), technical terms (+1.7) and superlatives (+1.5).",
-   "quote": "1GLOBAL leads on claims of scale (+2.4), technical terms (+1.7) and superlatives (+1.5).",
-   "value": 1.7,
-   "unit": null,
-   "source": {
-    "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-15T14:00:01Z"
-   },
-   "verdict": "PASS",
-   "evidence": [
+      "id": "1global:audit-pages",
+      "study": "1global",
+      "check": "page-audit",
+      "claim": "I loaded 12 of 1GLOBAL's enterprise pages at 1440 and 375 pixels wide, 24 loads, on 15 and again on 18 December, when all 24 answered.",
+      "quote": "I loaded 12 of 1GLOBAL's enterprise pages at 1440 and 375 pixels wide, 24 loads, on 15 and again on 18 December, when all 24 answered.",
+      "value": 12,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
+        "captured": "2026-12-15T14:00:01Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "derived.json",
+          "path": "audit_pages",
+          "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
+          "value": 12
+        }
+      ]
+    },
     {
-     "file": "derived.json",
-     "path": "z_1global.technical",
-     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
-     "value": 1.7
-    }
-   ]
-  },
-  {
-   "id": "1global:z-superlative",
-   "study": "1global",
-   "check": "voice-1global",
-   "claim": "1GLOBAL leads on claims of scale (+2.4), technical terms (+1.7) and superlatives (+1.5).",
-   "quote": "1GLOBAL leads on claims of scale (+2.4), technical terms (+1.7) and superlatives (+1.5).",
-   "value": 1.5,
-   "unit": null,
-   "source": {
-    "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-15T14:00:01Z"
-   },
-   "verdict": "PASS",
-   "evidence": [
+      "id": "1global:audit-loads",
+      "study": "1global",
+      "check": "page-audit",
+      "claim": "I loaded 12 of 1GLOBAL's enterprise pages at 1440 and 375 pixels wide, 24 loads, on 15 and again on 18 December, when all 24 answered.",
+      "quote": "I loaded 12 of 1GLOBAL's enterprise pages at 1440 and 375 pixels wide, 24 loads, on 15 and again on 18 December, when all 24 answered.",
+      "value": 24,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
+        "captured": "2026-12-15T14:00:01Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "derived.json",
+          "path": "audit_loads",
+          "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
+          "value": 24
+        }
+      ]
+    },
     {
-     "file": "derived.json",
-     "path": "z_1global.superlative",
-     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
-     "value": 1.5
-    }
-   ]
-  },
-  {
-   "id": "1global:z-control",
-   "study": "1global",
-   "check": "voice-1global",
-   "claim": "It says we more than you, and sits below the group on control and insight (−0.6) and on cost (−0.5).",
-   "quote": "It says we more than you, and sits below the group on control and insight (−0.6) and on cost (−0.5).",
-   "value": -0.6,
-   "unit": null,
-   "source": {
-    "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-15T14:00:01Z"
-   },
-   "verdict": "PASS",
-   "evidence": [
+      "id": "1global:z-scale",
+      "study": "1global",
+      "check": "voice-1global",
+      "claim": "1GLOBAL leads on claims of scale (+2.4), technical terms (+1.7) and superlatives (+1.5).",
+      "quote": "1GLOBAL leads on claims of scale (+2.4), technical terms (+1.7) and superlatives (+1.5).",
+      "value": 2.4,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
+        "captured": "2026-12-15T14:00:01Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "derived.json",
+          "path": "z_1global.scale",
+          "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
+          "value": 2.4
+        }
+      ]
+    },
     {
-     "file": "derived.json",
-     "path": "z_1global.control",
-     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
-     "value": -0.6
-    }
-   ]
-  },
-  {
-   "id": "1global:z-cost",
-   "study": "1global",
-   "check": "voice-1global",
-   "claim": "It says we more than you, and sits below the group on control and insight (−0.6) and on cost (−0.5).",
-   "quote": "It says we more than you, and sits below the group on control and insight (−0.6) and on cost (−0.5).",
-   "value": -0.5,
-   "unit": null,
-   "source": {
-    "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-15T14:00:01Z"
-   },
-   "verdict": "PASS",
-   "evidence": [
+      "id": "1global:z-technical",
+      "study": "1global",
+      "check": "voice-1global",
+      "claim": "1GLOBAL leads on claims of scale (+2.4), technical terms (+1.7) and superlatives (+1.5).",
+      "quote": "1GLOBAL leads on claims of scale (+2.4), technical terms (+1.7) and superlatives (+1.5).",
+      "value": 1.7,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
+        "captured": "2026-12-15T14:00:01Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "derived.json",
+          "path": "z_1global.technical",
+          "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
+          "value": 1.7
+        }
+      ]
+    },
     {
-     "file": "derived.json",
-     "path": "z_1global.cost",
-     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
-     "value": -0.5
-    }
-   ]
-  },
-  {
-   "id": "1global:tasks-coded",
-   "study": "1global",
-   "check": "help-pages",
-   "claim": "On 18 December I read up to 26 help articles per provider, linked from its business pages, and coded 9 admin tasks: provision, assign, monitor, alert, bill, report, secure, change and integrate.",
-   "quote": "On 18 December I read up to 26 help articles per provider, linked from its business pages, and coded 9 admin tasks: provision, assign, monitor, alert, bill, report, secure, change and integrate.",
-   "value": 9,
-   "unit": null,
-   "source": {
-    "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-18T02:51:09Z"
-   },
-   "verdict": "PASS",
-   "evidence": [
+      "id": "1global:z-superlative",
+      "study": "1global",
+      "check": "voice-1global",
+      "claim": "1GLOBAL leads on claims of scale (+2.4), technical terms (+1.7) and superlatives (+1.5).",
+      "quote": "1GLOBAL leads on claims of scale (+2.4), technical terms (+1.7) and superlatives (+1.5).",
+      "value": 1.5,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
+        "captured": "2026-12-15T14:00:01Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "derived.json",
+          "path": "z_1global.superlative",
+          "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
+          "value": 1.5
+        }
+      ]
+    },
     {
-     "file": "derived.json",
-     "path": "w2_tasks_coded",
-     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
-     "value": 9
-    }
-   ]
-  },
-  {
-   "id": "1global:help-pages-1global",
-   "study": "1global",
-   "check": "help-1global",
-   "claim": "1GLOBAL 26 5 of 9",
-   "quote": "1GLOBAL 26 5 of 9",
-   "value": 26,
-   "unit": null,
-   "source": {
-    "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-18T02:51:09Z"
-   },
-   "verdict": "PASS",
-   "evidence": [
+      "id": "1global:z-control",
+      "study": "1global",
+      "check": "voice-1global",
+      "claim": "It says we more than you, and sits below the group on control and insight (−0.6) and on cost (−0.5).",
+      "quote": "It says we more than you, and sits below the group on control and insight (−0.6) and on cost (−0.5).",
+      "value": -0.6,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
+        "captured": "2026-12-15T14:00:01Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "derived.json",
+          "path": "z_1global.control",
+          "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
+          "value": -0.6
+        }
+      ]
+    },
     {
-     "file": "derived.json",
-     "path": "w2_help_pages.1GLOBAL",
-     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
-     "value": 26
-    }
-   ]
-  },
-  {
-   "id": "1global:tasks-1global",
-   "study": "1global",
-   "check": "help-1global",
-   "claim": "emnify and Ubigi document 7 of 9 tasks, 1GLOBAL 5 and BetterRoaming 4.",
-   "quote": "emnify and Ubigi document 7 of 9 tasks, 1GLOBAL 5 and BetterRoaming 4.",
-   "value": 5,
-   "unit": null,
-   "source": {
-    "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-18T02:51:09Z"
-   },
-   "verdict": "PASS",
-   "evidence": [
+      "id": "1global:z-cost",
+      "study": "1global",
+      "check": "voice-1global",
+      "claim": "It says we more than you, and sits below the group on control and insight (−0.6) and on cost (−0.5).",
+      "quote": "It says we more than you, and sits below the group on control and insight (−0.6) and on cost (−0.5).",
+      "value": -0.5,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
+        "captured": "2026-12-15T14:00:01Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "derived.json",
+          "path": "z_1global.cost",
+          "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
+          "value": -0.5
+        }
+      ]
+    },
     {
-     "file": "derived.json",
-     "path": "w2_tasks_documented.1GLOBAL",
-     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
-     "value": 5
-    }
-   ]
-  },
-  {
-   "id": "1global:decalogue-1global",
-   "study": "1global",
-   "check": "decalogue-1global",
-   "claim": "emnify passes 8 of 10 and 1GLOBAL 7",
-   "quote": "emnify passes 8 of 10 and 1GLOBAL 7",
-   "value": 7,
-   "unit": null,
-   "source": {
-    "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-18T02:51:09Z"
-   },
-   "verdict": "PASS",
-   "evidence": [
+      "id": "1global:tasks-coded",
+      "study": "1global",
+      "check": "help-pages",
+      "claim": "On 18 December I read up to 26 help articles per provider, linked from its business pages, and coded 9 admin tasks: provision, assign, monitor, alert, bill, report, secure, change and integrate.",
+      "quote": "On 18 December I read up to 26 help articles per provider, linked from its business pages, and coded 9 admin tasks: provision, assign, monitor, alert, bill, report, secure, change and integrate.",
+      "value": 9,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
+        "captured": "2026-12-18T02:51:09Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "derived.json",
+          "path": "w2_tasks_coded",
+          "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
+          "value": 9
+        }
+      ]
+    },
     {
-     "file": "derived.json",
-     "path": "w2_decalogue_pass.1GLOBAL",
-     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
-     "value": 7
-    }
-   ]
-  },
-  {
-   "id": "1global:decalogue-emnify",
-   "study": "1global",
-   "check": "decalogue-emnify",
-   "claim": "emnify passes 8 of 10 and 1GLOBAL 7",
-   "quote": "emnify passes 8 of 10 and 1GLOBAL 7",
-   "value": 8,
-   "unit": null,
-   "source": {
-    "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-18T02:51:09Z"
-   },
-   "verdict": "PASS",
-   "evidence": [
+      "id": "1global:help-pages-1global",
+      "study": "1global",
+      "check": "help-1global",
+      "claim": "1GLOBAL 26 5 of 9",
+      "quote": "1GLOBAL 26 5 of 9",
+      "value": 26,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
+        "captured": "2026-12-18T02:51:09Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "derived.json",
+          "path": "w2_help_pages.1GLOBAL",
+          "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
+          "value": 26
+        }
+      ]
+    },
     {
-     "file": "derived.json",
-     "path": "w2_decalogue_pass.emnify",
-     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
-     "value": 8
-    }
-   ]
-  },
-  {
-   "id": "1global:readiness-checks",
-   "study": "1global",
-   "check": "readiness",
-   "claim": "I read the security, trust, legal and status pages each provider links, and security.txt, against 9 checks.",
-   "quote": "I read the security, trust, legal and status pages each provider links, and security.txt, against 9 checks.",
-   "value": 9,
-   "unit": null,
-   "source": {
-    "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-18T02:51:09Z"
-   },
-   "verdict": "PASS",
-   "evidence": [
+      "id": "1global:tasks-1global",
+      "study": "1global",
+      "check": "help-1global",
+      "claim": "emnify and Ubigi document 7 of 9 tasks, 1GLOBAL 5 and BetterRoaming 4.",
+      "quote": "emnify and Ubigi document 7 of 9 tasks, 1GLOBAL 5 and BetterRoaming 4.",
+      "value": 5,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
+        "captured": "2026-12-18T02:51:09Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "derived.json",
+          "path": "w2_tasks_documented.1GLOBAL",
+          "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
+          "value": 5
+        }
+      ]
+    },
     {
-     "file": "derived.json",
-     "path": "w2_readiness_checks",
-     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
-     "value": 9
-    }
-   ]
-  },
-  {
-   "id": "1global:readiness-review-failed",
-   "study": "1global",
-   "check": "readiness",
-   "claim": "A review failed 8 of the rules' hits, such as a data processing agreement that covers a provider's own vendors, not its customers.",
-   "quote": "A review failed 8 of the rules' hits, such as a data processing agreement that covers a provider's own vendors, not its customers.",
-   "value": 8,
-   "unit": null,
-   "source": {
-    "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-18T02:51:09Z"
-   },
-   "verdict": "PASS",
-   "evidence": [
+      "id": "1global:decalogue-1global",
+      "study": "1global",
+      "check": "decalogue-1global",
+      "claim": "emnify passes 8 of 10 and 1GLOBAL 7",
+      "quote": "emnify passes 8 of 10 and 1GLOBAL 7",
+      "value": 7,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
+        "captured": "2026-12-18T02:51:09Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "derived.json",
+          "path": "w2_decalogue_pass.1GLOBAL",
+          "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
+          "value": 7
+        }
+      ]
+    },
     {
-     "file": "derived.json",
-     "path": "w2_readiness_review_failed",
-     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
-     "value": 8
-    }
-   ]
-  },
-  {
-   "id": "1global:a11y-answered",
-   "study": "1global",
-   "check": "a11y-1global",
-   "claim": "I loaded 12 of 1GLOBAL's enterprise pages at 1440 and 375 pixels wide, 24 loads, on 15 and again on 18 December, when all 24 answered.",
-   "quote": "I loaded 12 of 1GLOBAL's enterprise pages at 1440 and 375 pixels wide, 24 loads, on 15 and again on 18 December, when all 24 answered.",
-   "value": 24,
-   "unit": null,
-   "source": {
-    "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-18T02:51:09Z"
-   },
-   "verdict": "PASS",
-   "evidence": [
+      "id": "1global:decalogue-emnify",
+      "study": "1global",
+      "check": "decalogue-emnify",
+      "claim": "emnify passes 8 of 10 and 1GLOBAL 7",
+      "quote": "emnify passes 8 of 10 and 1GLOBAL 7",
+      "value": 8,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
+        "captured": "2026-12-18T02:51:09Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "derived.json",
+          "path": "w2_decalogue_pass.emnify",
+          "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
+          "value": 8
+        }
+      ]
+    },
     {
-     "file": "derived.json",
-     "path": "w2_a11y.answered",
-     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
-     "value": 24
-    }
-   ]
-  },
-  {
-   "id": "1global:a11y-target-size-pages",
-   "study": "1global",
-   "check": "a11y-1global",
-   "claim": "Touch targets too small appear on all 12.",
-   "quote": "Touch targets too small appear on all 12.",
-   "value": 12,
-   "unit": null,
-   "source": {
-    "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-18T02:51:09Z"
-   },
-   "verdict": "PASS",
-   "evidence": [
+      "id": "1global:readiness-checks",
+      "study": "1global",
+      "check": "readiness",
+      "claim": "I read the security, trust, legal and status pages each provider links, and security.txt, against 9 checks.",
+      "quote": "I read the security, trust, legal and status pages each provider links, and security.txt, against 9 checks.",
+      "value": 9,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
+        "captured": "2026-12-18T02:51:09Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "derived.json",
+          "path": "w2_readiness_checks",
+          "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
+          "value": 9
+        }
+      ]
+    },
     {
-     "file": "derived.json",
-     "path": "w2_a11y_rules_pages.target-size",
-     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
-     "value": 12
-    }
-   ]
-  },
-  {
-   "id": "1global:a11y-contrast-pages",
-   "study": "1global",
-   "check": "a11y-1global",
-   "claim": "Low colour contrast appears on 3 pages.",
-   "quote": "Low colour contrast appears on 3 pages.",
-   "value": 3,
-   "unit": null,
-   "source": {
-    "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-18T02:51:09Z"
-   },
-   "verdict": "PASS",
-   "evidence": [
+      "id": "1global:readiness-review-failed",
+      "study": "1global",
+      "check": "readiness",
+      "claim": "A review failed 8 of the rules' hits, such as a data processing agreement that covers a provider's own vendors, not its customers.",
+      "quote": "A review failed 8 of the rules' hits, such as a data processing agreement that covers a provider's own vendors, not its customers.",
+      "value": 8,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
+        "captured": "2026-12-18T02:51:09Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "derived.json",
+          "path": "w2_readiness_review_failed",
+          "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
+          "value": 8
+        }
+      ]
+    },
     {
-     "file": "derived.json",
-     "path": "w2_a11y_rules_pages.color-contrast",
-     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
-     "value": 3
-    }
-   ]
-  },
-  {
-   "id": "1global:a11y-statements",
-   "study": "1global",
-   "check": "a11y",
-   "claim": "Of the seven providers, 2 link an accessibility statement from their business pages: 1GLOBAL and Ubigi.",
-   "quote": "Of the seven providers, 2 link an accessibility statement from their business pages: 1GLOBAL and Ubigi.",
-   "value": 2,
-   "unit": null,
-   "source": {
-    "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-18T02:51:09Z"
-   },
-   "verdict": "PASS",
-   "evidence": [
+      "id": "1global:a11y-answered",
+      "study": "1global",
+      "check": "a11y-1global",
+      "claim": "I loaded 12 of 1GLOBAL's enterprise pages at 1440 and 375 pixels wide, 24 loads, on 15 and again on 18 December, when all 24 answered.",
+      "quote": "I loaded 12 of 1GLOBAL's enterprise pages at 1440 and 375 pixels wide, 24 loads, on 15 and again on 18 December, when all 24 answered.",
+      "value": 24,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
+        "captured": "2026-12-18T02:51:09Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "derived.json",
+          "path": "w2_a11y.answered",
+          "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
+          "value": 24
+        }
+      ]
+    },
     {
-     "file": "derived.json",
-     "path": "w2_a11y.statements",
-     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
-     "value": 2
-    }
-   ]
-  },
-  {
-   "id": "1global:funnel-1global-clicks",
-   "study": "1global",
-   "check": "funnel-1global",
-   "claim": "1GLOBAL 0 6 (6) none",
-   "quote": "1GLOBAL 0 6 (6) none",
-   "value": 0,
-   "unit": null,
-   "source": {
-    "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-18T02:51:09Z"
-   },
-   "verdict": "PASS",
-   "evidence": [
+      "id": "1global:a11y-target-size-pages",
+      "study": "1global",
+      "check": "a11y-1global",
+      "claim": "Touch targets too small appear on all 12.",
+      "quote": "Touch targets too small appear on all 12.",
+      "value": 12,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
+        "captured": "2026-12-18T02:51:09Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "derived.json",
+          "path": "w2_a11y_rules_pages.target-size",
+          "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
+          "value": 12
+        }
+      ]
+    },
     {
-     "file": "derived.json",
-     "path": "w2_funnel_clicks.1GLOBAL",
-     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
-     "value": 0
-    }
-   ]
-  },
-  {
-   "id": "1global:funnel-1global-required",
-   "study": "1global",
-   "check": "funnel-1global",
-   "claim": "1GLOBAL 0 6 (6) none",
-   "quote": "1GLOBAL 0 6 (6) none",
-   "value": 6,
-   "unit": null,
-   "source": {
-    "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
-    "captured": "2026-12-18T02:51:09Z"
-   },
-   "verdict": "PASS",
-   "evidence": [
+      "id": "1global:a11y-contrast-pages",
+      "study": "1global",
+      "check": "a11y-1global",
+      "claim": "Low colour contrast appears on 3 pages.",
+      "quote": "Low colour contrast appears on 3 pages.",
+      "value": 3,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
+        "captured": "2026-12-18T02:51:09Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "derived.json",
+          "path": "w2_a11y_rules_pages.color-contrast",
+          "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
+          "value": 3
+        }
+      ]
+    },
     {
-     "file": "derived.json",
-     "path": "w2_funnel_required.1GLOBAL",
-     "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
-     "value": 6
+      "id": "1global:a11y-statements",
+      "study": "1global",
+      "check": "a11y",
+      "claim": "Of the seven providers, 2 link an accessibility statement from their business pages: 1GLOBAL and Ubigi.",
+      "quote": "Of the seven providers, 2 link an accessibility statement from their business pages: 1GLOBAL and Ubigi.",
+      "value": 2,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
+        "captured": "2026-12-18T02:51:09Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "derived.json",
+          "path": "w2_a11y.statements",
+          "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "id": "1global:funnel-1global-clicks",
+      "study": "1global",
+      "check": "funnel-1global",
+      "claim": "1GLOBAL 0 6 (6) none",
+      "quote": "1GLOBAL 0 6 (6) none",
+      "value": 0,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
+        "captured": "2026-12-18T02:51:09Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "derived.json",
+          "path": "w2_funnel_clicks.1GLOBAL",
+          "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "1global:funnel-1global-required",
+      "study": "1global",
+      "check": "funnel-1global",
+      "claim": "1GLOBAL 0 6 (6) none",
+      "quote": "1GLOBAL 0 6 (6) none",
+      "value": 6,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/enterprise-mobile-portals/",
+        "captured": "2026-12-18T02:51:09Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "derived.json",
+          "path": "w2_funnel_required.1GLOBAL",
+          "sha256": "b9eb05c2e93c7bd423951e4457ff8e238df533b6315a352d8d098394e7f81af5",
+          "value": 6
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }
