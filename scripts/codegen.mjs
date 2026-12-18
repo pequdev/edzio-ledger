@@ -64,7 +64,12 @@ const types = await compile(schema, 'PublicClaimSet', {
 const fixtures = readdirSync('fixtures/public-claims')
   .filter((f) => f.endsWith('.json'))
   .sort();
-const name = (f) => f.replace(/\.json$/, '').replace(/[^a-zA-Z0-9]+(.)?/g, (_, c) => (c ? c.toUpperCase() : ''));
+// A study id may start with a digit (1global): its export gets a leading underscore to stay a valid identifier.
+const name = (f) =>
+  f
+    .replace(/\.json$/, '')
+    .replace(/[^a-zA-Z0-9]+(.)?/g, (_, c) => (c ? c.toUpperCase() : ''))
+    .replace(/^(?=\d)/, '_');
 const typed = [
   banner,
   '// The real public export, checked by tsc against the generated types: a fixture that drifts from the schema fails',
