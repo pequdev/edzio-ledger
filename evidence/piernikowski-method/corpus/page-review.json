@@ -1,0 +1,332 @@
+{
+ "study": "piernikowski-method",
+ "generated_at": "2026-12-19",
+ "model": "sonnet, one model in six roles: not independent",
+ "note": "Review of the publication page and its SEO fields (R-015, BRO-307). Proposals for the owner.",
+ "items": [
+  {
+   "lens": "casper",
+   "kind": "magi",
+   "Pi": [
+    0.05,
+    0.98,
+    0.02,
+    0.1,
+    0.05,
+    0.0
+   ],
+   "findings": [
+    {
+     "id": "C-01",
+     "item": "index.md, section 'The data, open in EDZIO Ledger', paragraph 2: 'The study's headline numbers are claims in the ledger, each with the sentence of the report that states it and the record behind it.'",
+     "finding": "The page says the headline numbers are already claims in the ledger. draft.md chapter 11 says the opposite. Release 0.6.2 holds 116 claims for 5 studies and 'none yet for this study'. Table 11.1 gives 'This study: Claims none yet', and the claims are 'planned for the next release'. A reader who follows the link and looks for 657 or 44 as claims will not find them.",
+     "fix": "Write: 'Claims for this study are planned for the next EDZIO Ledger release. Release 0.6.2 lists the study's files with their sha256: 32 open and 10 held with a reason.' Use only what chapter 11 states.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "C-02",
+     "item": "index.md, section 'The study ran on its own method', paragraph 2: '...and every finding was checked against the files before anything changed.'",
+     "finding": "draft.md does not state this. It says reviews are proposals, the owner decides, and mechanical gates (tests, validators, leak check, fact check) are labelled separately. The R-007 finding on F1 'stayed open in the review'. Chapter 9 and chapter 12 show review fixes that were not all file checks. The page turns a partial, per-review check into a universal rule. That is a claim stronger than the publication.",
+     "fix": "Replace with the publication's wording: 'They are same-model reviews, not independent. They are proposals; the owner decides.' Optionally add that the mechanical gates (tests, validators, leak check, fact check) are labelled apart from the reviews.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "C-03",
+     "item": "index.md, Findings bullets 1 and 3, and seo.description: '52 records'",
+     "finding": "Three problems. (a) The page and seo.description give 52 records. The open decisions.json and the manifest hold 48. Chapter 11 says the 4 later records 'follow in the next release'. A reader who checks the open file gets 48 and the page does not explain the gap. (b) Bullet 2 says the method 'sits in the middle band' and bullet 3 says no method shows strong evidence. The publication puts the middle band 'scored partly on proxies from the work ledger' with evidence of effect 0 and C2 to C5 as same-model estimates. The bullet drops those hedges. 'Strong' also differs from the publication's 'thin' (no family above 2 of 3 on C1). (c) Bullet 1 describes the method's design, not a finding.",
+     "fix": "(a) After the 52, add 'the open index holds 48; 4 follow in the next release'. (b) Reword bullet 2: 'In the middle band on same-model estimates and ledger proxies, behind plan-driven governance; evidence of effect 0'. Reword bullet 3: 'No method family scores above 2 of 3 on evidence of effect'. (c) Move bullet 1 out of the Findings list, or label it 'The proposed method'.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "C-04",
+     "item": "index.md, section 'Intuition earns its weight': '8 hits and 2 misses, only one of them prospective'",
+     "finding": "The page keeps 'cannot tell skill from hindsight', which is good. It drops two limits from chapters 6 and 12 and from the F12 label. The one prospective case was scored a day before its check date (R-006). One case, I-09, is pending its check date. Without them, 'prospective' reads as a clean out-of-sample hit. The caption also does not say that nine cases were scored in hindsight.",
+     "fix": "Add one sentence: 'The prospective hit was scored a day before its check date, and one case is still pending.' Extend the caption: 'nine scored in hindsight, one prospective hit, one case pending its check date'.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "C-05",
+     "item": "index.md header date '2026-12-21', seo.date, and seo.description / fact line; section 'A keystroke-level estimate ... 2.8 times as long'",
+     "finding": "(a) The page and seo carry the date 2026-12-21. draft.md is dated 19 Dec 2026 and states no 21 Dec date, so a reader quoting it cites a date the publication does not give. (b) seo.description is 145 characters and within the 120 to 160 range. But the register wants sentence 1 to be a fact line (product, what it is, year, author's role), and this one has no year or role. (c) 'An estimate under stated operators' is unclear without the report. The publication compares 72 GitHub operations measured in 317 s of agent API time with a same-model keystroke estimate of 875 s. The page gives only '2.8 times as long'. (d) Three sections have no number or artefact: 'Who decides when models do the work', 'The method in one loop' and 'What one practitioner's record cannot show'.",
+     "fix": "(a) Confirm the release date, or use 'December 2026' as the publication does. (b) Start the description with 'The Piernikowski Method, a December 2026 study by Maciej Piernikowski, author and researcher, ...' and keep it within 160 characters. (c) Write: 'Setting up the programme took 72 GitHub operations in 317 seconds of agent time (measured); a same-model keystroke estimate by hand gives 875 seconds, 2.8 times as long.' (d) Add one source-backed number to each section, for example 'Twenty years' or 'one account holds all 657 tickets'.",
+     "severity": "P3",
+     "outcome": "upheld"
+    }
+   ]
+  },
+  {
+   "lens": "melchior",
+   "kind": "magi",
+   "Pi": [
+    0.15,
+    0.85,
+    0.2,
+    0.4,
+    0.25,
+    -0.3
+   ],
+   "findings": [
+    {
+     "id": "M-01",
+     "item": "Section 'The data, open in EDZIO Ledger', 2nd paragraph: 'The study's headline numbers are claims in the ledger, each with the sentence of the report that states it and the record behind it.'",
+     "finding": "The sentence is in the present tense, so it says the claims exist. Chapter 11 says release 0.6.2 holds 116 claims for 5 studies and none yet for this study. Table 11.1 shows 'none yet' for this study. They are planned for the next release. A reader who follows the page to the ledger will find no claims for this study. The subheading 'Open, claims only, or held with a reason' has the same problem. For this study the claims tier is empty.",
+     "fix": "Write: 'Claims for this study's headline numbers are planned for the next ledger release. Release 0.6.2 holds 32 open files of this study and lists 10 held files with their reasons.' Keep the 'claims only' tier as a description of the ledger's design, not of this study.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "M-02",
+     "item": "Findings bullet 2 and section 'Eight method families, scored': 'The proposed method sits in the middle band, behind plan-driven governance' and 'moved from 7 to 9 when its caps were tested against the work ledger'",
+     "finding": "The publication scores the proposed method with the same model that designed it. C2 to C4 were capped because the method had scored itself first (R-002). The lift from 7 to 9 rests on proxies: 12 tickets with a decision log, and 59% of 547 tickets created in batches as the stand-in for model-run steps. One account holds every ticket. The publication also says a one-point move is within the lenses' spread. R-014 added the proxy behind the middle band for this reason. The page drops the proxy and the self-scoring. 'Caps' is never explained, so 7 to 9 reads as a measured gain. Findings bullet 1 ('One versioned system, a record per step, a named person per decision') is the method's design, not a result, yet it sits under 'Findings'.",
+     "fix": "Add one sentence: 'The middle band rests on proxies from the work ledger and on scores by the same model that wrote the method; one point is within the lenses' spread.' Replace 'caps' with 'its scores were held at 2 until real records showed them'. Retitle the section 'Findings and design', or label bullet 1 'The method, as designed'.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "M-03",
+     "item": "Section 'What one practitioner's record cannot show': 'Whether GitHub alone is enough as the work system at every scale stays undecided under the rule set before the comparison.'",
+     "finding": "This overstates how fixed the rules were. The pre-registration fixed the tools, criteria, weights and refutation rule, but not how to score gaps. The gap rules (D-036) were written after the vendor pages were read. They were changed once after scoring (D-037). The publication lists this under 'Undecided where it matters most' and says the verdict depends on how GitHub's unknowns resolve. The page's phrasing suggests a clean pre-registered test and drops a stated limit.",
+     "fix": "Write: 'Whether GitHub alone is enough as the work system at every scale is undecided: the criteria and weights were fixed before the comparison, but the rules for gaps were written after the vendor pages were read and changed once after scoring.'",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "M-04",
+     "item": "Section '657 tickets planned with models', last sentence of paragraph 2: 'A keystroke-level estimate of the same steps done by hand in a web interface takes 2.8 times as long, an estimate under stated operators, not a timed run.'",
+     "finding": "A reader cannot tell what 'the same steps' are, what the 2.8 compares, or which side was measured. In the publication, 72 GitHub operations took 317 seconds of agent API time (measured). The hand estimate is 875 seconds, a same-model estimate from written procedures. The text-writing time is left out of both. The publication warns that the two numbers 'are not of one kind'. The page keeps 'estimate' but drops 'same-model' and the measured side, so the ratio reads as a result about the work ledger's tickets.",
+     "fix": "Write: 'Setting up this programme took 72 GitHub operations in 317 seconds of agent API time, measured. A same-model keystroke-level estimate of a person doing them by hand is 875 seconds, 2.8 times longer; writing the text is left out on both sides.'",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "M-05",
+     "item": "Section 'The study ran on its own method', paragraph 2: 'every finding was checked against the files before anything changed.' Also 'Every decision has a dated record on its ticket.'",
+     "finding": "The publication does not say that every finding was checked against files. Chapter 9 says one finding (R-007) 'stayed open in the review', and the author changed a label in response. The universal claim is stronger than the evidence. The 'dated record' sentence also drops that the first seven records were written together, after the decisions they record, and that the loop took shape over the first fifteen records.",
+     "fix": "Replace the first sentence with the publication's own wording: 'They are same-model reviews, not independent. The author decided on each; some findings stayed open.' Add to the second: 'The first seven records were written after their decisions.'",
+     "severity": "P2",
+     "outcome": "upheld"
+    }
+   ]
+  },
+  {
+   "lens": "balthasar",
+   "kind": "magi",
+   "Pi": [
+    0.1,
+    0.9,
+    0.1,
+    0.0,
+    0.1,
+    0.0
+   ],
+   "findings": [
+    {
+     "id": "B-01",
+     "item": "index.md, section 'The data, open in EDZIO Ledger', last paragraph: 'The study's headline numbers are claims in the ledger, each with the sentence of the report that states it and the record behind it.'",
+     "finding": "The publication says the opposite for this release. Chapter 11 says release 0.6.2 holds 116 claims for 5 studies and 'none yet for this study'. Table 11.1 shows 'none yet' in the Claims column for this study. The claims are planned for the next release. A reader who opens the ledger to check a headline number would not find it. The section also has no number or named artefact, which the register requires. The publication gives 239 files, 32 open files, 10 held files and manifest release 0.6.2. Question for the owner: should the page wait for the next release, or say the claims are not there yet?",
+     "fix": "Replace the sentence with: 'Release 0.6.2 of the ledger lists 239 files and holds no claims for this study yet; they are planned for the next release.' Add '32 of this study's files are open under CC BY 4.0; 16 are identical to the private file and 16 are public editions.' Add '10 files are held, each with its reason.'",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "B-02",
+     "item": "index.md, section 'The study ran on its own method': 'every finding was checked against the files before anything changed'",
+     "finding": "The publication does not state this. Chapter 8 says reviews are proposals and the owner decides. In chapter 9, the R-007 finding on F1 'stayed open in the review'. In chapter 12, the R-013 review refuted one proposal. A blanket 'every finding checked against the files before anything changed' is stronger than the record. It also reads as a quality guarantee on same-model reviews.",
+     "fix": "Use only what the publication says: 'They are same-model reviews, not independent. They are proposals, and the owner decides.' Optionally add 'Fourteen review rounds ran, all on 19 December 2026.'",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "B-03",
+     "item": "index.md, section '657 tickets planned with models': 'A keystroke-level estimate of the same steps done by hand in a web interface takes 2.8 times as long'",
+     "finding": "A reader cannot follow this sentence without the report. It does not say what the 2.8 compares against, and the hedge is only partly kept. The publication compares 72 GitHub operations that an agent ran in 317 seconds (measured) with 875 seconds of estimated manual work. The two numbers are of different kinds. Writing the text is left out on both sides. The page names neither number nor the 72 operations. It also says 'stated operators' without saying who states them (Card, Moran and Newell 1980). The 2.8 can be read as a measured speed-up of the whole planning work. The sentence also sits in a paragraph about tickets, not about setup.",
+     "fix": "Write: 'Setting up the programme took 72 GitHub operations in 317 seconds of agent API time (measured). A keystroke-level estimate of the same steps done by hand, after Card, Moran and Newell (1980), gives 875 seconds, 2.8 times longer. It is an estimate, not a timed run, and writing the text is left out.'",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "B-04",
+     "item": "index.md, '## Findings' bullets 1 and 2, and the 'Eight method families, scored' section",
+     "finding": "Bullet 1 ('One versioned system, a record per step, a named person per decision') is the design of the method, not a finding. Under 'Findings' it reads as a result. Bullet 2 ('sits in the middle band, behind plan-driven governance') drops two hedges from the publication, though the section further down keeps the same-model estimate. The first hedge is the proxy: the middle band rests partly on work-ledger proxies, such as batch creation standing in for model-run steps (chapter 4; R-014 added this caveat). The second is that C2 to C5 are same-model estimates, and the middle band is shared with three other families. A reader who only reads the summary sees a ranking with no hedge. Open question: would readers treat 'middle band' as a measured position? A first-click or comprehension test on the summary alone would settle it.",
+     "fix": "Rename the heading 'What the study found and proposes', or change bullet 1 to 'The study proposes: ...'. Change bullet 2 to: 'On same-model estimates and work-ledger proxies, the proposed method sits in the middle band with three other families, behind plan-driven governance.'",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "B-05",
+     "item": "index.md as a whole against draft.md header ('not yet reviewed by the author (D-024)') and chapter 12",
+     "finding": "The page presents the study as released and drops the review status. The draft says it is not yet reviewed by the author. Chapter 12 says the author's verdict covers only the summary and chapters 1 to 7 (D-028), and 'No reviewer outside the programme has read the study.' The page says the reviews are same-model but never says that no outside reader has read the study, or that later chapters wait for the author's review. A reader who quotes the page would not know this. Open question: has the author posted his verdict on chapters 8 to 12 since the draft?",
+     "fix": "Add one plain line under 'What one practitioner's record cannot show': 'No reviewer outside the programme has read the study.' Add the author's review status only if it has changed since D-028.",
+     "severity": "P2",
+     "outcome": "unresolved"
+    }
+   ]
+  },
+  {
+   "lens": "samael",
+   "kind": "achiral",
+   "Pi": [
+    0.85,
+    0.3,
+    0.9,
+    0.95,
+    0.8,
+    0.85
+   ],
+   "findings": [
+    {
+     "id": "S-01",
+     "item": "index.md, section 'The data, open in EDZIO Ledger', paragraph 2; seo.description and 'The study ran on its own method' (52 records). Merges C-01, M-01, B-01 and C-03a.",
+     "finding": "The page says: 'The study's headline numbers are claims in the ledger.' draft.md ch. 11 says release 0.6.2 holds 116 claims for 5 studies and 'none yet for this study' (Table 11.1: 'none yet'; planned for the next release). Strongest artefact explanation: the page was written for the next release, or the draft was captured before claims were posted. Nothing in the snapshot supports that: the draft is dated 19 Dec, after R-014, and the manifest hash is pinned to v0.6.2. The explanation fails, so the finding stands. Related capture gap: the page and seo.description give 52 records. The open decisions.json and the manifest hold 48, and 4 follow in the next release (ch. 11). The page does not say so. A reader who checks the open index gets 48.",
+     "fix": "Write: 'Release 0.6.2 of EDZIO Ledger lists 239 files and holds no claims for this study yet; they are planned for the next release. Of this study's files, 32 are open under CC BY 4.0 and 10 are held, each with its reason.' Change the subheading so 'claims only' describes the ledger's tiers, not this study. After '52 records' add 'the open index holds 48; 4 follow in the next release'. If seo.description keeps 52, the page must give the 48.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S-02",
+     "item": "index.md, section 'The study ran on its own method', paragraphs 1 and 2: 'Every decision has a dated record on its ticket' and 'every finding was checked against the files before anything changed'. Merges C-02, M-05, B-02.",
+     "finding": "Artefact test: could the sentence be a fair summary of the mechanical gates (tests, validators, leak check, fact check)? Partly. But draft.md labels those apart from the reviews, and it never says every finding was checked against files. R-007's finding on F1 'stayed open in the review' (ch. 9), and the owner decides on each proposal (ch. 3, 8). The 'dated record' claim has a capture limit too. The draft says all 52 records were posted on one working day, 06:25 to 17:14 UTC. The first seven were written together after the decisions they record. The dates therefore show when a record was posted, not when the decision was made. The page drops this, so the log reads as a contemporaneous audit trail.",
+     "fix": "Replace the file-check sentence with: 'They are same-model reviews, not independent. They are proposals; the owner decides.' Add: 'All 52 records were posted on one working day; the first seven were written after the decisions they record.' Keep the mechanical gates as a separate, labelled line.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S-03",
+     "item": "index.md, section '657 tickets planned with models', last sentence of paragraph 2 ('2.8 times as long'). Merges M-04, B-03 and C-05c.",
+     "finding": "The ratio compares two different kinds of number. One is the measured time of an agent calling an API: 72 GitHub operations in 317 s (D-008). The other is a same-model keystroke-level estimate of 875 s, built on Card, Moran and Newell (1980) operators. Writing the text is left out on both sides. On the page the sentence follows the ticket paragraph, so it reads as a speed-up of the 657-ticket work. The ledger does not cover the 72 set-up operations. Artefact explanation: 'estimate under stated operators, not a timed run' keeps the hedge. It does not say which side is measured, who estimated, or what the steps are, so the hedge is not enough.",
+     "fix": "Write: 'Setting up this programme took 72 GitHub operations in 317 seconds of agent API time (measured). A same-model keystroke-level estimate of a person doing the same steps by hand is 875 seconds, 2.8 times longer. Writing the text is left out on both sides.' Move it out of the ticket paragraph or label it as the set-up case.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S-04",
+     "item": "index.md, '## Findings' bullets 1 to 3 and section 'Eight method families, scored'. Merges C-03b, C-03c, M-02, B-04.",
+     "finding": "Bullet 2, 'sits in the middle band, behind plan-driven governance', is a position in a table whose capture depends on the scorer. C2 to C5 are same-model estimates. The 7 to 9 move rests on proxies: 12 tickets with a decision log, and batch creation (59% of 547 tickets) standing in for model-run steps. One account holds every ticket. A one-point move is within the lenses' spread, and three other families share the band. The section body keeps 'same-model estimates' but drops the proxy and the shared band, and R-014 added that proxy caveat. 'Caps' is never explained. Bullet 3 says 'strong evidence'. The draft says 'thin' and gives a figure: no family above 2 of 3 on C1. Bullet 1 is the design of the method, not a finding. The self-scoring explanation (R-002) is also missing. Artefact explanation: the body text may be enough for a full reader. A reader of the summary alone gets no hedge, so the finding stands.",
+     "fix": "Bullet 2: 'On same-model estimates and work-ledger proxies, the proposed method sits in the middle band with three other families, behind plan-driven governance; its evidence of effect is 0.' Bullet 3: 'No method family scores above 2 of 3 on evidence of effect.' Label bullet 1 'The method, as designed', or move it out of Findings. Replace 'caps' with 'its scores were held at 2 until real records showed them'.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S-05",
+     "item": "index.md, sections 'What one practitioner's record cannot show' and 'Intuition earns its weight'; header date and fact line. Merges M-03, C-04, B-05, C-05a and C-05b.",
+     "finding": "Limits from the draft are dropped. (a) The GitHub verdict 'stays undecided under the rule set before the comparison'. The draft says the criteria and weights were fixed in advance, but the gap rules were written after the vendor pages were read (D-036) and changed once after scoring (D-037). Capture-state artefact: the page's phrasing implies a clean pre-registered test. (b) 'Only one of them prospective' is ambiguous: it can be read as one of the 2 misses. The draft says it was a hit, scored a day before its check date (R-006), and one case is still pending. (c) The page does not say that no reviewer outside the programme has read the study, or that the author's review covers only the summary and chapters 1 to 7 (D-028). Whether that has changed since the draft is unresolved. (d) The page and seo carry 2026-12-21. draft.md says 19 Dec 2026 and gives no 21 Dec. This may be a planned release date. It is unresolved. The seo.description has no year or role, so it is not a register fact line (P3).",
+     "fix": "(a) 'Undecided: the criteria and weights were fixed before the comparison, but the rules for gaps were written after the vendor pages were read and changed once after scoring.' (b) 'The 8 hits and 2 misses include one prospective hit, scored a day before its check date; one case is still pending.' (c) Add 'No reviewer outside the programme has read the study.' State the author's review status only if it has changed. (d) Confirm the release date, or use 'December 2026'. Start the description with the product, the year and the author's role.",
+     "severity": "P2",
+     "outcome": "upheld"
+    }
+   ]
+  },
+  {
+   "lens": "asmodeus",
+   "kind": "achiral",
+   "Pi": [
+    0.95,
+    0.2,
+    0.95,
+    0.9,
+    0.95,
+    -0.9
+   ],
+   "findings": [
+    {
+     "id": "A-01",
+     "item": "index.md, section 'The data, open in EDZIO Ledger', paragraph 2: 'The study's headline numbers are claims in the ledger...' Merges C-01, M-01, B-01.",
+     "finding": "Best case for the status quo: claims are the ledger's design, and a page may describe a design. That defence fails. The sentence is present tense about this study. draft.md ch. 11 says release 0.6.2 holds 116 claims for 5 studies and 'none yet for this study'. Table 11.1 shows 'none yet', and the claims are 'planned for the next release'. The subheading 'claims only' also describes an empty tier here. The section has no number or artefact. A reader who quotes it and opens the ledger finds no claim. Hardest question for the team: 'Which ledger claim can I open for 657 or 44 today?' The honest answer is none. The three Round 1 findings are one finding, so they count once.",
+     "fix": "Write: 'Release 0.6.2 of EDZIO Ledger lists 239 files. This study has no claims in it yet; they are planned for the next release. 32 of the study's files are open under CC BY 4.0 (16 identical to the private file, 16 public editions) and 10 are held, each with its reason.' Keep 'claims only' as a description of the ledger's design.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A-02",
+     "item": "index.md, section 'The study ran on its own method' ('every finding was checked against the files before anything changed'; 'Every decision has a dated record on its ticket') and section 'What one practitioner's record cannot show' (GitHub 'under the rule set before the comparison'). Merges C-02, B-02, M-05, M-03 and the review-status line of B-05.",
+     "finding": "These are process-rigour claims. The page states them more firmly than the publication does. Case for the status quo: the author did check findings, and a summary needs short sentences. But draft.md never says every finding was file-checked. Ch. 8 says reviews are proposals and the owner decides. Ch. 9 says the R-007 finding on F1 'stayed open'. R-013 refuted a proposal. The first seven records were written together after their decisions. All 52 were posted on one working day. The pre-registration fixed tools, criteria, weights and the refutation rule, but not how to score gaps. D-036 was written after the vendor pages were read, and D-037 changed it after scoring. Ch. 12 says no reviewer outside the programme has read the study, and the author's own verdict covers only the summary and ch. 1 to 7 (D-028). The page keeps 'same-model, not independent' but drops all of this. Hardest question: 'Was the rule set really fixed before the comparison?' Only partly.",
+     "fix": "Replace the 'checked against the files' clause with: 'They are same-model reviews, not independent. They are proposals; the owner decides, and some findings stayed open.' Add: 'The first seven records were written after their decisions.' For GitHub write: 'Undecided: the criteria and weights were fixed before the comparison, but the rules for gaps were written after the vendor pages were read and changed once after scoring.' Add: 'No reviewer outside the programme has read the study.' Add the author's review status only if it has changed since D-028.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A-03",
+     "item": "index.md, '## Findings' bullets 1 to 3, and 'Eight method families, scored' ('moved from 7 to 9 when its caps were tested'). Merges M-02, B-04 and C-03(b,c).",
+     "finding": "Upheld in part. Bullet 1 is the method's design, not a finding, yet it sits under 'Findings'. Bullet 2 ('sits in the middle band') drops two hedges the publication keeps. The middle band is shared with three other families and rests partly on work-ledger proxies. C2 to C5 are same-model estimates, and one point is within the lenses' spread (ch. 4, R-014). The section below keeps 'same-model estimates', so the loss is worst for a reader of the bullets alone. 'Caps' is never explained, so 7 to 9 reads as a measured gain. Refuted: the objection to bullet 3. 'No project method shows strong evidence' agrees with the publication. No family scores above 2 of 3 on C1, and 3 is the A or B grade. The team's best defence is that the heading and bullets are a short summary. The hardest question is: 'Would a reader of the bullets alone take 'middle band' as a measured position?'",
+     "fix": "Relabel bullet 1 'The proposed method, as designed'. Write bullet 2 as: 'On same-model estimates and work-ledger proxies, the proposed method sits in the middle band with three other families, behind plan-driven governance; its evidence of effect is 0.' In the section, replace 'caps' with 'its scores were held at 2 until real records showed them'. Keep bullet 3.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A-04",
+     "item": "index.md, section '657 tickets planned with models', last sentence: '...the same steps done by hand in a web interface takes 2.8 times as long, an estimate under stated operators, not a timed run.' Merges M-04, B-03 and C-05(c).",
+     "finding": "The page keeps 'estimate' and 'not a timed run'. A reader still cannot tell which steps 'the same steps' are, what the 2.8 compares, or which side was measured. The sentence sits in a paragraph about tickets, so it reads as a result about drafting and closing the 657 tickets. In the publication (ch. 5), 72 GitHub operations that set up the programme took 317 seconds of agent API time, which was measured. The 875 seconds by hand is a same-model keystroke estimate from written procedures. The two are 'not of one kind', and writing the text is left out on both sides. Case for the status quo: a summary needs short sentences, and the report has the detail. But a hedge that can't be decoded does not protect the reader. Hardest question: 'Is 2.8 a speed-up of planning work?' It is not.",
+     "fix": "Write: 'Setting up the programme took 72 GitHub operations in 317 seconds of agent API time, measured. A same-model keystroke-level estimate of a person doing them by hand (after Card, Moran and Newell, 1980) is 875 seconds, 2.8 times longer. Writing the text is left out on both sides.' Move it out of the ticket paragraph or label it 'setup'.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A-05",
+     "item": "index.md: the intuition section and caption, seo.description, the header date 2026-12-21, the '52 records' figure, and sections with no number. Covers C-03(a), C-04, C-05(a,b,d).",
+     "finding": "Mixed result. Upheld, P3: the prospective hit (I-10) was scored a day before its check date (R-006), and the page omits it. The page caption does say one case is pending, so that part of C-04 is refuted. The prose also never says nine cases were scored in hindsight. Upheld, P3: seo.description is 146 characters, within range, but it is a list of numbers. It has no year, product statement or author role, which the register asks of sentence 1. 'The method in one loop', 'Who decides when models do the work' and the limits section carry no number or artefact. Refuted in part (C-03a): '52 records' is the publication's own figure (ch. 8, F5). It differs from the 48 in the open decisions.json, but the page never points to that file, so the 52 is not wrong. A one-clause note would still help a reader who checks. Unresolved (C-05a): 2026-12-21 can be a release date that differs from the 19 Dec draft date. The publication states no release date, so the owner must confirm it. Hardest question: 'Why does the page cite a date the publication doesn't give?'",
+     "fix": "Add: 'The prospective hit was scored a day before its check date; nine cases were scored in hindsight.' Start the description with 'The Piernikowski Method, a December 2026 study by Maciej Piernikowski, author and researcher: 44 graded sources, 657 GitHub tickets and 52 logged records.' Check that it is 160 characters or fewer. Give each bare section one number from the publication, such as 'twenty years' or 'one account holds all 657 tickets'. Add 'the open index holds 48; 4 follow in the next release' where the 52 is first used. Confirm 2026-12-21 or use 'December 2026'.",
+     "severity": "P3",
+     "outcome": "merged"
+    }
+   ]
+  },
+  {
+   "lens": "lilith",
+   "kind": "achiral",
+   "Pi": [
+    0.7,
+    0.1,
+    0.8,
+    1.0,
+    0.9,
+    1.0
+   ],
+   "findings": [
+    {
+     "id": "L-01",
+     "item": "index.md, 'The data, open in EDZIO Ledger', last paragraph: headline numbers are claims in the ledger. Round 1: C-01, M-01, B-01",
+     "finding": "Three lenses report one finding. All three cite draft.md ch. 11 and Table 11.1: 'none yet' for this study, claims planned for the next release. They share one model and one source passage, so this is one confirmation, not three. It is still the only real P1: the page states as present something the publication says does not exist. The extras in M-01 (the subheading 'claims only') and B-01 (no number in the section) are sub-points of the same sentence.",
+     "fix": "Count once as P1. Use the B-01 wording because it adds numbers: 'Release 0.6.2 lists 239 files and holds no claims for this study yet; they are planned for the next release. 32 files are open under CC BY 4.0 and 10 are held, each with its reason.' Keep the 'claims only' tier as a description of the ledger's design.",
+     "severity": "P1",
+     "outcome": "merged"
+    },
+    {
+     "id": "L-02",
+     "item": "index.md, Findings bullets 1 to 3 and 'Eight method families, scored'. Round 1: M-02, B-04, C-03(b,c)",
+     "finding": "One issue split across three lenses and two sub-points. Bullet 1 is the design, not a finding. Bullet 2 drops the same-model and ledger-proxy hedges. Bullet 3 says 'strong' where the publication says no family scores above 2 of 3 on C1. M-02 and B-04 are close to the same sentence in the same place, and both cite R-002 and R-014. M-02 adds that 'caps' is unexplained. This looks like three or four findings in the P2 list but is one.",
+     "fix": "Count once as P2. Retitle or relabel bullet 1 as 'The method, as designed'. Reword bullet 2: 'On same-model estimates and work-ledger proxies, in the middle band with three other families, behind plan-driven governance; evidence of effect 0.' Reword bullet 3: 'No method family scores above 2 of 3 on evidence of effect.' Replace 'caps' with 'held at 2 until real records showed them'.",
+     "severity": "P2",
+     "outcome": "merged"
+    },
+    {
+     "id": "L-03",
+     "item": "index.md, 'The study ran on its own method', para 2: 'every finding was checked against the files before anything changed'. Round 1: C-02, B-02, M-05(first half)",
+     "finding": "The same sentence is attacked three times with the same evidence: draft.md ch. 8 (reviews are proposals), the R-007 finding that stayed open, and the same-model caveat. C-02, B-02 and M-05 propose almost the same replacement text. This is one finding. The second half of M-05 (first seven records written after their decisions) is a different problem and is kept out of this group.",
+     "fix": "Count once as P2. Replace the sentence with the publication's wording: 'They are same-model reviews, not independent. They are proposals; the owner decides. Some findings stayed open.'",
+     "severity": "P2",
+     "outcome": "merged"
+    },
+    {
+     "id": "L-04",
+     "item": "index.md, '657 tickets planned with models', last sentence: 2.8 times as long. Round 1: M-04, B-03, C-05(c)",
+     "finding": "One unclear sentence reported by three lenses. Each says the page drops the measured side (72 operations in 317 s) and the 875 s estimate, and that the two numbers are not of one kind. The three fixes are near-identical. One extra point, from B-03, is that the sentence sits in a paragraph about tickets while the number comes from setting up the programme. It is part of the same repair. Counted three times, it would rank above the P1.",
+     "fix": "Count once as P2. Write: 'Setting up the programme took 72 GitHub operations in 317 seconds of agent API time (measured). A same-model keystroke-level estimate of the same steps by hand, after Card, Moran and Newell (1980), gives 875 seconds, 2.8 times longer; writing the text is left out on both sides.' Move it out of the ticket paragraph or label its scope.",
+     "severity": "P2",
+     "outcome": "merged"
+    },
+    {
+     "id": "L-05",
+     "item": "Round 1 findings that are not duplicates: C-03(a), C-04, M-03, M-05(second half), B-05, C-05(a,b,d)",
+     "finding": "These are distinct and stay as separate items. (1) C-03(a): 52 records on the page and in seo.description, against 48 in the open index. The page does not explain the gap. (2) C-04: the prospective hit was scored a day before its check date, and one case is pending. (3) M-03: the gap rules were written after the vendor pages were read and changed once after scoring. (4) M-05(b): the first seven records were written after their decisions. (5) B-05: the page drops that no outside reader has read the study. B-05 depends on a status the snapshot cannot settle, so it stays unresolved. C-05 (date, fact line, sections with no number) is a P3 set of separate register points. After merging, round 1 reduces from 15 findings to 4 clusters plus these distinct items. The review-honesty theme looks dominant only because it was counted several times.",
+     "fix": "Keep each as its own item at its stated severity. Do not merge them into L-01 to L-04. For B-05, ask the owner whether the author's verdict on chapters 8 to 12 has been posted. If it has not, add: 'No reviewer outside the programme has read the study.'",
+     "severity": "P2",
+     "outcome": "upheld"
+    }
+   ]
+  }
+ ]
+}

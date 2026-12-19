@@ -32,7 +32,8 @@
    "R-011",
    "R-012",
    "R-013",
-   "R-014"
+   "R-014",
+   "R-015"
   ],
   "inside R-005": [
    "D-026"
@@ -789,6 +790,20 @@
    "comment_id": "IC_kwDOHwkHDs8AAAAB1SiI0Q",
    "edited": false,
    "body_sha256": "b74c268dc751d18687ed45376b3c079fe3159b70929e0b195594f0d71ffcb617"
+  },
+  {
+   "id": "R-015",
+   "kind": "review",
+   "tag": "review",
+   "title": "MAGI/ACHIRAL review of the publication page (19 Dec 2026)",
+   "date": "2026-12-19",
+   "created_at": "2026-12-19T17:32:04Z",
+   "issue": "pequdev/bro#451",
+   "url": "https://github.com/pequdev/bro/issues/451#issuecomment-7871546124",
+   "format": "heading",
+   "comment_id": "IC_kwDOHwkHDs8AAAAB1S5DDA",
+   "edited": false,
+   "body_sha256": "a4ec68958be808a02cc8527f15010a44b8e3a7b125809e4b5e91abfc905139ac"
   }
  ]
 }
