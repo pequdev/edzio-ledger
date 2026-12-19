@@ -28,7 +28,7 @@
    "kind": "chart",
    "title": "Decisions and reviews by kind",
    "image": "data/research/piernikowski-method/figures/F5.png",
-   "caption": "Bar chart of 51 logged records by kind: review 14, method 11, input 10, record 8, scope 5, boundary 3",
+   "caption": "Bar chart of 52 logged records by kind: review 14, method 11, input 10, record 9, scope 5, boundary 3",
    "label": "counts of logged records; the kind tag is the author's",
    "table": {
     "columns": [
@@ -50,7 +50,7 @@
      ],
      [
       "record",
-      "8"
+      "9"
      ],
      [
       "scope",

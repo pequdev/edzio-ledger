@@ -22,6 +22,7 @@
    "D-035",
    "D-036",
    "D-037",
+   "D-038",
    "R-005",
    "R-006",
    "R-007",
@@ -578,6 +579,20 @@
    "comment_id": "IC_kwDOHwkHDs8AAAAB1Oph9w",
    "edited": false,
    "body_sha256": "616262280110c469ba34bdaacb2b3b94c4710d869ca23b715d7d64e32252c02a"
+  },
+  {
+   "id": "D-038",
+   "kind": "decision",
+   "tag": "record",
+   "title": "claim evidence may name a file one folder deep (claims contract 1.6.0)",
+   "date": "2026-12-19",
+   "created_at": "2026-12-19T17:14:54Z",
+   "issue": "pequdev/bro#451",
+   "url": "https://github.com/pequdev/bro/issues/451#issuecomment-7871284903",
+   "format": "heading",
+   "comment_id": "IC_kwDOHwkHDs8AAAAB1SpGpw",
+   "edited": false,
+   "body_sha256": "05aa7971439b32d4d8b6c2a01f6effc6eea6555c285ab7905b7e25aeb633fb88"
   },
   {
    "id": "R-001",
