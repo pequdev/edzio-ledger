@@ -89,6 +89,10 @@ export function mount(el: HTMLElement, props: MountProps): Unmount;
   plain table). The remote never fetches in the MVP, so the remote can't show data the host doesn't have.
   The stretch (B3) moves fetching into the remote with TanStack Query and a protobuf message checked against
   the same schema.
+- **Evidence log (contract 1.5.0).** Each release also holds `v<semver>/evidence/manifest.json`, a copy of
+  `evidence/manifest.json` (every research file by tier, open or held). The host fetches it beside the release's
+  `mf-manifest.json` and passes it as `evidence`; under Rule 1 an HTML page, bad JSON or another `schema` counts as
+  absent, and the claims ledger mounts without the log. Open files link to the repository at the release tag.
 - **Versioning.** The contract is semver, separate from the release version. Major = a breaking change to
   `MountProps` or the claim shape. The host declares the contract major it speaks.
 

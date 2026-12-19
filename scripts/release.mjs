@@ -1,5 +1,7 @@
 // scripts/release.mjs: lays out one immutable release for GitHub Pages (RFC-001 §6) from dist/ into site/:
 //   site/v<release>/            both containers (embedded.js, mf-manifest.json, react-19/…)
+//   site/v<release>/evidence/manifest.json  the evidence manifest a host passes to mount (contract 1.5.0); the open
+//                               files stay in the repository at the release tag
 //   site/contract-<major>.json  the pointer a host follows: release, contract, manifest, sha256 of the manifest
 // With --pages <dir> it merges into a checkout of the gh-pages branch instead, and refuses to overwrite a release
 // that is already published (a release is never changed; a fix is a new version). --dry-run checks and prints.
@@ -22,6 +24,7 @@ for (const f of [
   'dist/embedded.js',
   'dist/react-19/mf-manifest.json',
   'dist/react-19/embedded.js',
+  'evidence/manifest.json',
 ]) {
   if (!existsSync(f)) {
     console.error(`release: ${f} missing; run the build first`);
@@ -44,6 +47,8 @@ if (dry) {
 
 mkdirSync(target, { recursive: true });
 cpSync('dist', target, { recursive: true });
+mkdirSync(join(target, 'evidence'), { recursive: true });
+cpSync('evidence/manifest.json', join(target, 'evidence', 'manifest.json'));
 writeFileSync(join(out, file), `${JSON.stringify(pointer, null, 2)}\n`);
 writeFileSync(join(out, '.nojekyll'), '');
 const log = join(out, 'CHANGELOG.md');
