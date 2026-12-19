@@ -1,0 +1,327 @@
+{
+ "study": "piernikowski-method",
+ "generated_at": "2026-12-19",
+ "model": "sonnet, one model in six roles: not independent",
+ "note": "Review of the chapter 5 matrix result (R-010, BRO-306). Proposals for the owner.",
+ "items": [
+  {
+   "lens": "casper",
+   "kind": "magi",
+   "Pi": [
+    0.05,
+    0.98,
+    0.02,
+    0.1,
+    0.05,
+    0.0
+   ],
+   "findings": [
+    {
+     "id": "F1",
+     "item": "Table, row \"Equal\", column \"worst\"; bullet \"Google Workspace documents no way to put a task under a parent or link a branch to it\"; github-matrix.json coverage.google-workspace.T1/T2 = 0",
+     "finding": "The gap rule is applied unevenly, and the unevenness favours GitHub. Google T1 and T2 are \"not stated\" in github-matrix-sources.json, with empty quote and url. The matrix scores them as a firm 0 for coverage. Elsewhere a silent page is an unknown scored both ways: Notion T1, T4 and T5, and Google T4. D-036 rule 3 says an unstated feature is scored at its best and its worst. The same file keeps the k1 time for Google T1 and T2 as null (unknown) while coverage is a certain 0, so the two criteria disagree. The chapter then writes \"documents no way\", which is stronger than \"not stated on the pages read\". Effect on the headline cell (my assumption: k3 is scaled to the best total of 10): at the best bound, Google's coverage would rise from about 0.6 to 1.0. That adds about 0.4 to its equal-weights score of 4.63 at S and M, so about 5.03. That is above GitLab (4.84) and GitHub (4.824). The cell \"GitLab first, by 0.02\" would then read \"Google first\". Google's unknown count of 7 omits these two.",
+     "fix": "Score Google T1 and T2 coverage as unknown (0 at worst, 2 at best), like every other silent page, and rerun the S and M cells. Add the two to Google's unknown count. Change the bullet to \"no way is documented on the pages read\". If the 0 is kept, record in D-036 why this silence differs from the others.",
+     "severity": "P1"
+    },
+    {
+     "id": "F2",
+     "item": "github-matrix.json inputs.price_usd.github = range 21.0 to 0.0 and audit.github = range 1 to 2; chapter sentences \"Four of them are GitHub's own\" and \"The close call under equal weights turns on the last one alone\"",
+     "finding": "The GitHub bounds combine plan facts that cannot hold together, and they depart from D-036 rule 4. Rule 4 prices the tool's highest listed plan, which is Enterprise at USD 21. The best bound uses USD 0 (Free) and also audit 2. The sources say the audit log API is Enterprise only, so a Free plan cannot have audit 2. The worst bound uses USD 21 (Enterprise) with audit 1. But the Enterprise plan has the audit log API, so on the plan priced k5 would be 2. With price 21 and audit 2, GitHub's equal-weights score is about 4.824 + 0.5 = 5.32 (my assumption: k5 is scaled to the best of 2). That is above GitLab (4.84), so the \"GitLab first by 0.02\" cell comes from an incoherent pairing. The chapter's \"four unknowns decide it\" depends on the same choice. It gives the plan-availability facts as open, while rule 4 would fix the plan at Enterprise. In the best bound, price 0 gives GitHub a perfect 6.0, which is tilted toward GitHub.",
+     "fix": "State in D-036 or the chapter how rule 4 applies to GitHub. Then pair price and audit by plan: Free or Team at USD 0 or 4 with audit 1, and Enterprise at USD 21 with audit 2. Recompute both bounds and rewrite the \"four unknowns\" sentence to match. If the matrix stays as it is, say that the bounds are extremes that no single plan reaches.",
+     "severity": "P2"
+    },
+    {
+     "id": "F3",
+     "item": "Chapter: \"reads the gaps a second time\"; \"Jira ... a Marketplace app for Mermaid\"; \"tie ... coverage (all five tasks native)\"; github-matrix.json unknowns_per_tool and coverage_basis",
+     "finding": "Several facts are scored as known although github-matrix-sources.json lists them as unstated or unverified, and the second read is not in the frozen corpus. GitLab has 0 unknowns, yet the sources say: T3 \"not stated\", T5 \"line comments not confirmed\", audit \"tier ... not confirmed\", and the T4 diff not stated. GitLab's T4 Mermaid comes from \"a model summary ... not verbatim\". GitHub T3 is \"not verified by the reader\" but is scored 2 and not counted as unknown. Jira shows 1 unknown, yet \"Mermaid not verified\", \"Confluence page approvals ... not verified\" and \"export not stated\" are all scored as known. Facts such as \"Marketplace app\", \"Confluence Approvals (Premium)\", \"CSV export\" and \"description history (Premium)\" appear only in coverage_basis and notes, with no URL or quote. D-036's Check asks the result to report unknowns per tool. The chapter gives only GitHub's four, not 0, 1, 8 and 7 for the others.",
+     "fix": "Add the second-read facts to github-matrix-sources.json with URL, quote and date, or score them as unknown. Add a column or sentence giving unknowns per tool and which scale or cell each one decided. Until the facts are sourced, reword the tie to \"tie as scored\" and drop \"Marketplace app\" or cite it.",
+     "severity": "P2"
+    },
+    {
+     "id": "F4",
+     "item": "Bullet \"GitHub and GitLab tie ... task time (43.8 seconds ...)\"; chapter 7 row \"tied with GitLab on time and coverage\"",
+     "finding": "The tie rests on offsetting single clicks. From the klm inputs with M 1.35, P 1.3 and K 0.28: GitHub is 17.48 + 3.95 + 3.95 + 7.9 + 10.5 = 43.78 s. GitLab is 18.78 + 3.95 + 3.95 + 7.9 + 9.2 = 43.78 s. GitLab has one extra pointing step in T1 and one fewer in T5. One click either way breaks the tie. The counts are written by the study's author from procedures that are not in the corpus. The chapter says \"same-model estimate\" but then draws \"the case is for version-controlled work, not for GitHub as a brand\" from the tie. Other limits are missing: list prices only, with different billing bases (GitLab \"billed annually\", Google \"monthly\", GitHub \"billing not stated\"), and a single reading date.",
+     "fix": "Give both totals as 43.78 s and state that the counts differ by one click in two tasks. Say the tie is within the error of the method, and keep the GitLab inference as a reading of that tie, not a finding. Add one sentence on list prices with mixed billing terms and a single reading date. Publish the per-task operator counts or the written procedures.",
+     "severity": "P2"
+    },
+    {
+     "id": "F5",
+     "item": "Chapter: \"Under the pre-registered rule the thesis is neither confirmed nor refuted\"; table headers; \"A rule set before any score was computed (D-036)\"",
+     "finding": "Three framing problems. (a) The pre-registration has no \"undecided\" state. It says the thesis fails if GitHub is not first under at least 2 of 3 weight sets, and under the worst bound GitHub is first under 1 of 3 at every scale. \"Undecided\" comes from D-036, which says when the thesis passes but not when it is refuted. The chapter credits the pre-registered rule. (b) The chapter does not say D-036 was written after the vendor facts were collected. D-036 itself records that \"some data is already in\" and flags the risk of tuning. (c) The column headers say \"GitHub's unknowns at best/worst\". The scores show the other tools' unknowns also move: Notion equal-weights goes 4.424 to 2.991. The best column is therefore GitHub at best and the rest at worst.",
+     "fix": "Write \"under the pre-registered criteria and the D-036 rules\" and add that D-036 followed data collection but preceded scoring. State the refutation reading used, for example \"refuted only if GitHub fails under both bounds\", and say it is an interpretation. Relabel the columns \"GitHub best, others worst\" and \"GitHub worst, others best\".",
+     "severity": "P3"
+    }
+   ]
+  },
+  {
+   "lens": "melchior",
+   "kind": "magi",
+   "Pi": [
+    0.15,
+    0.85,
+    0.2,
+    0.4,
+    0.25,
+    -0.3
+   ],
+   "findings": [
+    {
+     "id": "F1",
+     "item": "\"a Marketplace app for Mermaid\"; \"USD 26.72 a seat for the two\"; \"Google Workspace documents no way to put a task under a parent or link a branch to it\"",
+     "finding": "Three sentences say more than corpus/github-matrix-sources.json. (1) Jira T4 is \"Mermaid not verified; line-level diff not stated\", with no URL. The Marketplace app appears only in github-matrix.json coverage_basis. (2) Jira approvals are Premium (T5 source). Confluence page approvals are \"not verified\". The USD 26.72 sum (15.56 + 11.16) assumes Confluence Premium is needed, and no source shows that. (3) Google T1 and T2 are \"not stated\" with an empty url and empty quote. No page was read, so \"documents no way\" turns an absence of evidence into a statement about the vendor. The matrix then scores both Google tasks as a firm 0. Every one of these claims hurts a click-driven rival. A reader checking the sources file finds no support for them.",
+     "fix": "Use the sources' own wording. For example: \"Mermaid was not verified for Jira with Confluence\", \"Confluence approvals were not verified\" and \"no page read stated a parent link or a branch link in Google Workspace\". Alternatively, add the second-read record (D-036 item 2) to the sources file, with url and quote for each of these values.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "F2",
+     "item": "\"scores whatever is still unknown both ways\"; \"Four of them are GitHub's own\"; \"GitHub passes at a scale only if it comes first even when its own unknowns are at their worst\"",
+     "finding": "The adverse bound is not GitHub's worst case. In github-matrix.json only GitHub's price (range 21 to 0) and audit (range 1 to 2) are ranged. Coverage for T1 and T2 is fixed at 2, although the sources say the plan for sub-issues and dependencies is \"not stated\" and branch-for-issue is \"public preview\". T3 is scored 2 (\"comment edit history\"), but the source says \"not verified by the reader\" with an empty quote. So the chapter's four unknowns are not all scored both ways. A true worst case would lower GitHub further under all three weight sets. The gap rule is also uneven across tools. GitLab has unknowns_per_tool 0, yet its sources show T3 \"not stated\", T4 diff \"not stated\" (Mermaid from \"a model summary\"), T5 line comments \"not confirmed\" and audit tier \"not confirmed\". All of these are scored a firm 2. Jira audit export is \"not stated\" in the sources but scored a firm 2, while GitHub's export is ranged. Notion T4 and T5 \"not stated\" are left unknown, while Google T1 and T2 \"not stated\" are a firm 0. The table's \"worst\" columns may therefore be too kind to GitHub. They are also unfair between tools.",
+     "fix": "Re-run or restate under one rule. Every value the sources mark \"not stated\", \"not verified\" or \"not confirmed\" becomes an unknown scored at best and at worst, for all five tools. Otherwise record in D-036 the reason for each exception. At minimum, change the chapter to say which of GitHub's four unknowns were ranged (price and audit) and which were fixed at native (T1, T2, T3 coverage).",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "F3",
+     "item": "\"it fails the thesis at a team scale where GitHub is not first under two of three weight sets\" / \"Under the pre-registered rule the thesis is neither confirmed nor refuted at any scale\" / the Chapter 7 row \"Undecided\"",
+     "finding": "The verdict wording conflicts with the sources. The opening paragraph says the matrix \"fails the thesis\" under the pre-registered rule. The result section says \"neither confirmed nor refuted\" under that same rule. The prereg has no bounds and no third state: it says the thesis fails if GitHub is not first under at least 2 of 3 weight sets. D-036 adds the two bounds and defines only when the thesis passes, which is first under both bounds. Under the adverse bound GitHub is first under 1 of 3 weight sets, at every scale (github-matrix.json, \"adverse_wins\": 1). So it does not pass at any scale. \"Undecided\" is the json's own label (\"undecided: depends on unknowns\"). It is a post-data label that neither document defines, and it is attributed to the pre-registered rule. The Chapter 7 row \"first under every weight set if its unstated facts resolve its way\" is correct for the favourable bound. It leaves out that the favourable bound also sets every rival's unknowns at their worst.",
+     "fix": "Drop \"fails the thesis\" from the opening paragraph, or say it is the prereg's test and is not applied. Replace the verdict with: \"Not passed under D-036: GitHub is first under 3 of 3 weight sets at the favourable bounds and 1 of 3 at the adverse bounds, at each scale. The prereg and D-036 do not define a refuted state between these.\" Say that \"undecided\" is a label added after scoring. Apply the same wording in the Chapter 7 row.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "F4",
+     "item": "\"The close call under equal weights turns on the last one alone\"; \"The click-driven tools trail wherever their facts are known\"; \"They lead only on their unknowns\"",
+     "finding": "github-matrix.json supports none of the three sentences. It holds no per-unknown run, so \"turns on the last one alone\" (the audit export) is not shown. The adverse gap is 4.84 against 4.824, but price and the coverage values are also at their adverse settings. \"Trail wherever their facts are known\" and \"lead only on their unknowns\" are contradicted by the adverse W3_enterprise cells at S and M. Jira with Confluence scores 7.14 against GitHub's 6.332 while having a single unknown (unknowns_per_tool). Google Workspace scores 7.315 and has 7 unknowns. GitHub's own bound pushes it down in those cells, which has little to do with what the click-driven tools know. The sentences tell the reader the rivals only win by default. That tilts toward GitHub more than the scores allow.",
+     "fix": "Either add a one-at-a-time run to github-matrix.json (audit export at best, all else adverse) and cite it, or soften the sentences. Suggested wording: \"Under the adverse bounds and enterprise weights Jira with Confluence (one unknown) and Google Workspace rank above GitHub; GitHub's own unknowns lower it in those cells.\" Drop \"alone\" and \"only\".",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "F5",
+     "item": "Result paragraph and the closing \"published as it stands\" sentence (missing D-036 check and missing limits)",
+     "finding": "D-036 says the result must report which tools and scales were decided by a bound, and the number of unknowns per tool. The chapter gives only \"four\" for GitHub. The json holds github 4, gitlab 0, jira-confluence 1, notion 8 and google-workspace 7. The reader cannot see that GitLab's 0 (see F2) sits beside Notion's 8. The chapter also does not say that S and M give identical results, because prices are flat across scales and only Google's L price changes. The second read (D-036 item 2) is not recorded in corpus/github-matrix-sources.json, which still says \"facts collected; not scored\". Several scored values therefore have no cited source: GitHub T3, GitLab T3 and audit, Jira CSV export, and the Google Docs API. Limits are missing from the text: list prices come from different billing bases (GitHub \"billing not stated\", GitLab annual, Google monthly, Jira monthly or annual); GitLab Mermaid comes from a model summary; the KLM operators come from 1980; the 875 s versus 317 s comparison sets human interface time against agent API time; and GitHub's Mermaid fact comes from \"BRO-308 sources\", which sits uneasily with \"before any vendor page was read\".",
+     "fix": "Add one sentence with the unknown counts (4, 0, 1, 8, 7). Add one sentence listing the tool-and-scale cells decided by a bound: W1 at S, M and L, and W3 at S, M and L, with the adverse bound changing the leader. Add a second-read record to the sources file. Add a limits sentence covering billing basis, the model-summary source, flat prices across scales and the pre-registration date of the BRO-308 facts.",
+     "severity": "P2",
+     "outcome": "upheld"
+    }
+   ]
+  },
+  {
+   "lens": "balthasar",
+   "kind": "magi",
+   "Pi": [
+    0.1,
+    0.9,
+    0.1,
+    0.0,
+    0.1,
+    0.0
+   ],
+   "findings": [
+    {
+     "id": "B1",
+     "item": "Table, 'GitHub's unknowns at worst' column; sentence 'The close call under equal weights turns on the last one alone'; github-matrix.json price_usd.github and audit.github",
+     "finding": "The adverse bound for GitHub pairs two values that the sources do not allow together. Price is scored at the worst, USD 21 (Enterprise, price_usd.github = range 21.0/0.0). Audit is scored at the worst, 1 (audit.github = range 1/2). The k5 criterion is audit 'on the plan priced in k2'. The sources say 'audit log API Enterprise only'. On the USD 21 plan the export therefore exists. The audit 1 case only fits a cheaper plan, and that plan would also price below 21. The adverse run takes both penalties at once, so it is not a state the vendor pages can produce. The chapter itself says the equal-weights result turns on the audit export alone. If audit is 2 at USD 21, W1 adverse is about 4.824 + 0.5 = 5.32 against GitLab 4.84 (my arithmetic, assuming k5 is normalised to 0.5 steps). W2 is already first. That would be 2 of 3 weight sets under the adverse bound at S and M. At L, Google W1 is 5.0, so GitHub would also lead there. Assumption: the normalisation formula is not in the snapshot, so this is unconfirmed. If it holds, 'undecided' is produced by the bound construction and not by the vendor facts. W3 stays with GitLab (8.84), which is not a close call.",
+     "fix": "Run the adverse bound over plan-consistent pairs only: (Enterprise USD 21, audit 2) and (a cheaper plan, audit 1). Take the worse of the two as the bound. Add a one-unknown-at-a-time sensitivity table to github-matrix.json. Then the sentence 'turns on the last one alone' can be checked, and the verdict restated from the result.",
+     "severity": "P1",
+     "outcome": "unresolved"
+    },
+    {
+     "id": "B2",
+     "item": "Sentences 'it fails the thesis at a team scale where GitHub is not first under two of three weight sets' and 'Under the pre-registered rule the thesis is neither confirmed nor refuted at any scale'; chapter 7 premise row",
+     "finding": "The chapter says two different things about the pass rule. The opening paragraph restates the refutation rule: the thesis fails where GitHub is not first under at least 2 of 3 weight sets. The result section then says 'undecided' and credits it to the pre-registered rule. The prereg has two outcomes, fail or not fail, and no 'undecided' state. D-036 item 3 defines only when the thesis passes. In the file, GitHub is first in 1 of 3 sets under the adverse bound at S, M and L (verdict.*.adverse_wins = 1). On its face that does not pass. 'Undecided' is a third category added after the data came in, and it is the kinder one for GitHub. The chapter 7 row says 'first under every weight set if its unstated facts resolve its way'. The favourable run does more than that. It sets GitHub's unknowns at best and every other tool's at worst: Google L = 1.0, Notion 2.99 and so on. The row therefore reads stronger than the scores, while 'undecided' reads weaker than the prereg wording.",
+     "fix": "Say what the files hold. Under the D-036 pass rule GitHub does not pass at S, M or L, because it is first in only 1 of 3 weight sets under the adverse bound. It would be first in 3 of 3 only if its four facts resolve its way and every rival's unknowns resolve against them. State openly that 'undecided' is a label the authors added, not a pre-registered outcome. Rewrite the chapter 7 row to match, with 'joint best case' for the favourable run.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "B3",
+     "item": "Sentence 'Jira with Confluence needs ... a Marketplace app for Mermaid'; github-matrix.json coverage_basis for GitHub T3, GitLab T3, T5 and audit, and Jira T4; github-matrix-sources.json",
+     "finding": "Several values say more than the quoted source. The sources file has Jira T4 as 'Mermaid not verified; line-level diff not stated', with no URL. The chapter states that Mermaid needs a Marketplace app, and coverage scores it 1 (add-on). GitHub T3 is 'not verified by the reader' with an empty quote. coverage_basis gives it 'comment edit history for anyone with read access' and scores it 2. GitLab T3 is 'not stated on pages read'. coverage_basis gives 'description history (Premium)'. GitLab audit is 'tier of audit events table not confirmed'. The k5 note says 'audit events on Premium with an API', and the score is 2. GitLab line comments are 'not confirmed' and are scored as native. D-036 item 2 allows one second read, but its results are not in the sources file. That file still says 'facts collected; not scored', and it still shows these as gaps. A reader cannot check the second-read values.",
+     "fix": "Add the second-read facts to github-matrix-sources.json, each with a URL, a quote and a date. Where a second read found nothing, score the item both ways, as D-036 item 3 says. Change the Jira sentence to what a page shows, or say 'Mermaid not verified'.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "B4",
+     "item": "unknowns_per_tool (github 4, gitlab 0, jira-confluence 1, notion 8, google-workspace 7); sentence 'Google Workspace documents no way to put a task under a parent or link a branch to it'; D-036 item 3",
+     "finding": "The gap rule is applied unevenly. GitLab has 0 unknowns and Jira 1. The sources file shows more open items for each: GitLab T3, T4, T5 and the audit tier; Jira T4, T5 and audit export. Google T1 and T2 are 'not stated' with no URL, yet the chapter says Google 'documents no way'. Coverage scores them as a known 0 and k1 as null. Notion T1 milestone and T4/T5 are also 'not stated', yet they are scored as unknowns (null). D-036 item 3 says an unstated feature is scored both ways. Google's unstated T1/T2 are not, so its best case is held below what the rule allows. That lowers a rival and favours GitHub. The size of this effect is not shown, so I cannot say whether it changes any ranking. The D-036 check asks for the unknowns per tool. The chapter reports only GitHub's four.",
+     "fix": "Recount the unknowns per tool from the sources file after the second read. Score Google T1 and T2 both ways, or add a written rule that treats 'no page documents it' as a known 0 for every tool. Print the unknowns per tool, and which scale-and-weight cells each one decides, in chapter 5.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "B5",
+     "item": "Paragraph 'GitHub as the work system: the measured case' and the 'GitHub and GitLab tie' bullet; missing limits",
+     "finding": "The limits are partly missing. (a) 2.8× compares 317 s of agent API time with a keystroke estimate. The estimate gives every operation the same 1 M + 4 P + 20 K (12.15 s × 72 = 875 s), whatever the tool or operation. The agent time leaves out human review and prompting. It is GitHub against GitHub by hand, and says nothing about Jira or Notion. (b) The task-time 'tie' is exact: GitHub and GitLab both sum to 43.78 s, since GitLab T1 is +1.3 s and T5 is −1.3 s. With hand-counted procedures that is fragile, and ±1 click would break it. (c) 'List price' mixes billing terms and currencies: GitLab is billed annually, Google monthly, GitHub's billing is not stated, and Google and Notion are PLN and EUR regional pages converted at one ECB date. (d) There is one reading date and no price-change caveat. Each limit weakens a stated number only slightly. Together they are an omission.",
+     "fix": "Add one limits sentence. It should name the operators as one fixed set, the agent time as API time only, and the ±1 click sensitivity of the tie. It should also give the billing and currency mix of the prices, and say the pages were read once, on 19 December 2026. Show that the 43.78 s tie survives T1 or T5 changing by one pointing step, or call it 'within estimate error'.",
+     "severity": "P3",
+     "outcome": "upheld"
+    }
+   ]
+  },
+  {
+   "lens": "samael",
+   "kind": "achiral",
+   "Pi": [
+    0.85,
+    0.3,
+    0.9,
+    0.95,
+    0.8,
+    0.85
+   ],
+   "findings": [
+    {
+     "id": "S1",
+     "item": "Verdict sentences: \"it fails the thesis at a team scale where GitHub is not first under two of three weight sets\"; \"neither confirmed nor refuted at any scale\"; the chapter 7 row; D-036 \"Before\"",
+     "finding": "The verdict is stronger and weaker than the scores in the same chapter. The opening paragraph restates the prereg refutation rule. Under it, the adverse bound gives GitHub first in 1 of 3 weight sets at S, M and L (github-matrix.json verdict.*.adverse_wins = 1). The result section then says \"undecided\". It credits that word to the pre-registered rule. The prereg has only fail or not fail. D-036 defines only when the thesis passes. \"undecided: depends on unknowns\" is a label added after the data. D-036 was written after the vendor facts were collected, and the chapter does not say so. The favourable column is not \"GitHub's unknowns resolve its way\". The rivals' unknowns are also set at their worst there (Notion 4.424 to 2.991, Google L 1.0). The chapter 7 row (\"first under every weight set if its unstated facts resolve its way\") hides that joint best case. Artefact test: the word \"undecided\" comes from the bound construction, not from a vendor page. Nothing in the capture explains it away.",
+     "fix": "Write \"Not passed under D-036: first in 1 of 3 weight sets at the adverse bound and 3 of 3 at the joint best case, at S, M and L. The prereg and D-036 do not define a refuted state; \\\"undecided\\\" is a label added after scoring.\" Say that D-036 followed data collection and preceded scoring. Relabel the columns \"GitHub worst, others best\" and \"GitHub best, others worst\". Use the same wording in the chapter 7 row. Drop or qualify \"fails the thesis\" in the opening paragraph.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S2",
+     "item": "Table cell Equal / worst (\"GitLab first, by 0.02\"); github-matrix.json price_usd.github range 21 to 0, audit.github range 1 to 2; sentences \"Four of them are GitHub's own\" and \"turns on the last one alone\"",
+     "finding": "The headline cell may be an artefact of how the bound was built. The margin is 4.84 against 4.824, which is 0.016. GitHub's adverse run takes price at USD 21 (Enterprise) and audit at 1 together. The sources say the audit log API is Enterprise only, so on the plan priced, audit would be 2 (prereg k5 is \"on the plan priced\"). The pair cannot come from one plan. Casper and Balthasar estimate that audit 2 at USD 21 moves W1 to about 5.3 and above GitLab. That arithmetic assumes k5 normalisation, and the formula is not in the snapshot. So it is unresolved, not proven. Rule 4 (highest listed plan) is also not applied alike. GitHub is ranged from 0 to 21. GitLab uses Premium 29 although Ultimate is listed, and Jira uses Premium although Enterprise is listed. Only price and audit are ranged for GitHub. T1, T2 and T3 coverage stay at a firm 2 although the sources say plan \"not stated\", \"public preview\" and \"not verified\". The adverse bound is therefore both incoherent and incomplete. The sentence \"turns on the last one alone\" has no one-at-a-time run behind it.",
+     "fix": "Add the k5 normalisation formula to the corpus. Run the adverse bound on plan-consistent pairs: Enterprise USD 21 with audit 2, and a cheaper plan with audit 1. Add a one-unknown-at-a-time table to github-matrix.json. Then confirm or drop \"turns on the last one alone\". Say which of GitHub's four unknowns were ranged (price, audit) and which were fixed (T1, T2, T3). Record in D-036 how rule 4 applied to each tool.",
+     "severity": "P1",
+     "outcome": "unresolved"
+    },
+    {
+     "id": "S3",
+     "item": "\"Google Workspace documents no way to put a task under a parent or link a branch to it\"; \"a Marketplace app for Mermaid\"; \"USD 26.72 a seat for the two\"; github-matrix.json coverage and unknowns_per_tool; github-matrix-sources.json",
+     "finding": "The gap rule is uneven, and the second read is not in the frozen corpus. Google T1 and T2 are \"not stated\" with empty quote and url in the sources, so no page was read. That is a capture gap. The matrix scores both as a firm 0, while k1 holds them as null. Notion T1, T4 and T5 and Google T4 are unknown, scored both ways. \"Documents no way\" claims more than \"no page read stated it\". If Google T1 and T2 were scored 0 to 2, the adverse Google score would likely rise and could pass GitLab and GitHub in W1 at S and M (Casper's estimate, which depends on the scaling). Google T5 \"Drive approvals pages 404, plan not read\" and Docs API \"not read\" are scored 2, which is another fetch failure. Jira T4 is \"Mermaid not verified\" with no url, yet the chapter says a Marketplace app. Confluence approvals are \"not verified\", yet USD 26.72 assumes Confluence Premium. GitLab shows 0 unknowns, yet T3, the T4 diff, line comments and the audit tier are \"not stated\" or \"not confirmed\". GitLab Mermaid comes from a model summary. GitHub T3 is \"not verified by the reader\" but scored 2. The direction of the net error is not known, because some items hurt rivals and some hurt GitLab. All of them are unsourced in the corpus.",
+     "fix": "Add the D-036 item 2 second read to github-matrix-sources.json, with url, quote and date for each value. Score every item still marked \"not stated\", \"not verified\" or \"not confirmed\" at best and worst, for all five tools. Otherwise record the reason for each exception in D-036. Change the Google sentence to \"no page read stated a parent link or branch link\". Change the Jira sentences to \"Mermaid and Confluence approvals were not verified\", or cite the pages. Recount unknowns per tool.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S4",
+     "item": "\"The click-driven tools trail wherever their facts are known\"; \"They lead only on their unknowns\"; D-036 Check (unknowns per tool, cells decided by a bound)",
+     "finding": "github-matrix.json contradicts both sentences. In the adverse W3 cells at S and M, Jira with Confluence scores 7.14 against GitHub's 6.332. Jira has one unknown. Its facts are mostly known, so the rival leads on more than its unknowns. GitHub's own bound lowers it in those cells. The chapter reports only GitHub's four unknowns. The file holds 4, 0, 1, 8 and 7 for GitHub, GitLab, Jira, Notion and Google. D-036's Check asks for these, and for which tools and scales a bound decided. The chapter does not say that S and M are identical, because prices are flat across scales and only Google's L price changes. It also does not say the L change is a single cell (W1 adverse goes to Google, 5.0). Artefact test: the S and M identity comes from flat list prices, not from a real match between a 3-person and a 50-person team.",
+     "fix": "Reword to: \"Under the adverse bounds and enterprise weights, Jira with Confluence (one unknown) and Google Workspace rank above GitHub.\" Drop \"only\" and \"alone\". Add one sentence with the unknowns per tool (4, 0, 1, 8, 7). Add one sentence listing the cells where the bound changes the leader: W1 and W3 at every scale, plus Google at L in W1. Say that S and M are identical because list prices are flat.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S5",
+     "item": "\"GitHub and GitLab tie ... (43.8 seconds ...)\"; \"2.8 times longer\"; \"pre-registered ... fixed before any vendor page was read\"; prices in sources",
+     "finding": "Limits that bear on how the numbers were captured are missing. (a) The tie is exact: both sum to 43.78 s. GitLab has +1 pointing step in T1 and -1 in T5. One click either way breaks it. The procedures are not in the corpus. So \"the case is for version-controlled work, not for GitHub as a brand\" over-reads a result within estimate error. (b) 2.8x sets 875 s (72 x 12.15 s, the same count for every operation) against 317 s of agent API time. That is GitHub by hand against GitHub by agent. It says nothing about Jira or Notion. (c) Prices come from locale pages: Google in PLN and Notion in EUR. The sources do not say whether they include tax. Billing terms differ (GitLab annual, Google monthly, GitHub \"billing not stated\"). One ECB date and one reading date, 19 December 2026. (d) GitHub T4 Mermaid cites \"BRO-308 sources\", which sits uneasily with \"before any vendor page was read\". (e) Operators date from 1980. A single operator set is applied to all tools.",
+     "fix": "Add one limits paragraph. State that the tie is within one click and give both totals as 43.78 s. Publish the per-task operator counts or the written procedures. State that 2.8x compares GitHub by hand with GitHub by agent and excludes review and prompting. Record the locale, tax status and billing term of each price page, and the single reading date. Mark the BRO-308 source as read outside the prereg window, or re-read it. Mark the GitLab Mermaid fact as from a model summary.",
+     "severity": "P2",
+     "outcome": "upheld"
+    }
+   ]
+  },
+  {
+   "lens": "asmodeus",
+   "kind": "achiral",
+   "Pi": [
+    0.95,
+    0.2,
+    0.95,
+    0.9,
+    0.95,
+    -0.9
+   ],
+   "findings": [
+    {
+     "id": "A1",
+     "item": "Table, column \"GitHub's unknowns at worst\"; sentence \"The close call under equal weights turns on the last one alone\"; github-matrix.json price_usd.github, audit.github (Casper F2, Balthasar B1, Melchior F2)",
+     "finding": "The worst bound gives GitHub USD 21 (Enterprise) and audit 1. The sources say \"audit log API Enterprise only\". The k5 note says \"API on Enterprise\". Both are in github-matrix-sources.json and github-matrix.json notes.k5. If the API counts as export, audit is 2 at USD 21. Then equal-weights GitHub is about 4.824 + 0.5 = 5.32, above GitLab at 4.84. My assumption is that k5 is scaled to a best of 2. The odd k5 step is consistent with 4.824 and with 6.0 in the favourable run. W2 is already first. W3 stays with GitLab (8.84). On that reading GitHub is first in 2 of 3 sets at S and M under both bounds. The verdict would pass. The status quo has a strong defence. D-036 item 3 scores each unknown on its own. This is the conservative envelope and was fixed before scoring. The chapter names the unknown as whether export exists \"on the plan priced\". An API is not proved to be an export. Casper's point that Melchior's second half (T1, T2 fixed at 2) is too kind is refuted. Plan availability is already carried by the price range, and the features are stated to exist. Hardest question for the shop's team: \"If the Enterprise plan has an audit log API, why is audit 1 at USD 21, and what in the corpus shows that an API is not an export?\" The whole verdict rests on this one cell. It is not resolved in the files.",
+     "fix": "Define \"export\" for k5 in D-036 or the chapter, for example whether an API counts. Add a one-unknown-at-a-time table to github-matrix.json, with plan-consistent pairs: (USD 21, audit 2 if the API counts) and (USD 0, audit 1). If the cell stays, write that the worst bound assumes Enterprise has no export despite an audit log API, and that this assumption decides W1 at every scale. Keep the T1, T2 coverage as it is, with one sentence on why the price range carries the plan unknown.",
+     "severity": "P1",
+     "outcome": "unresolved"
+    },
+    {
+     "id": "A2",
+     "item": "\"a Marketplace app for Mermaid\"; \"USD 26.72 a seat for the two\"; \"Google Workspace documents no way to put a task under a parent or link a branch to it\"; unknowns_per_tool; coverage_basis (Casper F1, F3; Melchior F1; Balthasar B3, B4)",
+     "finding": "The sources file says Jira T4 is \"Mermaid not verified\" with no URL. The Marketplace app is only in coverage_basis. Confluence approvals are \"not verified\", so USD 26.72 (15.56 + 11.16) assumes Confluence Premium is needed with no source. Google T1 and T2 are \"not stated\", with empty quote and url. No page was read. The chapter says \"documents no way\", and coverage scores a firm 0 while k1 keeps null. D-036 item 3 scores a silent page both ways, as it does for Notion T1, T4, T5 and Google T4. This hurts the rivals. At best, Google coverage would rise by about 0.4 (6 of 10 to 10 of 10), so Google equal-weights is about 5.03. That is above GitLab (4.84), so Google would lead the S and M cells too, and \"the table holds for 1 to 3 and 10 to 50\" would need a rewrite. The verdict stays not passed. GitLab shows 0 unknowns, but its sources show T3 not stated, T5 line comments not confirmed, audit tier not confirmed, and Mermaid from a model summary. Defence of the status quo: D-036 item 2 allowed a second read, and those values may come from it. But the sources file still reads \"facts collected; not scored\" and holds no second read. Hardest question: \"Which page says Mermaid needs a Marketplace app, and which page says Confluence approvals need Premium?\"",
+     "fix": "Add the second-read facts to github-matrix-sources.json with url, quote and date. Where nothing was found, score the item both ways for all five tools. Reword: \"Mermaid was not verified for Jira with Confluence\" and \"no page read stated a parent or branch link in Google Workspace\". Give the Jira price as \"Jira Premium USD 15.56, plus Confluence USD 11.16 if its approvals need Premium (not verified)\". Recount the unknowns per tool after rescoring.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A3",
+     "item": "Opening paragraph \"it fails the thesis ... not first under two of three weight sets\"; \"Under the pre-registered rule the thesis is neither confirmed nor refuted at any scale\"; chapter 7 premise row (Casper F5, Melchior F3, Balthasar B2)",
+     "finding": "The prereg has two outcomes: fail or not fail. It has no \"undecided\" and no bounds. D-036 defines only when the thesis passes. Under the adverse bound GitHub is first in 1 of 3 sets at every scale (verdict.*.adverse_wins = 1). So it does not pass. \"Undecided\" is a label added after scoring (it comes from github-matrix.json). The chapter credits it to \"the pre-registered rule\". The opening paragraph restates the failing rule, then the result avoids applying it. The chapter 7 row says \"first under every weight set if its unstated facts resolve its way\". The favourable run also sets every rival's unknowns at their worst (Google 1.0, Notion 2.99). The row therefore reads stronger than the scores. The status quo has a real defence. The scope says not to claim more than the scores show. Calling a worst-case bound a refutation would claim more. D-036 was an owner decision made before scoring and it records its own risk. So \"undecided\" is the safer word. Only the attribution is wrong. Hardest question: \"If the prereg rule applied literally, would you not have to write failed at every scale?\"",
+     "fix": "Replace the sentence with: \"Under the pre-registered criteria and the D-036 rules, the thesis does not pass at any scale. GitHub is first under 3 of 3 weight sets at the favourable bound and 1 of 3 at the adverse bound. The prereg and D-036 do not define a refuted state between these; \\\"undecided\\\" is a label added after scoring.\" Remove the opening \"fails the thesis\" or say it is the prereg test and was not applied. Change the chapter 7 row to \"first under every weight set only if its four facts resolve its way and every rival's unknowns resolve against it\". Add that D-036 was written after the vendor facts were collected and before any score. Relabel the columns \"GitHub best, others worst\" and \"GitHub worst, others best\".",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A4",
+     "item": "\"The click-driven tools trail wherever their facts are known\"; \"They lead only on their unknowns\"; \"turns on the last one alone\" (Melchior F4)",
+     "finding": "Melchior's attack is half right. \"They lead only on their unknowns\" holds if \"lead\" means first. The only click-driven first place is Google at L under W1 (5.0), and it comes from an unlisted price scored at its best. That half is refuted. \"Trail wherever their facts are known\" is too strong. In adverse W3 at S and M, Jira with Confluence (one unknown) scores 7.14 and GitHub 6.332. Google scores 7.315 with 7 unknowns. GitHub's own bounds lower it in those cells, so the sentence does not follow from the click-driven tools' facts. \"Alone\" and the audit export claim are not backed by any run in github-matrix.json. The arithmetic in A1 only shows it if the k5 scaling holds. The chapter then says the rivals win only by default. That is stronger than the table.",
+     "fix": "Keep \"lead only on their unknowns\" and name the one cell. Change the other: \"Under the adverse bounds and enterprise weights Jira with Confluence (one unknown) and Google Workspace score above GitHub, because GitHub's own unknowns are at their worst.\" Drop \"alone\" unless a one-at-a-time run is added to the corpus.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A5",
+     "item": "Missing limits and D-036 check; \"43.8 seconds\" tie; \"before any vendor page was read\"; 875 s vs 317 s (Casper F3, F4; Melchior F5; Balthasar B5)",
+     "finding": "D-036 asks the result to report the unknowns per tool. The chapter gives only GitHub's four. The file holds 4, 0, 1, 8 and 7. It does not list which cells a bound decided, or say that S and M are identical because prices are flat and only Google's L price differs. The 43.8 s tie is exact: both tools total 43.78 s. GitLab has one more pointing step in T1 and one fewer in T5. One click breaks it. The operator counts and written procedures are not in the corpus. The chapter says \"same-model estimate\", which is a fair label, and it says \"estimate, not a timed run\" for the 875 s. That part stands. The inference \"the case is for version-controlled work, not for GitHub as a brand\" is drawn from a tie within the error of the method. Not stated: prices mix billing bases (GitHub not stated, GitLab annual, Google monthly, Jira monthly or annual) and currencies at one ECB date; one reading date; GitLab Mermaid from a model summary; GitHub T4 from \"BRO-308 sources\" next to \"before any vendor page was read\". The 2.8 times compares agent API time with a hand estimate and says nothing about Jira or Notion. Defence: the chapter's label is honest and a chapter cannot hold every limit. Hardest question: \"Would the tie survive one click either way?\"",
+     "fix": "Add one sentence with the unknown counts (4, 0, 1, 8, 7) and one with the cells decided by a bound. Say S and M are identical. State the tie as 43.78 s each and \"within the error of the method\", and publish the per-task operator counts. Add a limits sentence on list prices with mixed billing and currency, one reading date (19 December 2026), the GitLab model-summary source, and the source date of the BRO-308 fact.",
+     "severity": "P2",
+     "outcome": "upheld"
+    }
+   ]
+  },
+  {
+   "lens": "lilith",
+   "kind": "achiral",
+   "Pi": [
+    0.7,
+    0.1,
+    0.8,
+    1.0,
+    0.9,
+    1.0
+   ],
+   "findings": [
+    {
+     "id": "L1",
+     "item": "Verdict wording: 'fails the thesis' vs 'neither confirmed nor refuted'; chapter 7 premise row. Merges casper F5, melchior F3 and balthasar B2.",
+     "finding": "Three lenses read the same two sentences and the same field, verdict.*.adverse_wins = 1 in github-matrix.json. They report one issue. The prereg has no 'undecided' state. D-036 defines only a pass. The chapter credits 'undecided' to the pre-registered rule, and it also says the matrix 'fails the thesis'. The chapter 7 row says 'first under every weight set if its unstated facts resolve its way'. That is the joint best case, with every rival's unknowns at worst. It is counted once. The three P1/P2/P2 ratings were one problem counted three times, so they should not stack in the ranking. The columns labelled 'GitHub's unknowns' also move the other tools' unknowns (casper F5c). That is a sub-point of the same finding.",
+     "fix": "Say that D-036 was written after data collection and before scoring. Say GitHub does not pass at S, M or L under D-036, because it is first in 1 of 3 weight sets at the adverse bound. Call 'undecided' a label added after scoring. Drop 'fails the thesis' from the opening paragraph, or say the prereg test was not applied. Relabel the table columns 'GitHub best, others worst' and 'GitHub worst, others best'. Use the same wording in the chapter 7 row.",
+     "severity": "P1",
+     "outcome": "merged"
+    },
+    {
+     "id": "L2",
+     "item": "Gap rule applied unevenly, and sentences stronger than the sources: Google T1/T2 as firm 0, GitLab 0 unknowns, Jira 'Marketplace app', USD 26.72. Merges casper F1, casper F3, melchior F1, balthasar B3 and balthasar B4, plus the unevenness part of melchior F2.",
+     "finding": "This is one root cause reported five times: 'not stated' is treated differently by tool. Google T1/T2 are 'not stated' with empty url and quote. They get a firm coverage 0 while k1 stays null, and the chapter writes 'documents no way'. Notion T1/T4/T5 are left unknown. GitLab T3, T5 and audit, and Jira T4, T5 and audit export, are also unstated or unconfirmed, yet they are scored as known. GitLab shows 0 unknowns and Jira 1. The USD 26.72 sum assumes Confluence Premium, which no source shows, because Confluence approvals are 'not verified'. The unsourced values (Marketplace app, CSV export, description history) appear only in coverage_basis or notes, not in the sources file. Casper's numeric claim that Google would overtake GitLab rests on an assumed k3 scaling, so it is unconfirmed. The size of the effect is not known, but the direction is clear. Most errors lower the rivals, and a few raise GitLab or Jira. This is the strongest distinct issue.",
+     "fix": "Apply one rule to all five tools. Anything the sources file marks 'not stated', 'not verified' or 'not confirmed' becomes an unknown scored at its best and its worst. Recount the unknowns per tool. Add the second-read facts to the sources file with url, quote and date, or score those items as unknown. Reword the sentences to what the pages showed: 'Mermaid was not verified for Jira with Confluence', and 'no page read stated a parent or branch link in Google Workspace'.",
+     "severity": "P1",
+     "outcome": "merged"
+    },
+    {
+     "id": "L3",
+     "item": "Construction of GitHub's bounds: price range 21 to 0 paired with audit range 1 to 2. Merges casper F2 and balthasar B1. Partly overlaps melchior F2.",
+     "finding": "Casper F2 and balthasar B1 make the same point about the same two fields, so they count once. The adverse bound pairs USD 21 (Enterprise) with audit 1. The sources say the audit log API is Enterprise only, so no single plan gives that pair. D-036 rule 4 also fixes the priced plan at the highest listed one. The favourable bound pairs USD 0 with audit 2, which no plan gives either. Melchior F2 looks the other way: T1, T2 and T3 coverage are fixed at 2 although the sources leave the plan unstated, in preview or unverified. The bounds may therefore be too harsh on price and audit and too kind on coverage. Both claims depend on the k5 and k3 scaling, which is not in the snapshot, so the headline cell 'GitLab first by 0.02' cannot be called a plan-consistent result. The figure of about 5.32 is an assumption.",
+     "fix": "Pair price and audit by plan. Use (Enterprise USD 21, audit 2) and (a cheaper plan, audit 1). Range GitHub's T1, T2 and T3 coverage as unknowns too. Add a one-unknown-at-a-time table to github-matrix.json. Then restate the table and the 'four unknowns' sentence from the new run.",
+     "severity": "P1",
+     "outcome": "unresolved"
+    },
+    {
+     "id": "L4",
+     "item": "Sentences 'turns on the last one alone', 'The click-driven tools trail wherever their facts are known', 'They lead only on their unknowns'. From melchior F4. Overlaps balthasar B1 on 'last one alone'.",
+     "finding": "This is distinct from L1 to L3. It is about summary sentences that go beyond the scores. github-matrix.json holds no one-at-a-time run, so 'alone' is unsupported. The adverse W3 cells at S and M show Jira with Confluence at 7.14 against GitHub's 6.332. Jira has one unknown. Google at 7.315 has seven. So 'lead only on their unknowns' is contradicted by the file. The balthasar B1 overlap on 'last one alone' is counted here once.",
+     "fix": "Add the one-at-a-time run, or soften the text. For example: 'Under the adverse bounds and enterprise weights, Jira with Confluence (one unknown) and Google Workspace rank above GitHub.' Drop 'alone' and 'only'.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "L5",
+     "item": "Missing limits and D-036 check: unknown counts, task-time tie, billing basis, reading date, 875 s vs 317 s. Merges casper F4, melchior F5 and balthasar B5.",
+     "finding": "The three lenses list almost the same omissions, so they count once. The chapter gives only GitHub's four unknowns, while D-036's check asks for the count per tool (4, 0, 1, 8, 7). It does not say which cells a bound decided. The 43.8 s tie is exact (43.78 for both) and rests on one pointing step in T1 and one in T5. The prices mix billing bases and currencies (GitLab annual, Google monthly, GitHub not stated, EUR and PLN converted at one date). The pages were read once. The 875 s against 317 s figure compares a human interface estimate with agent API time. The second-read record is not in the sources file. The S and M results are identical, and only Google's L price differs. The 'GitLab first, by 0.02' cell and the tie are fragile, and they are shown without that caveat.",
+     "fix": "Add one limits sentence. It should give the unknown counts per tool, the cells decided by a bound, and the 43.78 s tie as within estimate error, with the per-task counts. It should also name the billing and currency mix, the single reading date, and the agent-API-time versus keystroke-estimate comparison. State that S and M are identical. Present the GitLab inference as a reading of the tie, not a finding.",
+     "severity": "P2",
+     "outcome": "merged"
+    }
+   ]
+  }
+ ]
+}

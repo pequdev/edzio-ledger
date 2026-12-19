@@ -1,0 +1,570 @@
+{
+ "study": "piernikowski-method",
+ "epic": "BRO-306",
+ "prereg": "corpus/github-matrix-prereg.json",
+ "generated_at": "2026-12-19",
+ "status": "facts collected and second read recorded (D-037); scored by 20_github_matrix.py",
+ "facts": [
+  {
+   "tool": "github",
+   "item": "price",
+   "value": "Free USD 0; Team USD 4; Enterprise USD 21 per user per month; billing not stated; Enterprise also 'Contact Sales'",
+   "quote": "per user / month",
+   "url": "https://github.com/pricing",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "github",
+   "item": "T1",
+   "value": "sub-issues (100 per parent, 8 levels); dependencies blocked by/blocking; milestones on all plans; plan for sub-issues and dependencies not stated",
+   "quote": "define issues that are blocked by, or blocking",
+   "url": "https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/creating-issue-dependencies",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "github",
+   "item": "T2",
+   "value": "branch for an issue, public preview; write permission; PR auto-linked",
+   "quote": "currently in public preview",
+   "url": "https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/creating-a-branch-for-an-issue",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "github",
+   "item": "T3",
+   "value": "not verified by the reader (comment edit history)",
+   "quote": "",
+   "url": "",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "github",
+   "item": "T4",
+   "value": "Mermaid renders in issues, PRs, discussions, wikis, Markdown files (from BRO-308 sources)",
+   "quote": "",
+   "url": "https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "github",
+   "item": "T5",
+   "value": "line comments and approval in PR review; code reviews on Free; required reviewers on Team",
+   "quote": "Leave comments on specific changes.",
+   "url": "https://docs.github.com/en/pull-requests/how-tos/review-pull-requests/reviewing-proposed-changes-in-a-pull-request",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "github",
+   "item": "audit",
+   "value": "audit log on Free, Team, Enterprise; audit log API Enterprise only",
+   "quote": "Quickly review the actions performed by members",
+   "url": "https://github.com/pricing",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "github",
+   "item": "models",
+   "value": "REST and GraphQL APIs; Copilot Free/Pro/Pro+/Max USD 0/10/39/100; Enterprise includes Copilot",
+   "quote": "GitHub has a REST API and a GraphQL API.",
+   "url": "https://docs.github.com/integrations/concepts/about-building-integrations",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "gitlab",
+   "item": "price",
+   "value": "Free USD 0 (5 users per private top-level group on GitLab.com); Premium USD 29 per user per month billed annually; Ultimate contact us",
+   "quote": "Contact us for custom pricing",
+   "url": "https://about.gitlab.com/pricing/",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "gitlab",
+   "item": "T1",
+   "value": "child items Free; blocking links Premium and Ultimate; milestones Free",
+   "quote": "blocks or is blocked by another item",
+   "url": "https://docs.gitlab.com/ee/user/work_items/linked_items/",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "gitlab",
+   "item": "T2",
+   "value": "branch from an issue, Free",
+   "quote": "create a branch directly from the issue",
+   "url": "https://docs.gitlab.com/ee/user/project/merge_requests/creating_merge_requests/",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "gitlab",
+   "item": "T3",
+   "value": "not stated on pages read",
+   "quote": "",
+   "url": "",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "gitlab",
+   "item": "T4",
+   "value": "Mermaid in Markdown, Free (from a model summary of the page, not verbatim); diagram diff not stated",
+   "quote": "",
+   "url": "https://docs.gitlab.com/ee/user/markdown.html",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "gitlab",
+   "item": "T5",
+   "value": "optional approvals Free; required approvals Premium; line comments not confirmed",
+   "quote": "Required approvals enforce code reviews",
+   "url": "https://docs.gitlab.com/ee/user/project/merge_requests/approvals/",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "gitlab",
+   "item": "audit",
+   "value": "audit event streaming Ultimate; tier of audit events table not confirmed",
+   "quote": "",
+   "url": "https://docs.gitlab.com/ee/user/compliance/audit_event_streaming/",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "gitlab",
+   "item": "models",
+   "value": "REST API Free; Duo through GitLab Credits (Premium USD 8, Ultimate USD 16 included, promotional)",
+   "quote": "",
+   "url": "https://about.gitlab.com/pricing/",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "jira-confluence",
+   "item": "price",
+   "value": "Jira Free (10 users), Standard USD 8.48, Premium USD 15.56, Enterprise contact sales; Confluence Free (10), Standard USD 5.78, Premium USD 11.16, Enterprise contact sales; monthly or annual",
+   "quote": "per user / month",
+   "url": "https://www.atlassian.com/software/jira/pricing",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "jira-confluence",
+   "item": "T1",
+   "value": "subtasks, parent, blocks / is blocked by link types; versions as releases; cross-project dependencies Premium",
+   "quote": "",
+   "url": "https://support.atlassian.com/jira-software-cloud/docs/link-issues/",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "jira-confluence",
+   "item": "T2",
+   "value": "Create branch in the development panel opens the connected code tool (e.g. GitHub)",
+   "quote": "",
+   "url": "https://support.atlassian.com/jira-software-cloud/docs/view-development-information-for-an-issue/",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "jira-confluence",
+   "item": "T3",
+   "value": "Confluence page history: track, compare versions, roll back, all plans",
+   "quote": "compare different versions",
+   "url": "https://www.atlassian.com/software/confluence/pricing",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "jira-confluence",
+   "item": "T4",
+   "value": "Mermaid not verified; line-level diff not stated",
+   "quote": "",
+   "url": "",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "jira-confluence",
+   "item": "T5",
+   "value": "Jira approvals Premium only (work items); Confluence page approvals and inline comments not verified",
+   "quote": "",
+   "url": "https://support.atlassian.com/jira-software-cloud/docs/what-are-approvals/",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "jira-confluence",
+   "item": "audit",
+   "value": "site-change audit logs Standard+; user-activity audit logs Premium+; export not stated",
+   "quote": "",
+   "url": "https://www.atlassian.com/software/jira/pricing",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "jira-confluence",
+   "item": "models",
+   "value": "Jira 'Rich APIs'; Rovo credits on paid plans (25/70/150 per user)",
+   "quote": "",
+   "url": "https://support.atlassian.com/rovo/docs/rovo-usage-limits",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "notion",
+   "item": "price",
+   "value": "Free EUR 0; Plus EUR 9.50; Business EUR 19.50 per seat per month; Enterprise custom; shown in EUR",
+   "quote": "per seat / month",
+   "url": "https://www.notion.com/pricing",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "notion",
+   "item": "T1",
+   "value": "sub-items and dependencies (Plus lists them); milestone not stated",
+   "quote": "",
+   "url": "https://www.notion.com/help/tasks-and-dependencies",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "notion",
+   "item": "T2",
+   "value": "GitHub sync of PRs and issues, Business plan only, read-only",
+   "quote": "GitHub sync isn't available on other plans.",
+   "url": "https://www.notion.com/help/github",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "notion",
+   "item": "T3",
+   "value": "page history 7/30/90 days/custom; restore; diff not stated",
+   "quote": "",
+   "url": "https://www.notion.com/pricing",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "notion",
+   "item": "T4",
+   "value": "Mermaid and line diff not stated",
+   "quote": "",
+   "url": "",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "notion",
+   "item": "T5",
+   "value": "comments documented; approvals not stated; Enterprise 'Verify any page'",
+   "quote": "",
+   "url": "https://www.notion.com/pricing",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "notion",
+   "item": "audit",
+   "value": "audit log Enterprise only; SIEM connection",
+   "quote": "",
+   "url": "https://www.notion.com/pricing",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "notion",
+   "item": "models",
+   "value": "Public API listed; Notion AI credits on Business and Enterprise; Plus trial",
+   "quote": "",
+   "url": "https://www.notion.com/pricing",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "google-workspace",
+   "item": "price",
+   "value": "Business Starter PLN 31.50, Standard PLN 63, Plus PLN 99 per user per month (monthly); max 300 users on Business; Enterprise contact sales; shown in PLN",
+   "quote": "maximum of 300 users",
+   "url": "https://workspace.google.com/pricing",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "google-workspace",
+   "item": "T1",
+   "value": "not stated (no parent, blocking or milestone documented)",
+   "quote": "",
+   "url": "",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "google-workspace",
+   "item": "T2",
+   "value": "not stated",
+   "quote": "",
+   "url": "",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "google-workspace",
+   "item": "T3",
+   "value": "version history with who and when; 40 named versions per Doc",
+   "quote": "",
+   "url": "https://support.google.com/docs/answer/190843",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "google-workspace",
+   "item": "T4",
+   "value": "not stated; compare documents makes a third Doc of suggested edits, not a line diff",
+   "quote": "",
+   "url": "https://support.google.com/docs/answer/18512262",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "google-workspace",
+   "item": "T5",
+   "value": "comments and suggested edits; Drive approvals pages 404, plan not read",
+   "quote": "",
+   "url": "https://support.google.com/docs/answer/18512262",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "google-workspace",
+   "item": "audit",
+   "value": "audit and investigation tool searchable for all editions; security investigation tool on Enterprise editions",
+   "quote": "",
+   "url": "https://knowledge.workspace.google.com/admin/reports/admin-log-events",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "google-workspace",
+   "item": "models",
+   "value": "Gemini in Docs, Sheets, Drive from Business Standard; Docs/Drive API not read",
+   "quote": "",
+   "url": "https://workspace.google.com/pricing",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "github",
+   "item": "T1",
+   "value": "sub-issues: plan not stated on the page",
+   "quote": "",
+   "quote_kind": "",
+   "url": "https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/adding-sub-issues",
+   "retrieved": "2026-12-19",
+   "read": "second read (D-036 rule 2, recorded under D-037)"
+  },
+  {
+   "tool": "github",
+   "item": "T1",
+   "value": "issue dependencies: plan not stated on the page",
+   "quote": "",
+   "quote_kind": "",
+   "url": "https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/creating-issue-dependencies",
+   "retrieved": "2026-12-19",
+   "read": "second read (D-036 rule 2, recorded under D-037)"
+  },
+  {
+   "tool": "github",
+   "item": "T2",
+   "value": "branch for an issue: plan not stated; public preview",
+   "quote": "currently in public preview and subject to change",
+   "quote_kind": "verbatim",
+   "url": "https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/creating-a-branch-for-an-issue",
+   "retrieved": "2026-12-19",
+   "read": "second read (D-036 rule 2, recorded under D-037)"
+  },
+  {
+   "tool": "github",
+   "item": "T3",
+   "value": "comment edit history (who and when) for anyone with read access; up to 100 edits",
+   "quote": "Anyone with read access to a repository can view a comment's edit history.",
+   "quote_kind": "verbatim",
+   "url": "https://docs.github.com/en/communities/moderating-comments-and-conversations/tracking-changes-in-a-comment",
+   "retrieved": "2026-12-19",
+   "read": "second read (D-036 rule 2, recorded under D-037)"
+  },
+  {
+   "tool": "github",
+   "item": "audit",
+   "value": "audit log export as JSON or CSV, plan not stated; audit log API with Enterprise Cloud",
+   "quote": "You can export the log as JSON data or a comma-separated value",
+   "quote_kind": "summary",
+   "url": "https://docs.github.com/en/organizations/keeping-your-organization-secure/managing-security-settings-for-your-organization/reviewing-the-audit-log-for-your-organization",
+   "retrieved": "2026-12-19",
+   "read": "second read (D-036 rule 2, recorded under D-037)"
+  },
+  {
+   "tool": "github",
+   "item": "audit",
+   "value": "pricing table: audit log on Free, Team, Enterprise; audit log API Enterprise only",
+   "quote": "Keep copies of audit log data to ensure secure IP",
+   "quote_kind": "verbatim",
+   "url": "https://github.com/pricing",
+   "retrieved": "2026-12-19",
+   "read": "second read (D-036 rule 2, recorded under D-037)"
+  },
+  {
+   "tool": "gitlab",
+   "item": "T3",
+   "value": "issue description history not stated",
+   "quote": "",
+   "quote_kind": "",
+   "url": "https://docs.gitlab.com/user/project/issues/managing_issues/",
+   "retrieved": "2026-12-19",
+   "read": "second read (D-036 rule 2, recorded under D-037)"
+  },
+  {
+   "tool": "gitlab",
+   "item": "T4",
+   "value": "Mermaid diagrams from a mermaid block in Markdown; tier of the page Free, Premium, Ultimate",
+   "quote": "To generate a diagram or flowchart, write your text inside the `mermaid` block:",
+   "quote_kind": "verbatim",
+   "url": "https://docs.gitlab.com/user/markdown/",
+   "retrieved": "2026-12-19",
+   "read": "second read (D-036 rule 2, recorded under D-037)"
+  },
+  {
+   "tool": "gitlab",
+   "item": "T5",
+   "value": "comments on specific diff lines not stated (only implied by single-line suggestions)",
+   "quote": "",
+   "quote_kind": "",
+   "url": "https://docs.gitlab.com/user/project/merge_requests/reviews/",
+   "retrieved": "2026-12-19",
+   "read": "second read (D-036 rule 2, recorded under D-037)"
+  },
+  {
+   "tool": "gitlab",
+   "item": "audit",
+   "value": "group and project audit events Premium and Ultimate, with an API; CSV export tier not stated",
+   "quote": "Group audit events can also be accessed using the group audit events API",
+   "quote_kind": "verbatim",
+   "url": "https://docs.gitlab.com/user/compliance/audit_events/",
+   "retrieved": "2026-12-19",
+   "read": "second read (D-036 rule 2, recorded under D-037)"
+  },
+  {
+   "tool": "jira-confluence",
+   "item": "T4",
+   "value": "Mermaid not native on the pages read; third-party Marketplace apps for Confluence",
+   "quote": "Mermaid diagrams in Confluence pages.",
+   "quote_kind": "verbatim",
+   "url": "https://marketplace.atlassian.com/search?query=mermaid",
+   "retrieved": "2026-12-19",
+   "read": "second read (D-036 rule 2, recorded under D-037)"
+  },
+  {
+   "tool": "jira-confluence",
+   "item": "T4",
+   "value": "page versioning with comparison on all plans; line-level comparison not stated",
+   "quote": "compare different versions, and roll back to a previous version",
+   "quote_kind": "verbatim",
+   "url": "https://www.atlassian.com/software/confluence/pricing",
+   "retrieved": "2026-12-19",
+   "read": "second read (D-036 rule 2, recorded under D-037)"
+  },
+  {
+   "tool": "jira-confluence",
+   "item": "T5",
+   "value": "Confluence Approvals on Premium and Enterprise",
+   "quote": "",
+   "quote_kind": "summary",
+   "url": "https://support.atlassian.com/confluence-cloud/docs/request-and-manage-approvals-in-confluence/",
+   "retrieved": "2026-12-19",
+   "read": "second read (D-036 rule 2, recorded under D-037)"
+  },
+  {
+   "tool": "jira-confluence",
+   "item": "T5",
+   "value": "inline comments by highlighting text",
+   "quote": "",
+   "quote_kind": "summary",
+   "url": "https://support.atlassian.com/confluence-cloud/docs/comment-on-pages-and-blog-posts/",
+   "retrieved": "2026-12-19",
+   "read": "second read (D-036 rule 2, recorded under D-037)"
+  },
+  {
+   "tool": "jira-confluence",
+   "item": "audit",
+   "value": "audit log not on Free; export to CSV",
+   "quote": "",
+   "quote_kind": "summary",
+   "url": "https://support.atlassian.com/confluence-cloud/docs/view-the-audit-log/",
+   "retrieved": "2026-12-19",
+   "read": "second read (D-036 rule 2, recorded under D-037)"
+  },
+  {
+   "tool": "notion",
+   "item": "T1",
+   "value": "sub-items and dependencies (Plus and above on the pricing page); milestone not stated",
+   "quote": "Sub-items allow you to break tasks into smaller, distinct pieces of work",
+   "quote_kind": "verbatim",
+   "url": "https://www.notion.com/help/tasks-and-dependencies",
+   "retrieved": "2026-12-19",
+   "read": "second read (D-036 rule 2, recorded under D-037)"
+  },
+  {
+   "tool": "notion",
+   "item": "T3",
+   "value": "version history with highlighted changes, not every change; Free 7, Plus 30, Business 90 days",
+   "quote": "You can review highlighted changes",
+   "quote_kind": "verbatim",
+   "url": "https://www.notion.com/help/duplicate-delete-and-restore-content",
+   "retrieved": "2026-12-19",
+   "read": "second read (D-036 rule 2, recorded under D-037)"
+  },
+  {
+   "tool": "notion",
+   "item": "T4",
+   "value": "Mermaid rendering not stated on the code blocks page; line diff not stated",
+   "quote": "",
+   "quote_kind": "",
+   "url": "https://www.notion.com/help/code-blocks",
+   "retrieved": "2026-12-19",
+   "read": "second read (D-036 rule 2, recorded under D-037)"
+  },
+  {
+   "tool": "notion",
+   "item": "T5",
+   "value": "comments on specific parts of a page; approval not stated ('Verify any page' on Enterprise is a badge)",
+   "quote": "Offer your opinion or ask a question by commenting on specific parts of a page.",
+   "quote_kind": "verbatim",
+   "url": "https://www.notion.com/help/comments-mentions-and-reminders",
+   "retrieved": "2026-12-19",
+   "read": "second read (D-036 rule 2, recorded under D-037)"
+  },
+  {
+   "tool": "notion",
+   "item": "audit",
+   "value": "audit log on Enterprise, CSV export up to 365 days",
+   "quote": "Export your audit log as a CSV to analyze it or use it in external tools.",
+   "quote_kind": "verbatim",
+   "url": "https://www.notion.com/help/audit-log",
+   "retrieved": "2026-12-19",
+   "read": "second read (D-036 rule 2, recorded under D-037)"
+  },
+  {
+   "tool": "google-workspace",
+   "item": "T1",
+   "value": "subtasks in Google Tasks; blocking and milestones not stated",
+   "quote": "Add details to your tasks and create subtasks.",
+   "quote_kind": "verbatim",
+   "url": "https://support.google.com/tasks/answer/7675772",
+   "retrieved": "2026-12-19",
+   "read": "second read (D-036 rule 2, recorded under D-037)"
+  },
+  {
+   "tool": "google-workspace",
+   "item": "T2",
+   "value": "linking a code branch not stated",
+   "quote": "",
+   "quote_kind": "",
+   "url": "https://support.google.com/tasks/answer/12048749",
+   "retrieved": "2026-12-19",
+   "read": "second read (D-036 rule 2, recorded under D-037)"
+  },
+  {
+   "tool": "google-workspace",
+   "item": "T4",
+   "value": "Mermaid not stated (Drawings page only)",
+   "quote": "",
+   "quote_kind": "",
+   "url": "https://support.google.com/docs/answer/179740",
+   "retrieved": "2026-12-19",
+   "read": "second read (D-036 rule 2, recorded under D-037)"
+  },
+  {
+   "tool": "google-workspace",
+   "item": "T5",
+   "value": "Drive approvals page HTTP 404; approvals not on the pricing page",
+   "quote": "",
+   "quote_kind": "",
+   "url": "https://support.google.com/docs/answer/9386180",
+   "retrieved": "2026-12-19",
+   "read": "second read (D-036 rule 2, recorded under D-037)"
+  }
+ ],
+ "quote_kind_note": "verbatim: copied from the page; summary: from a model summary of a long page, not verbatim; empty: nothing stated"
+}

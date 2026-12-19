@@ -1,0 +1,323 @@
+{
+ "study": "piernikowski-method",
+ "generated_at": "2026-12-19",
+ "model": "sonnet, one model in six roles: not independent",
+ "note": "Review of chapter 9, flows as code (R-008, BRO-308). Proposals for the owner.",
+ "items": [
+  {
+   "lens": "casper",
+   "kind": "magi",
+   "Pi": [
+    0.05,
+    0.98,
+    0.02,
+    0.1,
+    0.05,
+    0.0
+   ],
+   "findings": [
+    {
+     "id": "C-01",
+     "item": "Worked example: \"the intuition record holds one prospective outcome, so the loop can have closed once at most … The label now says what ran and what was only designed.\"",
+     "finding": "The sentence says more than R-007 found. B-01 is marked unresolved. Its reviewer wrote \"Assumption: I have not seen the decision log\". The \"one prospective outcome\" figure comes from F11's label, not from a query of corpus/decisions.json. B-01 says the edges \"may have run once at most\", but the chapter says \"can have closed once at most\". The chapter says the reviewer \"set them against the data\", but the count query B-01 proposed was not run. The chapter also says \"the label now says…\" and no source shows that the fix was applied. Last, the closing line says a diagram \"can be checked against the record line by line\". What R-007 did was check one label against another figure's label. The Limits line says \"reviewed by the author only\". That sits awkwardly beside a separate reviewer, and the chapter doesn't say who or what the reviewer was.",
+     "fix": "Rewrite from B-01 only. For example: \"The review noted that F11 reports one prospective outcome, so the check-date → score → first-judgement edges may have run only once. The reviewer had not seen the decision log. The count was still open when this draft was written.\" Say the label change is proposed, or cite the commit that made it. Narrow the final claim to \"a text diagram lets a reviewer read each edge and test it against other figures\". Say whether the reviewer was a person or a model. Run the one-query count on corpus/decisions.json and cite the result.",
+     "severity": "P2",
+     "outcome": "unresolved"
+    },
+    {
+     "id": "C-02",
+     "item": "Table row \"Mermaid\" and the sentence \"Three of the four tools now accept Mermaid … the same text can sit in the repository, render in a pull request and open on a canvas.\"",
+     "finding": "The Miro cell reads \"Among the diagram shapes; on the canvas\". The corpus says Mermaid is listed in a shape library on Business, and \"on the canvas via MCP\" on Starter. The only quote is \"with Mermaid, UML, AWS, BPMN\". That does not show that pasted Mermaid text becomes an editable diagram. The plan tiers and the MCP route are gone from the cell. The Lucidchart cell leaves out that the feature is paid (Individual, Team, Enterprise). \"Three of four\" counts Miro on thin evidence. The \"feed them\" sentence is a round trip (repo → canvas, and back) that no source describes. draw.io keeps the source, but nothing shows the text can be exported back. FigJam's blank is correct. The word \"now\" has no date source.",
+     "fix": "Put the tier and the route in each cell: \"Miro: Mermaid listed among shapes (Business); on the canvas via MCP (Starter)\" and \"Lucidchart: Mermaid 11.14, Individual and above, English only\". Change the sentence to: \"Lucidchart and draw.io document Mermaid import. Miro lists Mermaid, and its page doesn't say how. FigJam's page didn't mention it. Whether text round-trips between repository and canvas was not tested.\"",
+     "severity": "P2"
+    },
+    {
+     "id": "C-03",
+     "item": "Table cells \"Comes with the repository\", \"No extra tool\", \"Through a model that writes the text\", FigJam \"USD 3 a month\", and the blank cells",
+     "finding": "The comparison is lopsided against the whiteboards. The Mermaid column shows no cost, but GitHub's plan pricing and a model's cost are not in the sources. The corpus holds no GitHub price, so \"no extra tool\" cannot be read as \"no cost\". The AI row lists Miro and FigJam as paid-page features and Mermaid as free through a model. The model's price is left out. The FigJam price is a collab seat with billing cadence \"not stated\", and the table puts it next to yearly-billed prices without saying so. The cell \"Wherever the file is stored\" for draw.io version history has no quote. The corpus gives only a storage fact. Blank cells are explained in the intro, but the same row shows \"None listed\" for GitHub and a blank for Lucidchart and draw.io, so blanks and a stated \"none\" sit side by side. A reader may read a blank as no.",
+     "fix": "Add a line under the table: \"GitHub's own plan price and the cost of a model were not read, so the Mermaid column does not show them.\" In the FigJam cell write \"USD 3 a month, collab seat, billing cadence not stated\". Mark the draw.io history cell as inferred from the storage page. Replace blanks with \"not stated on the page read\" so a gap can't be read as \"no\".",
+     "severity": "P2"
+    },
+    {
+     "id": "C-04",
+     "item": "\"26 commits have added or changed one since\" and \"On every test run the site parses every diagram in every language with Mermaid's own parser, so a broken edge fails the build\"",
+     "finding": "The count method is `git log -G'\"definition\"' -- projects.json publications.json`. That matches any commit that touches a line containing \"definition\". It does not match only commits that add or change a diagram, and the data files may use \"definition\" for other fields. The result, 26, equals the number of diagrams in projects.json (26). That could be a coincidence, or the method may be counting something else, such as one commit per diagram. The corpus note says only \"Syntax checked by test/diagram.test.js\". It doesn't say that every language is covered, that Mermaid's own parser is used, or that a failed test blocks the build. \"Case studies\" is also an assumed name for projects.json. \"F1 and F3 are drawn from Mermaid source\" has no source either. These counts carry the claim that the study uses Mermaid heavily.",
+     "fix": "Report only what the corpus supports: \"26 diagram strings in projects.json, 2 in publications.json, 6 blocks in 3 Markdown files; the first diagram commit was 13 November 2026; test/diagram.test.js checks syntax\". Drop \"26 commits\" or add \"counted with git log -G on the string \"definition\"; this may include commits that did not change a diagram\". Drop \"every language\" and \"fails the build\" until test/diagram.test.js and the CI config are cited. Check the names \"case studies\" and F1/F3 against the repository.",
+     "severity": "P2"
+    },
+    {
+     "id": "C-05",
+     "item": "Section \"Where the whiteboards win\" and the closing \"working rule\"",
+     "finding": "Only the first point has a source (Miro and FigJam facilitation tools). The other two are written as facts and have none: \"A whiteboard needs no syntax\" and \"A sticky note can sit anywhere on a canvas\". The vendor pages say nothing about either, so they are inference and should be marked as such. The Lucidchart \"English only\" note is listed under people who do not write code. It is a language limit on one import feature, not a non-coder limit. The section also leaves out evidence the corpus does have, which cuts against the thesis. Miro and FigJam both generate diagrams from a prompt, which helps non-coders. FigJam offers export (PNG, JPG, PDF, CSV), and its version history is on all plans. \"Flows as code does not compete with the whiteboards so much as feed them\" and the closing \"working rule\" are prescriptions with no test behind them. The chapter says it did not test the products.",
+     "fix": "Label points two and three \"author's inference, not from the vendor pages\", or cut them. Move the Lucidchart \"English only\" note to the Mermaid row. Add that Miro and FigJam generate diagrams from a prompt, so a non-coder can get a diagram there too. Present the working rule as \"the author's practice in this study; not tested against alternatives\". Add one line on what would test it, for example comparing review time for a text diagram and a whiteboard board.",
+     "severity": "P3"
+    }
+   ]
+  },
+  {
+   "lens": "melchior",
+   "kind": "magi",
+   "Pi": [
+    0.15,
+    0.85,
+    0.2,
+    0.4,
+    0.25,
+    -0.3
+   ],
+   "findings": [
+    {
+     "id": "M-01",
+     "item": "Worked example (F1, R-007), sentences \"the loop can have closed once at most\" and \"The label now says what ran and what was only designed\"",
+     "finding": "The chapter states as fact what the review left open. B-01 is marked unresolved. It says \"may have run once at most\" and \"Assumption: I have not seen the decision log\". Its own next step was a query over corpus/decisions.json, and the chapter doesn't report that query. The finding compared the label of F1 with the label of F11. It did not read the edges as text, so \"read the edges as text and set them against the data\" and \"checked against the record line by line\" claim more than the finding did. A picture's labels could have been checked the same way. The sources also don't show that the label was changed, and B-01 only proposes a fix. One finding doesn't show that text diagrams are checked \"like any other claim\".",
+     "fix": "Write what B-01 shows: \"A reviewer compared the F1 label with F11 and flagged that the scoring edges may have run once at most; the count was still to be run.\" Say \"the proposed label\" unless the change is confirmed. Run the decisions.json query and cite the count, or mark the example as an open finding. Drop \"line by line\" unless an edge-by-edge check is on record.",
+     "severity": "P2"
+    },
+    {
+     "id": "M-02",
+     "item": "Table row \"Mermaid\" (Miro cell \"Among the diagram shapes; on the canvas\") and the sentences \"Three of the four tools now accept Mermaid\" and \"the same text can ... open on a canvas\"",
+     "finding": "The Miro cell drops its qualifiers. corpus/flows-tools.json says Mermaid is \"listed among diagram shapes (Business)\" and reaches the canvas \"via MCP (Starter)\". The quote, \"with Mermaid, UML, AWS, BPMN\", names shapes. It doesn't describe pasting Mermaid text. So \"accept Mermaid\" for Miro is an inference, and MCP needs a model or agent in the loop. Lucidchart's Mermaid is only on Individual, Team and Enterprise, so the free plan is out. That plan limit is missing from the cell. The FigJam cell is blank, and the same corpus lists FigJam export as PNG, JPG, PDF and CSV only. The \"feed them\" route therefore runs one way, from repository to canvas. Nothing read shows a way back to text.",
+     "fix": "Miro cell: \"Mermaid listed among diagram shapes (Business); Mermaid on the canvas via MCP (Starter)\". Lucidchart cell: add \"Individual and above\". Reword: \"Two tools list Mermaid input on a paid plan (Lucidchart, Miro via MCP) and draw.io inserts it for free; FigJam's page read did not say. No page read describes export back to Mermaid text.\"",
+     "severity": "P2"
+    },
+    {
+     "id": "M-03",
+     "item": "Sentence \"On every test run the site parses every diagram in every language with Mermaid's own parser, so a broken edge fails the build before a reader sees it\"",
+     "finding": "The corpus says only \"Syntax checked by test/diagram.test.js\". It doesn't say \"every diagram\", \"every language\", the parser used, or that a failure blocks the build. The 6 Markdown blocks in 3 files may not be covered. The note about the test is written next to projects.json. A syntax parse also can't catch a wrong edge, such as the F1 loop drawn as routine. \"A broken edge\" blurs a syntax error with a false claim. The counts \"26 diagrams\" and \"26 commits\" are the same number from two different measures. The 26 commits come from a git -G search on '\"definition\"' in two data files. That search can't count Markdown changes, and the chapter doesn't say so.",
+     "fix": "Say what the test shows: \"test/diagram.test.js checks the syntax of the diagrams in projects.json\". Add the other claims only after reading the test file. Say that a syntax check does not test meaning, which is what R-007 did. Add that the 26-commit count covers only the two JSON data files.",
+     "severity": "P2"
+    },
+    {
+     "id": "M-04",
+     "item": "Table rows \"Free\", \"Cheapest paid\" and \"AI generation\", column \"Mermaid in GitHub\" (\"Comes with the repository\", \"No extra tool\", \"Through a model that writes the text\")",
+     "finding": "The cost comparison is uneven. The GitHub column has no price source: no corpus fact covers a GitHub plan or its limits. \"No extra tool\" isn't a price. The model route for generation also has a cost, and the cell leaves it out. Whiteboard prices are shown with their seat fees. Billing terms differ between cells. Miro and Lucidchart say \"yearly\". FigJam's $3 \"collab seat\" has no stated cadence (a gap in the corpus), and it is a limited seat, not a full one. Lucidchart's Team price of USD 10 per user is dropped. Miro's AI cell says \"Diagrams from a prompt\" (free plan), but the Lucidchart and draw.io cells are blank. The table reads as if those tools lack it, even though the note says a blank means the page didn't say.",
+     "fix": "Put \"not priced in this study: repository hosting and the model\" in the GitHub cells. Write FigJam as \"collab seat USD 3/month, billing cadence not stated\". Add a footnote that a collab seat and a full seat are different products. Keep the blank-cell note beside the AI and workshop rows, or write \"not stated\" in each blank.",
+     "severity": "P2"
+    },
+    {
+     "id": "M-05",
+     "item": "Section \"Where the whiteboards win\" (bullets 2 and 3) and the closing paragraph \"The working rule\"",
+     "finding": "The heading promises a report of where whiteboards win, but two of the three bullets have no source. \"A whiteboard needs no syntax\" and \"A sticky note can sit anywhere on a canvas\" are not quotes or facts in the corpus. Only the first bullet, on workshops, rests on vendor text. \"Flows as code does not compete ... so much as feed them\" and \"The working rule\" are advice, offered as findings, with no test behind them. The limits line says the products were not tested, and the review was by the author only. For a chapter meant to be fair to design, the whiteboard side gets the thinner evidence.",
+     "fix": "Mark bullets 2 and 3 as the author's reading (\"Assumption, untested:\"). Or support them with vendor quotes (FigJam: \"Set a shared timer in FigJam.\"; draw.io: \"Store your data wherever you want.\"). Label the working rule \"The author's rule of thumb, not tested here\". Add a hypothesis to test, for example whether non-coders can edit a Mermaid diagram.",
+     "severity": "P3"
+    }
+   ]
+  },
+  {
+   "lens": "balthasar",
+   "kind": "magi",
+   "Pi": [
+    0.1,
+    0.9,
+    0.1,
+    0.0,
+    0.1,
+    0.0
+   ],
+   "findings": [
+    {
+     "id": "BAL-01",
+     "item": "Worked example: \"the loop can have closed once at most ... The label now says what ran and what was only designed\"",
+     "finding": "The R-007 finding (B-01) is P2 and unresolved. It says the edges \"may have run once at most\". It also says \"Assumption: I have not seen the decision log\", and it proposes a count query that has not been run. The chapter states the result as fact. It also says the label \"now says\" the fix, but no source shows that the fix was applied. The finding compares F1's label with F11's label. It does not show a reviewer reading Mermaid edges against the data \"line by line\", so the example does not demonstrate the \"checked like any other claim\" point. The finding came from a model lens, so \"one reviewer\" hides that, and the chapter's own limit says it was not independently reviewed.",
+     "fix": "Write: \"A review flagged (R-007, unresolved) that F1 draws the check-and-score edges as a routine cycle, while F11 reports one prospective outcome. The reviewer had not seen the decision log. The proposed check is a count over corpus/decisions.json.\" Say \"now says\" only if the commit is cited. State that the reviewer was a model. Drop \"line by line\" unless the edge-by-edge comparison is shown.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "BAL-02",
+     "item": "Table cell Miro > Mermaid, and \"Three of the four tools now accept Mermaid ... the same text can ... open on a canvas\"",
+     "finding": "The corpus says Mermaid is \"listed among diagram shapes (Business)\". The quote is \"with Mermaid, UML, AWS, BPMN\". It also says \"Mermaid on the canvas via MCP (Starter)\". The cell drops both the plan tiers and the MCP route. A shape-library listing is not evidence that pasted Mermaid text opens on a canvas. The only vendor-stated paths are Lucidchart (paid plans, English only) and draw.io (source kept). The sentence \"feed them\" therefore rests on two tools. For draw.io the source is kept inside the file group. Nothing says it syncs back to the repository text.",
+     "fix": "Put the plan and route into the cell: \"Listed among diagram shapes (Business); Mermaid on the canvas via MCP (Starter)\". Reword the sentence: \"Lucidchart and draw.io state a Mermaid import; Miro lists Mermaid among shapes and offers an MCP route; FigJam's page read says nothing.\" Drop \"the same text can ... open on a canvas\", or mark it as untested. Round-trip is not stated by any page.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "BAL-03",
+     "item": "Table: \"Cheapest paid\", \"No extra tool\", \"Comes with the repository\", AI row \"Through a model that writes the text\", and blank cells",
+     "finding": "The comparison is lopsided against the whiteboards. (1) GitHub's own price and plan limits are not in the corpus, so \"No extra tool\" reads as zero cost. A model that writes the text has a price too, and the chapter gives none. (2) FigJam's USD 3 has no stated billing cadence, yet it sits next to yearly-billed Miro and Lucidchart prices. The corpus gap list also says monthly prices are missing. (3) Miro's AI generation is available \"from Free\", but the cell omits that. (4) Blank cells for Lucidchart and draw.io on workshops and AI mean the pages read did not say. A reader can still take blank as \"no\". (5) The Version history row lists \"line diff in Markdown\" for GitHub only. The corpus gap says no page read states whether versions can be compared as text for any of the four tools. The row therefore shows an advantage that was never tested on the other side.",
+     "fix": "Add \"price not read\" for GitHub and for the model. Add \"cadence not stated\" to FigJam's price. Add \"from Free\" to Miro's AI cell. Put \"not stated\" in every blank cell, not an empty one. Add \"text diff: not stated on the page read\" to the four whiteboard columns' version-history cells.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "BAL-04",
+     "item": "\"On every test run the site parses every diagram in every language with Mermaid's own parser, so a broken edge fails the build\"; \"26 commits have added or changed one\"; \"F1 and F3 ... drawn from Mermaid source\"",
+     "finding": "The corpus only says \"Syntax checked by test/diagram.test.js\". \"Every language\", \"Mermaid's own parser\", \"fails the build\" and the F1/F3 claim are not in the sources read. A syntax parse also cannot catch a semantically wrong edge, and the R-007 example is exactly that kind of error. The 26 commits come from `git log -G'\"definition\"'`. That pattern matches any change to a line containing the string \"definition\", so it is a proxy and not a count of diagram commits. 26 commits for 26 diagrams is also a coincidence worth a check. The data-repo count mixes two files, and the chapter does not say how the figure was produced.",
+     "fix": "Write: \"test/diagram.test.js checks the syntax of the diagrams\". Add the sentence \"A parse check does not test whether an edge is true\". Cite the test file for the build claim, or cut it. Give the count method: \"26 commits touching a 'definition' line in projects.json and publications.json (approximate)\". Cite the source of the F1/F3 claim or remove it.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "BAL-05",
+     "item": "\"Where the whiteboards win\" and \"The working rule\"",
+     "finding": "The three wins for whiteboards carry vendor evidence only for live workshops. \"A whiteboard needs no syntax\" and \"a sticky note can sit anywhere\" are the author's assertions, with no source or test. \"Mermaid needs a few rules\" is also unsupported. Whiteboards also offer AI generation, which the chapter sets up as a Mermaid-plus-model advantage. The study has no non-coder evidence in either direction. The working rule \"Once a flow becomes something the team decides on, move it into the repository\" is a recommendation with no data. The chapter's own counts show use, not benefit. The chapter also gives no limit on the single-author, single-repository setting. Layout and visual control, where designers would expect whiteboards to win, are not discussed. The reader gets advocacy under an evidence heading.",
+     "fix": "Mark the two unsourced bullets \"assumption, untested\". Add AI generation to the whiteboard side. Add a limit: \"Single author, one repository; no non-coder or workshop test; counts show use, not benefit\". Mark the working rule as the author's practice. Propose the cheapest test: ask 5 non-coders to edit one flow in Mermaid and one on a whiteboard, and compare the time taken.",
+     "severity": "P3",
+     "outcome": "upheld"
+    }
+   ]
+  },
+  {
+   "lens": "samael",
+   "kind": "achiral",
+   "Pi": [
+    0.85,
+    0.3,
+    0.9,
+    0.95,
+    0.8,
+    0.85
+   ],
+   "findings": [
+    {
+     "id": "S-01",
+     "item": "Worked example (F1, R-007): \"the loop can have closed once at most\", \"The label now says what ran and what was only designed\", \"checked against the record line by line\". Merges C-01, M-01 and BAL-01.",
+     "finding": "The chapter states as settled what R-007 left open. B-01 is P2 and unresolved. It says \"may have run once at most\" and \"Assumption: I have not seen the decision log\". The strongest artefact explanation is that \"one prospective outcome\" is read from F11's label. That label may count a different thing than scored check dates in corpus/decisions.json, or it may be out of date. The one-query count B-01 proposed is not reported. No source shows the label was changed. B-01 compared two figure labels. It did not read edges against the record, so \"line by line\" overreaches. \"One reviewer\" hides who or what reviewed. The Limits line says the author only. What would rule out the artefact: the decisions.json count, and the commit that changed the label. I uphold the finding. It is P1 because it presents an unresolved review result as a fact, and it is the chapter's central example.",
+     "fix": "Write: \"A review (R-007, unresolved) noted that F1 draws the check-date, score and first-judgement edges as a routine cycle, while F11 reports one prospective outcome. The reviewer had not seen the decision log. The count over corpus/decisions.json was not run when this draft was written.\" Say \"the proposed label\" unless the commit is cited. State whether the reviewer was a person or a model. Narrow the last claim to \"each edge can be read as text and tested against other figures\". Run the count and cite it, or drop \"line by line\".",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S-02",
+     "item": "Table row \"Mermaid\" (Miro cell \"Among the diagram shapes; on the canvas\", Lucidchart cell, blank FigJam cell) and \"Three of the four tools now accept Mermaid ... the same text can ... open on a canvas\". Merges C-02, M-02 and BAL-02.",
+     "finding": "The capture is a logged-out read of marketing and help pages on one day. A shape-library listing (\"with Mermaid, UML, AWS, BPMN\", Business) is not evidence that pasted Mermaid text becomes an editable diagram. The Miro canvas route is MCP on Starter, and the cell drops it. Lucidchart's Mermaid is paid (Individual and above) and the cell omits that. The FigJam blank may be a capture gap: the page read did not mention it, and Miro's help page returned 403, so the reads are uneven. \"Three of four\" therefore counts Miro on thin evidence. \"Feed them\" is a round trip, and no page read describes a way back from canvas to text. draw.io only says the source is kept in the group. \"Now\" has no date source beyond the read date. I uphold the finding. Reading each vendor's help page for Mermaid import, or a hands-on test, would rule out the artefact.",
+     "fix": "Miro cell: \"Mermaid listed among diagram shapes (Business); on the canvas via MCP (Starter)\". Lucidchart cell: \"Mermaid 11.14, Individual and above, English only\". FigJam cell: \"not stated on the pages read\". Reword the sentence: \"Lucidchart and draw.io state a Mermaid import. Miro lists Mermaid and offers an MCP route. The FigJam page read did not say. Whether text round-trips between repository and canvas was not tested.\"",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S-03",
+     "item": "Table rows \"Free\", \"Cheapest paid\", \"Version history\", \"AI generation\" and the blank cells. Merges C-03, M-04 and BAL-03.",
+     "finding": "The comparison tilts against the whiteboards, partly by how it was captured. Blank cells (Lucidchart and draw.io on workshops and AI) mean \"the page read did not say\". Yet the same row writes \"None listed\" for GitHub, and a reader can take a blank as no. The USD prices come from one read, and the currency and region are not stated. FigJam's USD 3 is a collab seat with no stated billing cadence, set beside yearly-billed prices. The table drops Lucidchart Team (USD 10 per user) and Miro's \"from Free\" AI generation. \"Comes with the repository\" and \"No extra tool\" show no cost, but no GitHub plan price or model price was read. \"Line diff in Markdown\" is listed for GitHub only, while the corpus gap says no page read states a text diff for any of the four tools. The draw.io cell \"Wherever the file is stored\" is inferred from a storage page. I uphold the finding.",
+     "fix": "Under the table add: \"The price of GitHub plans and of a model was not read. Prices are USD as shown on the read date. A blank means the page read did not say.\" Write FigJam as \"collab seat USD 3 a month, billing cadence not stated\". Add \"from Free\" to Miro's AI cell. Put \"not stated\" in every blank cell. Add \"text diff: not stated on the pages read\" to the whiteboard history cells. Mark the draw.io history cell as inferred.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S-04",
+     "item": "\"26 Mermaid diagrams ... 26 commits have added or changed one since\" and \"On every test run the site parses every diagram in every language with Mermaid's own parser, so a broken edge fails the build\". Merges C-04, M-03 and BAL-04.",
+     "finding": "The commit count is a proxy. `git log -G'\"definition\"' -- projects.json publications.json` matches any commit whose diff adds or removes a line containing \"definition\". That can include edits to other fields or reformatting. One commit that touches several diagrams counts once. Markdown changes are not counted at all. The result, 26, equals the number of diagrams in projects.json. That may be a coincidence, or the method may be counting something else, and that needs a check. The corpus supports only \"Syntax checked by test/diagram.test.js\". It does not support \"every language\", \"Mermaid's own parser\", \"every test run\" or \"fails the build\". It also does not say the 6 Markdown blocks are covered. \"Case studies\" and \"F1 and F3 are drawn from Mermaid source\" have no source in the corpus. A syntax parse cannot catch a false edge such as the F1 loop, so \"a broken edge\" blurs two things. I uphold the finding. Reading the test file and the CI config, and listing the 26 commits, would rule out the artefact.",
+     "fix": "Report only what the corpus supports: \"26 diagram strings in projects.json, 2 in publications.json, 6 blocks in 3 Markdown files; first diagram commit 13 November 2026; test/diagram.test.js checks syntax\". Give the count as \"26 commits touching a 'definition' line in the two JSON files, approximate\". Add: \"A syntax check does not test whether an edge is true.\" Cite the test file and CI config for the build claim, or cut it. Cite F1 and F3 sources or remove the claim.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S-05",
+     "item": "\"Where the whiteboards win\" (bullets 2 and 3), \"does not compete ... so much as feed them\", \"The working rule\", and the Limits line. Merges C-05, M-05 and BAL-05.",
+     "finding": "Only the live-workshop bullet has vendor evidence: Miro \"timer, voting, private mode\" and FigJam \"Set a shared timer\". \"A whiteboard needs no syntax\" and \"A sticky note can sit anywhere\" are the author's inference and are written as facts. The Lucidchart \"English only\" note is a limit on one import feature, not a non-coder limit. The working rule and the \"feed them\" sentence are prescriptions with no test. The chapter says the products were not tested, and the study has one author and one repository. For a chapter that must report where whiteboards win, the whiteboard side gets the thinner evidence. The Limits line lacks \"single author, one repository; no non-coder or workshop test; counts show use, not benefit\". I partly refute one point in the other lenses. Casper's claim that FigJam export and version history \"cut against the thesis\" is weak, since the pages read do not bear on non-coders. The rest I uphold. This is not a capture artefact. It is an evidence-labelling gap.",
+     "fix": "Label bullets 2 and 3 \"author's inference, not from the vendor pages\". Move the Lucidchart note to the Mermaid row. Add that Miro and FigJam generate diagrams from a prompt, so a non-coder can get a diagram there too. Label the working rule \"the author's practice in this study, not tested against alternatives\". Add to Limits: \"single author, one repository; no workshop or non-coder test; counts show use, not benefit\". Propose one test: have 5 non-coders edit one flow in Mermaid and one on a whiteboard, and compare the time taken.",
+     "severity": "P3",
+     "outcome": "upheld"
+    }
+   ]
+  },
+  {
+   "lens": "asmodeus",
+   "kind": "achiral",
+   "Pi": [
+    0.95,
+    0.2,
+    0.95,
+    0.9,
+    0.95,
+    -0.9
+   ],
+   "findings": [
+    {
+     "id": "A-01",
+     "item": "Worked example (F1, R-007): \"the loop can have closed once at most\" and \"The label now says what ran and what was only designed\". Attacks C-01, M-01 and BAL-01 (merged).",
+     "finding": "Best case for the chapter: if F11 really reports one prospective outcome, then \"closed once at most\" follows logically. The example is a fair illustration of a reviewer testing a claim against another figure. The chapter is still weaker than its source. B-01 is unresolved and says \"may have run\" and \"Assumption: I have not seen the decision log\". Its own count query over corpus/decisions.json is not reported. The review compared F1's label with F11's label, and a picture's labels could be compared the same way. So the example does not show what the chapter claims: that being text makes the check possible. No source shows the label was changed, because B-01 only proposes a fix. \"One reviewer\" and \"line by line\" go beyond the finding, and the Limits line says the author alone reviewed. Balthasar's P1 is too high. The logic is conditional and the finding is a P2, so I refute the P1 and uphold the content at P2. Hardest question for the team: \"Did anyone run the decisions.json count? Was the reviewer a person or a model? Which commit changed the label?\"",
+     "fix": "Write only what B-01 shows: \"A review (R-007, unresolved) noted that F1 draws the check-date and score edges as a routine cycle, while F11 reports one prospective outcome. The reviewer had not seen the decision log. A count over corpus/decisions.json was proposed.\" Say \"the label now says\" only with a cited commit. Say whether the reviewer was a person or a model. Drop \"line by line\". Narrow the closing claim to \"a text diagram lets each edge be quoted and tested against other figures\". Better still, run the count and cite it.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A-02",
+     "item": "Table row \"Mermaid\" (Miro cell \"Among the diagram shapes; on the canvas\") and \"Three of the four tools now accept Mermaid … the same text can sit in the repository, render in a pull request and open on a canvas\". Attacks C-02, M-02 and BAL-02 (merged).",
+     "finding": "Best case for the chapter: the corpus does hold the Miro MCP route, so the cell compresses a real fact and does not invent one. Lucidchart and draw.io document Mermaid import with quotes. But the cell drops the plan tiers (Business for the shape listing, Starter for MCP). It also drops that MCP needs an agent in the loop. The only Miro quote, \"with Mermaid, UML, AWS, BPMN\", is a shape library and not paste-in text. Lucidchart's Mermaid is paid only (Individual and up), and the cell hides that. The \"feed them\" sentence describes a round trip from repository to canvas and back. No page read describes the way back, and FigJam's page lists export only as PNG, JPG, PDF and CSV. \"Three of four\" therefore counts Miro on thin evidence, and the whole conclusion rests on that count. Hardest question for the team: \"Which Miro page says you can paste Mermaid text and edit it?\"",
+     "fix": "Miro cell: \"Mermaid listed among diagram shapes (Business); Mermaid on the canvas via MCP (Starter)\". Lucidchart cell: \"Mermaid 11.14, Individual plan and above, English only\". Replace the sentence with: \"Lucidchart and draw.io document Mermaid import. Miro lists Mermaid among shapes and offers an MCP route. FigJam's page read did not mention it. No page read describes export back to Mermaid text, and the round trip was not tested.\"",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A-03",
+     "item": "Table cells \"Comes with the repository\", \"No extra tool\", \"Through a model that writes the text\", FigJam \"USD 3 a month\", draw.io \"Wherever the file is stored\", GitHub \"line diff in Markdown\", and the blank cells. Attacks C-03, M-04 and BAL-03 (merged).",
+     "finding": "Best case for the chapter: for a team already on GitHub, the marginal cost of Mermaid really is near zero. That is the study's own premise, so \"no extra tool\" is a fair business point, not a trick. But the sources hold no GitHub price and no model price, so a reader will take \"no extra tool\" as \"no cost\". FigJam's USD 3 is a collab seat with billing cadence \"not stated\", yet it sits beside yearly-billed Miro and Lucidchart prices. Miro's AI cell omits \"from Free\". The draw.io history cell has no quote (the corpus has only a storage fact). The corpus gap says no page read states whether versions can be compared as text for any of the four tools. The Version history row still shows \"line diff\" for GitHub only. That is an advantage never tested on the other side. Blank cells and \"None listed\" sit in the same row, so a blank can read as \"no\". The intro does explain blanks, but the comparison is still tilted against the whiteboards. Hardest question for the team: \"Does a blank mean the tool lacks the feature, or that you did not find it?\"",
+     "fix": "Under the table add: \"GitHub plan prices and the cost of a model were not read, so the Mermaid column shows none.\" Write FigJam as \"collab seat USD 3 a month, billing cadence not stated\". Add \"from Free\" to Miro's AI cell. Mark draw.io history \"inferred from the storage page\". Put \"text diff: not stated on the page read\" in the whiteboard history cells. Replace every blank with \"not stated on the page read\".",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A-04",
+     "item": "\"On every test run the site parses every diagram in every language with Mermaid's own parser, so a broken edge fails the build\"; \"26 commits have added or changed one since\"; \"F1 and F3 … drawn from Mermaid source\"; \"case studies\". Attacks C-04, M-03 and BAL-04 (merged).",
+     "finding": "Best case for the chapter: the corpus does record a counting method (git log -G on \"definition\"). The key \"definition\" probably appears only in diagram objects, so it is a reasonable proxy. The author owns the repository and can check test/diagram.test.js. I do not accept that 26 commits and 26 diagrams is a red flag by itself. It may be one commit per diagram. But the corpus says only \"Syntax checked by test/diagram.test.js\". It does not say \"every diagram\", \"every language\", \"Mermaid's own parser\" or that a failure blocks the build. The 6 Markdown blocks in 3 files may not be covered. The commit count covers two JSON files only and cannot see Markdown changes. The chapter gives no method or scope for it. Whether F1 and F3 are Mermaid-drawn, and whether projects.json holds \"case studies\", is unsourced in this snapshot. A syntax parse cannot catch the R-007 error, a wrong but valid edge. The sentence \"a broken edge fails the build\" suggests more safety than a parse gives. Hardest question for the team: \"Show the test file and the CI step that stops a merge.\"",
+     "fix": "Write: \"test/diagram.test.js checks the syntax of the diagrams. A syntax check does not test whether an edge is true; R-007 did that.\" Cut \"every language\", \"Mermaid's own parser\" and \"fails the build\" unless the test file and CI config are cited. Write the count as: \"26 commits touching a line with 'definition' in projects.json and publications.json (git log -G; Markdown blocks not counted)\". Check the names \"case studies\" and F1/F3 against the repository. The commit-count part stays unresolved until the log is rerun.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A-05",
+     "item": "Section \"Where the whiteboards win\", the sentence \"does not compete with the whiteboards so much as feed them\", and \"The working rule\". Attacks C-05, M-05 and BAL-05 (merged).",
+     "finding": "Best case for the chapter: the author is a former designer. The two unsourced bullets (\"needs no syntax\", \"a sticky note can sit anywhere\") are common domain knowledge, and the chapter does say design is not gone. The working rule is a practical split and says plainly that the products were not tested. But the brief says the chapter must report where whiteboards win, and only the workshop bullet has vendor text (timer, voting, private mode, cursor chat). The other two are the author's assertions and should be marked so. The Lucidchart \"English only\" note belongs in the Mermaid row, not under non-coders. The corpus holds evidence for the whiteboard side that the chapter leaves out: Miro and FigJam generate diagrams from a prompt (Miro from Free), which also helps non-coders. FigJam keeps version history on all plans. The chapter also omits layout and visual control, where a designer would expect whiteboards to win. Limits do not say: one author, one repository, no non-coder or workshop test, and counts show use, not benefit. \"Feed them\" and the working rule read as advocacy under an evidence heading. Hardest question for the team: \"What did a non-coder do with Mermaid, and what would change your rule?\"",
+     "fix": "Label bullets 2 and 3 \"author's reading, not from the vendor pages\". Move the Lucidchart language note to the Mermaid row. Add: \"Miro and FigJam also generate diagrams from a prompt, so a non-coder can get a first draft there.\" Add to Limits: \"single author, one repository; no non-coder or workshop test; counts show use, not benefit\". Present the rule as \"the author's practice, untested against alternatives\". Name a cheap test: five non-coders edit one flow in Mermaid and one on a whiteboard, and compare the time taken.",
+     "severity": "P3",
+     "outcome": "upheld"
+    }
+   ]
+  },
+  {
+   "lens": "lilith",
+   "kind": "achiral",
+   "Pi": [
+    0.7,
+    0.1,
+    0.8,
+    1.0,
+    0.9,
+    1.0
+   ],
+   "findings": [
+    {
+     "id": "L-01",
+     "item": "Worked example (F1, R-007): C-01, M-01, BAL-01",
+     "finding": "Three lenses report one defect. They all read the same B-01 and the same sentences: \"can have closed once at most\" and \"The label now says…\". Count it once. B-01 is unresolved. It says \"may have run once at most\" and \"I have not seen the decision log\". The count query it proposed is not on record. The chapter also says the reviewer read the edges as text. B-01 compared the F1 label with the F11 label. Nothing shows that the label was changed. Agreement among the three lenses is not independent confirmation, because they share a model. BAL-01's P1 is a decoy rank. The source finding is P2. Its extra weight comes from being the third copy of the same point. I rate it P2. The one distinct point is the chapter's \"one reviewer\" against its own Limits line, \"author only\". Say whether the reviewer was a person or a model.",
+     "fix": "Rewrite from B-01 only: \"A review (R-007, unresolved) noted that F11 reports one prospective outcome, so the check-and-score edges in F1 may have run once at most. The reviewer had not seen the decision log. The proposed count over corpus/decisions.json was not run when this draft was written.\" Say \"now says\" only with a commit cited. Drop \"line by line\". State who or what the reviewer was.",
+     "severity": "P2",
+     "outcome": "merged"
+    },
+    {
+     "id": "L-02",
+     "item": "Miro Mermaid cell and \"Three of the four tools now accept Mermaid\": C-02, M-02, BAL-02",
+     "finding": "One issue, split into three. The Miro cell reads \"Among the diagram shapes; on the canvas\". The corpus says \"listed among diagram shapes (Business)\" and \"on the canvas via MCP (Starter)\". The only quote is \"with Mermaid, UML, AWS, BPMN\". That quote names shapes. It does not describe pasting Mermaid text. The Lucidchart cell leaves out that the feature is paid (Individual and above). \"Three of four\" and \"feed them\" therefore rest on thin evidence. No page read describes export back to Mermaid text, so the \"same text\" round trip is unsourced. Count this once.",
+     "fix": "Miro cell: \"Mermaid listed among diagram shapes (Business); Mermaid on the canvas via MCP (Starter)\". Lucidchart cell: add \"Individual, Team, Enterprise\". Reword the sentence: \"Lucidchart and draw.io document a Mermaid import. Miro lists Mermaid and its page does not say how. FigJam's page did not mention it. A round trip between repository and canvas was not tested.\"",
+     "severity": "P2",
+     "outcome": "merged"
+    },
+    {
+     "id": "L-03",
+     "item": "Table cost, blank and version-history cells: C-03, M-04, BAL-03",
+     "finding": "Three lenses make the same unfairness point. The Mermaid column shows no price. The corpus holds no GitHub price and no model price. \"No extra tool\" reads as \"no cost\". FigJam's USD 3 is a collab seat with an unstated billing cadence. It sits beside yearly-billed prices. Blank cells (Lucidchart and draw.io workshops and AI) can read as \"no\". \"None listed\" for GitHub sits in the same row. Miro's AI cell omits \"from Free\". One distinct addition from BAL-03: the version-history row shows \"line diff in Markdown\" for GitHub only. The corpus gap says no page read states a text diff for any of the four tools. The row compares a tested advantage with an unread one. The draw.io cell \"Wherever the file is stored\" is inferred from the storage page.",
+     "fix": "Put \"not priced here: repository hosting and the model\" in the GitHub and AI cells. FigJam: \"collab seat USD 3/month, cadence not stated\". Miro AI: add \"from Free\". Write \"not stated on the page read\" in every blank cell. Add \"text diff: not stated\" to the four whiteboard history cells. Mark the draw.io history cell as inferred.",
+     "severity": "P2",
+     "outcome": "merged"
+    },
+    {
+     "id": "L-04",
+     "item": "Own-diagram counts and test claim: C-04, M-03, BAL-04",
+     "finding": "One issue, counted three times. The sources say only \"Syntax checked by test/diagram.test.js\". The sentence \"every diagram in every language with Mermaid's own parser, so a broken edge fails the build\" goes well beyond that. The corpus does not support \"every language\", \"Mermaid's own parser\" or \"fails the build\". The 26 commits come from `git log -G'\"definition\"'` over two JSON files. That matches any change to a line containing the string. It is a proxy for commits that changed a diagram. It is the same number as the 26 diagrams in projects.json. It also cannot count Markdown changes. A syntax parse cannot catch a false edge, which is the R-007 case. \"Broken edge\" blurs syntax with meaning. \"F1 and F3 drawn from Mermaid source\" and \"case studies\" have no source here. Count once.",
+     "fix": "Write: \"26 diagram strings in projects.json, 2 in publications.json, 6 blocks in 3 Markdown files; first diagram commit 13 November 2026; test/diagram.test.js checks syntax.\" Either drop \"26 commits\" or add \"approximate, counted with git log -G on 'definition' in the two JSON files\". Add \"a syntax check does not test whether an edge is true\". Cut \"every language\" and \"fails the build\" until the test file and CI config are cited.",
+     "severity": "P2",
+     "outcome": "merged"
+    },
+    {
+     "id": "L-05",
+     "item": "\"Where the whiteboards win\" and the working rule: C-05, M-05, BAL-05",
+     "finding": "Three lenses repeat one point. Only the workshops bullet has vendor support (Miro and FigJam facilitation tools). \"A whiteboard needs no syntax\" and \"A sticky note can sit anywhere\" are unsourced, so they are the author's inference. The Lucidchart \"English only\" note is a language limit on one import feature, not a non-coder limit. It belongs in the Mermaid row. The corpus also has whiteboard-side evidence the chapter leaves out. Miro and FigJam generate diagrams from a prompt, and FigJam keeps version history on all plans. The working rule and \"feed them\" are advice, not findings. Distinct and missing in all three lenses: a limit saying this is one author and one repository, and that the counts show use and not benefit. For a chapter meant to be fair to design, the whiteboard side has the thinner evidence.",
+     "fix": "Label bullets 2 and 3 \"author's inference, untested\". Move the Lucidchart note to the Mermaid row. Add that Miro and FigJam generate diagrams from a prompt. Present the working rule as \"the author's practice in this study, not tested\". Add the limit: \"single author, one repository; no non-coder or workshop test; counts show use, not benefit\". Add the cheapest test: five non-coders edit one flow in Mermaid and one on a whiteboard, and the study compares the time taken.",
+     "severity": "P3",
+     "outcome": "merged"
+    }
+   ]
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 {
  "schema": "evidence-manifest/1",
  "generated_at": "2026-12-19",
- "source_commit": "3825f13",
+ "source_commit": "109f658",
  "licence": {
   "open_data": "CC-BY-4.0",
   "code": "MIT"
@@ -157,10 +157,10 @@
    "tier": "open",
    "kind": "corpus",
    "path": "evidence/piernikowski-method/corpus/decisions.json",
-   "sha256": "712e884f169133bb2ba0687067e7ccf43d0a59c572e5c9717c5bad203097504e",
-   "source_sha256": "bca81f86d06ff20fb8493bf8668f6ad31714e80f13e1cb049de2b9845d104635",
-   "bytes": 21762,
-   "rows": 42,
+   "sha256": "a7db9df850d67de490fe8d7011a16ccdbc52f8bcebb88ffca271999fc73951b6",
+   "source_sha256": "3baeb3290df57e5d78077d08719b10fa0dda35523bf7d95e3b5a440095642609",
+   "bytes": 24761,
+   "rows": 48,
    "date": "2026-12-19",
    "licence": "CC-BY-4.0"
   },
@@ -212,6 +212,110 @@
    "sha256": "21181948d5c483cf6aadcad55abaccf56499bb8b5ae0d0b9081350c86205f666",
    "source_sha256": "21181948d5c483cf6aadcad55abaccf56499bb8b5ae0d0b9081350c86205f666",
    "bytes": 37915,
+   "rows": 6,
+   "date": "2026-12-19",
+   "licence": "CC-BY-4.0"
+  },
+  {
+   "id": "piernikowski-method/corpus/flows-tools.json",
+   "study": "piernikowski-method",
+   "tier": "open",
+   "kind": "corpus",
+   "path": "evidence/piernikowski-method/corpus/flows-tools.json",
+   "sha256": "d1edceb965e7704d3cce35db704423b2d19c5547e249149c2c4b4c58ce08c0c7",
+   "source_sha256": "7338de26d8c8857cfcb49c09134bff6e9ed5fc40cc6874f6dfa4c07dd10f2116",
+   "bytes": 7106,
+   "rows": null,
+   "date": "2026-12-19",
+   "licence": "CC-BY-4.0"
+  },
+  {
+   "id": "piernikowski-method/corpus/flows-review.json",
+   "study": "piernikowski-method",
+   "tier": "open",
+   "kind": "corpus",
+   "path": "evidence/piernikowski-method/corpus/flows-review.json",
+   "sha256": "e53993b130788bd7d96b80c077f6f00bb938116e65f2b637cc0fc5de1b735d16",
+   "source_sha256": "e53993b130788bd7d96b80c077f6f00bb938116e65f2b637cc0fc5de1b735d16",
+   "bytes": 47405,
+   "rows": 6,
+   "date": "2026-12-19",
+   "licence": "CC-BY-4.0"
+  },
+  {
+   "id": "piernikowski-method/corpus/prototypes-sources.json",
+   "study": "piernikowski-method",
+   "tier": "open",
+   "kind": "corpus",
+   "path": "evidence/piernikowski-method/corpus/prototypes-sources.json",
+   "sha256": "e9955cda27d5ff0a1cbe951b96bcac24841767b764c583a526468a2b5f34e9b4",
+   "source_sha256": "fd28ca384641b120d81f416a036c0fc23aec0f3a5e9ec51c2b03ad98e87cc9e2",
+   "bytes": 6757,
+   "rows": null,
+   "date": "2026-12-19",
+   "licence": "CC-BY-4.0"
+  },
+  {
+   "id": "piernikowski-method/corpus/prototypes-review.json",
+   "study": "piernikowski-method",
+   "tier": "open",
+   "kind": "corpus",
+   "path": "evidence/piernikowski-method/corpus/prototypes-review.json",
+   "sha256": "4482e88f27ac48e2bde725424ce627f431b30f27bc820e76945f90102e495531",
+   "source_sha256": "0b1903df41981946ae29ddaf4d903daaffb39023c00375e3fd394ffef553e880",
+   "bytes": 38092,
+   "rows": 6,
+   "date": "2026-12-19",
+   "licence": "CC-BY-4.0"
+  },
+  {
+   "id": "piernikowski-method/corpus/github-matrix-sources.json",
+   "study": "piernikowski-method",
+   "tier": "open",
+   "kind": "corpus",
+   "path": "evidence/piernikowski-method/corpus/github-matrix-sources.json",
+   "sha256": "70f29c1bd723e03c057a7c86d1fc84f389ca4aadb126a431b11f58cfa4459bf7",
+   "source_sha256": "70f29c1bd723e03c057a7c86d1fc84f389ca4aadb126a431b11f58cfa4459bf7",
+   "bytes": 20139,
+   "rows": null,
+   "date": "2026-12-19",
+   "licence": "CC-BY-4.0"
+  },
+  {
+   "id": "piernikowski-method/corpus/github-matrix.json",
+   "study": "piernikowski-method",
+   "tier": "open",
+   "kind": "corpus",
+   "path": "evidence/piernikowski-method/corpus/github-matrix.json",
+   "sha256": "ca21362d2da6e32a141ed1f4c94b5a4a245f780f742593a9ddaae84c27939415",
+   "source_sha256": "ca21362d2da6e32a141ed1f4c94b5a4a245f780f742593a9ddaae84c27939415",
+   "bytes": 23470,
+   "rows": null,
+   "date": "2026-12-19",
+   "licence": "CC-BY-4.0"
+  },
+  {
+   "id": "piernikowski-method/corpus/matrix-review.json",
+   "study": "piernikowski-method",
+   "tier": "open",
+   "kind": "corpus",
+   "path": "evidence/piernikowski-method/corpus/matrix-review.json",
+   "sha256": "ecf7c1902e2076a1592e7a5e2db6a7b0e70b4d13163f996b6578b823a6e70d4b",
+   "source_sha256": "ecf7c1902e2076a1592e7a5e2db6a7b0e70b4d13163f996b6578b823a6e70d4b",
+   "bytes": 50726,
+   "rows": 6,
+   "date": "2026-12-19",
+   "licence": "CC-BY-4.0"
+  },
+  {
+   "id": "piernikowski-method/corpus/closing-review.json",
+   "study": "piernikowski-method",
+   "tier": "open",
+   "kind": "corpus",
+   "path": "evidence/piernikowski-method/corpus/closing-review.json",
+   "sha256": "1cc1ec06d49736a11d2120ca330ce3d55b0663d9f61644874012d4dbe4ef5df4",
+   "source_sha256": "5efe58646eeba45a7681d40c81280d6c1f02711d1469324d673b8a7988d60be3",
+   "bytes": 45377,
    "rows": 6,
    "date": "2026-12-19",
    "licence": "CC-BY-4.0"
@@ -1381,6 +1485,17 @@
    "study": "piernikowski-method",
    "tier": "held",
    "kind": "corpus",
+   "sha256": "fd4d40abb11f04031a5aa4512cbc35cceb8a23cc25dd6526669ee69628d79b7b",
+   "bytes": 36760,
+   "rows": null,
+   "date": "2026-12-19",
+   "reason": "working file in a private repository"
+  },
+  {
+   "id": "piernikowski-method/held/005",
+   "study": "piernikowski-method",
+   "tier": "held",
+   "kind": "corpus",
    "sha256": "8e023e80510f0c3e1d1da9262553189eb69706592a5cccbf4e1b2bb517af97c8",
    "bytes": 11811,
    "rows": 11,
@@ -1388,7 +1503,7 @@
    "reason": "the owner's own accounts; F12 publishes a derived per-case table (D-035)"
   },
   {
-   "id": "piernikowski-method/held/005",
+   "id": "piernikowski-method/held/006",
    "study": "piernikowski-method",
    "tier": "held",
    "kind": "corpus",
@@ -1399,7 +1514,7 @@
    "reason": "the owner's own accounts"
   },
   {
-   "id": "piernikowski-method/held/006",
+   "id": "piernikowski-method/held/007",
    "study": "piernikowski-method",
    "tier": "held",
    "kind": "corpus",
@@ -1410,7 +1525,7 @@
    "reason": "refers to private tickets and a private lens throughout"
   },
   {
-   "id": "piernikowski-method/held/007",
+   "id": "piernikowski-method/held/008",
    "study": "piernikowski-method",
    "tier": "held",
    "kind": "figure",
@@ -1421,7 +1536,7 @@
    "reason": "working file in a private repository"
   },
   {
-   "id": "piernikowski-method/held/008",
+   "id": "piernikowski-method/held/009",
    "study": "piernikowski-method",
    "tier": "held",
    "kind": "figure",
@@ -1432,12 +1547,12 @@
    "reason": "working file in a private repository"
   },
   {
-   "id": "piernikowski-method/held/009",
+   "id": "piernikowski-method/held/010",
    "study": "piernikowski-method",
    "tier": "held",
    "kind": "draft",
-   "sha256": "5df1f755ad9ee4744f3b7858b6b2fd442268d55e04d9b2e7b8550ceb0d24408f",
-   "bytes": 22162,
+   "sha256": "ae66a4442a316a1eab378fba2a90c7adc6905adb2020e73b7f00b4361bb23635",
+   "bytes": 44243,
    "rows": null,
    "date": "2026-12-19",
    "reason": "draft; the published edition replaces it"

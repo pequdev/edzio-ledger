@@ -20,9 +20,15 @@
    "D-033",
    "D-034",
    "D-035",
+   "D-036",
+   "D-037",
    "R-005",
    "R-006",
-   "R-007"
+   "R-007",
+   "R-008",
+   "R-009",
+   "R-010",
+   "R-011"
   ],
   "inside R-005": [
    "D-026"
@@ -543,6 +549,34 @@
    "body_sha256": "7f0cb09cd2eca5a7586fb4d26856acc2a9338278bd308e363529ebd887383550"
   },
   {
+   "id": "D-036",
+   "kind": "decision",
+   "tag": "method",
+   "title": "rules for gaps in the GitHub matrix (BRO-306)",
+   "date": "2026-12-19",
+   "created_at": "2026-12-19T12:17:40Z",
+   "issue": "pequdev/bro#450",
+   "url": "https://github.com/pequdev/bro/issues/450#issuecomment-7866899373",
+   "format": "heading",
+   "comment_id": "IC_kwDOHwkHDs8AAAAB1OdbrQ",
+   "edited": false,
+   "body_sha256": "b78f328810859cc18148ad6b1b5bec58d08fcd71980a41e6c175f8baa628bea9"
+  },
+  {
+   "id": "D-037",
+   "kind": "decision",
+   "tag": "method",
+   "title": "corrections to the GitHub matrix after R-010 (BRO-306)",
+   "date": "2026-12-19",
+   "created_at": "2026-12-19T12:32:27Z",
+   "issue": "pequdev/bro#450",
+   "url": "https://github.com/pequdev/bro/issues/450#issuecomment-7867097591",
+   "format": "heading",
+   "comment_id": "IC_kwDOHwkHDs8AAAAB1Oph9w",
+   "edited": false,
+   "body_sha256": "616262280110c469ba34bdaacb2b3b94c4710d869ca23b715d7d64e32252c02a"
+  },
+  {
    "id": "R-001",
    "kind": "review",
    "tag": "review",
@@ -639,6 +673,62 @@
    "comment_id": "IC_kwDOHwkHDs8AAAAB1Mxo4g",
    "edited": false,
    "body_sha256": "a5431e2357cfd54c6f8867502f507679915a06ac0274d544a8fb5130d1b866a7"
+  },
+  {
+   "id": "R-008",
+   "kind": "review",
+   "tag": "review",
+   "title": "review of chapter 9, flows as code (BRO-308)",
+   "date": "2026-12-19",
+   "created_at": "2026-12-19T12:05:23Z",
+   "issue": "pequdev/bro#453",
+   "url": "https://github.com/pequdev/bro/issues/453#issuecomment-7866733139",
+   "format": "heading",
+   "comment_id": "IC_kwDOHwkHDs8AAAAB1OTSUw",
+   "edited": false,
+   "body_sha256": "d13268b3a6b4f282c5e6ae9a6b5e6c22607690a238d4ab470e59a41ddf259794"
+  },
+  {
+   "id": "R-009",
+   "kind": "review",
+   "tag": "review",
+   "title": "review of chapter 10, model-built prototypes (BRO-309)",
+   "date": "2026-12-19",
+   "created_at": "2026-12-19T12:14:05Z",
+   "issue": "pequdev/bro#454",
+   "url": "https://github.com/pequdev/bro/issues/454#issuecomment-7866851033",
+   "format": "heading",
+   "comment_id": "IC_kwDOHwkHDs8AAAAB1Oae2Q",
+   "edited": false,
+   "body_sha256": "a9cafc234982d9fbecca02f76f83a34df2283a51aba539e11a1b3021981cf47e"
+  },
+  {
+   "id": "R-010",
+   "kind": "review",
+   "tag": "review",
+   "title": "review of the chapter 5 matrix result (BRO-306)",
+   "date": "2026-12-19",
+   "created_at": "2026-12-19T12:37:31Z",
+   "issue": "pequdev/bro#450",
+   "url": "https://github.com/pequdev/bro/issues/450#issuecomment-7867165449",
+   "format": "heading",
+   "comment_id": "IC_kwDOHwkHDs8AAAAB1OtrCQ",
+   "edited": false,
+   "body_sha256": "12d9f98c972424e816afaf3e6e59887e9ec2e7ca26deed015c0863b4074e2796"
+  },
+  {
+   "id": "R-011",
+   "kind": "review",
+   "tag": "review",
+   "title": "review of chapter 12, limits, sources and the review record (BRO-307)",
+   "date": "2026-12-19",
+   "created_at": "2026-12-19T12:47:04Z",
+   "issue": "pequdev/bro#451",
+   "url": "https://github.com/pequdev/bro/issues/451#issuecomment-7867292463",
+   "format": "heading",
+   "comment_id": "IC_kwDOHwkHDs8AAAAB1O1bLw",
+   "edited": false,
+   "body_sha256": "9a5e84a54c76d4b215ba9f77b2dbbc438299dca695846339ea0cbe3c16ec0c75"
   }
  ]
 }
