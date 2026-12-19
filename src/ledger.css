@@ -336,6 +336,20 @@
   overflow: auto;
 }
 
+/* The claims table's head cells get their height from the sort buttons; these have plain text, so they carry the
+   same height, padding and type themselves (else the sticky row collapses). The log scrolls inside its own box, so
+   its head is opaque: rows pass under it. */
+.edzio-evidence .edzio-ledger__table thead th {
+  height: 2.75rem;
+  background: var(--edzio-ink);
+  padding: 0 1rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1rem;
+  text-align: left;
+  text-transform: uppercase;
+}
+
 .edzio-evidence__tier {
   display: inline-block;
   padding: 0 0.4rem;
