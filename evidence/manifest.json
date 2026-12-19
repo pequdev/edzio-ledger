@@ -1,7 +1,7 @@
 {
  "schema": "evidence-manifest/1",
  "generated_at": "2026-12-19",
- "source_commit": "389aff9",
+ "source_commit": "42cf32a",
  "licence": {
   "open_data": "CC-BY-4.0",
   "code": "MIT"
@@ -1702,7 +1702,7 @@
    "study": "piernikowski-method",
    "tier": "held",
    "kind": "corpus",
-   "sha256": "adb99e4d3d7619b106c0a7d1b3e788ed52b47f4b78b25acd4c57ebef6b8ccf35",
+   "sha256": "1f7be91321fa5ae1887fec90301565a1b29722e49243504b37fbb22bff2bf1f2",
    "bytes": 37298,
    "rows": null,
    "date": "2026-12-19",
@@ -1745,6 +1745,17 @@
    "id": "piernikowski-method/held/008",
    "study": "piernikowski-method",
    "tier": "held",
+   "kind": "document",
+   "sha256": "7d3b1729eabd4023c1a2e9a987d477f0ce92e8310e1d75517ca3534a731662f0",
+   "bytes": 831392,
+   "rows": null,
+   "date": "2026-12-19",
+   "reason": "working file in a private repository; public editions are on pequ.dev"
+  },
+  {
+   "id": "piernikowski-method/held/009",
+   "study": "piernikowski-method",
+   "tier": "held",
    "kind": "working data",
    "sha256": "6689321db9abe9a532266b9dcc12f0708bf9cc6a5ae53d00410661a65398e854",
    "bytes": 3189,
@@ -1753,18 +1764,18 @@
    "reason": "working file in a private repository"
   },
   {
-   "id": "piernikowski-method/held/009",
+   "id": "piernikowski-method/held/010",
    "study": "piernikowski-method",
    "tier": "held",
    "kind": "draft",
-   "sha256": "d545e04c9d10200557a1d18b27c0f66a136a49527260a9963dcf60063c168796",
-   "bytes": 67861,
+   "sha256": "9b412b66249a575db0f6945be4536958642fc1ce7eaf6028faa55617b2ac83d5",
+   "bytes": 67832,
    "rows": null,
    "date": "2026-12-19",
    "reason": "draft; the published edition replaces it"
   },
   {
-   "id": "piernikowski-method/held/010",
+   "id": "piernikowski-method/held/011",
    "study": "piernikowski-method",
    "tier": "held",
    "kind": "working data",
