@@ -28,7 +28,8 @@
    "R-008",
    "R-009",
    "R-010",
-   "R-011"
+   "R-011",
+   "R-012"
   ],
   "inside R-005": [
    "D-026"
@@ -729,6 +730,20 @@
    "comment_id": "IC_kwDOHwkHDs8AAAAB1O1bLw",
    "edited": false,
    "body_sha256": "9a5e84a54c76d4b215ba9f77b2dbbc438299dca695846339ea0cbe3c16ec0c75"
+  },
+  {
+   "id": "R-012",
+   "kind": "review",
+   "tag": "review",
+   "title": "MAGI/ACHIRAL review of chapter 11, data and where to find it (19 Dec 2026)",
+   "date": "2026-12-19",
+   "created_at": "2026-12-19T16:22:53Z",
+   "issue": "pequdev/bro#451",
+   "url": "https://github.com/pequdev/bro/issues/451#issuecomment-7870489623",
+   "format": "heading",
+   "comment_id": "IC_kwDOHwkHDs8AAAAB1R4kFw",
+   "edited": false,
+   "body_sha256": "2d081bb596b7f26b22d551fe0979992c091aa7fb59ad8e0e31d2d62b026120ad"
   }
  ]
 }

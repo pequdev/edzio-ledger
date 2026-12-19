@@ -1,0 +1,327 @@
+{
+ "study": "piernikowski-method",
+ "generated_at": "2026-12-19",
+ "model": "sonnet, one model in six roles: not independent",
+ "note": "Review of chapter 11, data and where to find it (R-012, BRO-307). Proposals for the owner.",
+ "items": [
+  {
+   "lens": "casper",
+   "kind": "magi",
+   "Pi": [
+    0.05,
+    0.98,
+    0.02,
+    0.1,
+    0.05,
+    0.0
+   ],
+   "findings": [
+    {
+     "id": "C-1",
+     "item": "Sentence: \"Open files are served at https://raw.githubusercontent.com/pequdev/edzio-ledger/v0.6.2/evidence/ followed by the file's path.\" Also: \"A release is never changed once tagged.\"",
+     "finding": "Every manifest `path` already starts with `evidence/` (for example `evidence/piernikowski-method/literature.json`). A reader who follows the sentence builds `.../v0.6.2/evidence/evidence/piernikowski-method/...`, which fails. The links in Table 11.2 are correct, so the prose and the table disagree. The sentence \"A release is never changed once tagged\" is a promise. D-030, D-032 and the manifest don't state it, and a git tag can be moved. The sha256 is the only check the sources support.",
+     "fix": "Write: \"Open files are served at https://raw.githubusercontent.com/pequdev/edzio-ledger/v0.6.2/ followed by the `path` field in the manifest.\" Replace the last sentence with: \"We do not change a tagged release; a correction is a new release. To check a file, compare its sha256 with the manifest.\"",
+     "severity": "P2"
+    },
+    {
+     "id": "C-2",
+     "item": "Sentence: \"Each is a public edition of a private file: wording scrubbed or fields allow-listed, numbers unchanged. Its `source_sha256` is the hash of the private file it was made from.\" Table 11.2, which has no source_sha256 or edition column.",
+     "finding": "The manifest shows two groups. In 16 of the 32 files `source_sha256` equals `sha256`: work-ledger, model-run, the timeline, figures and flows reviews, matrix-review, github-matrix and its sources, cheat-sheet, figures.json and the six PNGs. These are byte-identical copies and nothing was scrubbed. The other 16 differ, for example literature, decisions, model-review and closing-review. So \"each is ... scrubbed or allow-listed\" is wrong for half the files. For the scrubbed 16, no reader can check `source_sha256`, because none of those 16 private source files is among the 10 held entries. \"Numbers unchanged\" is likewise something no reader can test. It rests on the export script and leak check (D-032). The chapter sounds as if a reader could verify it.",
+     "fix": "Add an \"Edition\" column to Table 11.2: \"identical to the private file\" when source_sha256 = sha256, and \"scrubbed edition\" otherwise. Say in one sentence that the source hash of a scrubbed file can't be checked by readers. Say that \"numbers unchanged\" is the export script's rule (D-032), not something readers can verify.",
+     "severity": "P2"
+    },
+    {
+     "id": "C-3",
+     "item": "Promises of D-030 and D-032 against the chapter: \"this study and 'Where shoppers hesitate' get theirs with the final release\"; \"Each file sits in one of three tiers\"; the claims bullet's \"the ledger's claims table on the publications page\"; \"every file of the six studies\"",
+     "finding": "(a) D-032 puts claims for this study and EURO into edzio-ledger#12 together with a release. v0.6.2 is that release, and it holds 116 claims for 5 studies and none for these two. \"The final release\" has no date or source. D-032 also says the intuition record's summary numbers \"appear as claims\", but the chapter points only to chapter 6. (b) D-030 says the page links the ledger's study view. The chapter has no such link, and the claims table is mentioned without a URL. (c) D-030 says the appendix lists every dataset by tier with a link and a sha256. For the 197 held files of the earlier studies, the chapter gives counts and reasons only, with no hashes. It doesn't say whether a separate appendix exists. (d) Claims are not files. The 239 files are 32 open + 207 held, so \"each file sits in one of three tiers\" overstates.",
+     "fix": "State what v0.6.2 delivers: \"239 files in two tiers; claims for 5 studies (116); none yet for this study and 'Where shoppers hesitate'; the intuition-record numbers will become claims (D-032).\" Drop \"with the final release\" or give the issue (edzio-ledger#12). Add the study-view link from the release. Say that the hashes for other studies' held files are in the manifest only, or point to the appendix if it exists.",
+     "severity": "P2"
+    },
+    {
+     "id": "C-4",
+     "item": "Table 11.1 \"Why held\" cell and Table 11.3 reasons; closing paragraph \"The intuition record is one of the last (D-032)\" and \"the author's own accounts\"",
+     "finding": "(a) The reason for held/007 (6 rows, 62 KiB), \"refers to private tickets and a private lens throughout\", conflicts with D-035(2). D-035 lets ticket references and comment links appear in open files, including review files. Tickets alone no longer justify holding it. Only the private lens could, and the reason also tells readers what the file contains. (b) Two held files carry \"the owner's own accounts\" (held/005 with 11 rows, held/006). The chapter doesn't say which is the intuition record. The 11 rows match the 9+2 cases in D-035, so held/005 is probably it. This is an inference. (c) The table says \"owner's\" and the closing paragraph says \"author's\". (d) In the Table 11.1 cell, reasons joined by semicolons are hard to parse, for example \"the owner's own accounts; F12 publishes a derived per-case table (D-035) (1)\". (e) \"Working file in a private repository\" covers 5 of the 10 files and doesn't say why they aren't open.",
+     "fix": "Name the intuition record by its manifest id and hash (`piernikowski-method/held/005`, `8e023e80510f`). Use one term, \"owner\". Separate the reasons in the cell with \" — \" or give each its own row. Reword held/007's reason to what still holds after D-035, or move it to open data if only ticket references were the issue. Ask the owner which it is.",
+     "severity": "P2"
+    },
+    {
+     "id": "C-5",
+     "item": "Sentence: \"its per-case table in figure F12 (D-035)\"; Table 11.2 \"Cited in\" for figures.json (\"chapter 11 only\") and F12.png (\"6\"); the held figures",
+     "finding": "D-035 says the derived per-case table is in `figures/figures.json` (8 rows). F12.png is a chart, and the chapter points readers to the image. Table 11.2 lists figures.json as cited by no other chapter, so a reader who wants to rebuild F12 is not sent to it. The minimum release in D-035 is F1, F3, F5, F7, F9, F11, F12 and F14. The open figures are F5, F7, F9, F11, F12 and F14. F1 and F3 are not open. Two figure files are held as \"working file in a private repository\" (held/008 and 009). That may be F1 and F3, which is an assumption, because held entries carry no names.",
+     "fix": "Write: \"its per-case table is in figures/figures.json (sha256 45d9085d09af) and drawn in F12.\" Add one sentence saying where F1 and F3 are, either open or held (held/008 and 009 if so), and why.",
+     "severity": "P3"
+    }
+   ]
+  },
+  {
+   "lens": "melchior",
+   "kind": "magi",
+   "Pi": [
+    0.15,
+    0.85,
+    0.2,
+    0.4,
+    0.25,
+    -0.3
+   ],
+   "findings": [
+    {
+     "id": "M-1",
+     "item": "Opening of the Open data bullet: \"Each is a public edition of a private file: wording scrubbed or fields allow-listed, numbers unchanged. Its `source_sha256` is the hash of the private file it was made from.\"",
+     "finding": "The manifest shows this is wrong for half of the 32 open files. In 16 entries `source_sha256` equals `sha256`, so the open file is byte-identical to the private one. Nothing was scrubbed or allow-listed in them. They are: work-ledger, model-run, timeline-review, figures-review, flows-review, github-matrix-sources, github-matrix, matrix-review, cheat-sheet, figures.json, and the PNGs F5, F7, F9, F11, F12 and F14. The other 16 differ from their source. The chapter does not say which are which. Table 11.2 leaves out `source_sha256`, so a reader cannot tell an edited edition from a straight copy. For the 16 edited files the source hash points to a private file that no reader can fetch, so it proves nothing to an outsider. \"Numbers unchanged\" is also stated as fact, but a reader cannot diff it. It comes from the export script (D-030, D-032). Where the sentence says \"the file a chapter cites\", a reader may take the open edition for the original. This matters most for decisions.json, which D-035 limits to allow-listed fields and titles that pass the leak check. It also matters for the *-review.json files, whose framing words were rewritten (D-030).",
+     "fix": "Rewrite the sentence from the manifest: \"16 of the 32 files are identical to their private source. The other 16 are public editions: wording rewritten in neutral words or fields allow-listed, with the export script keeping numbers unchanged. For an edited file, `source_sha256` is the hash of a private file that readers cannot fetch.\" Add an \"Edition\" column to Table 11.2 with \"identical\" or \"edited\", filled from source_sha256 == sha256. For decisions.json, say it holds allow-listed fields only, with titles kept only if they pass the leak check (D-035).",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "M-2",
+     "item": "The word \"reviewed\" in \"The reviewed claims the published reports already state\", and the \"Cited in\" note \"its review record\", over the eight *-review.json files listed only as kind \"corpus\"",
+     "finding": "D-032 says the reviews (R-nnn) are labelled same-model or author, \"never peer review\". The chapter does not carry that label. It calls the claims \"reviewed\" and lists timeline-review, model-review, gitops-review, figures-review, flows-review, prototypes-review, matrix-review and closing-review as plain corpus files. A reader will take \"reviewed\" and \"review\" as independent or peer review. I infer this reading. D-032 shows the label was meant to stop it. The same-model point also bears on how far a shopper-free evidence log can be trusted.",
+     "fix": "Add one sentence and a column. Sentence: \"Reviews in this study are same-model or author reviews. None is peer review.\" Column: \"Review type\", filled from the R-nnn label for each review file. Change \"The reviewed claims\" to \"The claims, each with its review record (same-model or author review)\".",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "M-3",
+     "item": "What the chapter keeps of D-030 and D-032: no data appendix, no study-view link, earlier studies only counted, and \"get theirs with the final release\"",
+     "finding": "D-030 promises \"an appendix listing every dataset by tier, with a link and a sha256\", and \"the page links the ledger's study view\". D-032 repeats \"the publication's data appendix and the page link\". Chapter 11 mentions neither. It lists in full only this study's 32 open and 10 held files. The other 197 files (62, 35, 26, 23, 20, 16 and 15 by study) appear only as counts in Table 11.1, with no hash or link. The claims table is placed \"on the publications page\" with no URL. The only route given is manifest.json. D-032 also puts claims for this study and EURO into edzio-ledger#12 plus a release. The chapter turns that into \"with the final release\", a date and event that no source defines. \"A release is never changed once tagged\" is also not in D-030, D-032 or D-035. It is an operating promise with no source. D-032's per-item \"source commit\" is not in the manifest entries either, which carry only a top-level source_commit. I assume the chapter does not claim per-item commits.",
+     "fix": "Say what v0.6.2 delivers: manifest, 32 open files, no claims for this study or \"Where shoppers hesitate\" yet. Give the study-view and claims-table URLs, or state that they are not yet live. Point to the data appendix by name, or drop the implied promise. Replace \"final release\" with \"a later release (edzio-ledger#12)\". Support \"never changed\" with the hash check: \"Any change shows as a different sha256.\" Add: \"The source commit is recorded once for the whole manifest, not per file.\"",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "M-4",
+     "item": "\"Open files are served at …/v0.6.2/evidence/ followed by the file's path\"; \"each entry carries its sha256, size, row count and date, so a reader can check that the file … is the file that existed when the study was released\"; hashes \"shortened to 12 characters\"",
+     "finding": "The link rule fails if followed. Every manifest `path` already starts with \"evidence/\" (for example evidence/piernikowski-method/literature.json). The base URL also ends in \"/evidence/\", so the result is …/evidence/evidence/…. The Table 11.2 links drop the repeat, so they work, but the stated rule is wrong. The check sentence also overstates. `rows` is null for 17 of the 32 open entries and for 5 of the 10 held ones, and the tables leave those cells blank with no explanation. Every date is 2026-12-19, the export date, not a file date. The study is also not yet \"released\": its claims are pending and the held draft (held/010) is still a draft. The 12-character hashes cannot be checked against the manifest by eye alone. A reader has to fetch the manifest first. The manifest's own sha256 is given in full, which is good. The manifest also hashes held/010, the draft that contains this chapter and the manifest hash. That is circular, and the hash will not match the published edition.",
+     "fix": "Say: \"Append the file's `path` from the manifest to https://raw.githubusercontent.com/pequdev/edzio-ledger/v0.6.2/\", or drop \"evidence/\" from the base. Write \"n/a\" in empty row cells and say that row counts are given only for tabular files. Say that `date` is the export date. Replace \"when the study was released\" with \"when the ledger release was made\". Add a line showing how to check a file: fetch it, run sha256, compare with the manifest. Note that the draft's hash (held/010) will not match the published chapter.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "M-5",
+     "item": "Reasons for holding (Tables 11.1 and 11.3, closing paragraph): \"working file in a private repository\", \"public editions are on pequ.dev\", \"the owner's own accounts\" vs \"the author's own accounts\", \"refers to private tickets and a private lens throughout\"",
+     "finding": "Several reasons are vague, unlinked or unclear. (1) \"Working file in a private repository\" says where a file lives, not why it is held. It covers 3 files of this study and about 150 of the earlier ones. (2) 23 earlier-study entries add \"public editions are on pequ.dev\" with no URL or hash. The reader cannot find or check those editions, and the ledger holds no open entry for them. This differs from D-030, where open data has a hash. (3) Two of this study's held files, held/008 and held/009, are figures labelled \"working file\", while D-035's minimum release includes F1 and F3. Only F5, F7, F9, F11, F12 and F14 are open as PNGs. I infer, as an assumption, that F1 and F3 are the held ones. If so, published figures cannot be fetched or checked. (4) The chapter says \"the owner\" in the tables and \"the author\" in the closing text for the same person, which breaks term consistency. Two held files carry \"owner's own accounts\". Only held/005 (11 rows, 11811 bytes) is the intuition record, but the chapter does not say so. A reader cannot tie F12's table in figures.json to a hash. Its `source_sha256` equals its own `sha256`, so the manifest does not show a derivation. (5) \"A private lens\" sits beside the open corpus/lens.json (10 rows). That is confusing, and it names a hidden object.",
+     "fix": "Give each held file a short content-type reason from the manifest, such as \"working file\" plus what it is. Say that the published figure files are the open PNGs. If F1 and F3 are held, say why and where they appear, or move them to open. Choose \"the author\" or \"the owner\" and use it throughout. In the text, name held/005 (sha256 8e023e80510f) as the intuition record. Say that F12's table is derived from it under D-035. Give the pequ.dev URL for each public edition. Change \"a private lens\" to say what differs from the open lens.json, or word it neutrally.",
+     "severity": "P2",
+     "outcome": "upheld"
+    }
+   ]
+  },
+  {
+   "lens": "balthasar",
+   "kind": "magi",
+   "Pi": [
+    0.1,
+    0.9,
+    0.1,
+    0.0,
+    0.1,
+    0.0
+   ],
+   "findings": [
+    {
+     "id": "B-01",
+     "item": "Open data bullet: \"Each is a public edition of a private file: wording scrubbed or fields allow-listed, numbers unchanged. Its `source_sha256` is the hash of the private file it was made from.\"",
+     "finding": "The manifest contradicts this for half the tier. In 16 of the 32 open entries `source_sha256` equals `sha256`, so the file is byte-identical to the private one. These are work-ledger.json, model-run.json, timeline-review.json, figures-review.json, flows-review.json, github-matrix-sources.json, github-matrix.json, matrix-review.json, cheat-sheet.md, figures.json and the six PNGs. Nothing was scrubbed or allow-listed in them. The sentence also hides which 16 files were rewritten. D-030 expects the leak check to flag wording in 8 files, and D-035 applies an allow-list to decisions.json. A reader can't tell the original from the edition. \"Numbers unchanged\" is the owner's statement. No public file lets a reader check it, because `source_sha256` points at a private file. Assumption: identical hashes mean no scrub was applied.",
+     "fix": "Add an \"Edition\" column to Table 11.2, filled from the manifest: \"identical to the private file\" when sha256 equals source_sha256, otherwise \"scrubbed\" or \"allow-listed\" (decisions.json, per D-035). Rewrite the sentence: \"16 files are identical to the private file; 16 are scrubbed or allow-listed editions. `source_sha256` names the private original. Only the owner can check it, and the claim that numbers are unchanged is the owner's.\"",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "B-02",
+     "item": "Intro: \"each entry carries its sha256, size, row count and date, so a reader can check that the file a chapter cites is the file that existed when the study was released\"; and \"A release is never changed once tagged.\"",
+     "finding": "The sentence says more than the manifest holds. First, the `date` field of every entry listed is 2026-12-19, the generation date (`generated_at`). It doesn't show when the file existed or when the study was released. This matters most for the six earlier studies. Second, 207 of 239 files are held. A reader has no file to hash, so for them the check is only possible if the owner hands over the file. Third, \"never changed once tagged\" is not stated in D-030, D-032 or D-035. A git tag can be moved, and the manifest is served from GitHub Pages. The only protection a reader gets is the manifest hash, and that hash sits in the chapter, not in the manifest. The counts do reconcile: 32+207=239, and the 116 claims match the per-study figures. The 12-character hashes in Tables 11.2 and 11.3 all match the manifest prefixes.",
+     "fix": "Say: \"each entry carries its sha256, size, row count and the date of the export (2026-12-19). A reader who has an open file can check it against the hash. A held file can be checked only if the owner shows it.\" Change the release sentence to \"A release is not meant to change once tagged; the manifest hash above is how to detect a change.\" Leave out the claim about when the study was released.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "B-03",
+     "item": "\"Open files are served at https://raw.githubusercontent.com/pequdev/edzio-ledger/v0.6.2/evidence/ followed by the file's path.\" Also the held reason \"public editions are on pequ.dev\" and the figures list.",
+     "finding": "The reader's path fails in three places. (1) The manifest `path` field already starts with `evidence/` (e.g. `evidence/piernikowski-method/literature.json`). A reader who follows the rule literally builds `.../evidence/evidence/...`, which gives a 404. The table links are correct, but the stated rule is not. (2) 23 held entries say \"public editions are on pequ.dev\". They give no link and no hash, and they are not in the open tier, so a reader can't check that the edition matches the held hash. (3) Inference: figures.json has 8 figures. D-035's minimum release names F1, F3, F5, F7, F9, F11, F12 and F14. Only 6 PNGs are open, and F1 and F3 are absent. This study holds two figure entries (held/008 and 009) as \"working file\". If those are F1 and F3, two published figures can't be found or checked. Also, D-035 puts issue and comment URLs in decisions.json and the review files, and the chapter doesn't warn that those links point to private repositories and won't open.",
+     "fix": "Write: \"the file's `path` from the manifest is appended to https://raw.githubusercontent.com/pequdev/edzio-ledger/v0.6.2/\". Link the pequ.dev editions and give their hashes, or drop the claim. Ask the owner whether held/008 and 009 are F1 and F3. If they are, state it, or move them to open. Add: \"ticket and comment links in decisions.json and the reviews point to private repositories and will not open.\"",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "B-04",
+     "item": "Table 11.1 and 11.3, column \"Why held\": \"working file in a private repository\"; \"refers to private tickets and a private lens throughout\"; \"the owner's own accounts\"; the closing paragraph says \"author's own accounts\".",
+     "finding": "\"Working file in a private repository\" is the reason for 180 of 207 held files. It names where the file lives, not why it can't be open, and it matches none of D-030's three limits: copyright, framing and privacy, or raw ticket bodies. A reader can't tell whether these files are held by a rule or only because they haven't been exported yet. \"Refers to private tickets throughout\" is no longer enough by itself. D-035 says ticket references may appear in open files. The same entry also announces a \"private lens\", which D-030 holds back for framing and privacy reasons. The wording \"the owner's\" in the tables and \"the author's\" in the closing paragraph differ. The held/005 cell packs two clauses into one, which reads as two reasons. Row-level reasons belong to the manifest, but the chapter repeats them without sorting them.",
+     "fix": "Map each held reason to one of D-030's limits (copyright, framing or privacy, raw ticket bodies). For \"working file\", say plainly that it is held by default under D-032 and could move to open in a later release. Don't describe it as a limit. Drop \"private lens\" from the public reason and use \"framing; see D-030\". Use \"owner\" or \"author\" consistently. Split the held/005 cell into reason and pointer: \"the owner's own accounts. Derived per-case table published in F12 (D-035).\"",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "B-05",
+     "item": "Claims bullet: \"this study and 'Where shoppers hesitate' get theirs with the final release\". Closing: \"its summary numbers appear in chapter 6 and its per-case table in figure F12\". Table 11.2 \"Cited in: chapter 11 only\".",
+     "finding": "The chapter keeps fewer promises than D-030 and D-032 make, and it adds a new one. (a) D-032 puts claims for this study and for EURO in edzio-ledger#12 together with the release. Release 0.6.2 has none. The sources give no date or \"final release\", so the sentence is a promise the sources don't hold. D-030's \"5 of 6 studies covered\" is now 5 of 7. (b) D-032.4 says the intuition record's summary numbers \"appear as claims\". The chapter places them in chapter 6 text, and no claim exists. (c) D-030 promises an appendix listing every dataset with a link and a sha256. Only this study's 42 files get that. The other 197 held files appear as counts, with no hashes. (d) \"Each chapter cites the dataset it rests on\" is shown for this study only. cheat-sheet.md and figures.json are cited \"chapter 11 only\", which just means the table cites them. figures.json holds the F12 per-case table, and the chapter doesn't say so. (e) D-030 promises the page links the ledger's study view. The chapter gives the manifest and raw URLs only, with no study-view or evidence-log link. D-032 says reviews are labelled \"same-model or author, never peer review\". The chapter calls the claims \"reviewed\" and lists *-review.json files without that label.",
+     "fix": "Replace \"with the final release\" with \"are not yet in release 0.6.2\". Say that the intuition record's numbers are stated in chapter 6 and F12 and are not yet claims. State where the appendix is and that held entries for the earlier studies are in the manifest only (the chapter holds counts, not hashes). Name figures.json as the source of F12's per-case table in the text. Add the study-view link. Label the review files: \"R-nnn records, same-model or author review, not peer review.\"",
+     "severity": "P2",
+     "outcome": "upheld"
+    }
+   ]
+  },
+  {
+   "lens": "samael",
+   "kind": "achiral",
+   "Pi": [
+    0.85,
+    0.3,
+    0.9,
+    0.95,
+    0.8,
+    0.85
+   ],
+   "findings": [
+    {
+     "id": "S-1",
+     "item": "Open data bullet: \"Each is a public edition of a private file: wording scrubbed or fields allow-listed, numbers unchanged.\" Table 11.2 (no edition column). Attacks M-1, B-01, C-2.",
+     "finding": "Attack: could this be a capture artefact, such as a truncated or summarised manifest? No. This study's 32 open entries are given in full. In 16, `source_sha256` equals `sha256`: work-ledger, model-run, timeline-review, figures-review, flows-review, github-matrix-sources, github-matrix, matrix-review, cheat-sheet, figures.json and F5, F7, F9, F11, F12, F14. The other 16 differ (literature, timeline, methods, lens, decisions, model-review, closing-review and others). None of the 16 differing source hashes matches any of the 10 held hashes. A reader cannot fetch or check those private sources. Narrowing: the finding is that the sentence is loose, not that it is false. An identical file is a degenerate edition. The harm is that a reader can't tell which 16 were rewritten. I downgrade M-1 and B-01 from P1 to P2. \"Numbers unchanged\" is the export script's rule (D-032). No public file lets a reader test it. Casper, Melchior and Balthasar share a model, so their agreement isn't independent. The manifest data decides this.",
+     "fix": "Add an \"Edition\" column to Table 11.2, filled from the manifest: \"identical to the private file\" when source_sha256 = sha256, otherwise \"scrubbed or allow-listed edition\". Write: \"16 files are identical to their private source. 16 are edited editions; their source_sha256 names a private file readers can't fetch. 'Numbers unchanged' is the export rule (D-032), not something a reader can verify.\" For decisions.json, say it holds allow-listed fields only (D-035).",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S-2",
+     "item": "Sentence: \"Open files are served at https://raw.githubusercontent.com/pequdev/edzio-ledger/v0.6.2/evidence/ followed by the file's path.\" Attacks C-1, M-4, B-03(1).",
+     "finding": "Attack: \"path\" may mean the path inside evidence/. Strongest artefact explanation. It can't be ruled out from the text. In the manifest every open `path` starts with \"evidence/\", for example evidence/piernikowski-method/literature.json. A reader who appends `path` to the stated base gets …/evidence/evidence/…, which should 404. The Table 11.2 links drop the repeat and are consistent with the manifest. So the rule and the table disagree. Capture gap: no URL was fetched in this snapshot. I have not shown that the table links, the tag v0.6.2 or the Pages manifest URL resolve. I only show that the rule and the manifest field are inconsistent. The 12-character hashes all match the manifest prefixes. I checked all 32 open and all 10 held. A reader still has to fetch the manifest to compare them.",
+     "fix": "Write: \"Append the `path` field from the manifest to https://raw.githubusercontent.com/pequdev/edzio-ledger/v0.6.2/.\" Before release, fetch the manifest URL, one open file and one PNG, and confirm they return 200 and that sha256 matches. Add one line on how to check a file: fetch it, run sha256, compare with the manifest.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S-3",
+     "item": "Intro: \"so a reader can check that the file a chapter cites is the file that existed when the study was released\"; \"A release is never changed once tagged\"; claims bullet \"get theirs with the final release\"; \"Each file sits in one of three tiers\". Attacks B-02, M-4, C-1, C-3.",
+     "finding": "Attack: the dates and \"never changed\" might be fine in the live ledger. What the snapshot shows is that every date in this study's 42 entries is 2026-12-19, the `generated_at` export date. It is not a file date or a release date. The study is not yet released: its claims are \"none yet\" and held/010 is its draft. \"Never changed once tagged\" is not in D-030, D-032 or D-035, and a git tag can be moved. The only protection a reader has is the manifest hash. The reachable check is \"this file matches the 2026-12-19 export\". For held files a reader has nothing to hash. The row count is null for 17 open and 5 held entries, and the tables leave those cells blank with no note. \"Final release\" has no source. D-032 puts this study's claims in edzio-ledger#12 together with a release, and v0.6.2 is that release. Tiers: 239 files = 32 open + 207 held. Claims are not files, so \"each file sits in one of three tiers\" is wrong. The manifest hash d7f47a39… can't be recomputed here, because the manifest is only summarised in this snapshot. held/010 hashes a draft that can't contain the final manifest hash, so it will not match the published chapter. Counts and sizes otherwise reconcile: 116 claims, 32+207=239, 62+35+26+23+20+16+15=197 held earlier-study files.",
+     "fix": "Write: \"each entry carries its sha256, size, row count (where the file is tabular; blank otherwise) and the export date, 2026-12-19. A reader can check an open file against its hash. A held file can be checked only if the owner shows it.\" Replace \"never changed\" with \"We do not change a tagged release. Any change shows as a different sha256 in the manifest.\" Replace \"final release\" with \"not yet in v0.6.2 (edzio-ledger#12)\". Say \"two tiers hold files; claims are listed separately\". Note that the draft's hash (held/010) will not match the published text.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S-4",
+     "item": "Tables 11.1 and 11.3, \"Why held\", and the closing paragraph. Attacks C-4, M-5, B-04, B-03(3).",
+     "finding": "Upheld, narrowed. (a) \"Working file in a private repository\" names a location, not a reason, and it matches none of D-030's three limits. It covers 3 of this study's 10 held files (held/004, 008, 009). C-4(e) says 5; the table and manifest say 3. (b) held/007: \"refers to private tickets and a private lens throughout\". D-035(2) allows ticket references in open files. Artefact explanation: the reason string may have been written before D-035, which was a PM decision on the same day as the export. The snapshot gives no times, so it can't tell. So this is unresolved. Whatever the cause, the published reason is stale or it reveals a hidden object (\"a private lens\"). (c) The chapter says \"owner's\" in the tables and \"author's\" in the closing paragraph. D-032 says \"the owner\". (d) held/005 is almost certainly the intuition record: 11 rows match 8+2+1 cases, and its reason cites F12 and D-035. The chapter doesn't name it or give its hash. (e) Inference, not proof: figures.json has 8 rows, and there are 6 open PNGs and 2 held figure entries (held/008, 009). D-035's minimum release names F1 and F3, which are not open. Held entries carry no names, so F1 and F3 can't be confirmed as the held ones. (f) B-04's \"180 of 207\" and the earlier studies' reasons come from the chapter's own table, not from the manifest. The manifest in this snapshot gives only counts per study and tier. They can't be checked here.",
+     "fix": "Use \"owner\" throughout. Name held/005 and its hash 8e023e80510f as the intuition record. Split its cell: \"the owner's own accounts. Derived per-case table: figures/figures.json, drawn in F12 (D-035).\" Say \"working file: held by default (D-032); may move to open in a later release\". Ask the owner whether held/007 still needs holding after D-035. If so, reword the reason without \"private lens\". If not, move it to open. Ask whether held/008 and 009 are F1 and F3, and say so in the chapter.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S-5",
+     "item": "Absences: no data appendix, no study-view URL, no claims-table URL, no review-type label, \"public editions are on pequ.dev\" without a link. Attacks M-3, M-2, B-05, C-3(b,c), B-03(2).",
+     "finding": "Attack: the snapshot is one chapter plus a summarised manifest. An appendix, a study-view link or a review label could exist in another chapter, the website page or the live ledger. None of those was captured. So the claim \"the chapter keeps less than D-030 and D-032 promise\" is only partly settled. Settled within the chapter text: it carries no hashes for the 197 held earlier-study files, only counts. It gives no URL for the claims table (\"on the publications page\"). It names no study-view link. D-032 says the intuition record's summary numbers \"appear as claims\", and the chapter says they appear in chapter 6. It calls the claims \"reviewed\" and lists eight *-review.json files only as \"corpus\", while D-032 says reviews are labelled same-model or author, never peer review. Not settled: whether the review files carry that label inside (their contents were not captured), whether an appendix exists, and what the 23 pequ.dev editions are. The manifest data here is summarised, and the claims-key note \"a legacy id is enterprise-mobile-portals\" looks like a summariser's gloss. The manifest's study slugs (s3, euro, federation, tickmill, zalando) don't appear in the chapter, so a reader can't map them to Table 11.1 rows. That mapping is my inference.",
+     "fix": "Capture the live study view, the claims-table page and one *-review.json header, then settle each point. Until then, add to the chapter: the claims-table URL or \"not yet live\"; \"Reviews here are same-model or author reviews, not peer review\"; a slug column in Table 11.1; and a sentence saying where the 197 earlier held hashes are (manifest only, or the appendix if it exists). Give the pequ.dev URL for each public edition, or drop the clause.",
+     "severity": "P3",
+     "outcome": "unresolved"
+    }
+   ]
+  },
+  {
+   "lens": "asmodeus",
+   "kind": "achiral",
+   "Pi": [
+    0.95,
+    0.2,
+    0.95,
+    0.9,
+    0.95,
+    -0.9
+   ],
+   "findings": [
+    {
+     "id": "A-1",
+     "item": "\"Open files are served at …/v0.6.2/evidence/ followed by the file's path.\" Also \"A release is never changed once tagged\" and \"the file that existed when the study was released\".",
+     "finding": "Merges C-1, M-4, B-02, B-03 (a shared model raised all four, so this is not independent corroboration). Page shows: every manifest `path` already starts with `evidence/` (for example `evidence/piernikowski-method/literature.json`), and the base URL ends in `/evidence/`. A reader who follows the rule gets `/evidence/evidence/` and a 404. Best defence: all 32 open files are linked correctly in Table 11.2, so nobody is blocked today. That keeps this at P2, but the prose is the only rule given for turning a manifest entry into a URL, and it is wrong. Second: \"never changed once tagged\" is in none of D-030, D-032 or D-035. A git tag can be moved (general knowledge, not in the sources). The check the sources support is the sha256 against the manifest, plus the manifest hash in the chapter. Third: every entry's `date` is 2026-12-19, the same as `generated_at`. It is an export date. This study is not yet released, so \"when the study was released\" is wrong. For the 207 held files a reader has nothing to hash unless the owner shows the file. The manifest note says \"a later reader can check\", and the chapter echoes it. Hardest question from the shop's team: \"If a reader follows your sentence literally, which URL do they get?\"",
+     "fix": "Write: \"Open files are served at https://raw.githubusercontent.com/pequdev/edzio-ledger/v0.6.2/ followed by the `path` field of the manifest.\" Write: \"We do not change a tagged release; a correction is a new release. To detect a change, compare the file's sha256 with the manifest and the manifest's own hash above.\" Replace \"when the study was released\" with \"when the manifest was generated (2026-12-19)\". Add: \"A held file can be checked only if the owner shows it.\"",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A-2",
+     "item": "\"Each is a public edition of a private file: wording scrubbed or fields allow-listed, numbers unchanged. Its `source_sha256` is the hash of the private file it was made from.\"",
+     "finding": "Merges C-2, M-1, B-01. Page shows: in 16 of 32 open entries `source_sha256` equals `sha256`. These are work-ledger, model-run, timeline-review, figures-review, flows-review, github-matrix-sources, github-matrix, matrix-review, cheat-sheet, figures.json and the PNGs F5, F7, F9, F11, F12 and F14. Assumption: equal hashes mean no scrub changed anything. Table 11.2 omits `source_sha256`, so a reader cannot tell a copy from an edited edition. For the other 16 the source hash names a private file no reader can fetch. \"Numbers unchanged\" is the export script's rule (D-032), not something a reader can test. Defence of the status quo: the leak check flagged framing words in only 8 files (D-030). A scrub that finds nothing to change is still a scrub, and the manifest carries both hashes, so nothing is hidden. So I downgrade round 1's P1 to P2: the sentence is imprecise and not false. A reader still cannot see which files were edited. Question from the shop's team: \"Which of the 32 files did you actually change?\"",
+     "fix": "Add an \"Edition\" column to Table 11.2, filled from the manifest: \"identical to the private file\" when sha256 equals source_sha256, otherwise \"edited edition\". Reword: \"16 files are identical to the private file. 16 are edited editions: wording rewritten in neutral words or fields allow-listed (decisions.json, D-035). For an edited file, `source_sha256` names a private file readers cannot fetch. That numbers are unchanged is the export script's rule (D-032).\"",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A-3",
+     "item": "\"The reviewed claims the published reports already state\"; \"its review record\"; the eight *-review.json files listed only as kind \"corpus\" in Table 11.2.",
+     "finding": "From M-2 and part of B-05. D-032 says reviews (R-nnn) are labelled same-model or author, \"never peer review\". The chapter carries no such label. Defence: \"reviewed\" is the ledger's own word, and the claims table may label its reviews (assumption; I could not read that table). Chapter 11 is about where files are, not how they were reviewed. But this chapter is where a reader decides how far to trust timeline-review, model-review, gitops-review, figures-review, flows-review, prototypes-review, matrix-review and closing-review. Next to the words \"reviewed\" and \"review record\", a reader will likely hear independent review. That is an inference. D-032 shows the label was meant to prevent exactly that reading. Question from the shop's team: \"Would a reader of Table 11.2 know every review file is same-model or author review?\"",
+     "fix": "Add one sentence under the tiers: \"Reviews in this ledger are same-model or author reviews (R-nnn). None is peer review (D-032).\" Change \"The reviewed claims\" to \"The claims, each with its review record (same-model or author review)\". Optionally add a \"Review type\" column to the review rows, filled from the R-nnn label.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A-4",
+     "item": "\"this study and 'Where shoppers hesitate' get theirs with the final release\"; \"Each file sits in one of three tiers\"; \"shown in the ledger's claims table on the publications page\"; Table 11.1 counts for the earlier studies.",
+     "finding": "Merges C-3, M-3 and part of B-05. D-030 promises an appendix listing every dataset by tier with a link and sha256, and a page that links the ledger's study view. D-032 puts claims for this study and EURO in edzio-ledger#12 with a release. v0.6.2 is that release and holds none. The sources define no \"final release\". The chapter gives link and hash rows only for this study's 42 files. The other 197 held files appear as counts in Table 11.1. The claims table has no URL, and no study-view link appears. Defence: the chapter says plainly that the claims are missing. The manifest is the full list with hashes, and chapter 11 may be the appendix D-030 meant (assumption). Repeating 197 hashes would bloat the chapter. So the promise is partly kept, and that is why it is P2. The remaining gaps: \"final release\" is an unsourced promise, readers cannot find the claims table, and \"three tiers\" does not match 239 files in two tiers (32 open plus 207 held). D-032 says the intuition record's summary numbers \"appear as claims\", but the chapter does not say they are not yet claims. Question: \"Where is the appendix D-030 promised, and does it hold hashes for the 197 earlier files?\"",
+     "fix": "Write: \"Release 0.6.2 holds 116 claims for 5 studies. It holds none yet for this study or 'Where shoppers hesitate'; they are planned in edzio-ledger#12 (D-032).\" Write: \"The 239 files sit in two tiers, open and held. Claims are listed separately.\" Say that the held entries of the earlier studies are in the manifest only, with hashes. Give the URLs of the claims table and the study view, or say they are not yet live. Say that the intuition record's numbers are in chapter 6 and F12 and are not yet claims.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A-5",
+     "item": "Reasons for holding in Tables 11.1 and 11.3: \"working file in a private repository\"; \"refers to private tickets and a private lens throughout\"; \"the owner's own accounts\" against the closing \"author's own accounts\"; \"public editions are on pequ.dev\".",
+     "finding": "Merges C-4, M-5, B-04 and refutes part of B-04's fix. Page shows: \"working file in a private repository\" is the reason for 3 of this study's 10 held files. Across the manifest it is the reason for 157 of 207, and 23 more add \"public editions are on pequ.dev\". It names where a file lives, not why it is held. Defence: the chapter says the reason is the manifest's own. The owner asked not to expose everything (D-032), so hold-by-default is legitimate. I refute B-04's fix of mapping each reason to one of D-030's three limits. The manifest does not give that mapping, so the chapter would say more than the manifest holds. The same goes for \"could move to open later\": D-032 says that only of the intuition record. What survives: (1) held/007 (\"private tickets … throughout\") looks stale next to D-035(2), which lets ticket references appear in open files, review files included. Its 6 rows suggest a review file (inference). \"Private lens\" is already named in D-030, so the leak risk is low. (2) Two held files say \"owner's own accounts\". The chapter never says which is the intuition record. Inference: held/005 (11 rows = 9 + 2 cases in D-035; its reason cites F12). (3) \"owner\" and \"author\" name the same person. (4) The pequ.dev editions have no URL or hash. Question: \"Why is a working file not open, and who decided?\"",
+     "fix": "Keep the manifest's reasons verbatim, but add a note under Table 11.3: \"'Working file in a private repository' says where the file is, not a rule. The owner asked that not everything be exposed (D-032).\" Name held/005 (sha256 8e023e80510f) as the intuition record behind F12's per-case table (D-035), after the owner confirms. Use \"owner\" throughout. Ask the owner whether held/007 still needs holding after D-035. If not, change it in the next release's manifest, not in the chapter. Link the pequ.dev editions or drop the phrase.",
+     "severity": "P2",
+     "outcome": "upheld"
+    }
+   ]
+  },
+  {
+   "lens": "lilith",
+   "kind": "achiral",
+   "Pi": [
+    0.7,
+    0.1,
+    0.8,
+    1.0,
+    0.9,
+    1.0
+   ],
+   "findings": [
+    {
+     "id": "L-1",
+     "item": "Link rule: \"Open files are served at …/v0.6.2/evidence/ followed by the file's path\". Merges C-1 (first half), M-4 (first part), B-03 (point 1).",
+     "finding": "Three lenses read one fact: every manifest `path` starts with `evidence/`, and the base URL already ends in `/evidence/`. That gives `/evidence/evidence/`. It is one defect, counted three times. The Table 11.2 links are correct, so the prose and the table disagree. Of the round 1 items, this is the only one that breaks a reader's path. Round 1 ranked it P2 (C-1, M-4, B-03). I rank it P1, because the stated rule fails when followed.",
+     "fix": "Write: \"Append the file's `path` from the manifest to https://raw.githubusercontent.com/pequdev/edzio-ledger/v0.6.2/\". Count it once.",
+     "severity": "P1",
+     "outcome": "merged"
+    },
+    {
+     "id": "L-2",
+     "item": "Open data bullet: \"Each is a public edition… wording scrubbed or fields allow-listed… `source_sha256`\". Merges C-2, M-1, B-01.",
+     "finding": "Three lenses report the same observation. In 16 of 32 entries `source_sha256` equals `sha256`, so those files are identical to the private ones. The 16 edited files have a source hash that no reader can check. They also list the same files, and none adds evidence the others lack. B-01 and M-1 rate it P1 and C-2 rates it P2. The text is imprecise rather than false: a byte-identical file is a trivial edition, and the manifest's own note uses the same wording. I rate it P2. Count it once. The point about \"numbers unchanged\" resting on the export script (D-032) is the same observation, not a separate one.",
+     "fix": "Add an \"Edition\" column to Table 11.2 (identical or edited, from source_sha256 versus sha256). Add one sentence: the source hash of an edited file points to a private file, and \"numbers unchanged\" is the export script's rule, not something a reader can check.",
+     "severity": "P2",
+     "outcome": "merged"
+    },
+    {
+     "id": "L-3",
+     "item": "\"A release is never changed once tagged\" and \"the file that existed when the study was released\" (the `date` field). Merges C-1 (second half), M-3 (part), M-4 (part), B-02.",
+     "finding": "Four lenses make one point twice over. The immutability promise is not in D-030, D-032 or D-035. Every `date` is the export date, 2026-12-19. B-02 rates the pair P1, while C-1 and M-4 give the same material P2. The extra P1 comes from counting it as its own finding after other lenses had already raised it as part of a larger one. It is a decoy priority. M-4's remark that held/010 is a draft whose hash can't match the published chapter is a distinct, minor point (P3). It is not part of this group.",
+     "fix": "Say that `date` is the export date and that a changed file shows as a different sha256. Say that corrections are new releases without claiming the tag cannot move. Score it P2 once.",
+     "severity": "P2",
+     "outcome": "merged"
+    },
+    {
+     "id": "L-4",
+     "item": "Promises of D-030 and D-032 the chapter does not keep: data appendix with hashes, study-view link, \"final release\", claims as intuition-record numbers. Merges C-3, M-3, B-05. M-2 overlaps only in B-05's closing sentence.",
+     "finding": "C-3, M-3 and B-05 list the same gaps. They are \"get theirs with the final release\" (the source is edzio-ledger#12), no appendix or hashes for the other 197 held files, no study-view link, and intuition-record numbers not yet claims. They are one finding with four parts. B-05 also repeats the \"reviewed\" label point, which is M-2's. M-2 is distinct (reviews are same-model or author, never peer review, per D-032) and stays upheld as its own item. C-3(d) says \"each file sits in one of three tiers\" overstates, because claims are not files. That is a real but small point, and nobody else raised it. The three lenses share a model, so their agreement is not three confirmations.",
+     "fix": "Give a short \"What release 0.6.2 delivers\" paragraph: 239 files in two tiers, 116 claims for 5 studies, none yet for this study and \"Where shoppers hesitate\". Replace \"final release\" with \"a later release (edzio-ledger#12)\". Add the study-view link, or state that it is not live. Label the review files as same-model or author review. Count the gaps as one P2.",
+     "severity": "P2",
+     "outcome": "merged"
+    },
+    {
+     "id": "L-5",
+     "item": "Reasons for holding and the figures held: \"working file in a private repository\", \"private lens\", F1 and F3, \"owner\" versus \"author\". Merges C-4, C-5, M-5, B-04, and the held-figures part of B-03.",
+     "finding": "Four lenses report one weakness in the Why-held column. Two reasons are vague or reveal too much: \"working file…\" says where a file is, not why, and \"private tickets and a private lens throughout\" is partly outdated by D-035. The F1/F3-might-be-held-figures point appears in C-5, M-5 and B-03, each time as an assumption. The \"owner\" versus \"author\" wording appears in three lenses and is a P3 wording issue, not a reason to hold a file. Two items in the group are distinct. Held/005 is probably the intuition record, by its 11 rows and D-035's 9+2 cases, and the chapter should name it. The pequ.dev editions have no link or hash (M-5, B-03). Do not rank the group higher for being repeated.",
+     "fix": "Name held/005 and its hash as the intuition record. Use one term for the person, \"owner\". Map each reason to a D-030 limit, or say \"held by default (D-032)\". Reword the \"private lens\" reason. Say where F1 and F3 are, or ask the owner. Link the pequ.dev editions, or drop the claim.",
+     "severity": "P2",
+     "outcome": "merged"
+    }
+   ]
+  }
+ ]
+}

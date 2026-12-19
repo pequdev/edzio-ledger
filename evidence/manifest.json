@@ -1,7 +1,7 @@
 {
  "schema": "evidence-manifest/1",
  "generated_at": "2026-12-19",
- "source_commit": "109f658",
+ "source_commit": "c6513ac",
  "licence": {
   "open_data": "CC-BY-4.0",
   "code": "MIT"
@@ -157,10 +157,10 @@
    "tier": "open",
    "kind": "corpus",
    "path": "evidence/piernikowski-method/corpus/decisions.json",
-   "sha256": "a7db9df850d67de490fe8d7011a16ccdbc52f8bcebb88ffca271999fc73951b6",
-   "source_sha256": "3baeb3290df57e5d78077d08719b10fa0dda35523bf7d95e3b5a440095642609",
-   "bytes": 24761,
-   "rows": 48,
+   "sha256": "1ad7e21ad62ae249ec157cc8de24e9bbc2ef459002aa5cee9d42fe27712a0ace",
+   "source_sha256": "90228565808ec656d27d5360b57a044804ea1b63d054e99e299ac6b730effff3",
+   "bytes": 25282,
+   "rows": 49,
    "date": "2026-12-19",
    "licence": "CC-BY-4.0"
   },
@@ -196,9 +196,9 @@
    "tier": "open",
    "kind": "corpus",
    "path": "evidence/piernikowski-method/corpus/gitops-review.json",
-   "sha256": "67b0a57ad463ee079b51a57290faa158f1841352dbd19e8571b2161f41c3ec41",
+   "sha256": "cc240b09a150681a00ca4671fde161e6a20e9495f572b0a6902f1981cdf6d1f6",
    "source_sha256": "b6094931aea526049dbf069b4414d741b6acd255d4fa1341157a9ccf155a9e5d",
-   "bytes": 40959,
+   "bytes": 40935,
    "rows": 6,
    "date": "2026-12-19",
    "licence": "CC-BY-4.0"
@@ -321,6 +321,19 @@
    "licence": "CC-BY-4.0"
   },
   {
+   "id": "piernikowski-method/corpus/data-review.json",
+   "study": "piernikowski-method",
+   "tier": "open",
+   "kind": "corpus",
+   "path": "evidence/piernikowski-method/corpus/data-review.json",
+   "sha256": "05b9a144cc1fa223a5020f815fca09d3ae8318cefc614a47d21a1c07000e1b9e",
+   "source_sha256": "71162ec819c2272f7080c715d10fd1a546a878b654d835afd8a3b7c563abb586",
+   "bytes": 50883,
+   "rows": 6,
+   "date": "2026-12-19",
+   "licence": "CC-BY-4.0"
+  },
+  {
    "id": "piernikowski-method/corpus/cheat-sheet.md",
    "study": "piernikowski-method",
    "tier": "open",
@@ -339,10 +352,36 @@
    "tier": "open",
    "kind": "figure",
    "path": "evidence/piernikowski-method/figures/figures.json",
-   "sha256": "45d9085d09afef7fe1af8ae8354588e1084b69b7d4931f9790a4f1a5c2bc2085",
-   "source_sha256": "45d9085d09afef7fe1af8ae8354588e1084b69b7d4931f9790a4f1a5c2bc2085",
-   "bytes": 10415,
+   "sha256": "4873013970e332531be1641dc37503fc88214f0a7bc5c13d4667be0bafcf22b6",
+   "source_sha256": "4873013970e332531be1641dc37503fc88214f0a7bc5c13d4667be0bafcf22b6",
+   "bytes": 10419,
    "rows": 8,
+   "date": "2026-12-19",
+   "licence": "CC-BY-4.0"
+  },
+  {
+   "id": "piernikowski-method/figures/figures-pl.json",
+   "study": "piernikowski-method",
+   "tier": "open",
+   "kind": "figure",
+   "path": "evidence/piernikowski-method/figures/figures-pl.json",
+   "sha256": "6917e2233473aaf93b3bb49fe9b4c82a0e21fbc2cd5c36850c4790b8d00ceaf4",
+   "source_sha256": "6917e2233473aaf93b3bb49fe9b4c82a0e21fbc2cd5c36850c4790b8d00ceaf4",
+   "bytes": 11323,
+   "rows": 8,
+   "date": "2026-12-19",
+   "licence": "CC-BY-4.0"
+  },
+  {
+   "id": "piernikowski-method/figures/F11-pl.png",
+   "study": "piernikowski-method",
+   "tier": "open",
+   "kind": "figure",
+   "path": "evidence/piernikowski-method/figures/F11-pl.png",
+   "sha256": "36618eb737556cc47392d0ef73131177cb65882a0b15963d59a7880177314eae",
+   "source_sha256": "36618eb737556cc47392d0ef73131177cb65882a0b15963d59a7880177314eae",
+   "bytes": 134035,
+   "rows": null,
    "date": "2026-12-19",
    "licence": "CC-BY-4.0"
   },
@@ -355,6 +394,19 @@
    "sha256": "30a3d54e0ce528b475eddfb8c16313bbeb49a7d1504697f90b5fa29312a8c5c8",
    "source_sha256": "30a3d54e0ce528b475eddfb8c16313bbeb49a7d1504697f90b5fa29312a8c5c8",
    "bytes": 111612,
+   "rows": null,
+   "date": "2026-12-19",
+   "licence": "CC-BY-4.0"
+  },
+  {
+   "id": "piernikowski-method/figures/F12-pl.png",
+   "study": "piernikowski-method",
+   "tier": "open",
+   "kind": "figure",
+   "path": "evidence/piernikowski-method/figures/F12-pl.png",
+   "sha256": "ef2ef8ae67b8fe426ade4212a0c74e194c86831afa7939445a234b8735493713",
+   "source_sha256": "ef2ef8ae67b8fe426ade4212a0c74e194c86831afa7939445a234b8735493713",
+   "bytes": 68158,
    "rows": null,
    "date": "2026-12-19",
    "licence": "CC-BY-4.0"
@@ -373,6 +425,19 @@
    "licence": "CC-BY-4.0"
   },
   {
+   "id": "piernikowski-method/figures/F14-pl.png",
+   "study": "piernikowski-method",
+   "tier": "open",
+   "kind": "figure",
+   "path": "evidence/piernikowski-method/figures/F14-pl.png",
+   "sha256": "d79091ece56008c8b398d5f5c0285a566db3f9ade9fc863aea5531daeb9b90e0",
+   "source_sha256": "d79091ece56008c8b398d5f5c0285a566db3f9ade9fc863aea5531daeb9b90e0",
+   "bytes": 77439,
+   "rows": null,
+   "date": "2026-12-19",
+   "licence": "CC-BY-4.0"
+  },
+  {
    "id": "piernikowski-method/figures/F14.png",
    "study": "piernikowski-method",
    "tier": "open",
@@ -386,14 +451,40 @@
    "licence": "CC-BY-4.0"
   },
   {
+   "id": "piernikowski-method/figures/F5-pl.png",
+   "study": "piernikowski-method",
+   "tier": "open",
+   "kind": "figure",
+   "path": "evidence/piernikowski-method/figures/F5-pl.png",
+   "sha256": "aa01b63d595499ca84369dc2e1a49e8757bcb0cb4a11d4c48158248389ffad57",
+   "source_sha256": "aa01b63d595499ca84369dc2e1a49e8757bcb0cb4a11d4c48158248389ffad57",
+   "bytes": 50384,
+   "rows": null,
+   "date": "2026-12-19",
+   "licence": "CC-BY-4.0"
+  },
+  {
    "id": "piernikowski-method/figures/F5.png",
    "study": "piernikowski-method",
    "tier": "open",
    "kind": "figure",
    "path": "evidence/piernikowski-method/figures/F5.png",
-   "sha256": "5f1bfe75a75cbebf378d65411f7c67ec49a47e2d6a70b17b12e65c2d1012360f",
-   "source_sha256": "5f1bfe75a75cbebf378d65411f7c67ec49a47e2d6a70b17b12e65c2d1012360f",
-   "bytes": 41057,
+   "sha256": "0e9b463cca0f8812840ae23ada270d3c39d7f108f04abba3f4b96f28a84ad39b",
+   "source_sha256": "0e9b463cca0f8812840ae23ada270d3c39d7f108f04abba3f4b96f28a84ad39b",
+   "bytes": 41179,
+   "rows": null,
+   "date": "2026-12-19",
+   "licence": "CC-BY-4.0"
+  },
+  {
+   "id": "piernikowski-method/figures/F7-pl.png",
+   "study": "piernikowski-method",
+   "tier": "open",
+   "kind": "figure",
+   "path": "evidence/piernikowski-method/figures/F7-pl.png",
+   "sha256": "6f44b1142d5af94db6087aa975918df5ab0d9674275df9f1341eabbb4f31e909",
+   "source_sha256": "6f44b1142d5af94db6087aa975918df5ab0d9674275df9f1341eabbb4f31e909",
+   "bytes": 151355,
    "rows": null,
    "date": "2026-12-19",
    "licence": "CC-BY-4.0"
@@ -412,6 +503,19 @@
    "licence": "CC-BY-4.0"
   },
   {
+   "id": "piernikowski-method/figures/F9-pl.png",
+   "study": "piernikowski-method",
+   "tier": "open",
+   "kind": "figure",
+   "path": "evidence/piernikowski-method/figures/F9-pl.png",
+   "sha256": "c8846d45192f2971703df7d92b28bc776cf225778fd4071f409d37053bfb0e8d",
+   "source_sha256": "c8846d45192f2971703df7d92b28bc776cf225778fd4071f409d37053bfb0e8d",
+   "bytes": 65316,
+   "rows": null,
+   "date": "2026-12-19",
+   "licence": "CC-BY-4.0"
+  },
+  {
    "id": "piernikowski-method/figures/F9.png",
    "study": "piernikowski-method",
    "tier": "open",
@@ -420,6 +524,58 @@
    "sha256": "52fcfc779f9f13869fcfd5e44b002483269a1e1f8922f92d04be8097a80828f8",
    "source_sha256": "52fcfc779f9f13869fcfd5e44b002483269a1e1f8922f92d04be8097a80828f8",
    "bytes": 57539,
+   "rows": null,
+   "date": "2026-12-19",
+   "licence": "CC-BY-4.0"
+  },
+  {
+   "id": "piernikowski-method/figures/F1-pl.svg",
+   "study": "piernikowski-method",
+   "tier": "open",
+   "kind": "figure",
+   "path": "evidence/piernikowski-method/figures/F1-pl.svg",
+   "sha256": "3cfb433f499bd8ae595ca8d9345d4c21e97656be97633e0f99b2406aa8b769b4",
+   "source_sha256": "3cfb433f499bd8ae595ca8d9345d4c21e97656be97633e0f99b2406aa8b769b4",
+   "bytes": 22315,
+   "rows": null,
+   "date": "2026-12-19",
+   "licence": "CC-BY-4.0"
+  },
+  {
+   "id": "piernikowski-method/figures/F1.svg",
+   "study": "piernikowski-method",
+   "tier": "open",
+   "kind": "figure",
+   "path": "evidence/piernikowski-method/figures/F1.svg",
+   "sha256": "a32678e050b4ae63bbad1e8eb97f0a040672bfbd675f6829db124ed3e0456e53",
+   "source_sha256": "a32678e050b4ae63bbad1e8eb97f0a040672bfbd675f6829db124ed3e0456e53",
+   "bytes": 22168,
+   "rows": null,
+   "date": "2026-12-19",
+   "licence": "CC-BY-4.0"
+  },
+  {
+   "id": "piernikowski-method/figures/F3-pl.svg",
+   "study": "piernikowski-method",
+   "tier": "open",
+   "kind": "figure",
+   "path": "evidence/piernikowski-method/figures/F3-pl.svg",
+   "sha256": "ba6cfa991159f876254927fe76d161c8eaace3f71bdbe777706754bc0259e937",
+   "source_sha256": "ba6cfa991159f876254927fe76d161c8eaace3f71bdbe777706754bc0259e937",
+   "bytes": 35055,
+   "rows": null,
+   "date": "2026-12-19",
+   "licence": "CC-BY-4.0"
+  },
+  {
+   "id": "piernikowski-method/figures/F3.svg",
+   "study": "piernikowski-method",
+   "tier": "open",
+   "kind": "figure",
+   "path": "evidence/piernikowski-method/figures/F3.svg",
+   "sha256": "e832743962213fc732a5bbd10690b1e2b87f1b4492f8e1f6b0752773e6ba2d32",
+   "source_sha256": "e832743962213fc732a5bbd10690b1e2b87f1b4492f8e1f6b0752773e6ba2d32",
+   "bytes": 34821,
    "rows": null,
    "date": "2026-12-19",
    "licence": "CC-BY-4.0"
@@ -1155,8 +1311,8 @@
    "study": "euro",
    "tier": "held",
    "kind": "document",
-   "sha256": "797fd1adda76bc755bdee800ace4eaf1d9c9ee9b6bbba65204cebd6fad94f9a5",
-   "bytes": 449457,
+   "sha256": "174bcb4830c5b229f705e0768225699e7a7f5ec4fb78d091cc2a4af39892e6cc",
+   "bytes": 449453,
    "rows": null,
    "date": "2026-12-19",
    "reason": "working file in a private repository; public editions are on pequ.dev"
@@ -1254,6 +1410,28 @@
    "study": "euro",
    "tier": "held",
    "kind": "working data",
+   "sha256": "f325f55cd200def9b1fff48d7ff67ccd7cc031486c2b6a462ce7c7f7f9bce0cf",
+   "bytes": 6338,
+   "rows": 27,
+   "date": "2026-12-19",
+   "reason": "working file in a private repository"
+  },
+  {
+   "id": "euro/held/015",
+   "study": "euro",
+   "tier": "held",
+   "kind": "working data",
+   "sha256": "882ab2063f79612dc2b8aa733e23906ef9c8f469e144486cf1db191ab093fd6d",
+   "bytes": 19040,
+   "rows": 27,
+   "date": "2026-12-19",
+   "reason": "working file in a private repository"
+  },
+  {
+   "id": "euro/held/016",
+   "study": "euro",
+   "tier": "held",
+   "kind": "working data",
    "sha256": "9c9cb46169e17333960328edd312fe39c905df8e9f2eb9dac219eb5af90f3a1d",
    "bytes": 2389,
    "rows": 9,
@@ -1261,7 +1439,7 @@
    "reason": "working file in a private repository"
   },
   {
-   "id": "euro/held/015",
+   "id": "euro/held/017",
    "study": "euro",
    "tier": "held",
    "kind": "working data",
@@ -1272,7 +1450,7 @@
    "reason": "working file in a private repository"
   },
   {
-   "id": "euro/held/016",
+   "id": "euro/held/018",
    "study": "euro",
    "tier": "held",
    "kind": "working data",
@@ -1485,8 +1663,8 @@
    "study": "piernikowski-method",
    "tier": "held",
    "kind": "corpus",
-   "sha256": "fd4d40abb11f04031a5aa4512cbc35cceb8a23cc25dd6526669ee69628d79b7b",
-   "bytes": 36760,
+   "sha256": "f2d87c44f606368578a38dbf25edd43f4a9f616aeee1ee4e3254b1907d2d2a02",
+   "bytes": 36954,
    "rows": null,
    "date": "2026-12-19",
    "reason": "working file in a private repository"
@@ -1528,31 +1706,9 @@
    "id": "piernikowski-method/held/008",
    "study": "piernikowski-method",
    "tier": "held",
-   "kind": "figure",
-   "sha256": "a32678e050b4ae63bbad1e8eb97f0a040672bfbd675f6829db124ed3e0456e53",
-   "bytes": 22168,
-   "rows": null,
-   "date": "2026-12-19",
-   "reason": "working file in a private repository"
-  },
-  {
-   "id": "piernikowski-method/held/009",
-   "study": "piernikowski-method",
-   "tier": "held",
-   "kind": "figure",
-   "sha256": "e832743962213fc732a5bbd10690b1e2b87f1b4492f8e1f6b0752773e6ba2d32",
-   "bytes": 34821,
-   "rows": null,
-   "date": "2026-12-19",
-   "reason": "working file in a private repository"
-  },
-  {
-   "id": "piernikowski-method/held/010",
-   "study": "piernikowski-method",
-   "tier": "held",
    "kind": "draft",
-   "sha256": "ae66a4442a316a1eab378fba2a90c7adc6905adb2020e73b7f00b4361bb23635",
-   "bytes": 44243,
+   "sha256": "29efe7c74c4c3783b5fe711ea01f3d85094a61f072f4326b97cbea4d8c8f8724",
+   "bytes": 65714,
    "rows": null,
    "date": "2026-12-19",
    "reason": "draft; the published edition replaces it"
