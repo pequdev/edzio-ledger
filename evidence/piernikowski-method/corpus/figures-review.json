@@ -1,0 +1,322 @@
+{
+ "study": "piernikowski-method",
+ "generated_at": "2026-12-19",
+ "model": "sonnet, one model in six roles: not independent",
+ "note": "Review of the minimum-release figures (R-007). Proposals for the owner.",
+ "items": [
+  {
+   "lens": "casper",
+   "kind": "magi",
+   "Pi": [
+    0.05,
+    0.98,
+    0.02,
+    0.1,
+    0.05,
+    0.0
+   ],
+   "findings": [
+    {
+     "id": "C-1",
+     "item": "F14 Team graph: overload by routing policy",
+     "finding": "What the page shows: a bar chart in which 'by declared capacity' has the lowest mean (0.17). Its 90% band is 0 to 1.01, and that overlaps every other policy. The bands for random (0 to 2.8), round-robin (0 to 1.34) and both by-kind rows (0 to 1.82 and 0.14 to 1.75) overlap too. The caption gives means only and leaves the bands out. The label says 'the win holds by construction'. The source excerpt (team_graph_circularity, R-005) says something stronger. Matched routing places tickets by spare capacity, which is the quantity overload measures. So the win 'is a check that the code does what it says, not a finding'. A reader who sees a ranked bar chart will take it as a result about routing policies. Inference: the label wording is jargon, and a screen-reader user who gets only alt and caption sees no circularity warning.",
+     "fix": "Reword the label to: 'synthetic simulation; declared-capacity routing places by the quantity overload measures, so its lead is circular (R-005) and is not a finding'. Add 'bands overlap; 90% band shown' to the caption. Draw the bands as error bars. Put 'circular check' in the alt. Optionally re-title the chart as 'Code check' rather than a ranking.",
+     "severity": "P2"
+    },
+    {
+     "id": "C-2",
+     "item": "F1 The decision loop",
+     "finding": "The label says 'process as run from D-013'. The cited source is a plan document (docs/research-piernikowski-method-plan.md, GitOps section, D-029), and D-029 comes after the D-008 to D-015 window the label names. F3 is honestly labelled 'as planned', so the two flows use different standards. The F11 label records '1 prospective outcome'. So the closed loop (Score → First judgement) has at most one scored pass. Yet the diagram draws it as a routine cycle. The 'Work in Git: branch, commit, PR' and 'Check date' steps may also be planned rather than run. Separately, the decision diamond has one outgoing edge. It shows no accept, reject or modify branch, although the method says ACHIRAL attacks are applied 'only after his decision'. Assumption: the plan source does not show the Git step as run.",
+     "fix": "Change the label to something like 'process as designed (D-008 to D-015, GitOps step D-029); the score step has run once (1 prospective outcome)'. Mark the Git and Score nodes as planned or once-run. Add labelled exits to the decision node (accept, reject, modify). The change uses only the F11 label and the source note.",
+     "severity": "P2"
+    },
+    {
+     "id": "C-3",
+     "item": "F7 Methods against five criteria",
+     "finding": "The table columns are C1 to C5 with no criterion names. Only C1 is identified, and only indirectly: the caption says '0 for evidence of effect' and the label says 'C1 mechanical'. A reader cannot tell what C2 to C5 measure. The totals add one mechanical criterion to four same-model estimates. The band cut-offs (11 'top', 9 'middle', 7 'low') are not stated. Four families tie at 9, including the proposed method, which the same model helped design. Its 3, 3 on C2 and C3 are self-ratings. The sums also treat 0 to 3 ordinal scores as additive. The arithmetic checks out: all nine totals match their rows. The alt text ('scored on five criteria') carries no estimate caveat, so the honesty label is lost for anyone who skips it. Family IDs F1 to F8 also collide with figure IDs F1, F3, F5 and F7. 'F5 Scaled agile' next to Figure F5 is confusing.",
+     "fix": "Name C1 to C5 in the column headers from corpus/methods.json. State the band rule beside the table. Add 'C2 to C5 same-model estimates; the proposed method is self-rated' to the alt. Show C1 apart from the sum, or give a total for C2 to C5 only. Rename the families, for example MF1 to MF8, so they don't clash with figure IDs.",
+     "severity": "P2"
+    },
+    {
+     "id": "C-4",
+     "item": "F11 The operator weight",
+     "finding": "Neither the title, alt, caption nor table says what the 'weight' weights. The source excerpt (model_honesty) says it is 'a planning aid for one operator's own decisions, never a score of a person'. Without a definition, 'operator weight' reads as a rating of a person. The band is 0 to 0.68 on a scale that appears to run 0 to 1, so it is nearly uninformative. A dot chart makes the point values (0.26 to 0.40) look precise. The Monte Carlo median of 0.38 sits at the top of the grid. It is above all but one grid value (0.40) and above the mid-regularity values 0.35 and 0.30. The page does not explain why. Assumption: the draws use a wider regularity prior. The alt lacks 'model output, synthetic draws'. The grid rows (regularity × proxy) share one axis with the MC rows, which suggests they are comparable estimates.",
+     "fix": "Add one defining sentence to the caption and alt: 'a planning weight for one operator's decisions, not a score of a person'. Say 'band covers 0 to 0.68, nearly the full range' in the caption. Plot the 6 grid points apart from the MC median and band, with the proxy and regularity labelled. Add 'model output, same-model, 1 prospective outcome' to the alt. Note why the median is above the grid values.",
+     "severity": "P2"
+    },
+    {
+     "id": "C-5",
+     "item": "F3 Programme as a graph of tickets (and F1): no text equivalent",
+     "finding": "The F3 caption says the root epic 'splits into lens, work ledger, model, publication, AI search...'. The Mermaid definition has no edge E → P (BRO-303). Publication is reached only through L, W, M, X, F and R. The caption also says the nodes 'feed the publication, page and ledger'. But S (BRO-304) feeds only O2, and G (BRO-305) feeds only M. Both Mermaid figures (F1, F3) have an alt and caption but no data table or edge list, while every chart has one. Reading the diagram's structure therefore depends on the rendered image alone, and the structure is the point of F3. Colour or layout carries no stated meaning, but the edge directions are not conveyed anywhere in text.",
+     "fix": "Correct the caption to match the definition: 'eight tickets hang from the root epic; publication (BRO-303) depends on lens, ledger, model, GitHub matrix, flows and prototypes'. Or add the edge E → P if it was intended. Add a short 'from → to' edge table under each flow, generated from the Mermaid text so the two cannot drift apart.",
+     "severity": "P3"
+    }
+   ]
+  },
+  {
+   "lens": "melchior",
+   "kind": "magi",
+   "Pi": [
+    0.15,
+    0.85,
+    0.2,
+    0.4,
+    0.25,
+    -0.3
+   ],
+   "findings": [
+    {
+     "id": "M-1",
+     "item": "F7 Methods against five criteria",
+     "finding": "The heat map reads as a ranking, but it is weaker than it looks. (1) The table headers are C1 to C5 with no criterion names. The caption calls C1 'evidence of effect', but the table never says so. (2) The totals add one mechanical column (C1) to four same-model estimates (C2 to C5), and the proposed method is scored by the same model that built it. The disclosure sits only in the small label. (3) The band names (top, middle, low) have no stated rule. 'Middle' hides a four-way tie at 9. (4) Family codes F1, F2, F3, F5, F6, F7 and F8 collide with figure IDs F1, F3, F5, F7 in this same set. 'F7' can mean the figure or 'Sense-making and organisation design'.",
+     "fix": "Put the criterion names in the column headers and the caption. Write 'same-model estimate' in the caption itself, not only in the label. Show C1 apart from the C2 to C5 sum, or drop the totals. State the band rule, or say that 9 ties across four rows. Rename the families with a different prefix (for example 'Family A to H', or use the method names), so they cannot be mistaken for figure IDs.",
+     "severity": "P2"
+    },
+    {
+     "id": "M-2",
+     "item": "F14 Team graph: overload by routing policy",
+     "finding": "The bar chart ranks routing policies and puts 'by declared capacity 0.17' first. The source excerpt says this win is circular: matched routing places tickets by the quantity that overload measures, so it checks the code and is not a finding. That caveat is only in the small label. The title and caption do not say 'synthetic'. The 90% bands overlap heavily: all five start at or near 0, and 'by declared capacity' spans 0 to 1.01 while round-robin spans 0 to 1.34. A bar chart without bands makes the gaps look decisive. 'Overload' is also undefined.",
+     "fix": "Open the caption with 'Synthetic check of the code, not a finding'. Add 'synthetic' to the title. Draw the 90% bands on the chart. Add one sentence that the bands overlap and that the low value for declared capacity follows from how the simulation is built. Define 'overload' in one line.",
+     "severity": "P2"
+    },
+    {
+     "id": "M-3",
+     "item": "F1 The decision loop",
+     "finding": "The label says 'process as run from D-013'. The source is a plan document (GitOps section, D-029). F11's label says the model has only '1 prospective outcome'. The closed loop 'Score: hit or miss' back to 'First judgement' therefore shows a cycle that has run about once, and it reads as an established routine. Compare F3, which is honestly labelled 'as planned'. The box text 'same-model MAGI and ACHIRAL' uses internal jargon that a reader outside the study cannot decode. The alt names only the endpoints and not the steps.",
+     "fix": "Change the label to 'process as designed in D-013; scored once so far (see F11)', or give the number of completed loops from the decision log. Replace the jargon with 'Model proposal (one model in several roles: MAGI lenses and ACHIRAL attacks)', or gloss it in the caption. Make the alt list the steps: ticket, first judgement before the model answers, model proposal, owner decision, log, work in Git and dated check, score, back to judgement.",
+     "severity": "P2"
+    },
+    {
+     "id": "M-4",
+     "item": "F3 The programme as a graph of tickets",
+     "finding": "The caption does not match the graph. It says the root epic splits into 'lens, work ledger, model, publication, ...'. In the diagram the root epic has no edge to BRO-303 publication. It has eight children, and publication is reached through the other branches. The caption also says all branches 'feed the publication'. The team graph feeds the model (G --> M), not the publication. AI search feeds only the page (S --> O2). The alt, 'Graph of the programme tickets feeding the publication', does not describe this structure. A screen-reader user gets none of the dependencies.",
+     "fix": "Fix the caption to match the diagram: 'The root epic has eight branches. Lens, work ledger, model, GitHub matrix, flows and prototypes feed the publication (BRO-303). The team graph feeds the model. AI search feeds the page.' Name the three outputs. Alternatively, add the missing edge to the diagram. Give the alt the same edge list.",
+     "severity": "P2"
+    },
+    {
+     "id": "M-5",
+     "item": "F11 The operator weight",
+     "finding": "The title 'The operator weight' never says what is weighted. Next to a person-like noun, a number such as 0.38 can read as a rating of the operator. The model note says it is a planning aid and never a score of a person, but that is not on the figure. The terms 'regularity' and 'retrospective prior, 1 prospective outcome' are jargon. The Monte Carlo band of 0 to 0.68 includes zero, so the data do not rule out no weight at all. The caption does not say this. The six grid points (0.26 to 0.40) sit in the same dot chart as the median. They look like repeated measurements, but they are scenario inputs.",
+     "fix": "Retitle it 'Planning weight for one operator's decisions (model output, not a score of a person)'. Say in the caption that the band includes 0. Define 'regularity' in one line (the declared value that was varied). Draw the six scenarios apart from the Monte Carlo median and band. Say that the figure rests on one prospective outcome.",
+     "severity": "P2"
+    }
+   ]
+  },
+  {
+   "lens": "balthasar",
+   "kind": "magi",
+   "Pi": [
+    0.1,
+    0.9,
+    0.1,
+    0.0,
+    0.1,
+    0.0
+   ],
+   "findings": [
+    {
+     "id": "B-01",
+     "item": "F1 The decision loop",
+     "finding": "The label says \"process as run from D-013\". The source is docs/research-piernikowski-method-plan.md (a plan document, D-029). F11's label says there is only \"1 prospective outcome\". So the Check date → Score: hit or miss → First judgement edges may have run once at most. The flow draws them as a routine cycle. A reader will take a designed loop for an operating one. Assumption: I have not seen the decision log. Open question: how many tickets have both a first judgement written before the model answered and a scored check date? Cheapest test: one query over corpus/decisions.json counting records with a dated check and a recorded hit or miss.",
+     "fix": "Use only the figure data. Change the label to \"loop as designed (plan, D-029); steps up to the owner's decision as run; scoring run once so far (see F11)\". Draw the Check date, Score and Score → First judgement edges dashed in Mermaid (-.->) and say so in the caption. If the count shows the loop did run repeatedly, keep \"as run\" and cite the count in the label.",
+     "severity": "P2",
+     "outcome": "unresolved"
+    },
+    {
+     "id": "B-02",
+     "item": "F14 Team graph: overload by routing policy",
+     "finding": "The chart form overstates a result that holds by construction. The excerpt says matched routing places tickets by spare capacity, the same quantity overload measures. The bars rank \"by declared capacity\" first at 0.17. That disclosure sits only in the label. The caption and alt text give no sign of it, and the alt gives no values. The table's 90% bands overlap across all five policies, and every lower bound is 0 or near it (0.14 for by kind, least entropy). A bar of means without bands reads as a clear ranking. The table also shows round-robin (0.53) beating both by-kind policies (0.78, 0.83), which the caption does not discuss. The by-kind and round-robin contrast is the only comparison here that is not tautological. Whether it is robust is untested. Cheapest test: rerun with more seeds, or report the paired difference per draw.",
+     "fix": "Open the caption with \"Code check, not a finding: matched routing optimises the quantity overload measures (R-005).\" Draw the 90% bands as error bars. Put the values and ordering in the alt text (random 1.19 … declared capacity 0.17). Keep the \"declared capacity\" bar in a muted style and add a direct text label, not colour alone. Add a sentence that bands overlap, so only random versus declared capacity is clearly separated (random's lower bound 0 vs 0 to 1.01 still overlaps, so even that is weak).",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "B-03",
+     "item": "F7 Methods against five criteria",
+     "finding": "The heat map and its Total and Band columns turn 0–3 ordinal estimates into a ranking. C1 is mechanical. C2 to C5 are \"median of three lenses\" from one model in six roles, and that model also helped build the proposed method (M) it scores. The caption carries no same-model warning; only the label does. Totals add a mechanical criterion to estimated ones. Bands cut at 11, 9 and 7, so a one-point change from a single lens can move a family between bands. M's 9 is tied with three other families, and its 0 on C1 sits beside a self-scored 3 on both C2 and C3. The table does not name C1–C5, so the reader cannot tell what \"evidence of effect\" refers to. The family codes F1, F2, F3, F5 and F7 (for example \"F6 Plan-driven governance\") also reuse the figure IDs. Counterexample to test: would a different model, or a human rater, put M in the same band? Cheapest test: have a second rater score only C2 and C3 for M and the top family.",
+     "fix": "Add the criterion names to the table header or caption. Show per-criterion cells and drop or de-emphasise Total and Band. If they stay, say \"ordinal sum of estimates; one-point differences are within rater noise\" and show ties as ties. Put \"same-model estimates\" in the first clause of the caption. Rename family codes (for example M-1…M-8) so they do not collide with figure IDs. Give the heat map's cell values as numbers, not colour alone.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "B-04",
+     "item": "F11 The operator weight",
+     "finding": "The dot chart puts six tight proxy points (0.26–0.40) beside a 90% band of 0 to 0.68. The band is about 1.7 times wider than the proxy spread and includes 0. The data cannot separate this weight from no weight. The caption leads with the tidy range, and \"retrospective prior, 1 prospective outcome\" sits only in the label. The six points vary a declared input (regularity 0.3/0.5/0.7) and two proxies. They are a sensitivity grid, not independent estimates, so their agreement is not corroboration. The title \"The operator weight\" can read as a measurement of a person, which the model_honesty note rules out (§ 10.4, § 10.8). Question for the owner: would a reader act on 0.38 if shown 0 to 0.68 first?",
+     "fix": "Reorder the caption: \"90% band 0 to 0.68 (Monte Carlo, 20,000 synthetic draws); median 0.38; six sensitivity points 0.26–0.40\". Rename the title \"Planning weight for one operator's decisions (model output)\". Move \"1 prospective outcome\" into the caption. Draw the band as the widest, most prominent element. Say in the alt text that the band includes 0.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "B-05",
+     "item": "F3 The programme as a graph of tickets (and F1 as well)",
+     "finding": "The caption says the root epic \"splits into … publication\". The Mermaid has no edge E → P. Publication (BRO-303) is reached only through L, W, M, X, F and R. Team graph (G) feeds M, not P, and AI search (S) feeds only the page output. The caption's list and the arrows disagree. The alt text (\"Graph of the programme tickets feeding the publication\") gives no structure. Neither Mermaid figure has a data table, though the brief requires one for each figure. Ticket IDs (BRO-300 to BRO-309) and the source's issue numbers (#441 to #455) are two schemes with no mapping on the figure. The label \"as planned\" is correct but invisible to a quick reader.",
+     "fix": "Fix the caption to match the edges, for example \"the root epic splits into eight tickets; six feed the publication, the team graph feeds the model, and AI search feeds the page\". Add an edge-list table for F3 and F1 (From, To, Meaning) built from the definitions. Expand the alt text to name the two exceptions. Add the BRO to issue mapping to the source line.",
+     "severity": "P2",
+     "outcome": "upheld"
+    }
+   ]
+  },
+  {
+   "lens": "samael",
+   "kind": "achiral",
+   "Pi": [
+    0.85,
+    0.3,
+    0.9,
+    0.95,
+    0.8,
+    0.85
+   ],
+   "findings": [
+    {
+     "id": "S-1",
+     "item": "F14 Team graph: overload by routing policy (attacks C-1, M-2, B-02)",
+     "finding": "Strongest artefact explanation: the chart is a by-product of the simulation set-up, and the bands may be a seed or clipping effect. Result: the core finding stands. The team_graph_circularity note (R-005) says the declared-capacity lead holds by construction, so no capture choice explains it away. Two parts of Round 1 do not hold up. (1) C-1, M-2 and B-02 say the bands are 'not drawn'. Only figures.json is in evidence. The record has no image field for F14, so what the PNG shows cannot be judged. Whether the bands are drawn is unresolved. The caption and alt omit the circularity and the bands, and that is visible in the text. (2) 'Bands overlap, so no difference' is itself weak. The bands are marginal. Draws that share a seed could still give a clear paired difference. The lower bounds of 0 on four of five rows suggest overload is floored at 0. That makes the band lopsided. The table also gives no draw count for F14, though F11 gives 20,000. The one non-circular contrast is round-robin 0.53 against by-kind 0.78 and 0.83. It is untested.",
+     "fix": "Put 'Code check, not a finding (R-005)' at the start of the caption and in the alt. Give the five means in the alt. State the number of draws, and say the overload floor is 0. Add an image path for F14 to the record. Report the paired difference for round-robin versus by-kind, or drop the ranking language.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S-2",
+     "item": "F1 The decision loop (attacks C-2, M-3, B-01)",
+     "finding": "Strongest artefact explanation: the 'ran once' reading comes from reading two labels together, not from the figure. F11's '1 prospective outcome' counts the weight model's test. It does not necessarily count scored loop passes. The plan source (docs/research-piernikowski-method-plan.md, D-029) may also record steps as run. Evidence does not rule this out, and it does not confirm it. How many loops had a first judgement before the model answered, a dated check and a recorded hit or miss is unresolved without a count from corpus/decisions.json. Part of C-2 is not an artefact. The Mermaid definition shows the decision diamond D with one exit (D --> L). It shows no accept, reject or modify branch. The label cites a plan document as 'as run'. F3 uses 'as planned'. The two flows use different standards.",
+     "fix": "Count the records with a check date and a recorded hit or miss, and put the number in the label. If the count is 1 or very low, relabel the figure 'as designed; scored N times'. Draw Check date, Score and the return edge dashed. Add labelled exits from D. Make the alt list the steps.",
+     "severity": "P2",
+     "outcome": "unresolved"
+    },
+    {
+     "id": "S-3",
+     "item": "F11 The operator weight (attacks C-4, M-5, B-04)",
+     "finding": "Strongest artefact explanation: the band's lower bound of 0 is probably a clip at the floor of a 0-to-1 weight. It does not show that 'no weight' is a likely value. The median 0.38 above the grid points (0.26 to 0.40) is probably because the draws vary regularity under a prior. The grid fixes it at 0.3, 0.5 or 0.7. Neither explanation is stated on the figure. A reader sees a tight dot cluster beside a band of 0 to 0.68 and takes the cluster as the estimate. Not an artefact: the six grid rows are scenarios, not repeat measurements. The title does not say what is weighted, and the model_honesty note rules out a score of a person. B-04 has an arithmetic slip. The band (0.68) is about 4.9 times the grid spread (0.14), not 1.7. The 1.7 is 0.68 divided by 0.40. The conclusion that the band dominates is stronger than B-04 said. The record also has no image field for F11, so the plotted form is unverified.",
+     "fix": "Retitle: 'Planning weight for one operator's decisions (model output, not a score of a person)'. Put in the caption: 'band 0 to 0.68, 20,000 synthetic draws, floored at 0; median 0.38; six scenario points 0.26 to 0.40'. Move '1 prospective outcome' from the label into the caption. Plot the scenarios apart from the median and band. Say in the alt text that the band reaches 0.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S-4",
+     "item": "F7 Methods against five criteria (attacks C-3, M-1, B-03)",
+     "finding": "Strongest artefact explanation: criterion names, band rules and same-model warnings may sit in the rendered heat map axes. The record has no image field for F7, so that cannot be checked. This does not rescue the text. A reader who gets the caption, alt and table sees only C1 to C5 with no names. I checked the arithmetic. All nine totals match their rows. The bands read 11 top, 9 middle, 7 low, and four families tie at 9, including the proposed method M. M's 3, 3 on C2 and C3 come from the same model that helped build it. A median of three lenses from one model is not three raters. The alt and caption carry no estimate warning. The family codes F1, F2, F3, F5, F6, F7 and F8 clash with figure IDs F1, F3, F5 and F7. This holds whatever the capture.",
+     "fix": "Name C1 to C5 in the table header from corpus/methods.json. Open the caption with 'same-model estimates for C2 to C5; C1 mechanical; the proposed method is self-rated'. State the band cut-offs and mark the four-way tie. Show C1 apart from the C2 to C5 sum. Rename the families, for example MF1 to MF8. Add an image path for F7.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S-5",
+     "item": "F3 The programme as a graph of tickets, and F1 (attacks C-5, M-4, B-05)",
+     "finding": "Artefact explanation tried: Mermaid layout or a rendering drop could hide an edge. This is ruled out. The definition text itself has no E --> P edge. The root epic E has eight children (L, W, M, G, X, F, R, S). The caption lists nine, including publication. G feeds only M. S feeds only O2. The caption says all of them 'feed the publication, page and ledger'. This is a text mismatch that no capture setting changes. The scope requires a data table for each figure. F1 and F3 have none, so edge directions exist only in the render. Ticket IDs BRO-300 to BRO-309 and issue numbers #441 to #455 have no mapping on the figure.",
+     "fix": "Rewrite the caption from the definition: 'eight tickets hang from the root epic; lens, ledger, model, GitHub matrix, flows and prototypes feed the publication; the team graph feeds the model; AI search feeds the page'. Or add E --> P if intended. Generate a From, To edge table from the Mermaid text for F1 and F3. Put the exceptions in the alt.",
+     "severity": "P2",
+     "outcome": "upheld"
+    }
+   ]
+  },
+  {
+   "lens": "asmodeus",
+   "kind": "achiral",
+   "Pi": [
+    0.95,
+    0.2,
+    0.95,
+    0.9,
+    0.95,
+    -0.9
+   ],
+   "findings": [
+    {
+     "id": "A-1",
+     "item": "F14 Team graph: overload by routing policy (attacks C-1, M-2, B-02)",
+     "finding": "Outcome: upheld, narrowed. Case for the status quo: the label already says 'synthetic simulation; the win holds by construction'. The table gives all five 90% bands. The figure is a code check, and the label says so. The shop would add that the chart is there to show the simulation runs. Remaining risk, from figures.json: a ranked bar chart reads as a result, the caption gives means only, and the bands (0 to 1.01 against 0 to 2.8) all overlap. The alt gives no values. Round 1 missed one thing. The only non-circular contrast is round-robin 0.53 against by-kind 0.78 and 0.83. The caption is silent on it, and the bands overlap there too. So it is not a finding either. Hardest question for the team: 'If the win holds by construction, why is it a figure and not a test in the repository?'",
+     "fix": "Keep the figure. Put 'code check, not a finding (R-005)' first in the caption and 'synthetic' in the title. Draw the bands from the table as error bars. State in the caption that all bands overlap. Do not claim a policy ranking beyond that. Give the five means in the alt.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A-2",
+     "item": "F3 and F1: caption disagrees with the diagram, and no table for either flow (merges C-5, M-4, B-05)",
+     "finding": "Outcome: upheld. Case for the status quo: the root epic is the parent of the publication ticket in the tracker, so 'splits into ... publication' may be true as hierarchy. The Mermaid shows dependencies, and the label says 'as planned'. Even so, the F3 caption lists nine items under the epic and the definition has eight edges from E. There is no E --> P edge. G feeds M, not P. S feeds only O2. The caption says all of them 'feed the publication'. That is a mismatch inside one figure. Also, the scope asks for alt, caption, data table and label on each figure. F1 and F3 have no table, and their alt is one line. For these two figures the alt is the only text equivalent of the structure. Hardest question: 'Is the diagram a hierarchy or a dependency graph? You show one and the caption says the other.'",
+     "fix": "Fix the caption to the edges: eight branches; six feed the publication (BRO-303); the team graph feeds the model; AI search feeds the page. Or add E --> P if intended. Add a from-to edge table under F1 and F3, generated from the Mermaid text. Add the BRO-to-issue number mapping to the source line.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A-3",
+     "item": "F7 Methods against five criteria (attacks C-3, M-1, B-03)",
+     "finding": "Outcome: upheld on criterion names and ID clash. Refuted on the claim that the self-rating inflates the proposed method. Case for the status quo: the label says 'C1 mechanical; C2 to C5 same-model estimates'. The methods note says 'median of three lenses'. The proposed method M totals 9, tied with three families and below plan-driven governance (11). Its C1 is 0. The figure does not flatter M. It states M's weakness in the caption. Round 1 overstated the bias risk. Still true from the table: columns C1 to C5 have no names, so a reader cannot say what is scored. The band cut-offs are unstated. Family codes F1, F2, F3, F5, F6, F7 and F8 clash with figure IDs. M also scores 3 on C2 and C3, the column maxima, and those are its own estimates. Hardest question: 'What does C3 measure, and who scored it?' All nine totals check out against the rows.",
+     "fix": "Put C1 to C5 names in the column headers from corpus/methods.json. State the band rule (11 top, 9 middle, 7 low) beside the table. Put 'same-model estimates' in the caption. Rename family codes (for example MF1 to MF8). Show ties as ties. Do not drop the totals. They are what makes the caption's claim checkable.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A-4",
+     "item": "F1 The decision loop (attacks C-2, M-3, B-01)",
+     "finding": "Outcome: unresolved. Case for the status quo: 'process as run from D-013' can be true. D-013 is when the loop started. The GitOps section (D-029) is a later write-up of steps that were already in use. The first four steps (judgement before the model, proposal, owner decision, log) match 39 logged records in F5. Round 1 inferred 'scored once' from F11's '1 prospective outcome'. That count is about the weight model, not the loop. It is a different quantity, so the inference is weak. Check dates may simply not have fallen due yet. What the page does not show: how many loops have a scored check. Two points hold on the evidence. The decision diamond has one exit and no accept, reject or modify branch. F3 uses 'as planned' while F1 uses 'as run', so the two flows use different standards without saying why. Hardest question: 'How many of your tickets have a first judgement and a scored check date?'",
+     "fix": "Do not relabel until the count is known. Count records in corpus/decisions.json that have a first judgement, a check date and a hit-or-miss outcome. Put the count in the label ('scored N times'). If N is 0 or 1, change 'as run' to 'as designed' and dash the Check date, Score and return edges. Add accept, reject and modify exits to the diamond.",
+     "severity": "P2",
+     "outcome": "unresolved"
+    },
+    {
+     "id": "A-5",
+     "item": "F11 The operator weight (attacks C-4, M-5, B-04)",
+     "finding": "Outcome: upheld on the missing definition. Refuted on two round-1 points. Case for the status quo: the band 0 to 0.68 is in both the caption and the table, so the figure does not hide its width. The label says 'model output from proxies; retrospective prior, 1 prospective outcome'. Refuted: C-4 says the median 0.38 is unexplained. It lies inside the grid range 0.26 to 0.40 and above five of six grid values, so nothing needs explaining. B-04 says the band is 1.7 times the proxy spread. The spread is 0.14 (0.26 to 0.40) and the band is 0.68, about 4.9 times. B-04 seems to have compared the band with the maximum 0.40, not the spread. The band touching 0 may also be a floor at zero, so 'includes no weight' is an inference, not a shown fact (assumption). What stands: the title 'The operator weight' names no object. Next to a person-like noun, 0.38 can read as a rating of a person. The model_honesty note rules that out (§ 10.4, § 10.8), and it is not on the figure. The six grid dots are scenario inputs, not repeated measurements. Hardest question: 'Weight of what, and for whom?'",
+     "fix": "Retitle: 'Planning weight for one operator's decisions (model output, not a score of a person)'. Add that sentence to the caption and alt. Draw the six scenarios apart from the Monte Carlo median and band. Say in the caption that the band is wide relative to the spread of the scenarios. Do not state a ratio.",
+     "severity": "P2",
+     "outcome": "upheld"
+    }
+   ]
+  },
+  {
+   "lens": "lilith",
+   "kind": "achiral",
+   "Pi": [
+    0.7,
+    0.1,
+    0.8,
+    1.0,
+    0.9,
+    1.0
+   ],
+   "findings": [
+    {
+     "id": "L-1",
+     "item": "F14 Team graph: overload by routing policy",
+     "finding": "C-1, M-2 and B-02 are one finding, not three. Each says the same things. The 'declared capacity' lead (0.17) is circular (R-005). The caveat sits only in the label. The 90% bands overlap. The caption and alt omit the caveat. Count it once. Only B-02 adds a distinct point: round-robin (0.53) beats both by-kind policies (0.78, 0.83). That point is not circular and the caption ignores it. Keep it as a sub-note, not a second finding. All three read the same label, the same table and the same excerpt, so their agreement is not independent corroboration.",
+     "fix": "Treat it as one P2. Fix: open the caption with 'Code check, not a finding (R-005)'. Add 'synthetic' to the title. Draw the 90% bands. Put the values and the circularity note in the alt. Optionally add one line on round-robin vs by-kind.",
+     "severity": "P2",
+     "outcome": "merged"
+    },
+    {
+     "id": "L-2",
+     "item": "F1 The decision loop",
+     "finding": "C-2, M-3 and B-01 are one finding. The label says 'process as run' but the source is a plan (D-029), and F11 records 1 prospective outcome, so the Score → First judgement loop has run about once. The three lenses cite the same two strings, the F1 label and the F11 label, so they are one reading. C-2 adds one distinct point: the decision diamond has a single outgoing edge. That is a separate diagram defect, but it is minor. B-01 correctly marks the loop count as unresolved. It needs the decision log, which is not in this evidence.",
+     "fix": "Count once as P2. Change the label to 'process as designed; scoring run once (see F11)'. Draw the Check, Score and loop-back edges dashed. Add accept, reject and modify exits to the decision node. Verify the loop count against corpus/decisions.json before keeping 'as run'.",
+     "severity": "P2",
+     "outcome": "merged"
+    },
+    {
+     "id": "L-3",
+     "item": "F7 Methods against five criteria",
+     "finding": "C-3, M-1 and B-03 are one finding. The headers C1 to C5 are unnamed. Totals add a mechanical score to same-model estimates. The proposed method is self-scored. The band rule is not stated. There is a four-way tie at 9. Family codes F1 to F8 collide with figure IDs. The ID collision is a P3 cosmetic issue that all three lenses repeat, which inflates its weight. It is not a separate priority. The arithmetic is correct: all nine totals match their rows.",
+     "fix": "Count once as P2. Name C1 to C5 in the headers. Put 'same-model estimates; proposed method self-rated' in the caption and alt. State the band rule and show ties as ties. Show C1 apart from the sum. Rename the family codes, for example MF1 to MF8.",
+     "severity": "P2",
+     "outcome": "merged"
+    },
+    {
+     "id": "L-4",
+     "item": "F3 The programme as a graph of tickets (also F1 table gap)",
+     "finding": "C-5, M-4 and B-05 are one finding. The caption says the root epic splits into 'publication' and that all branches feed it. The Mermaid has no E → P edge. G feeds M, and S feeds only O2. Both flows lack an edge table. The three lenses report identical edges and so count one defect three times. C-5 rated it P3, and M-4 and B-05 rated it P2. The 'no data table' gap applies to F1 and F3 together. Do not list it as a separate item.",
+     "fix": "Count once as P2. Fix the caption to match the edges: six branches feed publication, G feeds the model, S feeds the page. Or add the missing edge. Add a from → to edge table for F1 and F3, generated from the Mermaid text. Expand the alt to name the exceptions.",
+     "severity": "P2",
+     "outcome": "merged"
+    },
+    {
+     "id": "L-5",
+     "item": "F11 The operator weight",
+     "finding": "C-4, M-5 and B-04 are one finding. The title does not say what is weighted, so it can read as a rating of a person. The 90% band of 0 to 0.68 includes 0. The six grid points are scenario inputs, not repeated measurements. The caveats sit only in the label. All three lenses use the same numbers and the same model_honesty note. C-4 adds one distinct question: why the median 0.38 is above most of the grid values. That question is untested and should stay open. It is not a second finding.",
+     "fix": "Count once as P2. Retitle it 'Planning weight for one operator's decisions (model output, not a score of a person)'. State in the caption that the band includes 0. Plot the grid apart from the median and band. Put '1 prospective outcome' in the caption and alt.",
+     "severity": "P2",
+     "outcome": "merged"
+    }
+   ]
+  }
+ ]
+}

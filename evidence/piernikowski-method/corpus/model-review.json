@@ -1,0 +1,322 @@
+{
+ "study": "piernikowski-method",
+ "generated_at": "2026-12-19",
+ "model": "sonnet, one model in six roles: not independent",
+ "note": "Review of the model (R-005), rerun under D-034 with its own prompt and file, after the first run's fixes. Proposals for the owner.",
+ "items": [
+  {
+   "lens": "casper",
+   "kind": "magi",
+   "Pi": [
+    0.05,
+    0.98,
+    0.02,
+    0.1,
+    0.05,
+    0.0
+   ],
+   "findings": [
+    {
+     "id": "C-01",
+     "item": "§3 Reading and Monte Carlo: the feedback proxy behind the headline weight",
+     "finding": "The Reading says \"The point weight is 0.35 to 0.40\". The document's own table, copied from model-run.json weight_by_regularity, gives 0.26 to 0.40. Closed-only runs 0.30 to 0.40. All-tickets runs 0.26 to 0.34. The point weight of 0.355 is one cell: closed-only at regularity 0.5. The document doesn't say which feedback proxy the Monte Carlo used. I infer it is closed-only, because median 0.38 ≈ 0.355 × (posterior-median 2θ−1 ≈ 0.50) / 0.467. If so, P(w>0.5)=0.29 is conditional on the more favourable proxy. The proxy itself is weak. 'Closure speed 0.935' is not feedback on the operator's judgements. It is computed over closed tickets only, so it is survivorship-biased. Closed tickets have a median cycle of under 1 day (model_run cycle_bootstrap: 0.49 and 0.045), while the 243 open ones have a median age of 47 days and a maximum of 274. The 'no feedback gives w=0' property can't trigger in this data, because the proxy is never near 0. Assumption, not shown: the 47-day median age rules out a snapshot effect.",
+     "fix": "State the proxy used in the Monte Carlo and rerun it with each of three proxies: all-tickets (0.589), scored records over records (10/11), and prospectively scored records over records (1/11). Report the full range, 0.26 to 0.40 or wider, in the Reading. Replace 'aren't a snapshot effect' with the observed median age and maximum. Define 'closure speed' in one formula.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "C-02",
+     "item": "§3 Implementation checks and operator.py Log.add: the checks are circular and the code doesn't enforce the stated rule",
+     "finding": "Two of the six checks can't fail. 'Point estimate inside the Monte Carlo band' holds almost by construction, because the band is [0, 0.68] and is built from the same posterior. 'First judgements unchanged from the record' compares the record with itself. §3 itself says all 11 records were written after the decisions, so departure is 0 of 11 by construction and j₀ immutability has never been exercised. The code also doesn't match the text. The text says 'Only the decision, outcome and score can be added later'. Log.add blocks changes only to the KEPT fields. For an existing id it will overwrite decision, outcome, score and tags, so a miss can be re-scored as a hit with no trace. The class docstring says 'append-only', but the log is an in-memory dict that is rebuilt on each run from parse_comments. Editing a GitHub comment would change j₀ before any check runs. The checks do test the formula (no feedback → 0, coin flip → 0), but they are implementation checks, and the document labels them that way.",
+     "fix": "Make Log.add reject a change to any non-None outcome, score or decision, and add a test that tries to re-score a miss. Store, for each record, a hash of j₀ and the comment's createdAt and updatedAt from the gh JSON that is already read. Fail the run if updatedAt is later than createdAt on a j₀ comment. Drop 'point inside band' from the checks, or call it a plot sanity check.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "C-03",
+     "item": "§3 The record: E[θ]=0.73 rests on hindsight accounts and arbitrary pseudo-counts",
+     "finding": "9 of the 10 scored cases are retrospective. They carry half weight, and the Monte Carlo draws ρ only from 0.25 to 0.75, never 0. The document says the record 'can't yet tell skill from hindsight', yet it still reports E[θ]=0.73, w>0 and P(w>0.5)=0.29, all of which exist only because ρ>0. The Beta with fractional counts is a heuristic power prior, not a posterior. Hit and miss are scored against the operator's own expectation, and the 0.5 chance baseline in 2E[θ]−1 isn't shown to match the base rate of hits. With ρ=0 the posterior is Beta(2,1) from one prospective hit. That gives E[θ]=0.67 and w≈0.25 at v=0.76, and the 90% band still starts at 0. That is almost all prior. The v factor also multiplies a hit rate that was already observed in this same environment, which may count environment validity twice. This is an inference about the formula, not something the data tests. Regularity (0.3–0.7) is declared, not measured, and it drives the spread.",
+     "fix": "Add a ρ=0 row to the table and the Monte Carlo, and a sensitivity plot of w against ρ and regularity. Write the pseudo-count as a power prior. Report the base rate of hits if the expectations can be sorted into easy and hard ones. Keep the label 'hypothesis, prospective n=1' next to every weight figure. State that w has no combination rule yet: §2 step 5 says how much j₀ 'should count', but no formula combines it with the register.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "C-04",
+     "item": "§4 team graph: the 'capacity matters more than balance' reading is not supported by team-graph.json",
+     "finding": "The numbers in the §4 table match team-graph.json, and surprise = overload + 0.1×hand-offs reproduces for random (2.99) and round-robin (2.33). The matched-routing win is circular, which the document admits. The one 'useful observation' is that entropy-balanced routing does worse than counting because it overloads the model agent. The JSON has no per-node overload, so the cause is not shown. The gap, 0.83 against 0.78, comes with no interval on the mean difference; only 90% bands of single sprints are given. The result depends on parameters chosen by the author: the model agent's capacity of 2, the lead's 4, total capacity 15 against about 12 expected entropy (30 × mean 0.4), and a ticket-kind mix that isn't stated. The 0.1 weight on hand-offs is arbitrary, and the label 'free energy' names a weighted sum. Hand-offs of about 18 for random routing follow from 3 of 5 wrong-kind nodes (60% of 30), which is a check, not a finding.",
+     "fix": "Add per-node overload to the JSON. Report the paired difference kind-balanced minus kind-only, with a bootstrap interval over the 2,000 sprints. List the kind mix. Vary the model agent's capacity, for example 1, 2, 3 and 4, and show whether the ordering holds. Rename 'surprise' to 'overload plus 0.1 × hand-offs'. Drop the causal sentence, or mark it as a hypothesis.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "C-05",
+     "item": "§1, §3 and §4: operator weight and node capacity could rate a person",
+     "finding": "w is a hit rate and a weight computed from one named operator's decisions. Decision stores the operator's verbatim words and reports departure and override rates. It has no operator field, and the code has no guard against a log that mixes people. In the team graph the nodes are roles, but the team has five roles, so overload per role is overload per individual. The capacities are 'agreed with the member'. The boundaries ('never used for recruitment, pay, promotion or dismissal') are policy text. Neither the code nor the JSON enforces them. The publication will present a numeric track record of the owner (0.73, w 0.35) next to a model that could be reused for others. This is an observation about risk, not a legal conclusion. The Annex III point 4 note shows the document is aware of it.",
+     "fix": "Publish only the aggregate bands and the formula, not per-record words. Add an operator_id to Decision and make weight() raise an error on more than one id. Add a 'scope: owner's own planning aid' line to model-run.json. In team-graph.json report overload per team, not per role, outside the synthetic run. Don't compute w for any other person until the legal review is done.",
+     "severity": "P2",
+     "outcome": "upheld"
+    }
+   ]
+  },
+  {
+   "lens": "melchior",
+   "kind": "magi",
+   "Pi": [
+    0.15,
+    0.85,
+    0.2,
+    0.4,
+    0.25,
+    -0.3
+   ],
+   "findings": [
+    {
+     "id": "F1",
+     "item": "§3 Reading and \"weight by regularity\" table vs model-run.json (weight_by_regularity, point, inputs)",
+     "finding": "The doc says \"The point weight is 0.35 to 0.40\". The table and model-run.json give 0.256 to 0.397 across the declared regularity range and both feedback proxies. The point weight 0.355 is one cell: closed-only feedback (0.935) with regularity at the midpoint 0.5. Only the optimistic column is quoted. The closed-only proxy is also survivorship-prone, because it measures closure speed on tickets that closed. The all-tickets proxy (0.589) is just 0.935 × 414/657. Neither proxy measures feedback on decisions. The practice proxy is log10(657)/3, which is ticket volume and not decisions with outcomes. v multiplies w directly, so these proxies set the size of the weight.",
+     "fix": "Quote the full range (about 0.26 to 0.40) and name the cell the point weight comes from. Report w with both feedback proxies side by side. Add a decision-level sensitivity from this data: feedback is the share of the 11 records with a scored outcome (10/11) and practice is log10(11)/3. That gives v ≈ 0.54 and w ≈ 0.25 at regularity 0.5. Label v as a declared planning input, not a measured validity.",
+     "severity": "P1"
+    },
+    {
+     "id": "F2",
+     "item": "§3 The record: θ posterior, ρ, and the 2E[θ]−1 baseline",
+     "finding": "4.5 of the 5.5 effective cases (the 7 hits and 2 misses at weight 0.5) are retrospective. The doc says these records were written after the decisions, so scoring them is exposed to hindsight. Halving their count (ρ, varied 0.25 to 0.75) shrinks the bias but does not remove it, and it is not a calibrated correction. The formula also treats a 50% hit rate as chance. A \"hit\" means the outcome matched what was expected, and the data gives no base rate for that. If most outcomes match expectations, 0.73 may be no better than chance. The doc's own reading says the record can't tell skill from hindsight, yet the headline w still draws mostly on retrospective cases.",
+     "fix": "Report a prospective-only weight beside the headline. With 1 hit and a Beta(1,1) prior, E[θ] = 0.67, so w ≈ 0.25 at v = 0.76. Run ρ = 0 as a lower bound. State the chance baseline as an assumption. If the 11 records allow it, estimate a base rate from the share of ticket outcomes that matched their expectation.",
+     "severity": "P2"
+    },
+    {
+     "id": "F3",
+     "item": "§4 team graph: \"capacity matters more than balance\", edges and F",
+     "finding": "The doc says capacity routing's win is circular and \"shows nothing\". It then draws \"the useful observation\" that capacity matters more than balance from the same comparison. The explanation for why kind-balanced does worse, that it overloads the model agent, is not supported by anything in team-graph.json. The file has no per-node overload. The gap is 0.83 against 0.78 with overlapping p90 bands and no interval on the difference. Total capacity is 15 against about 12 expected entropy per sprint (30 × mean 0.4), so the result depends on that chosen headroom. The doc defines G = (V, E) with Markov blankets, but team-graph.json has no edges. Nothing in the run uses blankets, and F = overload + 0.1·hand-offs is an ad hoc sum with a free 0.1 weight. Calling it \"free energy\" overstates it.",
+     "fix": "Remove the \"capacity matters more than balance\" claim, or support it with per-node overload and a paired difference with an interval, using the existing seed. Report the sensitivity to total capacity (for example ±20%). Call F an \"overload score\". Either drop E and the blanket vocabulary from the claims, or say the run does not use them.",
+     "severity": "P2"
+    },
+    {
+     "id": "F4",
+     "item": "operator.py Log.add and KEPT; model-run.json rates.departure_rate; the implementation checks",
+     "finding": "The doc says only the decision, outcome and score \"can be added later\". The code allows overwriting. KEPT omits decision, outcome and score, so a stored miss can be replaced with a hit, and a decision can be changed after the outcome is known. Both feed θ and the departure rate. The guard exists only inside one in-process dict: a new Log built from edited records accepts anything, and the GitHub comments it is read from can be edited. \"Never edited, enforced by Log.add\" therefore overstates the guarantee. model-run.json reports departure_rate 0.0 as a number, while the doc says departures are untested because the records were written after the decisions. A reader will see 0.0 as a measurement, and override_rate is correctly null. Two of the six passing checks cannot fail by design: \"point inside the MC band\" and \"first judgements unchanged from the record\", which compares the record to itself.",
+     "fix": "Add outcome, score and decision to a write-once rule: allow None→value but refuse any later change. Set departure_rate to null whenever all records are retrospective, as with override_rate. Keep a content hash or issue-comment ID per first judgement so the check compares against an external source. Describe the six checks as code-against-formula only.",
+     "severity": "P2"
+    },
+    {
+     "id": "F5",
+     "item": "§1 w, §3 \"stops counting\" and §4 Boundaries",
+     "finding": "The weight w is a per-person score. It is one operator's hit rate, turned into a number that decides how far that person's first judgement counts (§5: \"the operator's first judgement stops counting\"). The honesty note says it is \"never a score of a person\", but the formula and the refutation rule do that job. The Boundaries paragraph (no recruitment, pay, promotion or dismissal; legal review) is placed only under the team graph and not under w. In a five-node team where each role is probably one person, \"nodes are roles, never people\" gives little protection. The model-agent capacity of 2.0 and the human capacities are judgements, and the graph file says they are \"agreed with the member\".",
+     "fix": "Move the boundaries into a section that covers both parts. State that w is self-applied by the operator to their own decisions, is not shown to others and is not compared across people. Say that role-level nodes in a small team can identify individuals, so the Annex III point 4 review applies before any real-team use. Do not publish the operator's record in a form linkable to a named person.",
+     "severity": "P2"
+    }
+   ]
+  },
+  {
+   "lens": "balthasar",
+   "kind": "magi",
+   "Pi": [
+    0.1,
+    0.9,
+    0.1,
+    0.0,
+    0.1,
+    0.0
+   ],
+   "findings": [
+    {
+     "id": "B-01",
+     "item": "operator.py: Log.add, Log.score and KEPT; model doc §3 'Only the decision, outcome and score can be added later'",
+     "finding": "The code is weaker than the doc says. KEPT does not list decision, outcome or score. Log.add therefore accepts any later change to them, and Log.score can overwrite an earlier score. A miss can become a hit with no trace. A decision can be edited until departure_rate is 0. The doc says these fields can only be 'added'. The code allows overwriting. Also, KEPT includes 'words' but the doc's list of protected fields omits it. The guard lives in memory only. Records are parsed from GitHub issue comments by parse_comments, which keeps createdAt but ignores updatedAt, so an edited j₀ in the source comment would not be seen. The check 'first judgements unchanged from the record' compares the record with itself. It cannot show that j₀ was written before the model output. The 11 records were written after the decisions (departure_rate 0.0, per the doc). The theta behind w depends on these scores. Question: for the 11 comments, does createdAt equal updatedAt, and is each timestamp before the outcome it scores? A single query on the existing issue data settles this.",
+     "fix": "Make decision, outcome and score write-once. Allow only a None→value change, and raise on any overwrite. Add a test that tries to flip a miss to a hit. Store updatedAt, the comment URL and a content hash for each record. Report as 'unedited since creation' only the records that pass the check. Add 'words' to the doc's list of kept fields.",
+     "severity": "P1"
+    },
+    {
+     "id": "B-02",
+     "item": "Weight inputs: feedback and practice proxies, the choice of closed-only, the 0.35 to 0.40 reading, and the cube-root form of v",
+     "finding": "The headline weight uses the most favourable proxy. The point weight (0.355, v 0.76) and, per model-run.json, the Monte Carlo band appear to use closed-only feedback (0.935). With all 657 tickets the table gives 0.26 to 0.34. The doc's reading says the 'point weight is 0.35 to 0.40', which leaves out half its own table (0.26 to 0.40). The proxy also measures the wrong thing. Closure speed says tickets get closed. It does not say the operator's judgement gets an outcome. The model-run.json record shows 1 prospective outcome in 11 records. If feedback is the share of records with a prospective outcome (1/11 = 0.09), then at regularity 0.5, v ≈ 0.35 and w ≈ 0.16 (my arithmetic from the doc's formula). That is less than half the headline. Ticket volume as 'practice' (log10(657)/3 = 0.94) says nothing about repeated judgements of this type. The cube root also hides weak inputs. Feedback of 0.05 still gives v ≈ 0.29 and w ≈ 0.13, so 'no feedback gives no weight' holds only at exactly 0. The implementation check tests only that corner. Regularity, the one input the doc calls unknown, moves w only from 0.30 to 0.40 over its whole range, so the declared range barely matters. Question: which feedback proxy would the owner defend? A short written 'what counts as feedback for a judgement' note, set before looking at the numbers, would decide it.",
+     "fix": "Report the headline as the range across both feedback proxies, 0.26 to 0.40. Add a decision-level feedback proxy (scored prospective records over records with a check date due). Show w under it. State that Kahneman and Klein's conditions are necessary ones. Replace the geometric mean with min(), or show min() next to it, so a near-zero input cannot be diluted. Mark the 0.94 practice proxy as a ceiling.",
+     "severity": "P2"
+    },
+    {
+     "id": "B-03",
+     "item": "The record: Beta(1,1) prior, retrospective weight ρ, and E[θ] = 0.73",
+     "finding": "9 of the 10 scored cases are retrospective. The doc says the decisions came before the records were written (departure_rate 0.0). It also says the record 'can't yet tell skill from hindsight'. Even so, the retrospective cases are counted at ρ = 0.5, and the Monte Carlo draws ρ only from 0.25 to 0.75. That treats hindsight as half-valid evidence. It does not allow that j₀ may have been reconstructed after the outcome, in which case it is worth about 0. Hit rate 8/10 and E[θ] 0.73 come almost entirely from these cases. The prior carries weight too. With ρ = 0 the record is 1 hit and 0 misses, so α = 2 and β = 1, E[θ] = 0.67, and w ≈ 0.25 at v 0.76. So one prospective case, plus a uniform prior, produces a quarter of the weight. The interval has no bound for ρ = 0. The 'check the first judgement against the register before acting' rule is therefore not supported by the record. It is a cautious default that would hold at any w. The checks 'point inside the Monte Carlo band' and 'retrospective counts less' follow from the formula by algebra. Question: how many of the 9 retrospective cases have an external timestamp (an issue, a commit) of j₀ before the outcome became visible? Those could be reclassified.",
+     "fix": "Show w at ρ = 0, 0.5 and 1 next to the Monte Carlo result. Draw ρ from [0, 1], or report both. Label E[θ] = 0.73 'hindsight-dominated'. Tie the next review to I-09 (21 Dec) and to later prospective cases. Do not present w as a calibrated probability before then. Report the uncertainty in the prior: with Beta(1,1) and n = 1, the prior sets 2/3 of the evidence.",
+     "severity": "P2"
+    },
+    {
+     "id": "B-04",
+     "item": "Team graph: 'capacity matters more than balance' and surprise F ≈ overload + 0.1 · hand-offs",
+     "finding": "The doc marks two results as true by construction. It then keeps a 'useful observation' that has the same flaw. Kind-balanced routing ignores capacity, and the capacities are unequal (the model agent has 2.0, and others have 3.0 to 4.0). So it must overload the smallest node. The result of 0.83 against 0.78 is a 0.05 gap, reported with no interval and with 90% bands that overlap almost entirely (0.14 to 1.75 and 0 to 1.82). It rests on the single capacity vector in team-graph.json. Matched routing sees the true h_t, but the model says h_t is 'declared when the ticket opens'. So the simulation gives the router perfect information and then measures overload with the same numbers. The winning share (89.5%, 96.9%) includes sprints where overload is 0 in both policies, so those rows are partly ties. Entropy is normalised to [0,1] per ticket and then summed. Tickets with different numbers of outcomes are not commensurable, so c_i has no stated unit. The 0.1 weight on hand-offs is arbitrary, and 'stands in for the free energy' has no derivation. Surprise ranks round-robin (2.33) ahead of random (2.99) only because of that weight. Overload is the same for both. Question: does matched routing still win when it sees a noisy estimate of h_t and overload uses the true h_t? A re-run of the existing script settles this.",
+     "fix": "Drop the sentence 'capacity matters more than balance', or make it a result. Re-run with declared entropy ĥ = h + noise (several noise levels) and score overload on true h. Vary the capacity vector. Add a kind-aware capacity-blind baseline that does not favour small nodes. Report paired differences with an interval. Report F over a range of hand-off coefficients, or drop the free-energy wording and call it a 'load score'.",
+     "severity": "P2"
+    },
+    {
+     "id": "B-05",
+     "item": "Boundaries: 'a planning aid, never a score of a person'; per-node capacity c_i and overload; scoring by the same model",
+     "finding": "Two parts of the model can rate a person even though the doc says they cannot. First, θ is a hit rate for one named operator's judgements. w is then that operator's reliability. The text calls it 'never a score of a person', but the quantity is a track-record statistic of one person, and the label is the only safeguard. Nothing in operator.py stops the same Log from being filled for a second operator. The scores are read by the same model that built the weight (a same-model build), so the operator cannot contest them. Second, the team graph uses 'role' nodes, but the example has 5 nodes in a team where each role is most likely one person. Per-node overload and a capacity 'agreed with the member' then say which person is overloaded or under-capacity. Both come close to the Annex III point 4 area the doc names. The doc defers that review to 'before any use on named people', but the boundary sits where one role equals one person. I read this as an observation, not a legal conclusion. Question: how many people hold each role in the intended team? The answer settles whether a node is a role or a person.",
+     "fix": "Restrict w to the log owner's own use. Say so in the doc and in the code (a single-owner field, and an error for a second operator). Let the owner contest and correct each score. Report team-graph results at team level only. Do not publish per-node overload or capacity for any role held by one person. Rename w 'weight of the first judgement in this decision class' so it attaches to a class of decisions, not a person.",
+     "severity": "P2"
+    }
+   ]
+  },
+  {
+   "lens": "samael",
+   "kind": "achiral",
+   "Pi": [
+    0.85,
+    0.3,
+    0.9,
+    0.95,
+    0.8,
+    0.85
+   ],
+   "findings": [
+    {
+     "id": "S-01",
+     "item": "§3 Reading, Inputs and Monte Carlo (model doc; model-run.json inputs, weight_by_regularity, point, monte_carlo). Attacks C-01, F1 and B-02.",
+     "finding": "Artefact attack: is the headline weight a product of the proxy, not of the operator's record? Yes, in part. I recomputed from model-run.json. v = (0.5 × 0.935 × 0.939)^(1/3) = 0.76, which is point.validity. So the point weight 0.355 is the closed-only feedback proxy at regularity 0.5. The Monte Carlo median of 0.38 also fits closed-only. With the all-tickets proxy (0.589), v would be about 0.65 and the median about 0.33. This is my arithmetic. The MC script itself is not in the evidence. The Reading says 'The point weight is 0.35 to 0.40'. The table gives 0.256 to 0.397. That is the closed-only column at regularity 0.5 to 0.7. The text drops the rest of its own table. The two proxies are not independent. 0.589 is 0.935 × 414/657, so it is one quantity seen twice. Neither measures feedback on a judgement. A capture explanation is also open. The closed-ticket median cycle is 0.045 days for owner tickets and 0.49 days for batch tickets (cycle_bootstrap). Tickets opened and closed within the hour look like bookkeeping, not feedback. So 0.935 may measure how the ledger is written. The claim 'the 243 open tickets aren't a snapshot effect' is asserted. A median age of 47 days and a maximum of 274 days describe the snapshot. They do not rule out a snapshot effect. Nothing here was run with a decision-level feedback proxy. The artefact cannot be ruled out with this capture.",
+     "fix": "Quote the full range, 0.26 to 0.40. Name the cell the point weight comes from (closed-only, regularity 0.5). State which proxy the MC used and rerun it for each proxy. Add a decision-level proxy from the same data: records with a scored outcome over records, 10/11 (or 1/11 for prospective). Write the closure-speed formula in one line. Say that the 47-day figure describes the snapshot and does not exclude a snapshot effect.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S-02",
+     "item": "operator.py Log.add, KEPT, parse_comments; model-run.json rates.departure_rate; the six implementation checks. Attacks C-02, F4 and B-01.",
+     "finding": "Artefact attack: does the code guarantee what the document says? No. I read operator.py. KEPT lists date, first_judgement, model_proposal, expected, check_date, p, retrospective and words. It leaves out decision, outcome and score. Log.add accepts any later value for those three, and Log.score calls it. A stored miss can be replaced by a hit. The doc says 'Only the decision, outcome and score can be added later' and 'j₀ is never edited afterwards (enforced by Log.add)'. The guard lives in one in-memory dict. parse_comments rebuilds it from GitHub comments and keeps createdAt but not updatedAt. An edited comment would pass every check. Two of the six checks cannot fail. 'First judgements unchanged from the record' compares the record with itself. 'Point inside the MC band' holds because the band is [0, 0.68]. model-run.json reports departure_rate 0.0 as a number. The doc says the records were written after the decisions, so 0.0 is an artefact of capture. override_rate is correctly null. The doc's protected-field list also omits 'words'. One claim from the earlier round needs a correction. The code does not show that the 11 comments were edited. Whether they were is not in the evidence, so the question is unresolved. The documented guarantee is still not what the code does.",
+     "fix": "Make decision, outcome and score write-once: allow None to value and raise on any change. Add a test that tries to turn a miss into a hit. Store the comment id, a hash of j₀ and updatedAt for each record. Count a record as 'unedited' only if updatedAt equals createdAt. Set departure_rate to null while every record is retrospective. Call the six checks code-against-formula checks. Add 'words' to the doc's list.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S-03",
+     "item": "§3 The record: Beta(1,1) prior, ρ, E[θ] = 0.73, and the 2E[θ]−1 baseline. Attacks C-03, F2 and B-03.",
+     "finding": "Artefact attack: is w above 0 only because of how hindsight cases were admitted? Mostly yes. Checked: α = 1 + 1 + 0.5 × 7 = 5.5 and β = 1 + 0.5 × 2 = 2.0, so the table matches. 4.5 of the 5.5 effective cases are retrospective. The MC draws ρ from 0.25 to 0.75. ρ = 0 and ρ = 1 are never drawn. At ρ = 0 the record is Beta(2,1). E[θ] = 0.67 and w ≈ 0.25 at v = 0.76 (my arithmetic). Most of that is the prior and one hit. The 0.5 chance baseline is an assumption. A 'hit' is a match with the operator's own expectation, and no base rate is given. The lower bound of 0 in the 90% band partly comes from the max(0, ·) cut. The doc says the record cannot yet tell skill from hindsight, yet it still reports 0.73, w and P(w > 0.5) = 0.29 without that caveat beside each. It also does not say how w combines with the register. I cannot tell from the evidence whether any retrospective j₀ has an external timestamp before its outcome. That is unresolved.",
+     "fix": "Add rows for ρ = 0, 0.5 and 1 to the table and the MC. Widen the ρ draw to [0, 1], or report both. Label E[θ] = 0.73 'hindsight-dominated, prospective n = 1' wherever it appears. State the 0.5 baseline as an assumption. For each retrospective case, say whether an external timestamp for j₀ exists. Reclassify those that have one.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S-04",
+     "item": "§4 team graph, 'capacity matters more than balance'; team-graph.json policies and overload_comparisons. Attacks C-04, F3 and B-04.",
+     "finding": "Artefact attack: is the ordering a product of the chosen capacity vector, the kind mix and the 0.1 coefficient? Yes, and the document does not say so. The table matches the JSON. surprise = overload + 0.1 × hand-offs reproduces random (1.19 + 1.80 = 2.99) and round-robin (0.53 + 1.81 = 2.33). Round-robin has lower overload (0.53) than both kind-aware baselines (0.78 and 0.83). The surprise ranking therefore comes from the free 0.1 coefficient and from hand-offs that are zero by construction. The doc does not mention this. Kind-balanced (0.83) against kind-only (0.78) is a gap of 0.05, with no interval and with 90% bands that overlap. The cause, the model agent being overloaded, is not in the JSON, which has no per-node overload. Kind-balanced ignores capacity and the capacities differ (4, 3, 3, 3 and 2), so a worse result is expected. The doc first says capacity-routing results show nothing, then calls the same comparison 'the useful observation'. The kind mix is not stated. Total capacity is 15 against about 12 expected entropy (30 × 0.4), so the result depends on that headroom. A claim from the earlier round fails. B-04 says the 89.5% and 96.9% shares include ties. They do not. The JSON lists less, equal and greater separately, and each set sums to 1. Matched routing sees the true h_t. A noisy declared estimate has not been tried. G = (V, E) and the blankets are not used in the run, since the JSON has no edges.",
+     "fix": "Drop 'capacity matters more than balance' or support it. Add per-node overload to the JSON. Report the paired difference between kind-balanced and kind-only, with a bootstrap interval over the 2,000 sprints. State the kind mix. Sweep the model agent's capacity (1 to 4) and total capacity (±20%). Rerun with a noisy declared entropy and score overload on the true value. Show surprise at several hand-off coefficients. Rename it 'overload plus 0.1 × hand-offs'. Say that edges and blankets are not used in the run.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S-05",
+     "item": "§1, §3 and §4 Boundaries; operator.py Decision; the 'never a score of a person' note. Attacks C-05, F5 and B-05.",
+     "finding": "This is a use question, not a capture artefact, so no capture explanation removes it. Checked in the evidence. Decision has no operator field and weight() takes a bare log, so nothing stops a log of two people. §5 says that on poor prospective scores 'the operator's first judgement stops counting', which is a per-person rule. The Boundaries paragraph (no recruitment, pay, promotion or dismissal; legal review) sits under §4, the team graph, and not under w. The boundaries are text. Neither the code nor the JSON enforces them. In a five-node team, per-role overload and capacity could point at one person if each role has one holder. The headcount per role is not in the evidence, so that part is unresolved. The scoring of outcomes is done in a same-model build. The doc says outcomes are read from sources (D-021). The evidence shows no step for the operator to contest a score. This is an observation about risk, not a legal conclusion.",
+     "fix": "Move the boundaries into a section that covers both w and the graph. State that w is the owner's own planning aid, is not compared across people and is not shown to others. Add operator_id to Decision and make weight() raise on more than one id. Add 'scope: owner's own planning aid' to model-run.json. Publish bands and the formula, not per-record words. Report graph results per team, not per role, outside the synthetic run. Say how the owner can contest a score.",
+     "severity": "P2",
+     "outcome": "upheld"
+    }
+   ]
+  },
+  {
+   "lens": "asmodeus",
+   "kind": "achiral",
+   "Pi": [
+    0.95,
+    0.2,
+    0.95,
+    0.9,
+    0.95,
+    -0.9
+   ],
+   "findings": [
+    {
+     "id": "A-01",
+     "item": "§3 Reading and Monte Carlo: headline weight and feedback proxy (merges C-01, F1, B-02)",
+     "finding": "What the page shows: the Reading says 'The point weight is 0.35 to 0.40'. The document's table and model-run.json weight_by_regularity give 0.256 to 0.397. The point weight 0.355 is one cell (closed-only, regularity 0.5). The 0.35 to 0.40 range matches only the closed-only column at regularity 0.5 to 0.7. Inference, not shown: the Monte Carlo also uses closed-only feedback (0.935). Neither the document nor the JSON says which proxy it used. Case for the status quo: both columns are printed, the proxies are named as ledger proxies (R-005), and regularity is declared as a range, so the author did not hide the lower numbers. Closure speed is also a reasonable first proxy for how fast work gets a signal. Counter: the Reading is what a reader will quote, and it drops the lower half of the table. The proxies also give conflicting answers on decision-level feedback. Melchior's 10/11 scored gives w near 0.25. Balthasar's 1/11 prospective gives w near 0.16. So the proxy choice moves w by more than the regularity range does. Verdict: upheld. The quoted range disagrees with the document's own table, and the Monte Carlo proxy is unstated. Hardest question for the shop's team: which feedback proxy would you defend in a review, and what did you decide counts as feedback for a judgement before you saw the numbers?",
+     "fix": "Quote the range 0.26 to 0.40 in the Reading and name the cell the point weight comes from. State which proxy the Monte Carlo used, and rerun it with the all-tickets proxy (0.589) using the existing seed 4242. Add a decision-level proxy from the 11 records as a sensitivity row. Label v as a declared planning input, not a measured validity.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A-02",
+     "item": "operator.py Log.add/KEPT, §3 'cannot be edited' claim, departure_rate and the six checks (merges C-02, F4, B-01)",
+     "finding": "What the code shows: KEPT lists date, first_judgement, model_proposal, expected, check_date, p, retrospective and words. It omits decision, outcome, score and tags. So Log.add accepts any later change to them, and Log.score can overwrite a stored miss with a hit. The doc says 'Only the decision, outcome and score can be added later' and 'enforced by Log.add'. The guard lives in one in-process dict. parse_comments keeps createdAt and ignores updatedAt, so an edited j₀ comment would not be seen. Two of the six checks cannot fail by design: 'point inside the Monte Carlo band' and 'first judgements unchanged from the record', which compares the record with itself. Case for the status quo: j₀ itself is protected in-process. The doc labels the checks 'implementation checks, not validation'. not_yet_tested lists departures openly, and GitHub shows comment edit history. Counter: score and decision feed θ and departure_rate directly, and the doc's wording says more than the code does. departure_rate 0.0 is a number, and it follows from the records being written after the decisions. A reader will take it as a measurement. Verdict: upheld. The doc's enforcement claim is stronger than the code. Hardest question: if a score were edited from miss to hit tomorrow, what in the system would show it?",
+     "fix": "Make decision, outcome and score write-once: allow None to a value, and raise on any later change. Add a test that tries to flip a miss to a hit. Store updatedAt, the comment URL and a content hash per record, and fail the run if updatedAt is later than createdAt on a j₀ comment. Report departure_rate as null while all records are retrospective, as override_rate already is. Drop 'point inside band' from the checks, or call it a sanity check.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A-03",
+     "item": "§3 The record: E[θ]=0.73, retrospective weight ρ, and the 2E[θ]−1 baseline (merges C-03, F2, B-03)",
+     "finding": "What the page shows: 9 of the 10 scored cases are retrospective, and the doc says the record 'can't yet tell skill from hindsight'. The Monte Carlo draws ρ only from 0.25 to 0.75, so ρ=0 is excluded. With ρ=0 the posterior is Beta(2,1), E[θ]=0.67 and w≈0.25 at v=0.76 (my arithmetic). The prior supplies 2 of the 3 pseudo-counts. Case for the status quo: the doc already admits the weakness. The rule it draws is cautious ('check the first judgement against the register, keep scoring') and holds at any w. The band reaches 0, and I-09 is named as the next test. ρ at 0.5 is a declared heuristic, not a claim. Counter: the headline w>0 and P(w>0.5)=0.29 exist only because ρ>0, and the 0.5 chance baseline is not shown to match the base rate of 'hit', which is scored against the operator's own expectation. One sub-claim from round 1 fails: that v double-counts the environment because θ was observed in it. That is refuted. v gates a track record by environment validity, which is the Kahneman and Klein logic, so it is a design choice and not a double count. Verdict: upheld for the lower bound and the baseline caveat only. Hardest question: if every retrospective case were removed, would you still write that j₀ deserves any weight?",
+     "fix": "Add a ρ=0 row (w≈0.25) and a ρ=1 row to the weight table, and widen the Monte Carlo draw to ρ in [0,1] or report both. Label 'E[θ]=0.73' as hindsight-dominated. State the chance baseline as an assumption. Use the 11 records to check how many j₀ have an external timestamp before the outcome, and reclassify those as prospective only if they do.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A-04",
+     "item": "§4 team graph: 'capacity matters more than balance', F as free energy, edges E (merges C-04, F3, B-04)",
+     "finding": "What the page shows: the doc marks two results as true by construction. It then draws 'the useful observation' that capacity matters more than balance from kind-balanced (0.83) against kind-only (0.78). The kind-balanced policy is labelled 'capacity ignored', and the model agent has the smallest capacity (2.0). So overloading it follows by construction. team-graph.json has no per-node overload, so the stated cause is unsupported. The gap of 0.05 has no interval, and the single-sprint 90% bands overlap almost fully. Total capacity is 15 against about 12 expected entropy (30 × mean 0.4), so the ordering depends on that headroom. The JSON has no edges, and nothing in the run uses blankets. F = overload + 0.1·hand-offs has an arbitrary coefficient. Case for the status quo: the doc says the run 'shows that the notation computes, not that real teams behave this way'. It also lists what validation needs. A synthetic run with disclosed circularity is honest scaffolding, and §5 names a refutation test. Counter: the one sentence that sounds like a finding is the one the data cannot support. Matched routing also sees the true h_t, while the model says h_t is declared at ticket open. Verdict: upheld. Hardest question: does matched routing still win if it sees a noisy estimate of h_t and overload is scored on the true h_t?",
+     "fix": "Delete the sentence 'capacity matters more than balance', or mark it as a hypothesis. Add per-node overload to the JSON and a paired difference (kind-balanced minus kind-only) with a bootstrap interval over the 2,000 sprints. Rerun with the same seed at several model-agent capacities and with noisy declared entropy. Rename F 'overload plus 0.1 × hand-offs', and say the run does not use E or blankets.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A-05",
+     "item": "Boundaries: w as a per-person statistic and role nodes in a small team (merges C-05, F5, B-05)",
+     "finding": "What the page shows: θ and w are computed from one operator's decisions. Decision has no operator field. The boundaries (no recruitment, pay, promotion or dismissal; Annex III point 4 review) sit under §4 and not under w. model-run.json 'honesty' does say w is 'a planning aid for one operator's own decisions, never a score of a person'. Case for the status quo: the log is the owner's own, the use is self-applied, and the doc already defers any use on named people to a legal review. That is a compliance observation, not a conclusion. The claim that each role is one person in a five-node team is an assumption. The graph is explicitly synthetic and includes a model agent as a node. So the risk is mostly in how the numbers are published, not in the model. Counter: the guard is policy text, and a reader could reuse the formula on a colleague. Verdict: upheld, narrowed. The strong form (the model already rates a person) is not supported. The gap is a missing scope statement and a missing code guard. Hardest question: how many people hold each role in the team you intend to use this on?",
+     "fix": "Move the boundaries into one section that covers both w and the team graph. State that w is applied by the operator to their own decisions and is not compared across people. Add an operator_id to Decision and make weight() raise an error on more than one id. Add a 'scope: own planning aid' line to model-run.json. Publish only aggregate bands and the formula, not per-record words.",
+     "severity": "P3",
+     "outcome": "upheld"
+    }
+   ]
+  },
+  {
+   "lens": "lilith",
+   "kind": "achiral",
+   "Pi": [
+    0.7,
+    0.1,
+    0.8,
+    1.0,
+    0.9,
+    1.0
+   ],
+   "findings": [
+    {
+     "id": "L-01",
+     "item": "Weight inputs and headline range (§3 Reading; model-run.json weight_by_regularity, inputs)",
+     "finding": "C-01, F1 and B-02 are one finding, counted three times. All three say the same thing. The Reading quotes 0.35 to 0.40, but the table gives 0.26 to 0.40. The point 0.355 is one cell (closed-only, regularity 0.5). Closure speed is not feedback on judgements. All three also propose a decision-level proxy. They read the same two files, and one model wrote all three, so this is one observation, not three confirmations. B-02 adds two points that are distinct. The cube-root form dilutes a near-zero input. The regularity range barely moves w. Count those as sub-points of L-01.",
+     "fix": "Count once. Report the full range 0.26 to 0.40 and name the cell of the point weight. Rerun the Monte Carlo with both proxies plus a decision-level one (10/11 scored). Show min() next to the geometric mean. Label v as a declared input.",
+     "severity": "P1",
+     "outcome": "merged"
+    },
+    {
+     "id": "L-02",
+     "item": "Log.add write-once rule and the circular checks (operator.py KEPT; §3 implementation checks; model-run.json departure_rate)",
+     "finding": "C-02, F4 and B-01 are one finding. KEPT omits decision, outcome and score, so they can be overwritten. The doc says they can only be added. The guard is in memory only. updatedAt is ignored. The checks 'point inside band' and 'first judgements unchanged' cannot fail. Departure_rate 0.0 reads as a measurement. Only the severity differs: B-01 says P1, the other two say P2. That is a single lens raising it, not a stronger case. The mismatch between doc and code is checkable in operator.py, so I keep P1. The circular-check point appears in two of the three. Count it once.",
+     "fix": "Count once. Make decision, outcome and score write-once (None to value only). Add a test that flips a miss to a hit. Store updatedAt and a content hash of j₀. Set departure_rate to null while all records are retrospective. Drop 'point inside band' from the checks.",
+     "severity": "P1",
+     "outcome": "merged"
+    },
+    {
+     "id": "L-03",
+     "item": "Record dominated by retrospective cases (§3 The record: E[θ]=0.73, ρ, chance baseline)",
+     "finding": "C-03, F2 and B-03 are one finding. 9 of 10 scored cases are retrospective at ρ=0.5, and the Monte Carlo draws ρ in 0.25 to 0.75, never 0. With ρ=0, E[θ]=0.67 and w≈0.25 at v=0.76, mostly prior. All three give the same ρ=0 figure and the same chance-baseline doubt. Count once. This is separate from L-01: L-01 is about v, this is about θ. Both lower w, but they act on different factors, so do not add their effects as independent. B-03's point about external timestamps of j₀ is the one new item.",
+     "fix": "Count once. Add ρ=0 and ρ=1 rows to the table and the Monte Carlo. Label E[θ]=0.73 'hindsight-dominated'. Check which of the 9 cases have an external timestamp of j₀ before the outcome. Reclassify those as prospective. Keep the next review tied to I-09.",
+     "severity": "P2",
+     "outcome": "merged"
+    },
+    {
+     "id": "L-04",
+     "item": "Team graph: 'capacity matters more than balance' (§4; team-graph.json policies, overload_comparisons)",
+     "finding": "C-04, F3 and B-04 are one finding. The doc calls two results circular, then draws a 'useful observation' from the same comparison. The cause (the model agent is overloaded) is not in team-graph.json. The gap 0.83 against 0.78 has no interval. The result depends on one capacity vector. The 0.1 hand-off weight is arbitrary, and 'free energy' names a weighted sum. The win shares include ties at zero overload. Also, the hand-off rows and the matched row add no information beyond what the doc already says holds by construction, so they inflate the table and not the evidence. F3 adds that edges and blankets are unused. B-04 adds that the router sees true h_t.",
+     "fix": "Count once. Delete the causal sentence or support it with per-node overload and a paired difference with a bootstrap interval. Vary the model agent's capacity and total capacity. Test with noisy declared entropy. Rename F 'overload score'. Say that edges and blankets are not used in the run.",
+     "severity": "P2",
+     "outcome": "merged"
+    },
+    {
+     "id": "L-05",
+     "item": "Use of w and node capacity to rate a person (§1, §3, §4 Boundaries)",
+     "finding": "C-05, F5 and B-05 are one finding. w is a track-record statistic of one operator. The boundaries sit under the team graph only. In a five-role team, one role may equal one person. All three give the same remedy: a single-owner restriction and team-level reporting. The three agree because they read the same text. This is an observation about risk, not a legal conclusion. B-05 adds that the same model scores the outcomes and the operator cannot contest them. That point is distinct and worth keeping.",
+     "fix": "Count once. Move the boundaries to cover both parts. State that w is self-applied and not compared across people. Add operator_id and raise an error on a second operator. Report per-role results only at team level. Let the owner contest each score.",
+     "severity": "P2",
+     "outcome": "merged"
+    }
+   ]
+  }
+ ]
+}

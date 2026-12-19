@@ -1,0 +1,96 @@
+{
+ "id": "piernikowski-method-premises",
+ "checked": "2026-12-19",
+ "note": "Read through a web-fetch agent on 19 Dec 2026. Part of the Wikipedia article came from a model-extracted summary; E2 re-reads and grades every source before the publication relies on it.",
+ "premises": [
+  {
+   "id": "riemann",
+   "claim": "A model proved the Riemann hypothesis, so models can be trusted as operational actors.",
+   "status": "partly supported",
+   "facts": [
+    "20 Nov 2026: Levent Alpöge (Anthropic) released a Lean proof of RH and GRH for Dirichlet L-functions, developed with an internal Claude model.",
+    "21 Nov 2026: the Lean FRO and the Mathlib Initiative reported the proof verified. The original formalisation had about 17.4 million lines; compact and readable versions followed on 25 Nov.",
+    "The work was human-guided, not autonomous, and ran from 6 Oct to 16 Nov 2026.",
+    "No complete prose proof has been published in a journal. Acceptance is mixed, and the Clay Institute will wait at least two years.",
+    "arXiv 2612.00887 traces the proof's 58 steps to techniques documented earlier."
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Alp%C3%B6ge%27s_proof_of_the_Riemann_hypothesis",
+    "https://arxiv.org/abs/2612.00887",
+    "https://www.quantamagazine.org/ai-proved-the-quasi-riemann-hypothesis-what-happens-now-20261019/"
+   ],
+   "owner_view": "D-020 (ACHERON answer): \"A model is just a tool, and it must be framed with a proper metamathematical apparatus, as we did in ACHERON and TVA.\" The premise is read through that frame: trust comes from the apparatus that checks the output, not from the model."
+  },
+  {
+   "id": "ai-crawlers",
+   "claim": "AI crawlers and direct visitors request pequ.dev heavily.",
+   "status": "supported for AI crawlers: Cloudflare export 20 Nov to 18 Dec 2026, 1,940 sampled requests from 8 crawlers (D-022, corpus/crawl-summary.json); direct visitors not in the export"
+  },
+  {
+   "id": "intuition-scigacz",
+   "claim": "Ścigacz succeeded on the owner's intuition, without formal research.",
+   "status": "scored from sources (D-021): 10 cases, 8 hits, 2 misses, 1 prospective (D-023); hindsight applies to the 9 retrospective cases",
+   "facts": [
+    "Ścigacz: atomic design and a component library before the term existed; no research, \"just the rider's intuition\" (docs/stylometric-review.md, Ścigacz, BRO-112, facts 4 and 6)",
+    "Spool: the approach \"started actually with Ścigacz\"; workshops used the owner's \"Human Graph Theory\" (D-020)",
+    "tickmill-ai: KPIs defined first; in the end \"the human operator's intuition\" decides (D-020)",
+    "Siroop: data-driven, guided by BI, with the CTO's intuition enriching the data (D-020)"
+   ]
+  },
+  {
+   "id": "three-years",
+   "claim": "Three years of planning work with AI.",
+   "status": "27 months on GitHub",
+   "facts": [
+    "bro issues from 16 Sep 2024 to 18 Dec 2026: 305",
+    "acheron-infrastructure: 110 (Mar 2026)",
+    "acheron-model: 95 (Oct to Nov 2026)",
+    "acheron-matrix: 10 (Apr 2026)",
+    "acheron-scripts: 1 (May 2026)",
+    "tva: 123 issues from 18 Apr 2025 (pequdev/tva), before ACHERON (D-019)"
+   ]
+  },
+  {
+   "id": "github-work-system",
+   "claim": "GitHub is enough as the work system for plans, tickets, documents, diagrams, decisions and compliance trails, from a team of 1 to 3 people to a multinational programme.",
+   "status": "pre-registered, not yet tested (corpus/github-matrix-prereg.json)",
+   "sources": [
+    "gentle-2017",
+    "card-moran-newell-1980",
+    "kalliamvakou-2014-perils"
+   ],
+   "facts": [
+    "This programme's setup: 72 GitHub operations in 5 min 17 s of agent API time (D-008)"
+   ]
+  },
+  {
+   "id": "team-entropy",
+   "claim": "What a lead does by intuition, managing a team's uncertainty, can be written as notation: a team graph of declared configuration vectors, Markov blankets and entropy loads.",
+   "status": "notation, not a measurement; synthetic nodes only (Annex III point 4)",
+   "sources": [
+    "kirchhoff-2018",
+    "cataldo-2008",
+    "conway-1968"
+   ],
+   "facts": [
+    "Spool workshops: the owner's \"Human Graph Theory\": ask the right questions, defuse emotions and manage each person's ego (D-020)"
+   ]
+  },
+  {
+   "id": "decision-records-loop",
+   "claim": "Decision records with an expected outcome and a check date turn the operator's intuition into a term that can be calibrated.",
+   "status": "built (edzio.lenses.operator, D-025); 1 prospective outcome scored (I-10), I-09 due 21 Dec",
+   "sources": [
+    "nygard-2011",
+    "kahneman-klein-2009",
+    "acheron-v17"
+   ],
+   "facts": [
+    "Decision log D-001 to D-020 on pequdev/bro#451 and its epics",
+    "Owner (D-020): \"Everything was recorded.\""
+   ]
+  }
+ ],
+ "decided": "D-020 (19 Dec 2026): seven premises approved by the owner (D-002 closed)",
+ "updated": "2026-12-19 (D-027: statuses brought up to date for the draft)"
+}

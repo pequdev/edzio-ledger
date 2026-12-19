@@ -4,6 +4,7 @@
 import { useEffect, useRef } from 'react';
 import { createRoot, type Root } from 'react-dom/client';
 
+import { EvidenceLog } from './EvidenceLog';
 import { LedgerTable } from './LedgerTable';
 import { RELEASE } from './release';
 import type { Mount, MountProps } from './types';
@@ -21,7 +22,21 @@ function Mounted({ started, props }: { started: number; props: MountProps }) {
     reported.current = true;
     props.onEvent?.({ type: 'mounted', release: RELEASE, ms: Math.round(performance.now() - started) });
   }, [props, started]);
-  return <LedgerTable {...props} />;
+  const { evidence, evidenceBaseUrl, ...ledger } = props;
+  return (
+    <>
+      <LedgerTable {...ledger} />
+      {evidence && (
+        <EvidenceLog
+          manifest={evidence}
+          locale={props.locale}
+          study={props.study}
+          baseUrl={evidenceBaseUrl}
+          onEvent={props.onEvent}
+        />
+      )}
+    </>
+  );
 }
 
 export const mount: Mount = (el: HTMLElement, props: MountProps) => {

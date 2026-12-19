@@ -1,0 +1,327 @@
+{
+ "study": "piernikowski-method",
+ "generated_at": "2026-12-19",
+ "model": "sonnet, one model in six roles: not independent",
+ "note": "Review of the timeline (D-003). Proposals for the owner.",
+ "items": [
+  {
+   "lens": "casper",
+   "kind": "magi",
+   "Pi": [
+    0.05,
+    0.98,
+    0.02,
+    0.1,
+    0.05,
+    0.0
+   ],
+   "findings": [
+    {
+     "id": "C1",
+     "item": "All items before 2026 (15 of 24 have work system: unknown); acheron, edzio, tickmill-ai and the six publications",
+     "finding": "The story ends in model-operated work, but the data records the work system for only 9 of 24 items. All 9 are dated 2026. The other 15, from pequ-dsg to tva, say \"unknown\". So the timeline shows no gradual change in method. It shows one dated step in 2026. Nine items sit in that year, and the six publications are all from December 2026. Nothing before 2026 says how the work was done. Any \"evolution\" before then is inference. Reading TVA or KASU as steps towards agents would be hindsight. KASU's \"one workspace\" and \"three months instead of eighteen\" are not tied to any model use in the data. The data also doesn't say whether the 2026 items reflect a change in method or a change in what got documented.",
+     "fix": "Call 2006–2025 \"method not recorded in this data\". Tell only the 2026 step as observed. Mark the earlier arc as the author's reading, not as something the data shows. Alternatively, fill in work system for the 15 items from their own case-study text.",
+     "severity": "P2"
+    },
+    {
+     "id": "C2",
+     "item": "tva (2025–2025) vs acheron (2026–2026)",
+     "finding": "TVA is dated 2025. One of its decisions is \"A bot borrowed from Acheron, cut down\". Another is \"Two assistants, one rulebook\". Acheron is dated 2026, and its text says it was designed in 2026. So a 2025 item depends on a 2026 item. The data doesn't say whether TVA text was written later, whether Acheron work began in 2025, or whether the dates mark different things (build vs. write-up). Placing Acheron after TVA as a later stage may reverse the real order of influence. Or the TVA date may be a publication date and not a work date.",
+     "fix": "State in the timeline what each date means (work start, launch or write-up). Give Acheron a start date, or note \"Acheron precursor, 2025\" if that is true. Otherwise say that TVA's text refers to later work.",
+     "severity": "P2"
+    },
+    {
+     "id": "C3",
+     "item": "siroop (2016–2018) to spool (2022–2023)",
+     "finding": "There are no items for 2019, 2020 and 2021. That is a gap of four years from the end of Siroop (2018) to the start of Spool (2022). Before it, 2015–2016 is also empty after Delivery Hero (2014–2015) and ZenMate (2014). A story about continuous evolution would run straight across the gap. The jump goes from marketplace/e-commerce work to DeFi, and the data can't say what happened in between. A reader could take the shift to be a smooth move, when in fact it comes after a break.",
+     "fix": "Show the gap on the timeline as \"no items 2019–2021\". Don't link Siroop to Spool as consecutive steps. If other work exists in those years, add it as items, or say it is not included.",
+     "severity": "P2"
+    },
+    {
+     "id": "C4",
+     "item": "pequ-dsg (2006–2011) and the 2010–2012 cluster (rocket-internet, zalora, amerano, drop-gifts, scigacz, lazada)",
+     "finding": "The ranges overlap, so this is not a clean sequence. Six items fall in 2011–2012, and pequ-dsg runs to 2011 alongside Rocket Internet from 2010. The first item (print covers, posters, car graphics) is not data-driven e-commerce, so the story's starting point doesn't match the first item. The first item with data-driven evidence in its decisions is nu3 (2012–2013: heatmaps and click data), or Rocket's \"tested live\" checkout. Ordering by start year suggests steps that the data shows as parallel work.",
+     "fix": "Show these years as parallel tracks (freelance vs. Rocket Internet) and not as one line. Start the \"data-driven e-commerce\" arc at the first item whose decisions mention measurement. Describe pequ-dsg as the print and brand-design starting point.",
+     "severity": "P2"
+    },
+    {
+     "id": "C5",
+     "item": "zalora (2010–2012, \"approx: early 2010s, with Rocket Internet\")",
+     "finding": "The date is not in the item. It is copied from the Rocket Internet text and is flagged \"approx\". The case study itself gives no year. Zalora's range (2010–2012) is the same as Rocket's. So the item gets an exact-looking range it doesn't have, and it lands in a crowded period. It may also be the same period that Lazada (2012) covers. A reader sorting by date will take it as fact.",
+     "fix": "Show the date as \"undated; with Rocket Internet\" or as a range with an \"approximate\" mark in the display. Or leave it out of date-based claims until the text gives a year.",
+     "severity": "P3"
+    }
+   ]
+  },
+  {
+   "lens": "melchior",
+   "kind": "magi",
+   "Pi": [
+    0.15,
+    0.85,
+    0.2,
+    0.4,
+    0.25,
+    -0.3
+   ],
+   "findings": [
+    {
+     "id": "M1",
+     "item": "All case studies before 2026 (work system: unknown); acheron, edzio, tickmill-ai",
+     "finding": "The story moves from data-driven e-commerce to model-operated work. The 'work system' field backs this only for 2026. It reads 'unknown' for 15 of 18 case studies, from pequ-dsg to tva. Only acheron, edzio and tickmill-ai name one (GitHub). So the timeline shows no gradual change. It shows an empty field, then a cluster of three 2026 items. Those items also build on each other: edzio is 'Ported from ACHERON', and tva has 'A bot borrowed from Acheron'. The 'turning point' is one year of linked work. It is not an era. Nothing in the data dates when AI entered the method. tva (2025) lists 'Two assistants, one rulebook', but no work system is named for it.",
+     "fix": "Present 2025–2026 as one cluster, not a turning point. Say that the pre-2025 method is not documented in this data. Fill the 'unknown' fields only from case-study text. Where the text is silent, leave them 'unknown' and don't rank those items by method.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "M2",
+     "item": "Gap 2018 to 2022 (between siroop and spool); also 2015 to 2016",
+     "finding": "No item falls between siroop (2016–2018) and spool (2022–2023). That is four years in a 20-year line. Spool is a DeFi protocol, a new domain after marketplaces and food ordering. The line goes straight from one to the other. A smooth 'evolution' reading would cover this gap. The data doesn't say what the practitioner did then, or why the domain changed. There is also no item in 2015–2016, after delivery-hero and zenmate, and none in 2019–2021. The line has a gap, so a story of continuous change can't be told from it.",
+     "fix": "Show the gap on the timeline with a visible break marker and the words 'no items in this data, 2018 to 2022'. Don't write a bridge sentence that explains the change of domain. The data can't support one.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "M3",
+     "item": "zalora ('2010–2012 (approx: early 2010s, with Rocket Internet (case study text))')",
+     "finding": "The date is borrowed, not stated. The case study text gives no dates. The range was taken from the Rocket Internet item (2010–2012). It starts two years before its sibling lazada, which is dated 2012 only, and nothing in the zalora text says it came first. The start year 2010 can't be supported. The 'approx' flag is also only in the raw field. A reader of the sorted line would see it as a plain date. It places zalora in the sequence, between rocket-internet and amerano, on evidence the item doesn't give.",
+     "fix": "Show zalora as 'undated, Rocket Internet period (2010–2012)'. Or use '2012 (approx)', as lazada does. Keep the 'approx' mark visible wherever the date is shown. Don't use zalora to order the sequence.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "M4",
+     "item": "nu-3, kasu, delivery-hero, zenmate, amerano (retrospective and decision titles)",
+     "finding": "Several early items carry titles written with later knowledge. nu3 (2012–2013) has 'Mobile-first, when phones barely mattered'. amerano has 'a fire alarm and a missed channel'. zenmate has 'unicorns, founders and Twitter'. These are retrospective voices, probably written for the publication. They are not records from the time. Reading 'Heatmaps and click data decide what changes' (nu3), 'Live tests settled every layout choice' (delivery-hero) or 'Research first' (amerano) as the start of a 'data-driven method' reads later practice into early work. kasu's 'three months instead of eighteen' is a speed claim. The item doesn't say that models helped. Reading it as an early step toward model-operated work would be hindsight. The work system for kasu is 'unknown'.",
+     "fix": "Mark each 'Retrospective' decision as written later. Cite the plain-language decision titles, not the retrospectives, as period evidence. Don't link kasu's speed claim to AI unless its case-study text does.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "M5",
+     "item": "Six publications (rtv-euro-agd, s3-connected-health, zalando-design-systems, tickmill, when-a-remote-fails, enterprise-mobile-portals), plus tickmill-ai",
+     "finding": "The six publications make up a quarter of the 24 items. All carry the date '2026–2026', and the text of each says December 2026. They study other firms' public pages (RTV EURO AGD, Tickmill, Zalando, S3, seven mobile providers). They are not work for a client, so they don't fit a line of case studies on the practitioner's method. In a dated sequence they read as six steps that came in order. In fact they are one month of output with one work system. The scope also says '18 case studies and 6 publications', so the list may mix two kinds of item on one axis. tickmill-ai (December 2026, 'concept') and the tickmill publication also pair up. That could be read as a story of two steps when it is one subject.",
+     "fix": "Put the six publications in a separate strip, 'December 2026', outside the career line. Link tickmill-ai and the tickmill study as one subject. Don't count them as evidence of change over time.",
+     "severity": "P3",
+     "outcome": "upheld"
+    }
+   ]
+  },
+  {
+   "lens": "balthasar",
+   "kind": "magi",
+   "Pi": [
+    0.1,
+    0.9,
+    0.1,
+    0.0,
+    0.1,
+    0.0
+   ],
+   "findings": [
+    {
+     "id": "B1",
+     "item": "tva (2025) and acheron (2026)",
+     "finding": "The dates conflict. TVA is dated 2025–2025. Its decision 'A bot borrowed from Acheron, cut down' says it took something from Acheron, which is dated 2026–2026. The decision 'Two assistants, one rulebook' sits in the same 2025 item, yet its work system is 'unknown'. Either Acheron work began in 2025 or the TVA text was written or revised later. A line that puts TVA before Acheron cannot show which came first. The 2026 cluster also adds edzio ('Ported from ACHERON') and tickmill-ai, all with year-only dates. The order inside 2026 is an inference, not something the data shows.",
+     "fix": "Do not draw an arrow from TVA to Acheron as cause and effect. Show Acheron as 'start date not recorded; used in TVA 2025 per TVA text'. Order the 2026 items by the 'ported from' and 'borrowed from' relations in their own decision titles. Mark that order as inferred, not dated. Check the Acheron start date against the repository history.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "B2",
+     "item": "work system field, 15 of 18 case studies",
+     "finding": "'work system: unknown' appears on every case study from 2006 to 2025. A GitHub work system appears only from acheron (2026) onward. The timeline shows nothing about how work was done before 2026, so the shift to model-operated work cannot be dated. The only support for AI use before 2026 is decision titles: TVA 'Two assistants, one rulebook' (2025) and KASU 'three months instead of eighteen' (2024). Neither says a model was involved. A turning point at 2026 may only mean the records start in 2026. This is an artefact of how the data was recorded.",
+     "fix": "Say 'the data records tools only from 2026'. Treat 2024 (KASU) and 2025 (TVA) as 'possible earlier signals, not confirmed'. Do not call 2026 the turning point from this data alone. Cheapest check: ask the author what tools and assistants were used on KASU and TVA, and fill the field for each.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "B3",
+     "item": "gap 2018–2022 (siroop to spool)",
+     "finding": "Nothing is dated between siroop (ends 2018) and spool (starts 2022). A second, smaller gap lies between delivery-hero and siroop (2015 to 2016). The story runs from data-driven e-commerce to model-operated work. The four-year gap falls exactly where the domain moves from marketplaces to DeFi (spool, kasu) and then to trading (tva). A smooth evolution would hide that move, and also hide what the author did during those years.",
+     "fix": "Show the 2018–2022 gap on the timeline as 'no items in this data'. Describe the move to DeFi and trading as a change of domain. Do not describe it as a step in one method. Ask the author what happened in 2019–2021 and whether it belongs on the timeline.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "B4",
+     "item": "pequ-dsg (2006–2011) and overlapping 2010–2012 items",
+     "finding": "Pequ-dsg is covers, posters, car graphics and packaging. It records no data or testing and no e-commerce, so it does not fit the 'data-driven e-commerce' starting point. It also overlaps rocket-internet, zalora, amerano, drop-gifts and scigacz (2010–2012), and three of those are freelance. A sequence with eras assumes one thing follows another. Here several kinds of work ran at the same time. The first item that shows data-led work is rocket-internet ('Zalando checkout, tested live', 2010–2012). Zalora's 2010–2012 date is also approximate and comes from case-study text. It is not stated in the item.",
+     "fix": "Start the data-driven story at rocket-internet (2010). Show pequ-dsg as a separate print and brand lane that runs alongside. Draw the 2010–2012 items as parallel bars, not as a sequence. Keep the 'approx' mark on zalora.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "B5",
+     "item": "six publications (all December 2026) and retrospective titles",
+     "finding": "The six publications are outside studies of other companies (RTV EURO AGD, Tickmill, Zalando and others), all dated 2026 and all on GitHub. They are not stages in the author's earlier work. They look like products of the 2026 method. Reading them as 'evolution' would put the end result in the middle of the story. Hindsight also appears in earlier items. Nearly every case study ends with a 'Retrospective' decision. Nu3's 'Mobile-first, when phones barely mattered' and Kiveda's 'the first 3D kitchen system of its kind in Europe' are judgements made later. The timeline cannot tell what was known at the time (2012 or 2013) from what the author now says about it.",
+     "fix": "Put the publications in a separate lane called 'output of the 2026 method'. Label retrospective decisions as 'written later'. Use only the decision titles that describe the work itself when comparing eras. Test the story by asking: what does the 2012 item say that does not depend on the author's later view?",
+     "severity": "P2",
+     "outcome": "upheld"
+    }
+   ]
+  },
+  {
+   "lens": "samael",
+   "kind": "achiral",
+   "Pi": [
+    0.85,
+    0.3,
+    0.9,
+    0.95,
+    0.8,
+    0.85
+   ],
+   "findings": [
+    {
+     "id": "S1",
+     "item": "work system field, 15 of 24 items 'unknown' (C1, M1, B2)",
+     "finding": "Capture artefact. 'unknown' means the field was not recorded. It does not mean the method was absent or unchanged. The 9 filled values (acheron, edzio, tickmill-ai and the six publications) all point to GitHub repositories. That is the one kind of work system that leaves a checkable trace. So 'nothing before 2026, then a step in 2026' may only show that records exist from 2026. C1's wording 'one dated step in 2026' overreads this. The data shows a step in recording, not a step in method. The turning-point story has no support in this data. C1, M1 and B2 are upheld on that point. They are one finding, not three.",
+     "fix": "Show 2006–2025 as 'work system not recorded'. Do not call 2026 a turning point. Say 'the data records a work system only from 2026'. Treat KASU (2024) and TVA (2025) as unconfirmed. They carry no field value, and their titles ('three months instead of eighteen', 'Two assistants, one rulebook') do not name a model.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S2",
+     "item": "tva (2025–2025) vs acheron (2026–2026) (C2, B1)",
+     "finding": "The date conflict has artefact explanations that this data cannot rule out. The dates may mean different things: work start, launch or write-up. They are year-only. The TVA text, 'A bot borrowed from Acheron, cut down', may have been written or revised in 2026, after Acheron existed. Or Acheron work may have begun in 2025 and been dated by its spec year. B1's P1 and its 'wrong order' claim assume the dates are comparable. That is an assumption. Only a repository history or the author could settle it. Nothing in the timeline can.",
+     "fix": "Do not draw TVA before Acheron as cause and effect. Show the relation as written in the TVA decision title: 'TVA borrows from Acheron'. State what each date means in the timeline legend. Mark the order inside 2025–2026 as inferred.",
+     "severity": "P2",
+     "outcome": "unresolved"
+    },
+    {
+     "id": "S3",
+     "item": "gap 2018–2022 and 2015–2016 (C3, M2, B3)",
+     "finding": "The gap in the list is real. Its meaning is not. This is a set of selected items (18 case studies and 6 publications), not a full record. Missing years may mean the work was not selected, not that there was none. C3 says the move comes 'after a break'. B3 asks what the author did. Both treat the gap as a fact about the career. The data supports only 'no items in this selection'. The real risk is the one all three name: a smooth line would hide the domain jump from marketplaces to DeFi. That risk is upheld.",
+     "fix": "Draw a visible break labelled 'no items in this selection, 2019–2021'. Do not write 'no work' or 'a break'. Do not bridge siroop to spool with a sentence on method.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S4",
+     "item": "date display: zalora, overlapping 2006–2012 ranges, year-only dates (C4, C5, M3, B4)",
+     "finding": "Several dates are capture artefacts. Zalora's range is copied from the Rocket Internet text and flagged 'approx' only in the raw field. A sorted display would hide the flag. Ranges overlap: pequ-dsg to 2011, and six items in 2010–2013. Sorting by start year turns parallel work into a sequence. The first 'data-driven' item is also disputed. C4 says nu3. B4 says rocket-internet. Both rest on decision titles ('tested live', 'Heatmaps and click data'). A title is not a record of method. The data supports neither start. Upheld, merged.",
+     "fix": "Show the overlapping years as parallel bars. Keep the 'approx' mark on zalora wherever its date is shown, and do not use zalora to order anything. Do not pick a start for the 'data-driven' arc. Say it is the author's reading of decision titles.",
+     "severity": "P2",
+     "outcome": "merged"
+    },
+    {
+     "id": "S5",
+     "item": "retrospective titles and the six December 2026 publications (M4, M5, B5)",
+     "finding": "The hindsight finding is upheld, and the proposed fix partly fails. All 24 items come from one 2026 snapshot. So every case-study text, not only the 'Retrospective' ones, is written in a 2026 voice. M4 and B5 suggest citing 'plain' decision titles as period evidence. That cannot work. A title like 'Mobile-first, when phones barely mattered' or 'the first 3D kitchen system of its kind in Europe' shows its later view. Nothing in the data separates what was known in 2012 from what is said now. The six publications are one month's output with a single work system. They are not stages of method. The lane split in M5 and B5 is sound.",
+     "fix": "Label all case-study text as 'written in 2026'. Do not call any title period evidence. Compare eras only by what the data fixes: the dates, the domain and the work system field. Put the six publications in a separate 'December 2026' lane. Link tickmill-ai and the tickmill study as one subject.",
+     "severity": "P2",
+     "outcome": "upheld"
+    }
+   ]
+  },
+  {
+   "lens": "asmodeus",
+   "kind": "achiral",
+   "Pi": [
+    0.95,
+    0.2,
+    0.95,
+    0.9,
+    0.95,
+    -0.9
+   ],
+   "findings": [
+    {
+     "id": "A1",
+     "item": "work system field, 15 of 24 items 'unknown' (merges C1, M1, B2)",
+     "finding": "Status quo case: 'unknown' means not recorded. It does not mean 'no method'. The scope says the publication reads the line as one practitioner's evolution. That is an interpretation, not a data claim. Some earlier decision titles describe method without naming tools: 'Heatmaps and click data decide what changes' (nu-3), 'Live tests settled every layout choice' (delivery-hero), 'Research first' (amerano), 'Two assistants, one rulebook' (tva). So a data-led arc is partly visible in the items. What the data cannot do is date when models entered the method. Only acheron, edzio, tickmill-ai and the six publications name a work system (GitHub), and all are 2026. Calling 2026 a turning point may only mean records start in 2026. The three lenses agree, but they share a model, so that is not independent support. Hardest question for the team: 'What tools and assistants did you use on KASU (2024) and TVA (2025), and is 2026 when your method changed or when you began documenting it?' Severity: B2 rated P1. I rate P2. The data is incomplete, not wrong.",
+     "fix": "Write 'tools recorded from 2026 only'. Tell the data-led arc from the decision titles, labelled as the author's reading. Treat KASU and TVA as 'possible earlier signals, unconfirmed'. Fill the field from case-study text only where the text names the tool.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A2",
+     "item": "tva (2025) vs acheron (2026); zalora date (merges C2, B1, C5, M3)",
+     "finding": "Status quo case: the data does not show an error. It shows an ambiguous date. TVA's 'A bot borrowed from Acheron, cut down' fits several readings. Acheron work may have begun in 2025 and been written up as a spec in 2026. The TVA text may have been revised later. The dates may mark different things (work, launch, write-up). Acheron's text says it was designed in 2026, and TVA was founded April 2025, so a P1 'wrong' label (B1) overreaches. The same applies to zalora. Its '2010–2012 (approx ... case study text)' is flagged in the raw field, so the item does not hide that it is borrowed. The risk is only in display, where a sorted line may drop the flag. Hardest question for the team: 'What does each date range mean: work start and end, launch, or write-up? When did Acheron work start?'",
+     "fix": "State what the date means in the timeline legend. Keep the 'approx' mark visible on zalora wherever its date shows. Do not draw TVA to Acheron as cause and effect. Order the 2026 items by the 'ported from' and 'borrowed from' titles, and mark that order as inferred. Check Acheron's start date against repository history.",
+     "severity": "P2",
+     "outcome": "unresolved"
+    },
+    {
+     "id": "A3",
+     "item": "six publications, all December 2026 (counters M5, B5)",
+     "finding": "Status quo case: the publications are the destination of the story, so putting them in the line is correct. The story's end is model-operated work. They are the clearest output of that work, and all six name GitHub as the work system. The scope itself counts '18 case studies and 6 publications' as one sequence. Moving them to a separate lane would remove the end of the story. The valid part of the critique is narrow. Six items in one month must not be counted as six steps of change. Pairing tickmill-ai with the tickmill study is sensible. Hardest question for the team: 'Are the publications evidence of the method, or only its output?'",
+     "fix": "Keep the publications on the line, as one grouped marker, 'December 2026, six studies'. Link tickmill-ai and the tickmill study. Do not count the six as separate steps of evolution.",
+     "severity": "P3",
+     "outcome": "refuted"
+    },
+    {
+     "id": "A4",
+     "item": "'Retrospective' decisions and later-voiced titles (nu-3, amerano, zenmate, kiveda, kasu) (merges M4, B5 hindsight part)",
+     "finding": "Status quo case: a case study is written after the work. A retrospective is the format, and the shop owner does not hide it. The label 'Retrospective' already marks it as later. Still, some titles carry a later judgement: 'Mobile-first, when phones barely mattered' (nu-3), 'the first 3D kitchen system of its kind in Europe' (kiveda), 'three months instead of eighteen' (kasu). These are claims the data cannot check. The kasu speed claim is not linked to any model use, so it should not be read as an early step toward AI. Hardest question for the team: 'Which of these statements could a 2012 reader have checked at the time?'",
+     "fix": "Mark every 'Retrospective' decision as written later. Compare eras using the plain decision titles only. Do not link kasu's speed claim to models unless its own text does.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A5",
+     "item": "gap 2018–2022 and overlaps with pequ-dsg (merges C3, M2, B3, C4, B4)",
+     "finding": "Status quo case: a selected portfolio makes no claim of continuity. A missing year is not an error, and the 2015–2016 gap is only one year, which is too small to matter. Pequ-dsg (print, 2006–2011) overlapping the 2010–2012 items is normal for freelance work next to a job. Pequ-dsg is also the honest first item, even if it is not e-commerce. Two points stand. The four-year gap before spool (2022) coincides with a change of domain, from marketplaces to DeFi and trading, so a smooth 'evolution' reading would hide it. The data cannot say what happened in 2019–2021. Hardest question for the team: 'What happened in 2019–2021, and does it belong on the line?'",
+     "fix": "Show a visible break marked 'no items in this data, 2018 to 2022'. Draw the 2010–2012 items as parallel bars. Describe the move to DeFi and trading as a change of domain, and write no bridge sentence. Ignore the 2015–2016 gap.",
+     "severity": "P3",
+     "outcome": "upheld"
+    }
+   ]
+  },
+  {
+   "lens": "lilith",
+   "kind": "achiral",
+   "Pi": [
+    0.7,
+    0.1,
+    0.8,
+    1.0,
+    0.9,
+    1.0
+   ],
+   "findings": [
+    {
+     "id": "L1",
+     "item": "Merged group: C1, M1, B2, M4 and the hindsight part of B5. Item: work system field (15 of 18 case studies are 'unknown') and the retrospective titles",
+     "finding": "Five findings read one fact. The work system is recorded only for acheron, edzio, tickmill-ai and the six publications, all dated 2026. Every earlier item says 'unknown'. C1, M1 and B2 each state this as a separate finding. M4 and part of B5 add that 'Retrospective' decisions (nu3 'when phones barely mattered', kasu 'three months instead of eighteen') were written later. Both say the same thing: the data cannot show a method change before 2026. This counts as one issue. B2 rates it P1 and the others rate it P2. The extra weight comes from the repetition. The data shows no gap in method that would make it wrong. It only lacks evidence. The claim that kasu and tva are 'possible earlier signals' is an assumption. No decision title in either item mentions a model.",
+     "fix": "Count it once, at P2. Write 'method not recorded in this data, 2006–2025'. Tell only the 2026 step as observed. Mark retrospective titles as 'written later' and do not cite them as period evidence of method.",
+     "severity": "P2",
+     "outcome": "merged"
+    },
+    {
+     "id": "L2",
+     "item": "Merged group: C2 and B1 (tva 2025 vs acheron 2026)",
+     "finding": "Both findings come from one pair of strings. TVA is dated 2025 and has the decision 'A bot borrowed from Acheron, cut down'. Acheron is dated 2026. The two lenses share a model, so this is one observation, not two confirmations. B1 rates it P1 and C2 rates it P2. The data cannot tell whether the dates mark work start, launch or write-up, so the order of influence is unknown. P1 (wrong) is not supported. The line is unclear, not shown to be false. B1's added point is that the order inside 2026 is inferred. That is a small separate point and it stands in the same fix.",
+     "fix": "Count it once, at P2. State what each date means. Show Acheron as 'start not recorded; referred to in the TVA text'. Do not draw an arrow from TVA to Acheron. Mark the order inside 2026 as inferred from the 'ported from' and 'borrowed from' titles.",
+     "severity": "P2",
+     "outcome": "merged"
+    },
+    {
+     "id": "L3",
+     "item": "Merged group: C3, M2 and B3 (no items between siroop 2018 and spool 2022)",
+     "finding": "Three findings give the same gap. The years 2019, 2020 and 2021 hold no item. They also add the smaller 2015–2016 gap, but that is one year and weak. B3 adds that the gap falls where the domain moves from marketplaces to DeFi. That is a fair observation, but it is the same gap. The claim that the gap hides what the author did is an assumption. The data is silent. It is a real and distinct issue from L1, since it holds even if the work systems were filled in.",
+     "fix": "Count it once. Show a visible break marker, 'no items in this data, 2019–2021'. Do not write a bridge sentence. Treat the 2015–2016 gap as a minor note.",
+     "severity": "P2",
+     "outcome": "merged"
+    },
+    {
+     "id": "L4",
+     "item": "Merged group: C4, B4, C5 and M3 (pequ-dsg and the 2010–2012 overlap; zalora's borrowed date)",
+     "finding": "Two issues are each counted twice. First, the first item (pequ-dsg, print and brand work) does not fit the 'data-driven e-commerce' start. It overlaps five items of 2010–2012. C4 and B4 repeat this. Second, zalora's date is copied from the Rocket Internet text and marked 'approx'. C5 rates it P3 and M3 rates it P2. Zalora sits inside the Rocket Internet range anyway, so its effect on the order is small. The first issue is the stronger one. The two are linked by one cause: sorting by start year makes parallel work look like a sequence. M3's point that zalora starts two years before lazada is weak, because lazada is dated 2012 alone and the two items do not need to follow each other.",
+     "fix": "Count the overlap once, at P2. Show 2010–2012 as parallel lanes: print and brand lane, Rocket Internet lane, freelance lane. Start the data-led thread at the first item whose decisions mention measurement. Show zalora as 'undated; Rocket Internet period' and keep the 'approx' mark. Treat it as a P3 note in the same fix.",
+     "severity": "P2",
+     "outcome": "merged"
+    },
+    {
+     "id": "L5",
+     "item": "Merged group: M5 and B5 (six publications, all December 2026; tickmill-ai paired with the tickmill study)",
+     "finding": "M5 and B5 both say the six publications are one month of output on one work system. They are studies of other firms and not stages of the author's earlier work. Placed on the dated line, they read as six steps and give the 2026 end of the line extra weight. The tickmill-ai and tickmill pair is one subject shown as two items. This is a counting problem more than a story problem. It is genuinely distinct from L1, but it could make the 2026 'turning point' look larger than it is. Six of the nine items with a recorded work system are these publications. They are the decoy that makes the 2026 step look well supported.",
+     "fix": "Count it once, at P3. Put the six publications in one lane, 'December 2026, output'. Link tickmill-ai and tickmill as one subject. Do not count the publications as separate evidence of method change.",
+     "severity": "P3",
+     "outcome": "merged"
+    }
+   ]
+  }
+ ]
+}

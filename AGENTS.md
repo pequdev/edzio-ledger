@@ -25,7 +25,7 @@ Federation host that lends React and offers `ledger-format` 1.4.0 for the skew t
   repointing `contract-<major>.json`.
 - **Availability is not the HTTP status.** A static host can answer a missing file with HTML and 200; read the
   body (`readPointer` in `src/contract.ts`).
-- **Data:** only public claims. The sample claims in `src/sample.ts` are synthetic; never add research data here.
+- **Data:** public claims, and in `evidence/` only what a study's export script writes: open editions that passed its leak check, and `manifest.json`. Never hand-edit `evidence/`, never add a held file's content or path. The sample claims in `src/sample.ts` are synthetic.
 - **Text:** interface strings live in `src/strings.ts`, in English and Polish. Accessible names come from there.
   The verdict column is **Evidence** / **Dowód** (Backed, Contradicted, No source): the evidence state of a
   number, never a score a company passed or failed.
