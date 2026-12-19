@@ -28,7 +28,7 @@
    "kind": "chart",
    "title": "Decisions and reviews by kind",
    "image": "data/research/piernikowski-method/figures/F5.png",
-   "caption": "Bar chart of 49 logged records by kind: review 12, method 11, input 10, record 8, scope 5, boundary 3",
+   "caption": "Bar chart of 50 logged records by kind: review 13, method 11, input 10, record 8, scope 5, boundary 3",
    "label": "counts of logged records; the kind tag is the author's",
    "table": {
     "columns": [
@@ -38,7 +38,7 @@
     "rows": [
      [
       "review",
-      "12"
+      "13"
      ],
      [
       "method",
@@ -341,7 +341,7 @@
    "title": "The intuition record",
    "image": "data/research/piernikowski-method/figures/F12.png",
    "caption": "Eleven first judgements: 8 hits and 2 misses, nine scored in hindsight and one prospective hit, with one prospective case pending its check date",
-   "label": "scores read from sources (D-021); retrospective accounts weigh half",
+   "label": "scores read from sources (D-021); retrospective accounts weigh half; I-10 was scored a day before its check date (R-006, chapter 12)",
    "table": {
     "columns": [
      "Case",

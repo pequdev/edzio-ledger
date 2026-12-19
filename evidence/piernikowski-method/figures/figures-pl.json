@@ -31,7 +31,7 @@
    "kind": "chart",
    "title": "Decyzje i przeglądy według rodzaju",
    "image": "data/research/piernikowski-method/figures/F5-pl.png",
-   "caption": "Wykres słupkowy 49 zapisów według rodzaju: przegląd 12, metoda 11, dane wejściowe 10, zapis 8, zakres 5, granica 3",
+   "caption": "Wykres słupkowy 50 zapisów według rodzaju: przegląd 13, metoda 11, dane wejściowe 10, zapis 8, zakres 5, granica 3",
    "label": "liczby zapisów — rodzaj nadał autor",
    "table": {
     "columns": [
@@ -41,7 +41,7 @@
     "rows": [
      [
       "przegląd",
-      "12"
+      "13"
      ],
      [
       "metoda",
@@ -344,7 +344,7 @@
    "title": "Zapis intuicji",
    "image": "data/research/piernikowski-method/figures/F12-pl.png",
    "caption": "Jedenaście pierwszych osądów: trafienia 8, chybienia 2. Dziewięć ocenionych po fakcie i jedno trafienie prospektywne, jeden przypadek prospektywny czeka na datę sprawdzenia",
-   "label": "oceny odczytane ze źródeł (D-021) — relacje retrospektywne ważą połowę",
+   "label": "oceny odczytane ze źródeł (D-021) — relacje retrospektywne ważą połowę, a I-10 oceniono dzień przed datą sprawdzenia (R-006, rozdział 12)",
    "table": {
     "columns": [
      "Przypadek",
@@ -361,8 +361,8 @@
       "I-01",
       "scigacz",
       "2011",
-      "intuition-only",
-      "high",
+      "tylko intuicja",
+      "wysoka",
       "retrospektywny",
       "",
       "trafienie"
@@ -371,8 +371,8 @@
       "I-02",
       "rocket-internet",
       "2010-2012",
-      "against-data",
-      "high",
+      "wbrew danym",
+      "wysoka",
       "retrospektywny",
       "",
       "trafienie"
@@ -381,8 +381,8 @@
       "I-03",
       "rocket-internet",
       "2010-2012",
-      "intuition-plus-data",
-      "low",
+      "intuicja z danymi",
+      "niska",
       "retrospektywny",
       "",
       "trafienie"
@@ -391,8 +391,8 @@
       "I-04",
       "nu-3",
       "2012-2013",
-      "against-data",
-      "medium",
+      "wbrew danym",
+      "średnia",
       "retrospektywny",
       "",
       "trafienie"
@@ -401,8 +401,8 @@
       "I-05",
       "kiveda",
       "2013",
-      "intuition-plus-data",
-      "medium",
+      "intuicja z danymi",
+      "średnia",
       "retrospektywny",
       "",
       "trafienie"
@@ -411,8 +411,8 @@
       "I-06",
       "amerano",
       "2011",
-      "intuition-only",
-      "high",
+      "tylko intuicja",
+      "wysoka",
       "retrospektywny",
       "",
       "chybienie"
@@ -421,8 +421,8 @@
       "I-07",
       "spool",
       "2022-2023",
-      "intuition-plus-data",
-      "low",
+      "intuicja z danymi",
+      "niska",
       "retrospektywny",
       "",
       "trafienie"
@@ -431,8 +431,8 @@
       "I-08",
       "acheron",
       "2026",
-      "intuition-plus-data",
-      "low",
+      "intuicja z danymi",
+      "niska",
       "retrospektywny",
       "",
       "trafienie"
@@ -441,8 +441,8 @@
       "I-11",
       "acheron",
       "2026",
-      "intuition-only",
-      "high",
+      "tylko intuicja",
+      "wysoka",
       "retrospektywny",
       "",
       "chybienie"
@@ -451,7 +451,7 @@
       "I-09",
       "piernikowski-method",
       "2026-12-19",
-      "intuition-plus-data",
+      "intuicja z danymi",
       "",
       "prospektywny",
       "2026-12-21",
@@ -461,8 +461,8 @@
       "I-10",
       "piernikowski-method",
       "2026-12-19",
-      "intuition-plus-data",
-      "medium",
+      "intuicja z danymi",
+      "średnia",
       "prospektywny",
       "2026-12-20",
       "trafienie"
