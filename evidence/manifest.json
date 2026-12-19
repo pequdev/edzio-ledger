@@ -1,7 +1,7 @@
 {
  "schema": "evidence-manifest/1",
  "generated_at": "2026-12-19",
- "source_commit": "f152ba3",
+ "source_commit": "e1e53ce",
  "licence": {
   "open_data": "CC-BY-4.0",
   "code": "MIT"
@@ -1689,8 +1689,8 @@
    "study": "piernikowski-method",
    "tier": "held",
    "kind": "corpus",
-   "sha256": "a949012821bdc9151fe1e36b33a090cf269ccac5d7d3b7d94d90b674d50f9f10",
-   "bytes": 36908,
+   "sha256": "9ed09e88a376b20f1e8abd7b3706dcb1341b613c4430386575dd1b7cfdcad394",
+   "bytes": 37298,
    "rows": null,
    "date": "2026-12-19",
    "reason": "working file in a private repository"
@@ -1733,8 +1733,8 @@
    "study": "piernikowski-method",
    "tier": "held",
    "kind": "working data",
-   "sha256": "0d2fbcd418c80dc68a9b0fb2db7574750308f8e1cf2fd801ffc8879dc6650e61",
-   "bytes": 3146,
+   "sha256": "fd2e4a1bd86571c618ed5ed2c5f522b02e8365ebc6d3b7fb717c80428b869718",
+   "bytes": 3189,
    "rows": 13,
    "date": "2026-12-19",
    "reason": "working file in a private repository"
