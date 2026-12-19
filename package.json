@@ -1,6 +1,6 @@
 {
   "name": "edzio-ledger",
-  "version": "0.6.2",
+  "version": "0.6.3",
   "private": true,
   "description": "EDZIO Ledger: a federated interface for the evidence behind the pequ.dev publications",
   "license": "MIT",
