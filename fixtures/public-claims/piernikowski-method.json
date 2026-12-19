@@ -1,0 +1,300 @@
+{
+  "study": "piernikowski-method",
+  "generated_at": "2026-12-19T17:47:14+00:00",
+  "publication": {
+    "url": "https://pequ.dev/publications/the-piernikowski-method/",
+    "pdf": "the-piernikowski-method.pdf"
+  },
+  "reviewed": {
+    "by": "owner",
+    "at": "2026-12-19"
+  },
+  "items": [
+    {
+      "id": "piernikowski-method:case-studies",
+      "study": "piernikowski-method",
+      "check": "timeline",
+      "claim": "24 dated case studies and publications, 44 graded sources, 657 GitHub tickets planned with models and 53 logged decisions and reviews.",
+      "quote": "24 dated case studies and publications, 44 graded sources, 657 GitHub tickets planned with models and 53 logged decisions and reviews.",
+      "value": 24,
+      "unit": "case studies and publications",
+      "source": {
+        "url": "https://pequ.dev/publications/the-piernikowski-method/",
+        "captured": "2026-12-19T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "corpus/timeline.json",
+          "path": "items",
+          "sha256": "b5f6b11aaf8397522ddfdfe57733176a75dff7726eeadb1e74bde222f3efa802",
+          "count": 24
+        }
+      ]
+    },
+    {
+      "id": "piernikowski-method:sources",
+      "study": "piernikowski-method",
+      "check": "literature",
+      "claim": "References The 44 entries of the evidence register (chapter 3, literature.json), by first author.",
+      "quote": "References The 44 entries of the evidence register (chapter 3, literature.json), by first author.",
+      "value": 44,
+      "unit": "graded sources",
+      "source": {
+        "url": "https://pequ.dev/publications/the-piernikowski-method/",
+        "captured": "2026-12-19T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "literature.json",
+          "path": "items",
+          "sha256": "8d258a8c2908dc8c451e60fd801e5a4d85a5c78b3390394a34e0d769297f4ba2",
+          "count": 44
+        }
+      ]
+    },
+    {
+      "id": "piernikowski-method:tickets",
+      "study": "piernikowski-method",
+      "check": "work-ledger",
+      "claim": "Half of the 414 closed tickets closed within 0.18 days (about four hours), and 243 of the 657 are still open; a model drafts tickets in batches, a person reviews and closes them.",
+      "quote": "Half of the 414 closed tickets closed within 0.18 days (about four hours), and 243 of the 657 are still open; a model drafts tickets in batches, a person reviews and closes them.",
+      "value": 657,
+      "unit": "tickets",
+      "source": {
+        "url": "https://pequ.dev/publications/the-piernikowski-method/",
+        "captured": "2026-12-19T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "corpus/work-ledger.json",
+          "path": "total.tickets",
+          "sha256": "85b51037b57f904352f272c0bc7c8aa4e9c4b9f9a5a811745ec25ce43f5e4497",
+          "value": 657
+        }
+      ]
+    },
+    {
+      "id": "piernikowski-method:tickets-closed",
+      "study": "piernikowski-method",
+      "check": "work-ledger",
+      "claim": "Half of the 414 closed tickets closed within 0.18 days (about four hours), and 243 of the 657 are still open; a model drafts tickets in batches, a person reviews and closes them.",
+      "quote": "Half of the 414 closed tickets closed within 0.18 days (about four hours), and 243 of the 657 are still open; a model drafts tickets in batches, a person reviews and closes them.",
+      "value": 414,
+      "unit": "tickets",
+      "source": {
+        "url": "https://pequ.dev/publications/the-piernikowski-method/",
+        "captured": "2026-12-19T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "corpus/work-ledger.json",
+          "path": "total.closed",
+          "sha256": "85b51037b57f904352f272c0bc7c8aa4e9c4b9f9a5a811745ec25ce43f5e4497",
+          "value": 414
+        }
+      ]
+    },
+    {
+      "id": "piernikowski-method:median-cycle",
+      "study": "piernikowski-method",
+      "check": "work-ledger",
+      "claim": "Half of the 414 closed tickets closed within 0.18 days (about four hours), and 243 of the 657 are still open; a model drafts tickets in batches, a person reviews and closes them.",
+      "quote": "Half of the 414 closed tickets closed within 0.18 days (about four hours), and 243 of the 657 are still open; a model drafts tickets in batches, a person reviews and closes them.",
+      "value": 0.18,
+      "unit": "days",
+      "source": {
+        "url": "https://pequ.dev/publications/the-piernikowski-method/",
+        "captured": "2026-12-19T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "corpus/work-ledger.json",
+          "path": "total.median_cycle_days",
+          "sha256": "85b51037b57f904352f272c0bc7c8aa4e9c4b9f9a5a811745ec25ce43f5e4497",
+          "value": 0.18
+        }
+      ]
+    },
+    {
+      "id": "piernikowski-method:decision-log-tickets",
+      "study": "piernikowski-method",
+      "check": "work-ledger",
+      "claim": "In PM S4 the caps were tested against the work ledger with rules fixed before the rescore (D-023): C2 lifted (12 tickets carry a decision log, every closed ticket is dated), C3 lifted (59% of 547 tickets outside a bulk migration were created in batches, the proxy for model-run steps), and C4 stayed capped, because one account holds every ticket and the record cannot show where a person decided.",
+      "quote": "In PM S4 the caps were tested against the work ledger with rules fixed before the rescore (D-023): C2 lifted (12 tickets carry a decision log, every closed ticket is dated), C3 lifted (59% of 547 tickets outside a bulk migration were created in batches, the proxy for model-run steps), and C4 stayed capped, because one account holds every ticket and the record cannot show where a person decided.",
+      "value": 12,
+      "unit": "tickets",
+      "source": {
+        "url": "https://pequ.dev/publications/the-piernikowski-method/",
+        "captured": "2026-12-19T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "corpus/work-ledger.json",
+          "path": "total.with_decision_log",
+          "sha256": "85b51037b57f904352f272c0bc7c8aa4e9c4b9f9a5a811745ec25ce43f5e4497",
+          "value": 12
+        }
+      ]
+    },
+    {
+      "id": "piernikowski-method:klm-ratio",
+      "study": "piernikowski-method",
+      "check": "work-ledger",
+      "claim": "A keystroke-level estimate of the same structural steps done by hand in a web interface (Card, Moran and Newell 1980: one mental step, four pointing and clicking steps and twenty keystrokes per operation) gives 875 seconds, 2.8 times longer.",
+      "quote": "A keystroke-level estimate of the same structural steps done by hand in a web interface (Card, Moran and Newell 1980: one mental step, four pointing and clicking steps and twenty keystrokes per operation) gives 875 seconds, 2.8 times longer.",
+      "value": 2.8,
+      "unit": "ratio",
+      "source": {
+        "url": "https://pequ.dev/publications/the-piernikowski-method/",
+        "captured": "2026-12-19T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "corpus/work-ledger.json",
+          "path": "measured_case.ratio",
+          "sha256": "85b51037b57f904352f272c0bc7c8aa4e9c4b9f9a5a811745ec25ce43f5e4497",
+          "value": 2.8
+        }
+      ]
+    },
+    {
+      "id": "piernikowski-method:records",
+      "study": "piernikowski-method",
+      "check": "decision-log",
+      "claim": "All 53 records were posted on one working day, between 06:25 and 17:32 UTC (index rebuilt at release).",
+      "quote": "All 53 records were posted on one working day, between 06:25 and 17:32 UTC (index rebuilt at release).",
+      "value": 53,
+      "unit": "records",
+      "source": {
+        "url": "https://pequ.dev/publications/the-piernikowski-method/",
+        "captured": "2026-12-19T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "corpus/decisions.json",
+          "path": "records",
+          "sha256": "d498506231a3d016d6c161665d36df46eb3a33f3d511bed6deed1359c213262a",
+          "count": 53
+        }
+      ]
+    },
+    {
+      "id": "piernikowski-method:reviews",
+      "study": "piernikowski-method",
+      "check": "decision-log",
+      "claim": "Bar chart of 53 logged records by kind: review 15, method 11, input 10, record 9, scope 5, boundary 3.",
+      "quote": "Bar chart of 53 logged records by kind: review 15, method 11, input 10, record 9, scope 5, boundary 3.",
+      "value": 15,
+      "unit": "reviews",
+      "source": {
+        "url": "https://pequ.dev/publications/the-piernikowski-method/",
+        "captured": "2026-12-19T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "corpus/decisions.json",
+          "path": "records",
+          "sha256": "d498506231a3d016d6c161665d36df46eb3a33f3d511bed6deed1359c213262a",
+          "count": 53
+        }
+      ]
+    },
+    {
+      "id": "piernikowski-method:intuition-hits",
+      "study": "piernikowski-method",
+      "check": "intuition-record",
+      "claim": "Ten of eleven cases are scored from sources: 8 hits, 2 misses, one of them prospective (corpus/intuition-record.json).",
+      "quote": "Ten of eleven cases are scored from sources: 8 hits, 2 misses, one of them prospective (corpus/intuition-record.json).",
+      "value": 8,
+      "unit": "hits",
+      "source": {
+        "url": "https://pequ.dev/publications/the-piernikowski-method/",
+        "captured": "2026-12-19T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "corpus/intuition-record.json",
+          "path": "summary.hits",
+          "sha256": "8e023e80510f0c3e1d1da9262553189eb69706592a5cccbf4e1b2bb517af97c8",
+          "value": 8
+        }
+      ]
+    },
+    {
+      "id": "piernikowski-method:intuition-misses",
+      "study": "piernikowski-method",
+      "check": "intuition-record",
+      "claim": "Ten of eleven cases are scored from sources: 8 hits, 2 misses, one of them prospective (corpus/intuition-record.json).",
+      "quote": "Ten of eleven cases are scored from sources: 8 hits, 2 misses, one of them prospective (corpus/intuition-record.json).",
+      "value": 2,
+      "unit": "misses",
+      "source": {
+        "url": "https://pequ.dev/publications/the-piernikowski-method/",
+        "captured": "2026-12-19T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "corpus/intuition-record.json",
+          "path": "summary.misses",
+          "sha256": "8e023e80510f0c3e1d1da9262553189eb69706592a5cccbf4e1b2bb517af97c8",
+          "value": 2
+        }
+      ]
+    },
+    {
+      "id": "piernikowski-method:mc-draws",
+      "study": "piernikowski-method",
+      "check": "model",
+      "claim": "The weight is 0.30 to 0.40 depending on the declared regularity, and its 90% band includes 0 (20,000 Monte Carlo draws).",
+      "quote": "The weight is 0.30 to 0.40 depending on the declared regularity, and its 90% band includes 0 (20,000 Monte Carlo draws).",
+      "value": 20000,
+      "unit": "draws",
+      "source": {
+        "url": "https://pequ.dev/publications/the-piernikowski-method/",
+        "captured": "2026-12-19T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "corpus/model-run.json",
+          "path": "monte_carlo.draws",
+          "sha256": "b31da28b64e153234be52439951f9f8d72296ee1f84eb06b676b04e603947b4d",
+          "value": 20000
+        }
+      ]
+    },
+    {
+      "id": "piernikowski-method:method-m-total",
+      "study": "piernikowski-method",
+      "check": "methods",
+      "claim": "The method moved from 7 to 9.",
+      "quote": "The method moved from 7 to 9.",
+      "value": 9,
+      "unit": "points",
+      "source": {
+        "url": "https://pequ.dev/publications/the-piernikowski-method/",
+        "captured": "2026-12-19T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "corpus/methods.json",
+          "path": "rows[id=M].total",
+          "sha256": "b639c8ab5a61bb6e5ee996d9a9528e092f053d8c04191a243db6c47e30a4b84e",
+          "value": 9
+        }
+      ]
+    }
+  ]
+}
