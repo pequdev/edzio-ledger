@@ -1,0 +1,332 @@
+{
+ "study": "piernikowski-method",
+ "generated_at": "2026-12-19",
+ "model": "sonnet, one model in six roles: not independent",
+ "note": "Review of chapter 12, limits, sources and the review record (R-011, BRO-307). Proposals for the owner.",
+ "items": [
+  {
+   "lens": "casper",
+   "kind": "magi",
+   "Pi": [
+    0.05,
+    0.98,
+    0.02,
+    0.1,
+    0.05,
+    0.0
+   ],
+   "findings": [
+    {
+     "id": "C-01",
+     "item": "Closing paragraph, \"What the reviews found, taken together\": \"Every round but one changed only wording or evidence\"; R-010 \"lost the one cell at 1,000 or more people\"; \"Most findings were the same finding\"",
+     "finding": "The summary contradicts the ten records and the chapter's own table. R-002 and D-018 changed scoring: M's C1 went to 0, scaled agile to 1, M was capped at 2 on C2 and C3, and two families were merged. R-003 replaced ranks with bands. R-005 changed code (Log.add locks, the id regex, an added baseline, the seed). R-006 changed 13_decisions.py. R-004/D-019 changed 01_timeline.py. So more than one round changed more than wording or evidence. The cell claim \"1,000 or more people\" is not in R-010 or D-037. They say only that after D-037 GitHub at worst is first only under start-up weights up to 50 people, and that Google Workspace takes the other cells. \"Most findings\" is not counted. R-001 (scope, law, outcome measures) and R-004 (timeline rules) were not mainly overclaim findings. Evidence: D-018, D-026, D-019, D-037, R-010 \"Result after D-037\".",
+     "fix": "Replace with what the records hold: \"Most later rounds (R-005 to R-010) found text that claimed more than its evidence. R-002 and R-010 also changed scoring, and R-003 changed ranks to bands. R-005, R-006 and R-004 also changed code or scripts. After D-037 the verdict stayed undecided: at worst GitHub is first only under start-up weights up to 50 people.\" Drop the 1,000-people cell unless github-matrix.json is cited for it.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "C-02",
+     "item": "Table row R-006, and the sentences \"each with its own script and output file\" and \"a review script that wrote over another's output (R-007)\"",
+     "finding": "The row says R-006 was rerun with its own prompt (D-034). D-034 only decides to fix the script and rerun \"after the usage window resets\". It also says that until then R-006's findings and fixes \"stand as recorded, marked as reviewed with the wrong prompt\". No record in this set shows the rerun, the restore of R-004's timeline-review.json, or a comparison of the new findings with the fixes already applied. R-008 to R-010 say they used their own prompt and file, but that is about their own scripts. \"Each with its own script and output file\" is false for R-006, which wrote to timeline-review.json. R-007 says only that R-006 \"may have overwritten\" R-004's output, so \"wrote over\" is firmer than the record.",
+     "fix": "Write: \"R-006 reused the timeline review's prompt and output file (R-007, D-034). Its findings and fixes stand as reviewed with the wrong prompt. A rerun was decided in D-034.\" Add the rerun result only if a record shows it. Change \"each with its own script and output file\" to \"R-007 to R-010 with their own script and file; R-006 did not (D-034)\". Change \"wrote over\" to \"may have written over\".",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "C-03",
+     "item": "Table row R-001 (\"a pre-registered GitHub matrix\") and the limit \"Its gap rules were changed once after scoring (D-037), in the open\"",
+     "finding": "D-014 accepted pre-registration as a plan. D-037 records that D-036, the matrix's criteria and rules, \"was written after data collection and before scoring\", and R-010 required the chapter to say so. R-001's proposal asked for the file to be committed \"before any vendor page is fetched\". The row and the limit show no gap between plan and practice, so the matrix reads as pre-registered. The limit also says only that gap rules changed. D-037 changed more: the second read was recorded for every fact, price and audit were paired by plan, and a one-at-a-time run was added. It also says the result \"may move either way\". These are limits the records show and the chapter softens.",
+     "fix": "In the limit: \"The matrix was planned as pre-registered (D-014). Its rules (D-036) were written after the vendor pages were read and before scoring. After scoring, D-037 recorded the second read, applied one gap rule to every tool, paired price with audit by plan and added a one-at-a-time run. The verdict stayed undecided.\" In the R-001 row, say \"accepted as a plan\".",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "C-04",
+     "item": "Sources: \"44 graded entries … each checked against its DOI or ISBN record\"; \"Vendor pages: read on 19 December 2026, quoted where the page allowed it, with 'not stated' where it did not\"",
+     "finding": "No review record in this set shows a DOI/ISBN check or the figure 44. The records show earlier cases where \"checked\" overstated the work. R-001 item 5 found the Riemann premise \"marked checked\" though it was read through an agent. R-010 found scored vendor facts with no URL or quote (GitHub T3; GitLab T3, T5; Jira T4, T5) until D-037 recorded the second read, and cells scored 0 that the sources marked \"not stated\" (Google T1, T2). R-008 and R-009 found vendor caveats dropped. The sentence presents the vendor side as clean from the start, and it does not say what \"checked\" means for the literature.",
+     "fix": "Say what is held: \"Vendor facts carry a URL, a quote or a reader's note and a date. Some second reads were recorded only after R-010 (D-037). Some quotes are model summaries, and the files mark which.\" For the literature, name the check actually run (chapter 3) or say \"the DOI/ISBN check is described in chapter 3 and not re-verified by the review records\".",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "C-05",
+     "item": "Limits: \"The author's reading is a person deciding, not a peer review (D-024)\" and \"only one of them was predicted before its outcome\"",
+     "finding": "D-024 says the author's review \"counts only when it has happened\": a per-chapter verdict comment (approve, change or reject), with \"Nothing is marked reviewed before that comment exists\". The chapter states the author's reading as a fact and does not say whether the verdict exists. None is in these records. D-014 item 8 asked for a human reviewer outside the programme, and D-024 recorded that this was not met. The R-001 row says \"All 11 accepted\" and does not show that. For the single prospective case, R-006 says I-10 was \"scored on the day it was predicted, one day before its check date\". The limit leaves this out, though it weakens \"predicted before its outcome\". R-006 and R-005 also note that no model proposal has been recorded as overridden, which the first bullet covers only in part.",
+     "fix": "Write: \"The planned author's review (D-024) is a human gate but not an independent one. It is marked as done only once the author's per-chapter verdict is posted.\" Add: \"The one prospective case was scored one day before its check date (R-006).\" Add to the R-001 row: \"item 8's outside reviewer became the author (D-024)\".",
+     "severity": "P2",
+     "outcome": "upheld"
+    }
+   ]
+  },
+  {
+   "lens": "melchior",
+   "kind": "magi",
+   "Pi": [
+    0.15,
+    0.85,
+    0.2,
+    0.4,
+    0.25,
+    -0.3
+   ],
+   "findings": [
+    {
+     "id": "M-01",
+     "item": "Closing paragraph: \"Every round but one changed only wording or evidence: weaker claims, added sources, labels. R-010 also changed the scoring.\"",
+     "finding": "The records and the chapter's own table contradict this sentence. R-002 and D-018 changed the scoring. The method M went from first (13) to 0 on C1 and was capped at 2 on C2 and C3. F6 dropped to 1. Two families were merged. The result went from ranks to bands. R-001 and D-014 changed the plan: a minimum release, role-level team nodes and new record fields. D-026 (R-005) changed code: Log.add locks, the id regex, the seed and a new baseline. R-006 changed 13_decisions.py to add created_at. The R-010 sentence also reads as if R-010 alone changed scoring. The reader is told the reviews mostly softened words, so they cannot see how much of the study changed. The same paragraph's \"Most findings were the same finding\" is not counted anywhere in the records.",
+     "fix": "Replace the sentence with what the records hold. For example: \"R-001 changed the plan (D-014). R-002 changed the scoring and moved the proposed method from first to the low band (D-018). R-005 and R-006 changed code. R-010 changed the scoring after the scores were known (D-037). Several other rounds changed only wording, evidence or labels (R-003, R-007 to R-009).\" Drop \"Most findings\" or give a count from the review JSON files.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "M-02",
+     "item": "Intro \"Ten review rounds ran ... each with its own script and output file\", and the R-006 row \"Rerun with its own prompt after R-007 found it had reused another review's (D-034)\"",
+     "finding": "D-034 is a decision to fix 14_gitops_review.py and rerun R-006 \"after the usage window resets\". It is not a record that the rerun happened. D-034 says that until then \"R-006's findings and fixes stand as recorded, marked as reviewed with the wrong prompt\". R-007 says R-006 \"wrote to timeline-review.json and reused the timeline prompt\" and \"may have overwritten R-004's output\". So R-006 did not have its own file, and R-004's output may have been lost. The records name an own script or file only for some rounds (R-001, R-005, R-006 as rerun, R-007 to R-010). R-002 and R-003 name none. The table row states a rerun as done. The limits section does not say that R-006's fixes rest on a wrong prompt, which is a limit the records show.",
+     "fix": "In the R-006 row, write: \"Reviewed with the timeline prompt by mistake; D-034 decides a rerun with its own prompt and file. The rerun is not in these records, so its findings and fixes stand as marked.\" Change the intro to \"Each later round has its own script and output file (D-034); R-006's first run did not.\" Add one limit line for it. Check the R-004 file state before the text says it was restored.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "M-03",
+     "item": "Closing paragraph: \"GitHub lost the one cell at 1,000 or more people it had held under its worst bounds.\"",
+     "finding": "No record states this. R-010 and D-037 say only this. The verdict stays undecided at every scale. GitHub is first under all weights at its best bounds. At its worst bounds it is first only under start-up weights up to 50 people. Google Workspace takes the other cells, and GitLab is ahead under enterprise weights. They also say that seven of nine cells are decided by a bound and that Jira with Confluence now scores below GitHub in every cell. The \"one cell\" and \"1,000 or more\" figures, and the claim that GitHub held that cell before D-037, are a count the records do not hold. The sentence also tells the reader the change cost GitHub one cell. That is a smaller change than the record's own worst-bound result.",
+     "fix": "Use only the record's wording: \"After D-037, at GitHub's worst bounds it is first only under start-up weights up to 50 people. The verdict stays undecided.\" Add the one-cell figure only if github-matrix.json holds it, with a cell reference.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "M-04",
+     "item": "Limit \"Undecided where it matters most ... Its gap rules were changed once after scoring (D-037), in the open\", and the R-001 row \"a pre-registered GitHub matrix\"",
+     "finding": "The limit makes D-037 the only departure from the pre-registered plan. The records show another. D-014 and R-001 asked for a tagged prereg file \"before any vendor page is fetched\". R-010's finding on verdict wording says there was no note that D-036 followed data collection. D-037 says D-036 was \"written after data collection and before scoring\" and D-037 \"after scoring\". D-037 also names its own risk: \"the scores are already known, so this changes rules after the result.\" It made four changes, not one. The word \"pre-registered\" in the R-001 row therefore overstates what ran. The chapter hides the order of events that R-010 required the text to state.",
+     "fix": "Add to the limit: \"D-036 (criteria, weights, scales, pass rule) was written after data collection and before scoring. D-037 changed the gap rules, plan pairing and bounds after scoring, and could have moved the verdict either way.\" In the R-001 row, say \"planned as pre-registered; see the limits\".",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "M-05",
+     "item": "Sources, Literature: \"44 graded entries (corpus/../literature.json), each checked against its DOI or ISBN record (chapter 3)\"",
+     "finding": "The records give no count of 44 and no DOI or ISBN check. The only source count is 29 unique sources and 31 family–source pairs in the methods matrix (D-018; R-002 said 32). R-001 item 5 shows why \"checked\" needs care. A premise was \"marked checked\" but \"read through an agent\", and the owner accepted a downgrade to ungraded (D-014 item 5). The sentence gives \"each checked against its record\" as settled and does not say who or what checked. The path \"corpus/../literature.json\" looks unfinished. The vendor-page line is better supported, because R-010 and D-037 record the second read, 64 facts, and a verbatim or summary quote for each.",
+     "fix": "State only what the review record holds, or cite the file that does. For example: \"The methods matrix grades 29 unique sources (D-018). Whether each entry was checked against a DOI or ISBN, and by whom, is recorded in literature.json\", with the count and the method in that file. If the file does not say who checked, drop \"each checked\". Correct the path.",
+     "severity": "P2",
+     "outcome": "unresolved"
+    }
+   ]
+  },
+  {
+   "lens": "balthasar",
+   "kind": "magi",
+   "Pi": [
+    0.1,
+    0.9,
+    0.1,
+    0.0,
+    0.1,
+    0.0
+   ],
+   "findings": [
+    {
+     "id": "B-1",
+     "item": "Summary paragraph: \"Every round but one changed only wording or evidence… R-010 also changed the scoring.\"",
+     "finding": "The records contradict this. R-002 (D-018) changed scores and structure: grades were removed, M was capped, and M fell from 13 to a lower band. F4 and F5 were merged, and the leader changed to plan-driven governance. R-005 (D-026) changed code: `Log.add` locking, the id regex, an added entropy baseline, a new seed and tests. R-006 changed `13_decisions.py` to store `created_at`. R-001 (D-014) changed the plan: a minimum release and a pre-registered matrix. \"Most findings were the same finding\" is also not counted anywhere in the ten records. Only R-001, R-004 and R-010 give finding counts, and R-004's count is 30 merged to six.",
+     "fix": "Replace with: \"Two rounds changed scores or code as well as wording: R-002 re-scored the methods matrix and R-010 re-scored the GitHub matrix. R-005 also changed code. Most other changes weakened claims or added sources.\" Drop \"most findings were the same finding\", or support it with a count from the review JSON files.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "B-2",
+     "item": "\"GitHub lost the one cell at 1,000 or more people it had held under its worst bounds.\"",
+     "finding": "Neither R-010 nor D-037 holds this. They give only the state after the change: at worst, GitHub is first only under start-up weights up to 50 people, and Google Workspace and GitLab take other cells. They give no before-state and no cell at 1,000 or more people. The sentence also reads as GitHub losing ground because of the rule change. D-037 says the verdict \"may move either way\", and R-010 says the one-at-a-time run left GitHub first up to 50 people on the audit fact alone.",
+     "fix": "Use only the recorded result: \"After D-037, GitHub's worst case is first only under start-up weights up to 50 people; the verdict stayed undecided at every scale.\" Add the before-state only if `github-matrix.json` history holds it.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "B-3",
+     "item": "\"Ten review rounds ran… each with its own script and output file\" and the R-006 row \"Rerun with its own prompt after R-007 found it had reused another review's (D-034)\"",
+     "finding": "D-034 is a decision to fix and rerun R-006 \"after the usage window resets\". It says that until then R-006's findings \"stand as recorded, marked as reviewed with the wrong prompt\". No record shows the rerun happened. The R-006 record itself describes the original wrong-prompt run. R-007 says R-004's output \"may have\" been overwritten. The chapter states as fact that R-006 was rerun and that every round had its own script and file. The records show that R-006 did not, at least at first. The closing sentence \"a review script that wrote over another's output\" also drops the \"may\".",
+     "fix": "Write: \"R-006 first ran with R-004's prompt and output file. D-034 ordered a rerun with its own prompt and file; its findings stand as recorded until the rerun result is logged.\" Change \"each with its own script\" to \"each from R-008 on with its own prompt and file (D-034)\", or cite the rerun record if one exists. Say \"may have overwritten\" where R-007 does.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "B-4",
+     "item": "Limits bullet \"Undecided where it matters most… gap rules were changed once after scoring (D-037), in the open\" and the vendor-pages source line",
+     "finding": "The records show more than the chapter does. D-036 (criteria, weights, pass rule) was written after data collection and before scoring. D-037 added a second read after scoring. Before that, some cells scored as known had no URL or quote: GitHub T3, GitLab T3, T5 and audit, and Jira with Confluence T4 and T5. Google T1 and T2 \"not stated\" were scored 0. D-037 itself warns that this changes rules after the result. The vendor-pages line says \"quoted where the page allowed it\" and \"read on 19 December\", but not that some facts are a summary or the reader's note (R-010: \"verbatim or summary quote\"). Nor does it say that a count of open facts per tool remains (GitHub 2, GitLab 2, Jira with Confluence 1, Notion 5, Google Workspace 7). The pre-registration is partly weakened, and the chapter says \"changed once… in the open\" without saying why that matters.",
+     "fix": "Add to the limit: \"The criteria and weights (D-036) were fixed after the vendor pages were read and before scoring. D-037 added the second read and changed the gap rule after scoring; the verdict could have moved either way.\" Add to the vendor line: \"the files mark each fact as verbatim quote, summary or reader's note; open facts remain for every tool\".",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "B-5",
+     "item": "Sources: \"44 graded entries… each checked against its DOI or ISBN record\" and the human-review limit",
+     "finding": "None of the ten records holds the 44 count or a DOI/ISBN check. R-002 and D-018 give 29 unique sources, and D-018 gives 31 family–source pairs; R-002 says 32. The chapter does not say how 44 relates to 29. R-001 item 5 shows a premise marked \"checked\" that had only been read through an agent. That is the kind of check the line may overstate. The limits also leave out that the plan asked for an outside reviewer (D-014 item 8) and D-024 substituted the author. D-024 counts the author's review only once the owner posts a per-chapter verdict, and the chapter does not say whether that verdict exists for this chapter.",
+     "fix": "Say who and what checked the entries: \"44 graded entries; the DOI/ISBN check was done by [script or person], see chapter 3\". Drop \"each\" if not all were checked. State the 29 unique sources in the methods ledger. Add: \"The plan asked for an outside reviewer; the author replaced them (D-024), and his verdict on this chapter is [recorded / not yet recorded].\"",
+     "severity": "P2",
+     "outcome": "upheld"
+    }
+   ]
+  },
+  {
+   "lens": "samael",
+   "kind": "achiral",
+   "Pi": [
+    0.85,
+    0.3,
+    0.9,
+    0.95,
+    0.8,
+    0.85
+   ],
+   "findings": [
+    {
+     "id": "S-01",
+     "item": "Closing paragraph: \"Every round but one changed only wording or evidence… R-010 also changed the scoring\"; \"Most findings were the same finding\"; \"GitHub lost the one cell at 1,000 or more people\"",
+     "finding": "Round-1 findings C-01, M-01, B-1, M-03 and B-2 are merged here. Strongest artefact explanation: the reviewers saw only ticket comments, so the chapter's author may have used the review JSON files. The wording-only claim survives that test. It is false on the records' own text. D-018 changed scoring: M fell from 13 to the low band, F6 fell to 1, two families were merged and ranks became bands. D-026 changed code (Log.add locks, the id regex, a new baseline, the seed). R-006 changed 13_decisions.py, and D-014 changed the plan. No capture artefact explains this, so it is upheld at P1. \"Most findings were the same finding\" has no count in the records. Only the R-010 sentence (30 findings merged to 5) is countable. The 1,000-person cell is a different case. R-010 and D-037 give only the after-state: at the worst bounds GitHub is first only under start-up weights up to 50 people. The before-state may sit in github-matrix.json, which no lens read. That part is unresolved. It is not an artefact: the chapter must cite the file or use the recorded wording.",
+     "fix": "Replace the sentence with: \"R-001 changed the plan (D-014). R-002 changed the scoring and moved the proposed method from first to the low band (D-018). R-003 replaced ranks with bands. R-005 and R-006 also changed code or scripts. R-010 changed the scoring after the scores were known (D-037). R-007 to R-009 changed wording, evidence and labels.\" Drop \"Most findings\" or give a count from the review JSON files. Replace the 1,000-person clause with: \"After D-037, at GitHub's worst bounds it is first only under start-up weights up to 50 people; the verdict stayed undecided.\" Keep the one-cell figure only with a cell reference in github-matrix.json.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S-02",
+     "item": "\"each with its own script and output file\"; R-006 row \"Rerun with its own prompt after R-007 found it had reused another review's (D-034)\"; \"a review script that wrote over another's output (R-007)\"",
+     "finding": "Merges C-02, M-02 and B-3. The capture-timing artefact is real but does not save the chapter. The snapshot holds the R-006 comment (id …4871329), which was posted before D-034 (…5144743). A rerun comment may have been posted later and left out of the frozen set. The records in hand hold only the decision to rerun, \"after the usage window resets\". They say that until then R-006's findings \"stand as recorded, marked as reviewed with the wrong prompt\". The R-006 record also names its output as gitops-review.json, but R-007 and D-034 say it wrote to timeline-review.json. So the R-006 header cannot be trusted on which file was written. R-007 says R-004's output \"may have\" been overwritten. The chapter says \"wrote over\" and says a rerun happened. The chapter must not say more than its records hold. A later rerun record would rule this out. Upheld, with the artefact caveat.",
+     "fix": "Write the R-006 row as: \"First run used the timeline review's prompt and output file by mistake (R-007). D-034 ordered a rerun with its own prompt and file; the first findings and fixes stand as recorded until the rerun is logged.\" Change \"each with its own script and output file\" to \"R-007 to R-010 each with its own prompt and file (D-034)\". Change \"wrote over\" to \"may have written over\". Add the rerun result only if a record shows it. Check the R-004 file state before saying it was restored.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S-03",
+     "item": "R-001 row \"a pre-registered GitHub matrix\" and the limit \"Its gap rules were changed once after scoring (D-037), in the open\"",
+     "finding": "Merges C-03, M-04 and B-4. The artefact attack is that \"changed once\" is literally true, because D-037 is one decision, and the row only repeats what D-014 accepted. That fails on the order of events. D-037 says D-036 (criteria, weights, scales, pass rule) was \"written after data collection and before scoring\". R-001 asked for the file before any vendor page was fetched. D-037 also made four changes after scoring: the second read was recorded, one gap rule was applied to every tool, price and audit were paired by plan, and a one-at-a-time run was added. D-037 itself says it \"changes rules after the result\" and the verdict \"may move either way\". The R-010 verdict-wording finding required the chapter to state this order. The limit hides it. Capture cannot explain the omission, so it is upheld.",
+     "fix": "In the R-001 row write \"a GitHub matrix planned as pre-registered (D-014)\". Rewrite the limit as: \"The criteria, weights and pass rule (D-036) were written after the vendor pages were read and before scoring. After scoring, D-037 recorded the second read, applied one gap rule to every tool, paired price with audit by plan and added a one-at-a-time run. The verdict stayed undecided and could have moved either way.\"",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S-04",
+     "item": "Sources: \"44 graded entries… each checked against its DOI or ISBN record (chapter 3)\"; vendor pages \"quoted where the page allowed it\"",
+     "finding": "Merges C-04, M-05 and B-5. The strongest artefact explanation is scope. The lenses read only the review and decision comments, and literature.json and chapter 3 are outside them. The absence of \"44\" and of a DOI/ISBN check from these records therefore does not show the claim is false. Their reading of 29 against 44 as a conflict is weak: 29 counts the methods matrix's unique sources (D-018), and 44 may be the whole literature. This cannot be settled without literature.json and chapter 3. The vendor line has a real gap that the records do show. R-010 and D-037 say some scored cells had no URL or quote until the second read was recorded after scoring. The line also does not say that open facts remain per tool (GitHub 2, GitLab 2, Jira with Confluence 1, Notion 5, Google Workspace 7), or that some sources are a summary or the reader's note. R-001 item 5 shows how \"checked\" can overstate work read through an agent. Literature part: unresolved. Vendor part: upheld at P2.",
+     "fix": "Cite the file that holds the check: \"44 graded entries; the DOI/ISBN check and who ran it are recorded in literature.json (chapter 3)\". Drop \"each\" if not all were checked. Correct the path \"corpus/../\". Add to the vendor line: \"Each fact carries a URL, a quote or the reader's note, and a date. Some second reads were recorded only after scoring (D-037). Some quotes are summaries, and open facts remain for every tool.\"",
+     "severity": "P2",
+     "outcome": "unresolved"
+    },
+    {
+     "id": "S-05",
+     "item": "Limits \"One author, one account\" and \"Few outcomes\": \"The author's reading is a person deciding, not a peer review (D-024)\"; \"only one of them was predicted before its outcome\"",
+     "finding": "Only part of C-05 stands. Claim that the chapter should show the author's verdict is missing: this is refuted as a capture-timing artefact. D-024 says the author posts a per-chapter verdict in S6 (21 Dec). The snapshot is dated 19 Dec. The chapter does not claim the review has happened, so the missing verdict is expected, not an omission. The wording is consistent with D-024. A limit the records do show is missing: R-006 says the one prospective case, I-10, was \"scored on the day it was predicted, one day before its check date\". That weakens \"predicted before its outcome\". It is not an artefact of capture, so it is upheld. The R-001 row also says \"All 11… accepted\" and leaves out that item 8's outside reviewer became the author (D-024). That is minor.",
+     "fix": "Add to the limit: \"The one prospective case (I-10) was scored on the day it was predicted, one day before its check date (R-006).\" Add to the R-001 row: \"item 8's outside reviewer became the author (D-024)\". Keep the author's-review sentence, and add \"his per-chapter verdict is not yet recorded\" for as long as that holds.",
+     "severity": "P3",
+     "outcome": "upheld"
+    }
+   ]
+  },
+  {
+   "lens": "asmodeus",
+   "kind": "achiral",
+   "Pi": [
+    0.95,
+    0.2,
+    0.95,
+    0.9,
+    0.95,
+    -0.9
+   ],
+   "findings": [
+    {
+     "id": "A-01",
+     "item": "Closing paragraph: \"Every round but one changed only wording or evidence… R-010 also changed the scoring\"; \"GitHub lost the one cell at 1,000 or more people it had held under its worst bounds\"; \"Most findings were the same finding\" (merges C-01, M-01, B-1, M-03, B-2)",
+     "finding": "Strongest case for the status quo: the paragraph is a fair gist. R-005 to R-010 did mostly weaken wording and add evidence, and \"scoring\" may mean the GitHub matrix only. The case fails on the records. D-018 re-scored the methods matrix (M's C1 to 0, scaled agile to 1, M capped at 2, two families merged). R-003 swapped ranks for bands. D-026 changed code (Log.add locks, id regex, baseline, seed). R-006 changed 13_decisions.py. D-014 changed the plan. The chapter's own R-002 row says this, so the paragraph contradicts its table. \"Most findings were the same finding\" has no count in any record. The \"one cell at 1,000 or more people\" is in no record. R-010 and D-037 give only the after-state: at worst GitHub is first only under start-up weights up to 50 people. It may sit in github-matrix.json, which I could not read, so that part is unverified, not false. Hardest question from the shop's team: \"Which record says GitHub held that cell before D-037, and which cell is it?\" The author could not answer from the ten records.",
+     "fix": "Write only what the records hold: \"R-001 changed the plan (D-014). R-002 re-scored the methods matrix and moved the proposed method from first to the low band (D-018). R-003 moved ranks to bands. R-005 and R-006 changed code. R-010 re-scored the GitHub matrix after the scores were known (D-037). R-007 to R-009 changed wording, evidence and labels. After D-037 the verdict stayed undecided: at worst GitHub is first only under start-up weights up to 50 people.\" Drop \"most findings\" unless counted from the review JSON files. Drop the 1,000-people cell unless github-matrix.json is cited with the cell.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A-02",
+     "item": "R-006 row (\"Rerun with its own prompt after R-007 found it had reused another review's (D-034)\"); \"each with its own script and output file\"; \"a review script that wrote over another's output (R-007)\" (merges C-02, M-02, B-3)",
+     "finding": "Strongest case for the status quo: D-034 is the owner's decision, the same day, and later reviews (R-008 to R-010) cite D-034 for their own prompts, so the rerun may well have happened. The records do not show it. D-034 says the fix and rerun come \"after the usage window resets\". It says that until then R-006's findings \"stand as recorded, marked as reviewed with the wrong prompt\". No record shows the restore of R-004's file, the rerun, or the comparison with the fixes already applied. R-007 says R-004's output \"may have\" been overwritten, so \"wrote over\" is firmer than the record. The R-006 record itself names gitops-review.json as its output, while R-007 and D-034 say it wrote timeline-review.json. The records disagree, and the chapter picks neither. So \"each with its own script and output file\" is not supported for R-006. The limits section also omits that R-006's fixes rest on a possibly wrong prompt. Hardest question: \"Show me the rerun's output file and the diff against the fixes you applied.\"",
+     "fix": "Write: \"R-006 first ran with the timeline review's prompt and output file (R-007). D-034 decided a rerun with its own prompt and file. Until a record shows the rerun, its findings and fixes stand as marked: reviewed with the wrong prompt.\" Change \"each with its own script\" to \"R-007 to R-010 with their own script and file (D-034)\". Change \"wrote over\" to \"may have written over\". Add one limit line. Check the R-004 file state in git before saying it was restored.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A-03",
+     "item": "R-001 row (\"a pre-registered GitHub matrix\") and the limit \"Its gap rules were changed once after scoring (D-037), in the open\" (merges C-03, M-04, B-4)",
+     "finding": "Strongest case for the status quo: the R-001 row lists what D-014 accepted, so \"pre-registered\" names the plan. The limit does say that rules changed after scoring, and \"in the open\" is true because D-037 is a public record that names its own risk. Chapter 5 may carry the full order of events. Still, this is the closing chapter and must not hide a limit. The records show more than \"changed once\". R-001 asked for the file before any vendor page was fetched. D-037 says D-036 was written after data collection and before scoring. D-037 then changed several things after scoring: it recorded the second read for 24 facts, applied one unknown rule to every tool, paired price with audit by plan and added a one-at-a-time run. D-037 itself says the verdict \"may move either way\". Before D-037, some cells scored as known had no URL or quote, and Google T1 and T2 were scored 0 though \"not stated\". Hardest question: \"If the rules were fixed after you read the pages and changed after you saw the scores, in what sense is the matrix pre-registered?\"",
+     "fix": "In the R-001 row write \"accepted as a plan: a pre-registered GitHub matrix\". In the limit write: \"The matrix was planned as pre-registered (D-014). Its rules (D-036) were written after the vendor pages were read and before scoring. After scoring, D-037 recorded the second read, applied one gap rule to every tool, paired price with audit by plan and added a one-at-a-time run. The verdict stayed undecided.\"",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A-04",
+     "item": "Sources, Literature: \"44 graded entries (corpus/../literature.json), each checked against its DOI or ISBN record (chapter 3)\"; vendor line \"quoted where the page allowed it\" (merges C-04, M-05, B-5)",
+     "finding": "Strongest case for the status quo: the sentence points to chapter 3 and to literature.json for the check. Absence from these ten review records is not proof the check was not run, and 44 entries can exceed the 29 unique sources in the methods matrix, which grades only some families. So I do not call it false. It is unsupported by this evidence set, and the chapter must say no more than the records hold. The records show \"checked\" overstated before: R-001 item 5 found a premise marked checked but read through an agent. R-010 found scored vendor facts with no URL or quote until D-037. The sentence does not say who or what did the DOI/ISBN check. The path \"corpus/../literature.json\" looks unfinished. The vendor line leaves out that some second reads were recorded only after R-010, and that some facts are summaries, not quotes. Open facts remain per tool (GitHub 2, GitLab 2, Jira with Confluence 1, Notion 5, Google Workspace 7). Hardest question: \"Who checked the 44 entries, and does the file say so?\"",
+     "fix": "Check literature.json before release. If it records who or what ran the check, cite that. If not, write \"graded entries; the check is described in chapter 3\" and drop \"each\". Fix the path. For vendors write: \"Each fact carries a URL, a quote or a reader's note and a date. Some second reads were recorded only after R-010 (D-037). The files mark each as verbatim, summary or reader's note. Open facts remain for every tool.\"",
+     "severity": "P2",
+     "outcome": "unresolved"
+    },
+    {
+     "id": "A-05",
+     "item": "Limits \"Reviews that are not independent\" and \"Few outcomes\", plus the R-001 row (merges C-05 and the author-review part of B-5)",
+     "finding": "Strongest case for the status quo: the bullet already labels the author's reading \"a person deciding, not a peer review (D-024)\", and D-024 says the public text must never say peer-reviewed. That is honest. Gaps remain. D-024 says the review counts only once the author posts a per-chapter verdict. The chapter does not say whether that verdict exists for this chapter. The R-001 row says all 11 were accepted. It does not say that item 8, an outside reviewer, became the author (D-024), so a plan item was not met. R-006 says I-10 was scored on the day it was predicted, one day before its check date. That weakens \"only one was predicted before its outcome\", and the limit leaves it out. Hardest question: \"Has the author posted a verdict on this chapter, and was I-10's outcome known when it was scored?\"",
+     "fix": "Write: \"The author's review (D-024) is a human gate, not an independent one. It counts as done only once his per-chapter verdict is posted.\" State whether it is posted. Add \"The one prospective case was scored one day before its check date (R-006)\". Add to the R-001 row: \"item 8's outside reviewer became the author (D-024)\".",
+     "severity": "P2",
+     "outcome": "upheld"
+    }
+   ]
+  },
+  {
+   "lens": "lilith",
+   "kind": "achiral",
+   "Pi": [
+    0.7,
+    0.1,
+    0.8,
+    1.0,
+    0.9,
+    1.0
+   ],
+   "findings": [
+    {
+     "id": "L-1",
+     "item": "Closing paragraph, 'What the reviews found, taken together': 'Every round but one changed only wording or evidence'; 'Most findings were the same finding'; 'GitHub lost the one cell at 1,000 or more people'",
+     "finding": "Merged: C-01, M-01, B-1 (summary sentence) and the cell claim in C-01, M-03, B-2. Six lens findings are one problem in one paragraph. The three lenses share one model, so they count once. The records contradict 'every round but one'. R-002/D-018 changed scores (M's C1 to 0, caps at 2, a merge of families). R-003 changed ranks to bands. R-005/D-026 changed code (Log.add locks, the id regex, a baseline, the seed). R-006 changed 13_decisions.py. R-001/D-014 changed the plan. 'Most findings were the same finding' has no count in any record. The '1,000 or more people' cell, and its before-state, appear in neither R-010 nor D-037. Those give only the after-state: at worst GitHub is first only under start-up weights up to 50 people, and the verdict is undecided. Do not count the cell claim as a second P1; it is the same overstatement of what the records hold.",
+     "fix": "Replace with: 'R-001 changed the plan (D-014). R-002 re-scored the methods matrix and moved the proposed method to the low band (D-018). R-003 moved ranks to bands. R-005 and R-006 also changed code. R-007 to R-009 changed wording, evidence and labels. R-010 changed the scoring after the scores were known (D-037). After D-037, GitHub at worst is first only under start-up weights up to 50 people, and the verdict is undecided.' Drop 'Most findings' unless a count from the review JSON files is cited. Drop the 1,000-people cell unless github-matrix.json holds it.",
+     "severity": "P1",
+     "outcome": "merged"
+    },
+    {
+     "id": "L-2",
+     "item": "Intro 'each with its own script and output file', the R-006 table row 'Rerun with its own prompt… (D-034)', and 'a review script that wrote over another's output (R-007)'",
+     "finding": "Merged: C-02, M-02, B-3. D-034 decides to fix the script and rerun R-006 after the usage window resets. It says R-006's findings 'stand as recorded, marked as reviewed with the wrong prompt'. No record in the set shows the rerun or the restore of R-004's file. The chapter states the rerun as done and says every round had its own file, which is false for R-006's first run. R-007 says only that R-006 'may have overwritten' R-004's output. The three lenses read the same two records, so this is one P1, not three confirmations.",
+     "fix": "R-006 row: 'Run with the timeline review's prompt and output file by mistake (R-007). D-034 decides a rerun with its own prompt and file; the rerun is not in these records, and the findings and fixes stand as marked.' Intro: 'R-007 to R-010 each have their own script and file; R-006's first run did not.' Use 'may have written over' for R-004's output. Add a limit line that R-006's fixes rest on a run with the wrong prompt.",
+     "severity": "P1",
+     "outcome": "merged"
+    },
+    {
+     "id": "L-3",
+     "item": "Limit 'Undecided where it matters most… gap rules were changed once after scoring (D-037), in the open' and R-001 row 'a pre-registered GitHub matrix'",
+     "finding": "Merged: C-03, M-04, B-4. These are one limit seen three times. The records show a departure from pre-registration that the chapter hides. D-014 asked for the file before any vendor page was fetched. D-037 says D-036 was written after data collection and before scoring, and D-037 after scoring. D-037 also did more than change gap rules: it recorded the second read, paired price and audit by plan, and added a one-at-a-time run. It names its own risk, that rules changed after the result, and says the verdict may move either way. 'Pre-registered' in the R-001 row overstates what ran. 'Changed once' counts four changes as one. Do not count the vendor-page 'verbatim or summary' point here; it belongs in L-4.",
+     "fix": "Limit: 'The matrix was planned as pre-registered (D-014). Its rules (D-036) were written after the vendor pages were read and before scoring. After scoring, D-037 recorded the second read, applied one gap rule to every tool, paired price with audit by plan and added a one-at-a-time run. The verdict could have moved either way and stayed undecided.' R-001 row: 'accepted as a plan'.",
+     "severity": "P2",
+     "outcome": "merged"
+    },
+    {
+     "id": "L-4",
+     "item": "Sources: '44 graded entries (corpus/../literature.json), each checked against its DOI or ISBN record' and 'Vendor pages… quoted where the page allowed it'",
+     "finding": "Merged: C-04, M-05, B-5 (first half). None of the ten records holds the figure 44 or a DOI/ISBN check. Note that M-05 and B-5 raise the 29 unique sources of D-018, but that is the methods matrix, a different set. It is not a contradiction of 44, and the 44 should not be 'corrected' to 29. The real risk is that 'each checked' gives no actor or method. R-001 item 5 shows a premise marked 'checked' that had been read through an agent. R-010 found scored vendor facts with no URL or quote until D-037. The vendor line also omits that facts are verbatim, summary or reader's note, and that open facts remain per tool (GitHub 2, GitLab 2, Jira with Confluence 1, Notion 5, Google Workspace 7). The path 'corpus/../' looks unfinished. M-05 left the fix unresolved; I agree the check cannot be confirmed from this set.",
+     "fix": "Literature: name who or what ran the check and cite chapter 3, or write 'the DOI/ISBN check is described in chapter 3 and is not re-verified by the review records'. Drop 'each' if not all were checked. Correct the path. Vendor line: 'Each fact has a URL, a quote or a reader's note, and a date. Some second reads were recorded only after R-010 (D-037). Open facts remain for every tool.'",
+     "severity": "P2",
+     "outcome": "merged"
+    },
+    {
+     "id": "L-5",
+     "item": "Limits 'Reviews that are not independent' and 'only one of them was predicted before its outcome'; R-001 row",
+     "finding": "Distinct, not a duplicate: C-05 and the second half of B-5 (not merged with L-4). D-024 says the author's review counts only when his per-chapter verdict comment exists, and 'Nothing is marked reviewed before that comment exists'. The chapter states 'the author's reading is a person deciding' as done. No verdict is in these records. D-024 also records that D-014 item 8's outside reviewer was not met. The R-001 row hides that. R-006 says I-10 was scored one day before its check date, which weakens 'predicted before its outcome'. The limit leaves that out. Two lenses saw this, which gives no extra weight.",
+     "fix": "'The author's review (D-024) is a human gate but not an independent one. It is marked done only once his per-chapter verdict is posted; none is recorded for this chapter yet.' Add: 'The one prospective case was scored one day before its check date (R-006).' R-001 row: add 'item 8's outside reviewer became the author (D-024)'.",
+     "severity": "P2",
+     "outcome": "upheld"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "study": "piernikowski-method",
+ "epic": "BRO-309",
+ "generated_at": "2026-12-19",
+ "scope": "v1 compares coded prototypes with Figma only (D-017, #455); Framer, Axure, ProtoPie and the synthetic mock-up are v2",
+ "label": "vendor and standards pages read on the date; prices and features change",
+ "facts": [
+  {
+   "source": "Figma",
+   "topic": "prototypes",
+   "value": "interactive flows of frames and connections; all plans",
+   "quote": "create interactive flows",
+   "url": "https://help.figma.com/hc/en-us/articles/360040314193-Guide-to-prototyping-in-Figma",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "source": "Figma",
+   "topic": "advanced prototyping",
+   "value": "variables and if/else logic in prototypes",
+   "quote": "Use if/else statements in prototyping interactions",
+   "url": "https://www.figma.com/pricing/",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "source": "Figma",
+   "topic": "prototype as code",
+   "value": "not stated in the prototyping guide",
+   "quote": "",
+   "url": "https://help.figma.com/hc/en-us/articles/360040314193-Guide-to-prototyping-in-Figma",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "source": "Figma Make",
+   "topic": "what it makes",
+   "value": "a functional prototype or web app from a prompt, code-backed and visually editable",
+   "quote": "Generate a functional prototype or web app via prompt.",
+   "url": "https://www.figma.com/make/",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "source": "Figma Make",
+   "topic": "seat",
+   "value": "included in the Full seat",
+   "quote": "including Figma Design, Figma Make",
+   "url": "https://www.figma.com/pricing/",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "source": "Figma Make",
+   "topic": "publish",
+   "value": "publish as a website with a dedicated URL; local codebase use 'coming soon'",
+   "quote": "Coming soon.",
+   "url": "https://www.figma.com/make/",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "source": "Figma Make",
+   "topic": "framework",
+   "value": "not stated",
+   "quote": "",
+   "url": "https://www.figma.com/make/",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "source": "Figma",
+   "topic": "full seat",
+   "value": "Professional USD 16 a month (billing not stated); 3,000 AI credits a month",
+   "quote": "$16/mo",
+   "url": "https://www.figma.com/pricing/",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "source": "Figma",
+   "topic": "dev mode",
+   "value": "generated code and assets for developers; Professional and above; dev seat USD 12 a month on Professional",
+   "quote": "Professional, Education, Organization, Government, and Enterprise plans.",
+   "url": "https://help.figma.com/hc/en-us/articles/15023124644247-Guide-to-Dev-Mode",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "source": "Figma",
+   "topic": "accessibility checks",
+   "value": "not stated on the four pages read; annotations in Dev Mode",
+   "quote": "Designers can use annotations to markup designs",
+   "url": "https://help.figma.com/hc/en-us/articles/15023124644247-Guide-to-Dev-Mode",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "source": "W3C",
+   "topic": "WCAG 2.2",
+   "value": "W3C Recommendation, current edition dated 12 Dec 2024; 9 new success criteria, 4.1.1 Parsing removed",
+   "quote": "W3C Recommendation 12 December 2024",
+   "url": "https://www.w3.org/TR/WCAG22/",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "source": "European Commission",
+   "topic": "European Accessibility Act",
+   "value": "covers banking services and e-commerce among others; application date not stated on this page",
+   "quote": "banking services",
+   "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/union-equality-strategy-rights-persons-disabilities-2021-2030/european-accessibility-act_en",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "source": "Deque",
+   "topic": "automated coverage",
+   "value": "57.38% of issues by volume found by automated tests; 13,000+ pages, nearly 300,000 issues, 2,000+ audits; Deque's own study with axe rules; 16 of 50 WCAG 2.1 AA criteria",
+   "quote": "57.38% of total issues",
+   "url": "https://www.deque.com/automated-accessibility-coverage-report/",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "source": "axe-core",
+   "topic": "false positives and incomplete",
+   "value": "claims zero false positives; returns 'incomplete' when not certain",
+   "quote": "It returns zero false positives",
+   "url": "https://github.com/dequelabs/axe-core",
+   "retrieved": "2026-12-19"
+  }
+ ],
+ "own_evidence": [
+  {
+   "source": "pequ.dev case study tickmill-ai (data/projects.json)",
+   "facts": [
+    "concept AI trading assistant, designed and built alone in December 2026, simulated broker",
+    "React 19 and TypeScript Module Federation remote with its own React; host checks pointer, contract and sha256, keeps a picture on failure",
+    "every screen and dialog passes axe, contrast included, at 1440 and 375, en and pl, both themes",
+    "a browser test walks setup, intent, override, loss and revoke by keyboard alone",
+    "the 2-minute timer can be paused or extended (WCAG 2.2.1)",
+    "accessibility statement: not yet tested with screen-reader, braille or low-vision traders"
+   ]
+  },
+  {
+   "source": "publication when-a-remote-fails (data/publications.json)",
+   "facts": [
+    "440 fault-injection runs against four host patterns in a public testbed"
+   ]
+  },
+  {
+   "source": "pequdev/bro#267 (BRO-178), closed 2026-11-28",
+   "facts": [
+    "axe-core 4.11, 37 routes x 1440 and 375 = 74 page loads, en and pl",
+    "before: 2 serious rules on / and /pl/, landmark rules on 72 of 74 page loads",
+    "axe missed three unnamed social links because the menu was closed during the scan; a widget probe found them",
+    "color-contrast: 3,615 nodes axe could not decide, checked by hand",
+    "after fixes: 0 axe violations on every site page",
+    "finding AA1: low contrast on 'See the case studies', from the hand review of undecided contrast results"
+   ]
+  },
+  {
+   "source": "the prototype's repository (private)",
+   "facts": [
+    "one commit, 2026-12-11, with the trailer Co-Authored-By: Claude Opus 5.5",
+    "AGENTS.md: 'These rules hold for people and agents alike; the gates below enforce most of them.'",
+    "the split between model-written and author-edited code is not recorded (one squashed commit)"
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "topic": "Figma Make framework and export",
+   "note": "not stated; local codebase use 'coming soon'"
+  },
+  {
+   "topic": "Figma accessibility checks",
+   "note": "not stated on the pages read; the help centre's accessibility article was not read"
+  },
+  {
+   "topic": "EAA application date",
+   "note": "not stated on the Commission page read"
+  },
+  {
+   "topic": "cost of a model",
+   "note": "not priced in this study"
+  }
+ ]
+}

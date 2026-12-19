@@ -1,0 +1,332 @@
+{
+ "study": "piernikowski-method",
+ "generated_at": "2026-12-19",
+ "model": "sonnet, one model in six roles: not independent",
+ "note": "Final review of the whole publication before release (R-014, BRO-307). Proposals for the owner.",
+ "items": [
+  {
+   "lens": "casper",
+   "kind": "magi",
+   "Pi": [
+    0.05,
+    0.98,
+    0.02,
+    0.1,
+    0.05,
+    0.0
+   ],
+   "findings": [
+    {
+     "id": "C-1",
+     "item": "Ch 9 and ch 10 closing limits vs ch 12 and the draft banner",
+     "finding": "Ch 9 and ch 10 end with 'Reviewed by the author and in a same-model review (R-008 / R-009)'. The draft banner says 'not yet reviewed by the author (D-024)'. Ch 12 says the author's review counts only once his verdict is posted. It covers the summary and chapters 1 to 7 (D-028), and later chapters 'wait for theirs'. The two chapters therefore claim a human review that the study's own rule says has not happened. A reader will take it as a human gate that has passed. Each chapter says something different about the same gate.",
+     "fix": "Change the closing limits of ch 9 and ch 10 to 'Reviewed in a same-model review (R-008 / R-009: one model in six roles, not independent). The author's review is pending (D-024, D-028)'. Add the same pending note to ch 8, 11 and 12, or list the reviewed chapters in the banner.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "C-2",
+     "item": "Ch 7, premise 1 (Riemann hypothesis, Nov 2026) vs R-001 item 5 / D-014",
+     "finding": "R-001 item 5 found that this premise was read through an agent and that the Quanta item concerns the quasi-RH. It proposed marking the premise ungraded until the Lean FRO, Mathlib and arXiv sources were read directly. D-014 accepted all 11 proposals. Ch 7 still states as a fact 'a model-assisted Lean proof of the Riemann hypothesis' and that 'the formal proof was machine-checked and human-guided'. It gives no source and no ungraded mark. No reference in the list covers it. The sentence is stronger than any source the study holds, and it supports the premise that models can be trusted as operational actors.",
+     "fix": "Mark the row 'ungraded: sources not read directly (R-001, D-014)'. Either cite the primary sources the study read, or reword to what is documented and label the status 'context, not load-bearing'. If the primary sources were not read, drop the specific claim.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "C-3",
+     "item": "Intuition record counts: ch 6, ch 7, F1, F11, F12, D-021, ch 12",
+     "finding": "The sources give different counts for one record. The D-021 index title says '11 cases, 9 scored (7 hits, 2 misses), all retrospective'. F12 cites D-021 for '8 hits and 2 misses' with one prospective hit and one pending. Ch 6 says '8 hits, 2 misses, one of them prospective', which reads as if a miss were the prospective case. Ch 7 gives the same count in the premise row. Ch 12 points to 'chapter 7' for the prospective case. Nothing in the text explains the move from 9 to 10 scored. The one prospective hit (I-10) was scored a day before its check date, yet the ch 7 premise row says 'one prospective outcome scored'. The weight is '0.30 to 0.40' in ch 6 and 'six proxy estimates 0.26 to 0.40, median 0.38' in F11. The R-005 record says 0.30–0.40 applies to closed tickets and 0.26–0.34 to all tickets.",
+     "fix": "State once, in ch 6, '11 cases: 10 scored (9 retrospective, 1 prospective hit I-10, scored 19 Dec before its 20 Dec check date), 1 pending'. Say which record changed 9 to 10. Make the ch 7 row 'provisional: 1 prospective outcome, scored before its check date'. Give both denominators for the weight range, as R-005 did. Fix the chapter pointer in ch 12.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "C-4",
+     "item": "Counts and durations that differ between chapters, records and files",
+     "finding": "(a) Ch 8 and the index count 50 records. Table 11.2 lists open decisions.json with 48 rows and calls the edits 'numbers unchanged'. The two missing rows are unexplained. The D-030 index title still reads 'PROPOSED' although ch 11 says D-032 accepted it. (b) Ch 8 says 'one root ticket with 12 epics'. F3 shows eight tickets under the root epic, nine with BRO-303, and R-001 said 11 epics. (c) The summary and ch 5 say '27 months of planning with models' and premise 4 equates that with 'three years'. Ch 1 says models were used 'since 2025'. Ch 2 says the method is 'about a year old in its GitHub form'. The ledger shows one account, and the batch flag (59%) is only a proxy for model involvement. (d) Ch 10 says '37 routes at two widths, 74 page loads in English and Polish'. 37 × 2 gives 74, but with two languages it would be 148. (e) Ch 11 says every file the study rests on is listed. The open list has no files for R-001 to R-003, R-012 or R-013.",
+     "fix": "(a) Explain the 48 or add the two rows, and refresh the D-030 index title. (b) Say that F3 shows the publication subgraph and name the 12 epics, or give one count. (c) Write 'ledger spans Sep 2024 to Dec 2026; model involvement is shown only by the batch proxy; models used in practice since 2025'. Do not equate it with 'three years of planning with AI'. (d) Give the audit as 37 routes × 2 widths × 2 languages, or correct the 74. (e) Soften the ch 11 claim, or list the missing review files and their tier.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "C-5",
+     "item": "References vs in-text use (ch 3–12, References)",
+     "finding": "The References list 44 entries. Only Card, Moran and Newell (1980) and Kahneman and Klein (2009) carry in-text author-year citations. Several entries appear nowhere in the draft body: Amershi, Cataldo, Dietvorst, Edmondson, Gilardi, Hayes and Krippendorff, Kalliamvakou, Kirchhoff, Lee and See, Parasuraman, and Taibi. Method families, the AI Act, the EAA and WCAG are named but not tied to entries. Kalliamvakou (the perils of mining GitHub) would suit the ch 5 limits but is not cited there. Deque and the Figma, Miro and GitHub pages are cited only as 'vendor' figures. A reader cannot tell which claim rests on which entry. The text says 'every claim is tied to a record', while the list is by author with no 'used in' field.",
+     "fix": "Add a 'cited in chapters' note to each entry, drawn from methods.json and the chapters. Remove or mark 'register only, not used' the entries no chapter uses. Cite Kalliamvakou, Kirchhoff and Taibi where the limits and the ch 6 and ch 10 methods rest on them. Say that vendor pages are listed in the corpus source files, not in the References.",
+     "severity": "P3",
+     "outcome": "upheld"
+    }
+   ]
+  },
+  {
+   "lens": "melchior",
+   "kind": "magi",
+   "Pi": [
+    0.15,
+    0.85,
+    0.2,
+    0.4,
+    0.25,
+    -0.3
+   ],
+   "findings": [
+    {
+     "id": "M-01",
+     "item": "Front matter; ch. 9 and ch. 10 closing limits; ch. 12 'Reviews that are not independent'; D-024, D-028",
+     "finding": "The author-review status contradicts itself. The front matter says 'not yet reviewed by the author (D-024)'. Ch. 12 says the author's review covers only the summary and chapters 1 to 7 (D-028), and 'the chapters written later wait for theirs'. Ch. 9 and ch. 10 each end with 'Reviewed by the author and in a same-model review (R-008/R-009…)'. By ch. 12's own rule, neither chapter has an author review yet. A reader sees two review states for the same chapters. The 'author reviewed' line also adds a trust label that the record does not support.",
+     "fix": "Change the closing limits of ch. 9 and ch. 10 to 'Same-model review (R-008 / R-009: one model in six roles, not independent). Author's review pending (D-028).' Change the front matter to 'author's review covers the summary and chapters 1 to 7 only (D-028)'. Add one chapter-by-chapter line in ch. 12 with the three states: author reviewed, same-model only, neither.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "M-02",
+     "item": "Ch. 5 'What the ledger shows'; summary; ch. 7 premise 4; R-005 fix 2",
+     "finding": "Ch. 5 says 'Most tickets close within hours'. The median of 0.18 days is taken over the 414 closed tickets only. The other 243 of 657 (37%) are open, with a median age of 47 days (R-005). At most about 31% of all tickets (207 of 657) closed within the median time. 'Most' is wrong for the ledger as a whole. The median is also a survivor figure. The summary and ch. 7 describe the ledger as '657 tickets planned with models'. Ch. 5 says a model's role is only a proxy: the batch flag is 65%, it also catches the 110 migrated ACHERON tickets, and one account holds every ticket. Only 29% closed by a pull request.",
+     "fix": "Rewrite as: 'Half of the 414 closed tickets closed within 0.18 days; 243 tickets are still open, median age 47 days.' In the summary and ch. 7, replace 'planned with models' with 'opened on GitHub; model involvement is shown only by a batch-creation proxy'. Put the open-ticket count in the table next to the median.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "M-03",
+     "item": "Ch. 1 ('since 2025'); ch. 2 'work-system lane'; ch. 5; ch. 7 premise 4; summary",
+     "finding": "The age of the method is stated three ways. Ch. 1 says models have written tickets 'since 2025'. Ch. 2 says 'about a year old in its GitHub form', with ACHERON moving to GitHub in March 2026. Summary, ch. 5 and ch. 7 give a ledger of 27 months from Sep 2024, and ch. 7 rates the premise 'three years of planning with AI' as '27 months on GitHub'. A reader cannot tell whether the model-operated method is about 12, 24 or 27 months old. The ledger's first ticket (Sep 2024) is also earlier than the 2025 start of model use in ch. 1. Ch. 2 does not say which repository holds that ticket.",
+     "fix": "Choose one dated definition and use it in all four places. For example: 'first GitHub ticket Sep 2024 (ledger, 27 months); model-written tickets from 2025 (author's account); all case studies name GitHub from March 2026'. Name the repository of the Sep 2024 ticket in ch. 2. Change the ch. 2 sentence 'about a year old' to match.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "M-04",
+     "item": "Ch. 6 (heading, 'The result for this practitioner', F11, F12); ch. 7; ch. 12 'Few outcomes'; R-005 fixes 1–3; R-006; D-021",
+     "finding": "Three loose ends remain after R-005 and R-006 said they were fixed. (a) The only 'prospective' hit, I-10, was scored on the day it was predicted, a day before its check date (R-006, R-013). Ch. 6 says it was 'scored after the decision', and ch. 7 says 'one prospective outcome scored'. Ch. 12 gives the caveat but ch. 6 and ch. 7 do not. (b) The ch. 6 heading, 'a term that earns its weight', and the summary's 'earns its weight from scored outcomes' stay, although the 90% band includes 0 and R-005 recorded a rewording. (c) Ch. 6 gives the weight as 0.30 to 0.40, but F11 says 0.26 to 0.40. R-005 required both denominators (0.26–0.34 over all tickets). Ch. 6 also keeps 'feedback' and 'practice' in v, while R-005 renamed them closure speed and ticket volume (ledger proxies).",
+     "fix": "In ch. 6 and ch. 7 write 'no outcome yet scored by its check date; I-10 was scored one day early (R-006)'. Retitle the section 'a term that must earn its weight'. Give the weight as 0.26 to 0.40 (0.30–0.40 over closed tickets, 0.26–0.34 over all). Say that feedback and practice are ledger proxies (closure speed, ticket volume).",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "M-05",
+     "item": "Ch. 4 and summary ('nine families'); ch. 8 (epics; 'one working day'); F3; ch. 11 Table 11.2 (decisions.json); ch. 8 (50 records)",
+     "finding": "Three counts and one date do not agree. (a) 'Nine families' includes the proposed method M. D-018 and R-002 say 'eight families plus M'. (b) Ch. 8 says the root ticket holds '12 epics'. F3 shows eight tickets under the root, and R-001 said 11 epics. (c) Ch. 8 says there are 50 records and the index was rebuilt at release. Table 11.2 lists corpus/decisions.json with 48 rows. The index has 37 D plus 13 R = 50. (d) Ch. 8 says all 50 records were posted on 'one working day'. 19 Dec 2026 is a Saturday, and D-011 puts the deadline on Monday 21 Dec.",
+     "fix": "(a) Write 'eight method families and the proposed method'. (b) Make F3's caption say it shows 8 of 12 epics, or list all 12. (c) Rebuild decisions.json so it has 50 rows, or state in ch. 11 which 48 records the open file holds and why. (d) Replace 'one working day' with 'one day (Saturday 19 Dec 2026)'.",
+     "severity": "P2",
+     "outcome": "upheld"
+    }
+   ]
+  },
+  {
+   "lens": "balthasar",
+   "kind": "magi",
+   "Pi": [
+    0.1,
+    0.9,
+    0.1,
+    0.0,
+    0.1,
+    0.0
+   ],
+   "findings": [
+    {
+     "id": "B-01",
+     "item": "Draft status line; ch. 9 and ch. 10 closing limits; ch. 12 'Reviews that are not independent'; D-024, D-028",
+     "finding": "The draft says three different things about the author's review. The status line says 'not yet reviewed by the author (D-024)'. Chapter 12 says the author's review counts only once his verdict is posted, and covers only the summary and chapters 1 to 7 (D-028). Chapters 9 and 10 each close with 'Reviewed by the author and in a same-model review (R-008/R-009)'. Chapters 8, 11 and 12 have no author verdict on record either. A reader will take the human-review label in 9 and 10 as a human gate that ran. Nothing in the records supports that. The records show only the same-model reviews R-008 and R-009. Counterexample to test: if D-028 or a later record does hold an author verdict on ch. 9 and 10, cite it and the finding goes away.",
+     "fix": "Drop 'Reviewed by the author and' from the closing limits of ch. 9 and 10 unless a posted verdict record is cited. Replace it with 'Same-model review (R-008): one model in six roles, not independent; author's verdict pending (D-024)'. Add one line to the status line saying which chapters carry an author verdict (summary and 1 to 7 only, D-028).",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "item": "Summary; ch. 3; ch. 4 intro and table; R-002/D-018; References",
+     "id": "B-02",
+     "finding": "The counts of families and sources do not match the records. The summary and ch. 4 say 'nine families of project methods'. The ch. 4 table has eight families plus one row, 'Proposed method'. D-018 says '8 families plus M'. So the proposed method is ranked inside the set it is compared with, and the summary sentence 'sits in the middle band of the nine families' reads as if M were one of nine rival families. The summary also says 'a graded register of 44 sources on nine families'. R-002/D-018 say the methods matrix rests on 29 unique sources and 31 family-source pairs. Many of the 44 entries support no family. Examples are Dietvorst, Gilardi, Taibi, Kalliamvakou, Hayes, Edmondson, Lee & See, Amershi and Parasuraman. Few entries are named in the text at all. Card et al. and Kahneman & Klein are the two the text cites. A reader cannot tell which of the 44 are used or where.",
+     "fix": "Write 'eight families and the proposed method' in the summary, ch. 4 and ch. 4's heading. Write '44 graded sources, 29 of them behind the methods matrix'. Add a short 'used in' column or note to the References, or one line saying that unused entries are register context only.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "B-03",
+     "item": "Summary and ch. 4 (cap test, D-023); ch. 5 limits; ch. 1 ('since 2025'); ch. 7 premise 4",
+     "finding": "The headline placement of M in the middle band rests on weak proxies, and the chapters contradict each other about model use. C3 was lifted from 'model-run steps' because 59% of 547 tickets were created in batches. Ch. 5 says one account holds every ticket and the batch flag is only a proxy for who proposed. C2 was lifted partly because 'every closed ticket is dated'. GitHub dates every ticket, so that proves nothing about decisions. M moved from 7 to 9. That is two points, and ch. 4 says one point is inside the lenses' spread. Band edges are only listed as 11, 9 and 7, so the cut-off is undefined. The M scores for C2 to C5 are also set by the same model that wrote the method. The title 'planning with models' for 27 months from Sep 2024 conflicts with ch. 1, which says models wrote tickets 'since 2025'. The ledger holds no field that shows model use. Counterexample: if the ledger's author field or a commit trailer showed model authorship, the lift would stand.",
+     "fix": "In the summary and ch. 4, say M's middle-band place is 'by proxy, at the lower edge (9 against 7)' and give the band rule. Re-read C3 from a stated source of model involvement, or keep C3 capped at 2 and report M at 8. Remove 'with models' from the ledger heading, or state the first dated record of model use. Drop 'every closed ticket is dated' as support for C2.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "B-04",
+     "item": "Ch. 6 (intuition record), F11/F12 captions, ch. 7 premise row, ch. 12 'Few outcomes', D-021",
+     "finding": "The prospective outcome is counted although its date has not come. D-021 scored 9 cases: 7 hits and 2 misses, all retrospective. The text now says 8 hits and 2 misses. The extra hit is I-10, scored on the day it was predicted, a day before its check date (R-006, F12). The snapshot date of 19 Dec is before that check date of 20 Dec. A hit scored before the outcome can be read is not a prospective outcome. Yet ch. 6, the F11 label ('1 prospective outcome'), F1's label and premise 7 ('one prospective outcome scored') all rely on it. Ch. 6 'Ten cases ... one of them prospective' does not say whether it is a hit or a miss. F12's caption says 'eleven first judgements' (9 + 1 + 1 pending) and the text says 10 cases. Ch. 12 sends the reader to 'chapter 7' for the intuition record, which is in chapter 6. The limit appears in ch. 12 and in F12, but ch. 6 and the summary lead with 'one prospective' without it.",
+     "fix": "Report 'scored from sources: 9 cases (7 hits, 2 misses), all retrospective; 1 prospective case scored early and 1 pending, neither counted as an outcome'. Recompute or label the F11 band as including I-10. Say which of 10 or 11 is the denominator in each place. Change 'chapter 7' to 'chapter 6' in ch. 12.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "B-05",
+     "item": "Ch. 8 layer table ('12 epics'); F3 and its caption; R-001 (11 epics); ch. 11 Table 11.2 decisions.json; ch. 8 ('50 records')",
+     "finding": "Counts differ between chapters and records. Ch. 8 says 'One root ticket with 12 epics'. F3's caption says eight tickets hang from the root epic, and the diagram adds BRO-303 (publication) as a ninth node not linked to the root. R-001 says 11 epics, and the ticket once said nine. Ch. 8 and F5 count 50 decision records. The open file corpus/decisions.json in Table 11.2 has 48 rows, and the index in this snapshot lists 50 (D-001 to D-037 and R-001 to R-013). A reader who hashes and opens the file will find two fewer rows than the text says. Ch. 8 also says the loop 'took shape over the first fifteen records', while F1's label says 'shaped across D-008 to D-015'. The 'Speed' item cites corpus/work-ledger.json for the 72 operations, but ch. 5 sources them to D-008. Ch. 8 omits the 'not of one kind' caveat that ch. 5 gives for 317 s against 875 s.",
+     "fix": "Reconcile the epic count with F3 and the root ticket and state it once ('12' or '9'). Say why decisions.json has 48 rows, or regenerate it with the 50 records and republish its sha256. Make ch. 8 and F1 use the same range for when the loop took shape. Cite D-008 for the 72 operations in ch. 8, and add the one-line 'API time versus estimate' caveat there.",
+     "severity": "P2",
+     "outcome": "upheld"
+    }
+   ]
+  },
+  {
+   "lens": "samael",
+   "kind": "achiral",
+   "Pi": [
+    0.85,
+    0.3,
+    0.9,
+    0.95,
+    0.8,
+    0.85
+   ],
+   "findings": [
+    {
+     "id": "S-1",
+     "item": "Author-review status: draft banner, ch. 9 and 10 closing limits, ch. 12 (merges C-1, M-01, B-01)",
+     "finding": "Artefact attack: the banner could be stale, or the ch. 9 and 10 limits could predate D-028. Either way they sit in the same frozen snapshot. The banner says 'not yet reviewed by the author (D-024)'. Ch. 12 says the author's review covers only the summary and ch. 1 to 7 (D-028). Ch. 9 and ch. 10 close with 'Reviewed by the author and in a same-model review (R-008 / R-009)'. The records (R-008, R-009) show only a same-model review. No author verdict on ch. 9 or 10 is in the index. Stale generation does not excuse a human-gate label in a release. Three sources give three states. The attack fails.",
+     "fix": "Change the ch. 9 and 10 limits to 'Same-model review (R-008 / R-009: one model in six roles, not independent). Author's review pending (D-024, D-028)'. Change the banner to 'author's review covers the summary and ch. 1 to 7 only (D-028)'. Add one line in ch. 12 that lists, per chapter, author-reviewed, same-model only, or neither. Add a gate that fails the build if a chapter claims an author review with no posted verdict.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S-2",
+     "item": "Work-ledger statistics: median 0.18 days, 'most tickets close within hours', '27 months' (merges M-02, M-03, B-03)",
+     "finding": "Artefact attack, and it is strong. (a) The median covers only the 414 closed tickets. 243 of 657 are open, median age 47 days (R-005), so at most about 207 tickets (31%) closed within 0.18 days. 'Most tickets close within hours' is a survivor figure. (b) The 110 tickets migrated from Google Docs in March 2026 probably carry migration dates and may have been closed in bulk. The text excludes them only from the 59% batch statistic (547 tickets), not from the median or the 29% PR rate. (c) '27 months' is the span from first to last ticket. F9 says most tickets fall in Q4 2026, so the span does not show 27 months of activity. (d) The batch flag cannot show model involvement, since one account holds every ticket. Ch. 1 says 'since 2025' and ch. 2 says 'about a year old'. Capture explains much of the headline. R-005 only ruled out snapshot age for the open tickets, not these effects.",
+     "fix": "Report the median for closed tickets next to '243 still open, median age 47 days'. Recompute the median, the PR share and the batch share with the 110 migrated tickets excluded and give both. Replace 'Most tickets close within hours' with 'half of the 414 closed tickets closed within 0.18 days'. Show tickets per quarter in the table. Use one dated definition of the method's age in the summary, ch. 1, 2, 5 and 7. Drop 'planned with models' from the ledger heading, or name the first dated record of model use.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S-3",
+     "item": "Counts and dates that differ between chapters, records and files (merges C-4, M-05, B-02, B-05)",
+     "finding": "Artefact attack: some mismatches come from how each count was captured. The index title 'PROPOSED' on D-030 is the heading as posted, before D-032. F3 may show only part of the epics. decisions.json (48 rows) is an edited public edition. The text still reads 'numbers unchanged' while the open file holds fewer rows than the 50 records in ch. 8 and F5. These explanations do not clear the text. Five items are wrong or unexplained. (1) 'Nine families' counts the proposed method, but D-018 and R-002 say eight families plus M. The summary also puts the 44 sources behind the nine families, though D-018 gives 29 unique sources. (2) Ch. 8 says '12 epics'. F3 shows 8 under the root, plus BRO-303, and R-001 says 11. (3) Ch. 8 says all 50 records were posted on 'one working day'. 19 Dec 2026 is a Saturday. (4) '37 routes at two widths, 74 page loads in English and Polish' gives 74 only if each route counts once for both languages. Ch. 10 does not say so. This is unresolved. (5) The word check shows 9,737 draft words, while R-013 says 9,671 are in the PDF. The gap is unexplained, and the check is one-way. Items 1 to 3 are upheld. Items 4 and 5 are unresolved.",
+     "fix": "Write 'eight families and the proposed method'. Write '44 graded sources, 29 behind the methods matrix'. Give one epic count and say what F3 shows. Explain the 48 rows or republish with 50. Refresh the D-030 index title. Replace 'one working day' with 'one day (Saturday 19 Dec 2026)'. State the audit as routes × widths × languages. Record why 9,737 and 9,671 differ, and add a check for words in the PDF that are not in the draft.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S-4",
+     "item": "External sources captured through a model or a failed fetch: ch. 7 premise 1 (Riemann), ch. 5 matrix gaps, ch. 9 Miro (new, not from round 1; also bears on C-2)",
+     "finding": "Artefact attack on two findings. (a) Ch. 7 states 'a model-assisted Lean proof of the Riemann hypothesis' with no reference. R-001 item 5 found it was read through an agent, that the Quanta item concerns the quasi-RH, and proposed marking it ungraded until primary sources were read. D-014 accepted all 11 proposals. The text shows no mark. This is a capture artefact that remains in the release. It is also the premise that supports 'models can be trusted'. (b) Gaps in the matrix are unknown facts, but some come from capture, not from the vendors. Google's Drive approvals page 'returned not found'. Miro's help page 'refused the request'. Some facts are a model's summary of a long page. Prices are list prices for one day and one currency conversion, and vendor pages vary by locale. Google Workspace has 7 open facts, and every cell it takes comes from those gaps scored at best. In seven of nine cells a bound decides, so fetch failures may drive the 'undecided' verdict. The text does not separate 'page says not stated' from 'fetch failed'. Upheld for (a). Unresolved for (b) until the fetches are repeated.",
+     "fix": "Mark the Riemann row 'ungraded: sources not read directly (R-001, D-014)', cite the primary sources the study read or drop the specific claim, and say the premise is context only. In github-matrix-sources.json add a 'fetch status' (read, 404, refused, model summary, locale and date) per fact. Repeat the failed fetches from a plain browser. Re-run the matrix with fetch failures unknown, and say how many open facts are fetch failures.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S-5",
+     "item": "Intuition record: 'prospective' outcome, counts and weight range (merges C-3, M-04, B-04)",
+     "finding": "Artefact attack: I-10 could count as prospective because it was written before the outcome was read. The capture timing weakens that. I-10 was scored on 19 Dec, a day before its 20 Dec check date (R-006, F12, ch. 12). The outcome was read from sources before the check date. Ch. 6 ('Only one case was scored after the decision') and the ch. 7 premise row ('one prospective outcome scored') leave the caveat out. D-021 says 9 scored, 7 hits, 2 misses, all retrospective, and later text says 10 scored with 8 hits. Ch. 6 'one of them prospective' does not say hit or miss. F12 says eleven judgements. Ch. 12 points to 'chapter 7' for the record, which is in ch. 6. The weight is 0.30 to 0.40 in ch. 6, while R-005 says 0.26 to 0.34 over all tickets and F11 says 0.26 to 0.40. 'Feedback' and 'practice' stay in v, though R-005 relabelled them closure speed and ticket volume. The heading 'earns its weight' and the summary stay, although the 90% band includes 0. The timing cannot explain this away. The attack fails.",
+     "fix": "State once in ch. 6: '11 cases: 9 scored in hindsight (7 hits, 2 misses), I-10 a hit scored on 19 Dec before its 20 Dec check date, 1 pending'. Say which record moved 9 to 10. Make the ch. 7 row 'provisional: 0 outcomes scored at their check date'. Give the weight as 0.26 to 0.40, with both denominators. Say that v rests on ledger proxies. Retitle the section 'a term that must earn its weight'. Fix the chapter pointer in ch. 12 and re-score I-10 on or after 20 Dec.",
+     "severity": "P2",
+     "outcome": "upheld"
+    }
+   ]
+  },
+  {
+   "lens": "asmodeus",
+   "kind": "achiral",
+   "Pi": [
+    0.95,
+    0.2,
+    0.95,
+    0.9,
+    0.95,
+    -0.9
+   ],
+   "findings": [
+    {
+     "id": "A-1",
+     "item": "Ch. 9 and ch. 10 closing limits vs the status line and ch. 12 'Reviews that are not independent' (merges C-1, M-01, B-01)",
+     "finding": "Ch. 9 and ch. 10 each end 'Reviewed by the author and in a same-model review (R-008 / R-009)'. The status line says 'not yet reviewed by the author (D-024)'. Ch. 12 says the author's review counts only once his verdict is posted, and covers the summary and ch. 1 to 7 (D-028). The records hold no verdict on ch. 9 or 10. Best case for the status quo: the author may have read and edited these chapters as their writer, and R-008 and R-009 are logged. Ch. 12 gives the rule that answers this: reading is not a posted verdict. The three findings are one finding counted three times, because all three lenses saw the same sentence. Hardest question for the shop's team: 'Which record is the author's verdict on ch. 9 and 10? If there is none, why does the chapter print the label?' The finding survives.",
+     "fix": "Replace the closing line of ch. 9 and ch. 10 with 'Same-model review (R-008 / R-009: one model in six roles, not independent). The author's verdict is pending (D-024, D-028).' Extend the status line to say that the author's verdict covers the summary and ch. 1 to 7 only. Do the same for ch. 8, 11 and 12 if they carry no verdict.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A-2",
+     "item": "Counts and dates that differ between chapters, figures, records and the open data (merges C-4 a/b/d/e, M-05, B-02, B-05; C-5 in part)",
+     "finding": "The text and records disagree on several counts. (a) Ch. 8 and F5 give 50 records, but Table 11.2 lists open corpus/decisions.json with 48 rows, labelled 'edited'. Ch. 11 says edits leave 'numbers unchanged'. (b) Ch. 8 says 'one root ticket with 12 epics', F3 shows eight under the root, and R-001 said 11. (c) The summary says 'nine families' and 'a register of 44 sources on nine families', but ch. 4 lists eight families plus the proposed method (D-018: 'eight families plus M'), and R-002 and D-018 give 29 unique sources behind the matrix. (d) Ch. 8 says all 50 records were posted on 'one working day', but 19 Dec 2026 is a Saturday, and D-011 puts the deadline on Monday 21 Dec. Best case for the status quo: each figure is correct for its own scope. F3 shows the publication subgraph. The table in ch. 4 plainly lists M as a ninth row. The 44 entries are the whole register, and not every register entry must be cited in the text (C-5 is refuted in part: a one-line 'register context only' note is enough). The scope is never stated, though, and a reader who hashes decisions.default will count 48 against 50. Hardest question for the team: 'A reader opens the open decisions file, counts 48 rows and reads 50 in ch. 8. Which one do you ask them to believe?' The finding survives for (a), (b), (d) and the family wording in (c).",
+     "fix": "(a) State in ch. 11 which two records the public edition omits and why, or republish with 50 rows, and drop 'numbers unchanged' for that file. (b) Make F3's caption say it shows the publication subgraph, 8 of 12 epics, or list all 12. (c) Write 'eight method families and the proposed method' in the summary and ch. 4, and '44 graded sources, 29 behind the methods matrix'. Add one line to the References: entries not cited in the text are register context. (d) Replace 'one working day' with 'one day (Saturday 19 Dec 2026)'.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A-3",
+     "item": "Intuition record: ch. 6, ch. 7 premise 7, F1, F11, F12, D-021, ch. 12 (merges C-3, M-04, B-04)",
+     "finding": "The same record is described in different ways. D-021 says 9 scored, 7 hits and 2 misses, all retrospective. Ch. 6 says 'Ten cases ... 8 hits, 2 misses, one of them prospective', which can read as if a miss were the prospective case. F12 says eleven judgements: nine in hindsight, one prospective hit and one pending. Ch. 7 and F11 say 'one prospective outcome scored'. The weight is '0.30 to 0.40' in ch. 6 and 'six proxy estimates 0.26 to 0.40' in F11. R-005 asked for both denominators (0.26 to 0.34 over all tickets). Ch. 12 sends the reader to 'chapter 7' for the record, which sits in ch. 6. Best case for the status quo: ch. 12 and F12 already say I-10 was scored a day early (R-006, R-013), and R-005 and R-006 accepted keeping the score with the limit stated. Rewording would not change a number. Weaker point for the status quo: ch. 6 and ch. 7 are the places a reader meets the claim, and neither carries the caveat. Hardest question for the team: 'If I-10 was scored before its check date, in what sense is it a prospective outcome?' The finding survives, as a labelling fix and not as a new count.",
+     "fix": "State once in ch. 6: '11 cases: 9 scored in hindsight, 1 prospective hit (I-10, scored 19 Dec, a day before its 20 Dec check date), 1 pending'. Repeat the early-scoring note in the ch. 7 premise row and in the F11 label. Give the weight as 0.26 to 0.40 and name both denominators (0.30 to 0.40 over closed tickets, 0.26 to 0.34 over all). Change 'chapter 7' to 'chapter 6' in ch. 12.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A-4",
+     "item": "Ch. 5 ledger reading, summary, ch. 1, ch. 2, ch. 7 premise 4, ch. 4 cap test (merges M-02, M-03, C-4c, B-03 in part)",
+     "finding": "Ch. 5 says 'Most tickets close within hours'. The 0.18-day median covers only the 414 closed tickets. 243 of 657 are open, with a median age of 47 days (R-005, not in ch. 5). At most about 31% of all tickets (207 of 657) closed within the median time, so 'most' does not hold for the ledger. The summary, ch. 5 and ch. 7 also say '27 months of planning with models' from Sep 2024. Ch. 1 says models wrote tickets 'since 2025' and ch. 2 says the method is 'about a year old in its GitHub form'. Ch. 5 itself says model involvement is only a batch proxy. Best case for the status quo: the median over closed tickets is a normal statistic, ch. 5 lists the 414 closed, and ch. 5 labels the proxy. The B-03 claim that M sits 'at the lower edge' of the middle band is refuted. 9 is the same score as three other families, and the rule was fixed before the rescore (D-023). The weak point that remains is 'every closed ticket is dated' as support for C2, since GitHub dates every ticket. Hardest question for the team: 'Where in the ledger is the first dated record of model use, and does it come before 2025?' The finding survives for 'most', the 'with models' heading and the age of the method.",
+     "fix": "Write 'Half of the 414 closed tickets closed within 0.18 days; 243 tickets are still open, median age 47 days', and put the open count in the ch. 5 table. Retitle the ledger '27 months of planning on GitHub' and say that model involvement is shown only by the batch proxy. Use one dated definition of the method's age in the summary, ch. 1, 2, 5 and 7. Drop 'every closed ticket is dated' as support for C2 in ch. 4.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A-5",
+     "item": "Ch. 7 premise 1 (Riemann hypothesis, Nov 2026) vs R-001 item 5 and D-014",
+     "finding": "R-001 item 5 found the premise was read through an agent and that the Quanta item concerns the quasi-RH. It proposed marking the premise ungraded until the Lean FRO, Mathlib and arXiv sources were read directly. D-014 accepted all 11 proposals. Ch. 7 still states 'a model-assisted Lean proof of the Riemann hypothesis' and 'the formal proof was machine-checked and human-guided', with no ungraded mark. The References list has no entry for it. Best case for the status quo: the row's status is 'Partly supported', the sentence says trust comes from the checking apparatus and not from the model, and ch. 7 points to corpus/premises.json for sources. The premise is context, not load-bearing, and D-020 records the owner's answers on the seven premises. The record does not show that the primary sources were read, and the text states a very strong external fact in its own voice. Hardest question for the team: 'Which primary source did you read for this proof, and where is it cited?' The finding survives as a wording and sourcing fix.",
+     "fix": "Mark the row 'ungraded: primary sources not read directly (R-001, D-014)' or cite the primary sources that were read. Reword the claim to what those sources state, and label the premise 'context, not load-bearing'. If the primary sources were not read, drop the specific claim.",
+     "severity": "P2",
+     "outcome": "upheld"
+    }
+   ]
+  },
+  {
+   "lens": "lilith",
+   "kind": "achiral",
+   "Pi": [
+    0.7,
+    0.1,
+    0.8,
+    1.0,
+    0.9,
+    1.0
+   ],
+   "findings": [
+    {
+     "id": "L-1",
+     "item": "Author-review status: front matter, ch. 9 and 10 closing limits, ch. 12 (C-1, M-01, B-01)",
+     "finding": "Three lenses report one finding. The front matter says 'not yet reviewed by the author (D-024)'. Ch. 12 says the author's review covers only the summary and ch. 1–7 (D-028). Ch. 9 and ch. 10 close with 'Reviewed by the author and in a same-model review'. Count it once. It is the strongest item and a P1, but it is one item, not three. The three lenses share one model, so their agreement is not corroboration.",
+     "fix": "Drop 'by the author and' from the ch. 9 and ch. 10 limits unless a posted verdict is cited. Write 'same-model review (R-008 / R-009); author's verdict pending (D-028)'. Add one line to the status banner naming the chapters that carry an author verdict.",
+     "severity": "P1",
+     "outcome": "merged"
+    },
+    {
+     "id": "L-2",
+     "item": "Intuition record counts and the 'prospective' outcome: ch. 6, 7, 12, F11, F12, D-021 (C-3, M-04, B-04)",
+     "finding": "One issue, split into three. Index D-021 says 9 scored (7 hits, 2 misses, all retrospective). The text says 10 scored (8 hits, 2 misses) and F12 says 11 cases. I-10 was scored a day before its check date (R-006), yet ch. 6 and ch. 7 say 'one prospective outcome scored'. Ch. 6 gives a weight of 0.30–0.40, F11 gives 0.26–0.40, and R-005 gave both denominators. The ch. 12 pointer says 'chapter 7' but the record is in ch. 6. The three variants (C-3, M-04, B-04) differ only in which sub-point they stress. B-04 adds that I-10 should not count as an outcome. M-04 adds the title 'earns its weight' and the feedback/practice proxy names.",
+     "fix": "State the denominator once in ch. 6: 11 cases, 9 retrospective scored, I-10 scored early, 1 pending. Reuse that sentence in ch. 7, F11, F12 and the summary. Give both weight ranges (0.30–0.40 closed tickets; 0.26–0.34 all tickets). Retitle 'a term that must earn its weight'. Correct the ch. 12 pointer to chapter 6.",
+     "severity": "P2",
+     "outcome": "merged"
+    },
+    {
+     "id": "L-3",
+     "item": "Count mismatches between text, figures, index and open file (C-4a/b/d, M-05, B-02, B-05, C-5)",
+     "finding": "Several lenses repeat the same count discrepancies. (1) Epics: ch. 8 says 12, F3 shows 8 under the root plus BRO-303, and R-001 said 11 (C-4b, M-05b, B-05). (2) Records: the text and index say 50, but Table 11.2 lists decisions.json at 48 rows (C-4a, M-05c, B-05). (3) 'Nine families' includes M, while D-018 says eight plus M, and 44 sources against 29 behind the matrix (M-05a, B-02). (4) C-5 (unused references) is the same register-versus-use gap as B-02. Count each once. Genuinely separate and minor: '37 routes × 2 widths = 74 loads, in two languages' (C-4d), 'one working day' falling on a Saturday (M-05d), and the loop's start 'first fifteen records' against F1's 'D-008 to D-015' (B-05).",
+     "fix": "Fix each count in one place and cite it elsewhere. Name the 12 epics, or caption F3 as a subgraph. Explain the 48 versus 50 rows, or regenerate the file. Write 'eight families and the proposed method; 44 sources, 29 behind the matrix'. Add a 'used in' note to the references, or say that unused entries are register context. Correct the audit arithmetic and the day wording.",
+     "severity": "P2",
+     "outcome": "merged"
+    },
+    {
+     "id": "L-4",
+     "item": "Ledger scope and 'planned with models': summary, ch. 1, 2, 4, 5, 7 (C-4c, M-03, B-03; M-02 kept separate)",
+     "finding": "The date of model use is told several ways: 'since 2025' (ch. 1), 'about a year old' (ch. 2), '27 months' (summary, ch. 5) and 'three years' (premise 4). One account holds every ticket, and the batch flag is the only proxy for model involvement. C-4c, M-03 and B-03 are the same finding. B-03 also shows a decoy. The lift of M from 7 to 9 rests on this proxy, and 'every closed ticket is dated' is true of any GitHub ticket. M-02 is distinct and upheld: the 0.18-day median covers only the 414 closed tickets, 243 are still open (median 47 days), so 'most tickets close within hours' overstates.",
+     "fix": "Use one dated sentence everywhere: first ticket Sep 2024, models used since 2025 by the author's account, all case studies name GitHub from Mar 2026, model involvement shown only by the batch proxy. Remove 'with models' from the ledger heading. Report 'half of the 414 closed tickets within 0.18 days; 243 open'. Drop the 'dated' support for C2.",
+     "severity": "P2",
+     "outcome": "merged"
+    },
+    {
+     "id": "L-5",
+     "item": "Ch. 7 premise 1: Riemann hypothesis (C-2)",
+     "finding": "Only one lens (casper) raised this, and it overlaps no other finding. R-001 item 5, accepted in D-014, asked to mark the premise ungraded until primary sources were read. Ch. 7 still states the proof as fact, with no source and no reference entry. It props up the premise that models can be trusted as operational actors.",
+     "fix": "Mark the row 'ungraded: sources not read directly (R-001, D-014)' and say it is context, not load-bearing. Or cite the primary sources the study read. If it did not read them, drop the specific claim.",
+     "severity": "P1",
+     "outcome": "upheld"
+    }
+   ]
+  }
+ ]
+}

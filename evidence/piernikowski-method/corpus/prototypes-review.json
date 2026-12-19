@@ -1,0 +1,322 @@
+{
+ "study": "piernikowski-method",
+ "generated_at": "2026-12-19",
+ "model": "sonnet, one model in six roles: not independent",
+ "note": "Review of chapter 10, model-built prototypes (R-009, BRO-309). Proposals for the owner.",
+ "items": [
+  {
+   "lens": "casper",
+   "kind": "magi",
+   "Pi": [
+    0.05,
+    0.98,
+    0.02,
+    0.1,
+    0.05,
+    0.0
+   ],
+   "findings": [
+    {
+     "id": "C1",
+     "item": "Opening and thesis: \"A model can build a coded prototype that already passes automated accessibility checks\"; workflow box \"Model builds coded prototype\"; section title \"Model-built prototypes\"",
+     "finding": "The sources never say a model built the TM Mob prototype. corpus/prototypes-sources.json own_evidence says only \"designed and built alone in December 2026\". The chapter's central claim is that a model-built prototype passes axe. The evidence shows only that a prototype built by one person passes axe. The sentence says more than its source. The claim that designers and front-end developers \"judge, extend and own it\" is also not shown. No designer or developer appears in the evidence.",
+     "fix": "Use only what the source states. For example: \"The author designed and built the TM Mob prototype alone, and it passes axe at both widths.\" Say plainly that the sources do not record whether a model wrote the code. Present the model-builds and people-extend claim as a hypothesis to test, not as a result. Or add a build log as a source.",
+     "severity": "P1"
+    },
+    {
+     "id": "C2",
+     "item": "\"A hand-off workflow\" and \"The rules for each hand-off\" (gates run on every change; designer can send it back as often as needed; developer receives the tests with the code)",
+     "finding": "The rules read as a process that was run. The evidence shows only that axe passes and that one keyboard browser test exists. It does not show that gates run on every change (no CI evidence). It does not show a designer review loop, a developer hand-off, or tests travelling with the code. The flow has no run behind it. The chapter's Limits section says the work is one person's concept work, but the workflow does not repeat that.",
+     "fix": "Label the diagram and rules \"proposed workflow, not yet run\". Add a sentence naming what was observed: axe on every screen at two widths, two languages and two themes, plus one keyboard-only browser test. Add a limit: \"no designer or developer hand-off was tried.\"",
+     "severity": "P2"
+    },
+    {
+     "id": "C3",
+     "item": "\"Deque's study ... found 57.38% of issues, counted by volume, with automated tests ... those rules reach 16 of the 50 WCAG 2.1 AA criteria. The rest needs a person.\"",
+     "finding": "Two different measures are placed side by side. One is the share of issues by volume. The other is the number of criteria the rules reach. \"The rest\" could mean 42.62% of issues or 34 criteria. The \"16 of 50\" figure sits in the corpus value field with no verbatim quote, and only \"57.38% of total issues\" is quoted. The chapter also says \"2,000 of its own audits\", but the source also mentions 13,000+ pages and about 300,000 issues. Lab and vendor figures are used to carry a general claim.",
+     "fix": "Quote only what is supported: \"In Deque's own study, using its axe rules, automated tests found 57.38% of total issues by volume.\" Drop \"16 of 50\" unless a quote is added. Change \"The rest needs a person\" to \"issues the tests did not find need manual checks.\" Keep the \"vendor's own figure\" caveat.",
+     "severity": "P2"
+    },
+    {
+     "id": "C4",
+     "item": "Site audit bullet: \"all fixed to zero violations\", \"3,615 contrast checks it could not decide, which were checked by hand\", and the three social links",
+     "finding": "The source gives \"3,615 nodes axe could not decide\", not checks. Nodes and checks are not the same unit. The source says \"checked by hand\" but not who did it, how, or the result. It also says \"0 axe violations on every site page\" after fixes. That is an axe result, not a finding of accessibility. The source does not say the three social links the probe found were then fixed or re-checked. \"All fixed to zero violations\" can be read as covering them. The scan is also axe-core 4.11 only, so another tool or version could count differently.",
+     "fix": "Write: \"3,615 nodes axe marked incomplete for contrast were reviewed by hand (method and outcome not recorded here).\" Write: \"After fixes axe-core 4.11 reported 0 violations on every page.\" Add: \"The source does not state whether the three social links were fixed.\" Keep the existing line that this is not a substitute for testing with people.",
+     "severity": "P2"
+    },
+    {
+     "id": "C5",
+     "item": "Figma facts: \"on all plans\", \"variables and if/else logic\", \"Dev Mode ... on the paid plans\", \"USD 16 a month\"",
+     "finding": "Several details go beyond the quotes. The quote \"create interactive flows\" does not show \"all plans\". The if/else quote does not mention variables. Dev Mode is listed for Professional, Education, Organization, Government and Enterprise, and \"paid plans\" is a loose summary of that. The corpus notes that the billing period for $16/mo is not stated, and the chapter drops that caveat. Dev seat price ($12) is in the source but omitted. These are small, but a reader will trust the dated vendor numbers.",
+     "fix": "Rewrite to match the quotes: \"Dev Mode is listed for the Professional, Education, Organization, Government and Enterprise plans.\" \"Full seat $16/mo on Professional (billing period not stated).\" Mention variables only if a quote supports them, or cite the pricing page with the date. Where the plan scope is only in the source's value field, say \"as summarised from\" the page.",
+     "severity": "P3"
+    }
+   ]
+  },
+  {
+   "lens": "melchior",
+   "kind": "magi",
+   "Pi": [
+    0.15,
+    0.85,
+    0.2,
+    0.4,
+    0.25,
+    -0.3
+   ],
+   "findings": [
+    {
+     "id": "M1",
+     "item": "Opening claim and \"A model can build a coded prototype that already passes automated accessibility checks, and designers and front-end developers then judge it, extend it and own it.\"",
+     "finding": "The chapter's main claim is not backed by its own evidence. corpus/prototypes-sources.json says the TM Mob prototype was \"designed and built alone\". It does not say a model built it. It also records no designer or front-end developer who judged or extended it. The chapter infers both steps. Neither is labelled as an assumption. The workflow diagram ('Model builds', 'Designer review', 'Developer extends') reads as something that happened.",
+     "fix": "Say what the sources show: one person designed and built a coded prototype alone, and it passes axe and keyboard tests. If a model did the building, add that fact and name where. Otherwise label 'model builds' and 'designers and developers extend' as a proposed workflow, not a result. Add to the limits that no designer or developer has extended the prototype.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "item": "\"Every screen and dialog passes axe, colour contrast included\" next to the site audit's 3,615 undecided contrast checks",
+     "id": "M2",
+     "finding": "The chapter shows that axe leaves contrast undecided over images and needed hand checks (3,615 nodes on the site). It then says the prototype passes 'colour contrast included' without saying whether any contrast checks came back 'incomplete' or were checked by hand. The source gives no hand-check result for the prototype. It also gives no result for the 3,615 site nodes. A reader cannot tell whether 'passes' means zero violations or zero undecided. The 'axe-core 4.11' version is stated only for the site audit.",
+     "fix": "Write 'axe reports no violations, colour contrast included; the number of incomplete contrast results was not recorded', or report the count if it exists. For the site audit, say that the hand-check result for the 3,615 nodes is not stated in the sources.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "M3",
+     "item": "\"The rules for each hand-off\" list: gates run on every change; the designer can send the prototype back as often as needed; the developer receives the tests with the code",
+     "finding": "These are written as rules, and the chapter calls the workflow 'A hand-off workflow'. The evidence shows one browser test and axe checks on one prototype. It does not show gates run in CI on every change, a designer sending the prototype back, or tests handed to a developer. The last rule, 'No prototype is called accessible until people who use assistive technology have tried it', is supported, because the accessibility statement admits no such testing yet. The other four rules are a proposal presented as practice.",
+     "fix": "Head the section 'A proposed hand-off workflow, not yet run end to end'. Mark which rules the TM Mob work followed (the brief with WCAG rules, the keyboard test, the axe gate at both widths) and which are untested (designer loop, developer hand-off, run on every change).",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "M4",
+     "item": "Figma facts: \"USD 16 a month on the Professional plan\", \"Dev Mode gives developers generated code and assets on the paid plans\", \"keeps it editable on the canvas\"",
+     "finding": "Each sentence says a little more than its source. The price is '$16/mo', and the sources say billing is not stated. The 3,000 AI credits a month limit is left out, though it bounds how much Make can be used. The Dev Mode source lists 'Professional, Education, Organization, Government, and Enterprise plans'. 'The paid plans' is the author's gloss, and an Education plan is not obviously paid. The dev seat price (USD 12 a month) is omitted. The source says 'visually editable', and 'on the canvas' is not quoted. 'Advanced prototyping adds variables' cites a quote that mentions only if/else.",
+     "fix": "Write: 'Full seat on Professional is listed at USD 16 a month (billing period not stated), with 3,000 AI credits a month.' Write: 'Dev Mode is listed for Professional, Education, Organization, Government and Enterprise plans; a dev seat is USD 12 a month on Professional.' Replace 'on the canvas' with 'visually editable'. Cite the variables claim to a source that says it.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "M5",
+     "item": "Evidence section vs \"Where Figma wins\" and the Limits paragraph",
+     "finding": "The comparison is lopsided. The author's prototype gets axe, keyboard and contrast evidence. Figma and Figma Make get none: its accessibility checks are 'not stated' on the four pages read, and Make output was never run through axe. The reader may take the silence as 'Figma has no accessibility story', or as 'a Make prototype would fail'. Both are unsupported. The gap appears only in the closing limits. Two of the four 'Where Figma wins' points are 'the author's reading', so they rest on opinion. The chapter also says the prototyping guide 'says nothing about production code' and then notes that Make is code-backed. The first fact is therefore of limited use as a comparison.",
+     "fix": "Add a sentence at the start of the comparison: 'Figma's accessibility features and the accessibility of Make output were not examined, so this chapter does not compare them with the prototype.' Move that limit up from the end. Keep the 'author's reading' labels. Drop or qualify the 'says nothing about production code' point.",
+     "severity": "P2",
+     "outcome": "upheld"
+    }
+   ]
+  },
+  {
+   "lens": "balthasar",
+   "kind": "magi",
+   "Pi": [
+    0.1,
+    0.9,
+    0.1,
+    0.0,
+    0.1,
+    0.0
+   ],
+   "findings": [
+    {
+     "id": "B1",
+     "item": "Opening paragraph: \"A model can build a coded prototype that already passes automated accessibility checks\", and the evidence bullet \"built alone in December 2026\"",
+     "finding": "The chapter's central claim is that a model builds the prototype. The own evidence (the tickmill-ai case study entry in corpus/prototypes-sources.json) says only \"designed and built alone\" by the author. It does not say a model wrote the code, which model, how much of it, or how many gate failures it took before axe passed. The November audit fixes were also not shown to be model-made. A reader will take \"model-built\" as shown, but the sources show only that one person's concept passes axe. Assumption: the author used a model. That is not in the evidence.",
+     "fix": "Either add what the corpus can support (who or what wrote the code, and the first-pass versus after-fix axe result), or reword to \"A coded prototype can pass automated accessibility checks from its first screen; this one was designed and built by the author alone.\" Add to Limits: \"The part a model played in building the prototype is not documented here.\"",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "B2",
+     "item": "Workflow diagram and the five hand-off rules (\"The designer can send the prototype back as often as needed\", \"The developer receives the tests with the code\", \"The gates run on every change\")",
+     "finding": "The chapter presents these as a workflow, next to evidence. The sources show no run of it: no designer review, no developer extension and no hand-off, because the prototype was built by one person. Only the automated gates and a keyboard test are evidenced, and the sources do not say they run on every change. The chapter's claim that designers and developers \"judge, extend and own it\" is therefore a proposal, not a result. It is also unfair to designers to describe their role without any of them in the evidence.",
+     "fix": "Label the diagram and rules as \"proposed, not yet run with a designer or developer\". Move that sentence from the Limits paragraph (which only says \"one person's concept work\") to just before the diagram. Mark which steps have evidence (gates, keyboard path) and which do not (designer review, developer extension, testing with assistive-technology users).",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "B3",
+     "item": "\"Every screen and dialog passes axe, colour contrast included\" and the site audit \"all fixed to zero violations\"",
+     "finding": "The site audit in the same chapter shows axe returned 3,615 contrast nodes it could not decide, and those were checked by hand. The prototype claim says \"contrast included\" but does not say whether axe left any incomplete results, or whether anyone checked them by hand. \"Passes axe\" can then be read as \"passes contrast\". The zero-violation result is also for the site's pages, not for the prototype. The chapter keeps the line about people, but \"passes\" and \"zero violations\" still sit close to \"accessible\".",
+     "fix": "State the prototype's axe result as \"0 violations; incomplete results: [number, or 'not recorded']\". Say \"0 axe violations\" instead of \"zero violations\". Add a sentence that the site audit and the prototype are separate evidence. Add the EAA application date to the gaps list, since the page read does not give it. Say that a broker's trading app is not shown to be a \"banking service\".",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "B4",
+     "item": "\"Make comes with the Full seat, USD 16 a month on the Professional plan\" and \"keeps it editable on the canvas\"",
+     "finding": "The corpus records \"Professional USD 16 a month (billing not stated); 3,000 AI credits a month\". The chapter drops the billing caveat and the credit limit, so the price reads as a flat cost for unlimited Make use. \"Editable on the canvas\" is more than the quote, which says \"code-backed and visually editable\". The \"all plans\" claim for prototypes is attached to the quote \"create interactive flows\", which does not mention plans.",
+     "fix": "Write: \"USD 16 a month for a Full seat on Professional (billing period not stated on the page), with 3,000 AI credits a month.\" Replace \"on the canvas\" with \"visually editable\". Cite the plan statement or drop \"on all plans\".",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "B5",
+     "item": "\"Where Figma wins\" and the limit \"Figma's own accessibility features were not read\"",
+     "finding": "The comparison is lopsided. The coded side gets measured evidence (axe, keyboard test, audit). Figma's side gets only vendor feature lists, and its accessibility side is not read at all. Figma Make output was never run through axe. The reader may conclude that code passes WCAG gates and Figma does not, when the evidence is silent about Figma. Two of the four \"Figma wins\" points are \"the author's reading\", so the section concedes ground on opinion, not on evidence. The limit is stated, but only at the end.",
+     "fix": "Add a sentence in the accessibility comparison: \"Whether Figma or Figma Make output passes the same checks was not tested.\" Move the Figma accessibility limit next to the first claim that code passes WCAG gates. Phrase the final question as open: \"where the source of truth lives\" is a question for teams, not a finding.",
+     "severity": "P2",
+     "outcome": "upheld"
+    }
+   ]
+  },
+  {
+   "lens": "samael",
+   "kind": "achiral",
+   "Pi": [
+    0.85,
+    0.3,
+    0.9,
+    0.95,
+    0.8,
+    0.85
+   ],
+   "findings": [
+    {
+     "id": "S1",
+     "item": "Opening and thesis: \"A model can build a coded prototype that already passes automated accessibility checks, and designers and front-end developers then judge it, extend it and own it.\" Also the section title and the diagram box \"Model builds\". Merges C1, M1, B1. They share one model, so they are not independent corroboration.",
+     "finding": "Strongest artefact explanation: corpus/prototypes-sources.json is a short extract of the tickmill-ai case study (data/projects.json). The extract may have dropped the model's role. The full case study might say a model wrote the code. The extract is the only evidence in this snapshot, and it says only \"designed and built alone in December 2026\". It records no model, no designer and no front-end developer who judged or extended the prototype. The artefact explanation cannot rescue the sentence, because the chapter cites only this snapshot. Upheld on this snapshot. Reading the full case study would settle the model part. The designer and developer part has no source at all. Assumption: the author used a model. That is not in the evidence.",
+     "fix": "Write only what the source states: \"The author designed and built the TM Mob prototype alone. It passes axe at 1440 and 375 pixels, in English and Polish, in both themes.\" Add a limit: \"The sources do not record whether a model wrote the code, and no designer or developer has extended the prototype.\" Or add a build log or the full case study as a source. Present \"model builds, people extend\" as a hypothesis to test.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S2",
+     "item": "\"A hand-off workflow\" diagram and \"The rules for each hand-off\". Merges C2, M3, B2.",
+     "finding": "Strongest artefact explanation: the extract is thin, and CI or review logs may exist but were not captured. This cannot be ruled out from the snapshot. The sources show axe on one prototype and one keyboard browser test. They show no gates run on every change, no designer sending the prototype back, and no tests handed to a developer. The last rule (no prototype is called accessible before testing with assistive-technology users) is supported by the accessibility statement. The other four rules read as practice and are a proposal. Upheld for those four. More capture (CI config, review history) would be needed to show they ran.",
+     "fix": "Head the section \"A proposed hand-off workflow, not yet run end to end\". Name what was observed: the brief with WCAG rules, axe at two widths, two languages and two themes, and one keyboard-only test. Name what was not tried: the designer loop, the developer hand-off, runs on every change. Put this just before the diagram, not only in the closing limits.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S3",
+     "item": "\"Every screen and dialog passes axe, colour contrast included\" and the site audit lines \"all fixed to zero violations\" and \"3,615 contrast checks it could not decide, which were checked by hand\". Merges C4, M2, B3.",
+     "finding": "The chapter's own audit shows how capture state changes an axe result. The menu was closed during the scan, so three social links were missed. The prototype claim gives no count of \"incomplete\" results, and no states beyond \"every screen and dialog\". \"Passes\" may mean zero violations, not zero undecided. The sources give no hand-check result for the prototype contrast or for the 3,615 site nodes. The source says \"nodes\", the chapter says \"checks\". \"Zero violations\" is an axe-core 4.11 result on the site pages, not on the prototype, and not proof of accessibility. The source does not say the three social links were fixed afterwards. The artefact explanation (capture state, tool version) weakens the claim and cannot support it. Upheld.",
+     "fix": "Write: \"axe reports 0 violations on every screen and dialog; the number of incomplete contrast results was not recorded.\" For the site: \"axe-core 4.11 marked 3,615 nodes incomplete for contrast; they were checked by hand (method and outcome not recorded here).\" Write \"0 axe violations\", not \"zero violations\". Say the site audit and the prototype are separate evidence. Say the sources do not state that the three social links were fixed. Keep the line that testing with people is still needed.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S4",
+     "item": "Vendor figures: \"on all plans\", \"variables and if/else logic\", \"Dev Mode ... on the paid plans\", \"USD 16 a month\", \"editable on the canvas\", and Deque's \"57.38% ... 16 of the 50 WCAG 2.1 AA criteria. The rest needs a person.\" Merges C3, C5, M4, B4.",
+     "finding": "Strongest artefact explanation: vendor pages vary by capture. A price shown as \"$16/mo\" can depend on the billing toggle (monthly or annual), region and currency. The corpus says billing is not stated, and the chapter drops that caveat and the 3,000 AI credits a month. Partly refuted: \"all plans\" and Dev Mode plans are in the corpus value field, so they are sourced, though not quoted. Still upheld for these: the if/else quote does not mention variables. \"Paid plans\" is a gloss on a list that includes Education. \"On the canvas\" is not in \"visually editable\". For Deque, the chapter sets a share of issues by volume (57.38%) next to a count of criteria (16 of 50). \"The rest\" then means either 42.62% of issues or 34 criteria. The \"16 of 50\" figure has no quote. The mismatch is a measurement-unit artefact.",
+     "fix": "Write: \"Full seat on Professional is listed at USD 16 a month (billing period not stated), with 3,000 AI credits a month.\" Write: \"Dev Mode is listed for Professional, Education, Organization, Government and Enterprise plans.\" Replace \"on the canvas\" with \"visually editable\". Cite variables only if a source says so. For Deque: \"In Deque's own study with its axe rules, automated tests found 57.38% of total issues by volume. Issues the tests did not find need manual checks.\" Drop \"16 of 50\" or add a quote.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S5",
+     "item": "Comparison of coded prototype and Figma; \"Where Figma wins\"; the limit \"Figma's own accessibility features were not read\". Merges M5, B5.",
+     "finding": "The prototype gets measured evidence (axe, keyboard test, audit). Figma gets vendor feature lists only. Its accessibility checks are \"not stated\" on the four pages read, and Make output was never run through axe. Strongest artefact explanation: the silence comes from what was captured (four pages, help-centre accessibility article unread), not from Figma. A reader may still take it as \"Figma has no accessibility story\" or \"a Make prototype would fail\". Neither is supported. The limit appears only at the end. Two of the four \"Figma wins\" points are \"the author's reading\", so they rest on opinion. \"The prototyping guide says nothing about production code\" is weak, because the chapter then says Make is code-backed. Upheld.",
+     "fix": "Add at the start of the comparison: \"Figma's accessibility features and the accessibility of Make output were not examined, so they are not compared with the prototype.\" Move that limit up from the end. Keep the \"author's reading\" labels. Drop or qualify the \"says nothing about production code\" sentence. Keep the closing question open: where the source of truth lives is a question for teams, not a finding.",
+     "severity": "P2",
+     "outcome": "upheld"
+    }
+   ]
+  },
+  {
+   "lens": "asmodeus",
+   "kind": "achiral",
+   "Pi": [
+    0.95,
+    0.2,
+    0.95,
+    0.9,
+    0.95,
+    -0.9
+   ],
+   "findings": [
+    {
+     "id": "A1",
+     "item": "Thesis sentence: \"A model can build a coded prototype that already passes automated accessibility checks, and designers and front-end developers then judge it, extend it and own it.\" Also the section title and the box \"Model builds\". Attacks C1, M1, B1.",
+     "finding": "Outcome: upheld (C1, M1 and B1 merged). Case for the status quo: the book is about managing IT work when models act, so a model-built prototype may be the premise of the whole publication, and a reader of the full book may already know it. Case against: this chapter cites corpus/prototypes-sources.json, own_evidence (tickmill-ai), which says only \"designed and built alone in December 2026\". It does not say a model wrote the code. It also names no designer or front-end developer who judged or extended the prototype. The chapter's central claim and its title go beyond the source. Assumption, not shown: the author used a model. Hardest question the shop's team could ask: \"Which commits or sessions did the model write, and who extended the result?\" Severity 3 on Nielsen's 0–4 scale.",
+     "fix": "State only what the source holds: \"The author designed and built the TM Mob prototype alone; it passes axe at both widths.\" Add a limit: \"The sources do not record the model's role, and no designer or developer has extended the prototype.\" Present \"model builds, people extend\" as the hypothesis the chapter proposes. Or add a build log to the corpus as a source.",
+     "severity": "P1"
+    },
+    {
+     "id": "A2",
+     "item": "\"A hand-off workflow\" diagram and \"The rules for each hand-off\". Attacks C2, M3, B2.",
+     "finding": "Outcome: upheld, with a narrower scope (C2, M3 and B2 merged). Case for the status quo: the section is normative. Rules and a diagram are a legitimate way to propose a process, and the closing limits already say the evidence is one person's concept work. The last rule, no prototype called accessible before testing with assistive-technology users, is supported by the accessibility statement. Case against: the section sits beside evidence, and the thesis says designers and developers \"extend and own\" the result. The sources show axe at two widths, two languages and two themes, plus one keyboard test. They show no run on every change (no CI evidence), no designer send-back and no developer hand-off. A reader can take a proposal for practice. Hardest question: \"Which of these five rules did you follow on TM Mob?\"",
+     "fix": "Head the section \"A proposed hand-off workflow, not yet run with a designer or developer\". Mark the steps with evidence (brief with WCAG rules, axe gate, keyboard test) and the steps without (designer loop, developer hand-off, gates on every change). Put that sentence before the diagram, not only in the Limits paragraph.",
+     "severity": "P2"
+    },
+    {
+     "id": "A3",
+     "item": "\"Every screen and dialog passes axe, colour contrast included\", \"all fixed to zero violations\" and \"3,615 contrast checks it could not decide, which were checked by hand\". Attacks C4, M2, B3.",
+     "finding": "Outcome: upheld, but I refute the EAA add-on from B3. Case for the status quo: the chapter already calls the audit \"the honest centre\", names the contrast gap and says the rest is a person's work. The EAA scope is already marked as a legal question the study does not answer, so asking for more on \"banking service\" adds little. Case against, on wording: the source says \"3,615 nodes\", and the chapter says \"checks\". The hand-check method and result are not in the sources. The prototype claim does not say whether axe returned incomplete contrast results. The source for the social links says axe missed them. It does not say they were fixed, so \"all fixed\" can over-read it. Hardest question: \"How many of the 3,615 failed when you checked by hand?\"",
+     "fix": "Write: \"3,615 nodes axe marked incomplete for contrast were reviewed by hand (method and result not recorded here).\" Write: \"After fixes axe-core 4.11 reported 0 violations on every page.\" For the prototype write: \"axe reported no violations; the count of incomplete contrast results was not recorded.\" Note that the sources do not say the three social links were re-checked after the probe. Keep the line about testing with people.",
+     "severity": "P2"
+    },
+    {
+     "id": "A4",
+     "item": "Vendor facts sentences: \"on all plans\", \"variables and if/else logic\", \"USD 16 a month on the Professional plan\", \"Dev Mode ... on the paid plans\", \"keeps it editable on the canvas\", and Deque \"the rest needs a person\". Attacks C3, C5, M4, B4.",
+     "finding": "Outcome: upheld on price, plan and unit wording (C5, M4 and B4 merged). Outcome: partly refuted on Deque (C3). Case for the status quo: the chapter marks vendor numbers as dated vendor facts, the plan scope and \"16 of 50\" are in the corpus value fields, and a book chapter cannot carry every caveat. Dropping 16 of 50 would lose the point that automated rules cover only part of WCAG, so that figure can stay. Case against: the corpus says billing for $16/mo is not stated and the plan comes with 3,000 AI credits a month. The chapter drops both. The Dev Mode quote lists Professional, Education, Organization, Government and Enterprise plans. \"Paid plans\" is a gloss, and Education is not obviously paid. The source says \"visually editable\", not \"on the canvas\". The if/else quote does not mention variables. On Deque, \"the rest\" mixes 42.62% of issues with 34 criteria. Hardest question: \"Is that $16 monthly, and what happens when the credits run out?\"",
+     "fix": "Write: \"A Full seat on Professional is listed at USD 16 a month (billing period not stated), with 3,000 AI credits a month.\" Write: \"Dev Mode is listed for Professional, Education, Organization, Government and Enterprise plans; a dev seat is USD 12 a month on Professional.\" Use \"visually editable\". Cite variables to a page that says it, or drop them. Change Deque to: \"Issues the automated tests did not find need manual checks.\" Keep \"vendor's own figure\".",
+     "severity": "P2"
+    },
+    {
+     "id": "A5",
+     "item": "Evidence section against \"Where Figma wins\" and the Limits paragraph. Attacks M5, B5.",
+     "finding": "Outcome: upheld, with limited weight (M5 and B5 merged). Case for the status quo: the Limits paragraph says Figma's accessibility features were not read and that the comparison is v1 only, so nothing is hidden. The chapter also concedes real ground to Figma: exploration, visual craft, Dev Mode and Make. A lead of the kind \"Figma wins\" is what the brief asked for. Two points rest on \"the author's reading\", and that label is honest. Case against: the limit appears only at the end. The coded side has axe, keyboard and audit evidence, and Figma has only feature lists. The sources say Figma's accessibility checks are \"not stated on the four pages read\", and Make output was never run through axe. A reader can take that gap as \"code passes, Figma does not\". The line that the guide \"says nothing about production code\" is weak, because the next sentence says Make is code-backed. Hardest question: \"Would a Make prototype fail axe? Did you try it?\"",
+     "fix": "Before the comparison add: \"Figma's accessibility features and the accessibility of Figma Make output were not examined, so this chapter does not compare them with the TM Mob prototype.\" Keep the \"author's reading\" labels. Drop the production-code line or qualify it with Make. Keep the closing question about where the source of truth lives as an open question.",
+     "severity": "P2"
+    }
+   ]
+  },
+  {
+   "lens": "lilith",
+   "kind": "achiral",
+   "Pi": [
+    0.7,
+    0.1,
+    0.8,
+    1.0,
+    0.9,
+    1.0
+   ],
+   "findings": [
+    {
+     "id": "L1",
+     "item": "Opening claim and workflow box: \"A model can build a coded prototype that already passes automated accessibility checks\" (C1, M1, B1)",
+     "finding": "Three lenses report one defect. Count it once. corpus/prototypes-sources.json own_evidence says the TM Mob prototype was \"designed and built alone\". It does not say a model built it. It also records no designer or developer who judged or extended it. Both halves of the thesis (model builds, people extend) are unsupported. This is the only P1 here. The shared model means the three agree by reading the same line, not by independent checks.",
+     "fix": "Write only what the source states: the author designed and built the prototype alone, and it passes axe at both widths. Add to Limits: the part a model played and any designer or developer extension are not documented. Present model-builds and people-extend as a hypothesis to test.",
+     "severity": "P1",
+     "outcome": "merged"
+    },
+    {
+     "id": "L2",
+     "item": "\"A hand-off workflow\" diagram and the five hand-off rules (C2, M3, B2)",
+     "finding": "One issue split into three. Only the axe gate, the keyboard test and the no-accessible-until-tested rule have evidence. Designer loop, developer hand-off, tests travelling with code and gates on every change have no run behind them. Do not rank this with L1: the 'designers extend' part is the same gap already counted in L1. The rules read as practice, but they are a proposal.",
+     "fix": "Head the section \"Proposed hand-off workflow, not yet run with a designer or developer\". Mark which steps TM Mob followed (brief with WCAG rules, axe at two widths, keyboard path) and which are untested. Move the one-person limit to just before the diagram.",
+     "severity": "P2",
+     "outcome": "merged"
+    },
+    {
+     "id": "L3",
+     "item": "\"passes axe, colour contrast included\" and site audit \"all fixed to zero violations\", \"3,615 contrast checks\" (C4, M2, B3)",
+     "finding": "Same point read three times. The source gives 3,615 nodes axe could not decide, not checks. No hand-check result is recorded. The prototype's count of incomplete contrast results is not recorded. \"Passes\" and \"zero violations\" sit close to \"accessible\". It is also not stated whether the three social links were fixed. The site audit and the prototype are separate evidence and should not be read as one.",
+     "fix": "Write: \"axe-core 4.11 reported 0 violations; 3,615 contrast nodes were incomplete and checked by hand (method and outcome not recorded).\" For the prototype: \"0 axe violations; incomplete results not recorded.\" Say whether the social-link fix is recorded (the source does not state it).",
+     "severity": "P2",
+     "outcome": "merged"
+    },
+    {
+     "id": "L4",
+     "item": "Vendor figures beyond their quotes: Figma price, plans, variables, \"on the canvas\"; Deque \"16 of 50\" and \"the rest\" (C5, M4, B4; C3 is distinct but same kind)",
+     "finding": "Three lenses repeat the Figma overstatements. Count them once. The corpus says USD 16 a month with billing not stated and 3,000 AI credits, and the chapter drops both. \"All plans\" and \"variables\" are not in the quotes. \"Paid plans\" glosses a list that includes Education. \"On the canvas\" is not in \"visually editable\". C3 (Deque) is a separate item: 57.38% by volume and 16 of 50 criteria are different measures, and \"The rest\" is ambiguous. Only 57.38% has a quote. Leave it as a distinct sub-point. Do not let a P3 detail inflate the rank.",
+     "fix": "Write: \"Full seat on Professional USD 16 a month (billing period not stated), 3,000 AI credits a month.\" List Dev Mode plans as the source does. Use \"visually editable\". For Deque, quote only \"57.38% of total issues\" by volume in its own study. Drop \"16 of 50\" unless a quote is added, and replace \"the rest needs a person\" with \"issues the tests did not find need manual checks\".",
+     "severity": "P2",
+     "outcome": "merged"
+    },
+    {
+     "id": "L5",
+     "item": "\"Where Figma wins\" and the late limit \"Figma's own accessibility features were not read\" (M5, B5)",
+     "finding": "M5 and B5 are the same finding. Count once. The code side gets axe, keyboard and audit evidence. Figma and Make get none, and the sources list their accessibility checks as not stated. A reader may take the silence as Figma failing. Two of the four \"wins\" are only the author's reading. The limit appears only at the end. The point that the prototyping guide \"says nothing about production code\" adds little once Make is code-backed.",
+     "fix": "Before the comparison, add: \"Figma's accessibility features and the accessibility of Make output were not examined, so they are not compared with the prototype.\" Keep the author's reading labels. Drop or qualify the production-code line.",
+     "severity": "P2",
+     "outcome": "merged"
+    }
+   ]
+  }
+ ]
+}

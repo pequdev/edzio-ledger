@@ -1,0 +1,214 @@
+{
+ "study": "piernikowski-method",
+ "epic": "BRO-308",
+ "generated_at": "2026-12-19",
+ "scope": "v1: four tools and GitHub (D-017, #455); Whimsical, Visio and the full history are v2",
+ "label": "vendor pages read on the date; prices and features change",
+ "facts": [
+  {
+   "tool": "Miro",
+   "topic": "free plan",
+   "value": "3 editable boards",
+   "quote": "3 editable boards",
+   "url": "https://miro.com/pricing/",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "Miro",
+   "topic": "cheapest paid",
+   "value": "Starter, USD 8 per member per month, billed yearly",
+   "quote": "$8/month per member, billed yearly",
+   "url": "https://miro.com/pricing/",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "Miro",
+   "topic": "version history",
+   "value": "Board history on Starter, Business, Enterprise; not on Free; retention not stated",
+   "quote": "Board history",
+   "url": "https://miro.com/pricing/",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "Miro",
+   "topic": "workshops",
+   "value": "timer, voting, private mode on Starter",
+   "quote": "facilitation tools like timer, voting, private mode",
+   "url": "https://miro.com/pricing/",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "Miro",
+   "topic": "mermaid",
+   "value": "Mermaid listed among diagram shapes (Business); Mermaid on the canvas via MCP (Starter)",
+   "quote": "with Mermaid, UML, AWS, BPMN",
+   "url": "https://miro.com/pricing/",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "Miro",
+   "topic": "ai generation",
+   "value": "diagram generation from Free",
+   "quote": "Generate diagrams, tables, and summaries",
+   "url": "https://miro.com/pricing/",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "FigJam",
+   "topic": "free plan",
+   "value": "Starter: unlimited drafts, 30 days of version history",
+   "quote": "Unlimited drafts",
+   "url": "https://www.figma.com/pricing/",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "FigJam",
+   "topic": "cheapest paid",
+   "value": "Professional collab seat USD 3 per month (billing cadence not stated)",
+   "quote": "$3/mo",
+   "url": "https://www.figma.com/pricing/",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "FigJam",
+   "topic": "version history",
+   "value": "all plans; checkpoint every 30 minutes; Starter limited to 30 days",
+   "quote": "Figma records a new checkpoint every 30 minutes",
+   "url": "https://help.figma.com/hc/en-us/articles/360038006754-View-a-file-s-version-history",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "FigJam",
+   "topic": "workshops",
+   "value": "shared timer, voting, live co-editing, cursor chat",
+   "quote": "Set a shared timer in FigJam.",
+   "url": "https://www.figma.com/pricing/",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "FigJam",
+   "topic": "ai generation",
+   "value": "boards and diagrams from a prompt",
+   "quote": "Generate FigJam boards and diagrams",
+   "url": "https://www.figma.com/pricing/",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "FigJam",
+   "topic": "export",
+   "value": "PNG, JPG, PDF, CSV (sticky notes only)",
+   "quote": "Export your file as PNG, JPG, PDF, or CSV",
+   "url": "https://www.figma.com/pricing/",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "Lucidchart",
+   "topic": "free plan",
+   "value": "3 editable documents, 75 shapes per document",
+   "quote": "3 editable Lucidchart documents",
+   "url": "https://lucid.app/pricing/lucidchart",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "Lucidchart",
+   "topic": "cheapest paid",
+   "value": "Individual USD 9 per month billed yearly; Team USD 10 per user",
+   "quote": "per month when billed yearly",
+   "url": "https://lucid.app/pricing/lucidchart",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "Lucidchart",
+   "topic": "version history",
+   "value": "revision history with versioning on Team and above",
+   "quote": "Revision history with versioning",
+   "url": "https://lucid.app/pricing/lucidchart",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "Lucidchart",
+   "topic": "mermaid",
+   "value": "Mermaid diagram as code on Individual, Team, Enterprise; Mermaid 11.14; English only",
+   "quote": "Plan availability: Individual, Team, and Enterprise.",
+   "url": "https://help.lucid.co/hc/en-us/articles/29549366940948-Diagram-as-code-with-Mermaid-in-Lucidchart",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "draw.io",
+   "topic": "price and licence",
+   "value": "free, no sign-up; Apache 2.0 source",
+   "quote": "Free forever",
+   "url": "https://www.drawio.com/",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "draw.io",
+   "topic": "storage",
+   "value": "own storage or local files; GitHub repos listed",
+   "quote": "Store your data wherever you want.",
+   "url": "https://www.drawio.com/",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "draw.io",
+   "topic": "mermaid",
+   "value": "insert Mermaid as editable shapes or an SVG; source kept in the group",
+   "quote": "The Mermaid source is stored in the Mermaid container group.",
+   "url": "https://www.drawio.com/blog/mermaid-diagrams",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "GitHub",
+   "topic": "mermaid",
+   "value": "Mermaid in Markdown announced 14 Feb 2022",
+   "quote": "February 14, 2022",
+   "url": "https://blog.github.com/developer-skills/github/include-diagrams-markdown-files-mermaid/",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "tool": "GitHub",
+   "topic": "rendering",
+   "value": "issues, discussions, pull requests, wikis and Markdown files",
+   "quote": "Diagram rendering is available in GitHub Issues",
+   "url": "https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams",
+   "retrieved": "2026-12-19"
+  }
+ ],
+ "gaps": [
+  {
+   "tool": "Miro",
+   "topic": "board history retention",
+   "note": "help.miro.com returned HTTP 403 on 2026-12-19; not verified"
+  },
+  {
+   "tool": "Miro, FigJam",
+   "topic": "monthly-billed price",
+   "note": "not stated in the page text read"
+  },
+  {
+   "tool": "all four",
+   "topic": "text diff between versions",
+   "note": "not stated on the pages read (FigJam lists frame comparison under Dev Mode, plan unclear)"
+  }
+ ],
+ "own_diagrams": {
+  "projects_json_diagrams": 26,
+  "publications_json_diagrams": 2,
+  "markdown_mermaid_blocks": {
+   "count": 6,
+   "files": 3
+  },
+  "first_diagram_commit": "2026-11-13",
+  "note": "In projects.json a diagram is one JSON string, so git shows a whole-diagram one-line change; in Markdown each edge is its own line. Syntax checked by test/diagram.test.js.",
+  "commits_changing_a_definition": 26,
+  "counted_with": "git log -G'\"definition\"' -- projects.json publications.json (data repo)",
+  "commits_changing_a_definition_note": "the \"definition\" key appears only in diagrams: 26 times in projects.json and 2 in publications.json",
+  "parse_check": {
+   "file": "test/diagram.test.js",
+   "test": "every diagram definition is valid Mermaid in every locale",
+   "method": "mermaid.parse on every locale of every diagram in every data/*.json",
+   "ci": ".github/workflows/ci.yml runs npm test",
+   "checked": "2026-12-19, read from the code"
+  }
+ }
+}

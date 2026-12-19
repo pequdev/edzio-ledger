@@ -1,0 +1,475 @@
+{
+ "study": "piernikowski-method",
+ "decision": "D-031",
+ "lang": "pl",
+ "figures": [
+  {
+   "id": "F1",
+   "alt": "Schemat pętli decyzji od zgłoszenia do ocenionego osądu",
+   "kind": "mermaid",
+   "title": "Pętla decyzji",
+   "caption": "Przepływ od zgłoszenia przez pierwszy osąd, propozycję modelu i decyzję właściciela do zapisu w dzienniku i daty sprawdzenia, która ocenia osąd",
+   "label": "pętla zaprojektowana i stosowana od D-013 (kształtowana od D-008 do D-015) — dotąd 10 relacji, 1 prospektywna (F11)",
+   "definition": "flowchart LR\n  T[Zgłoszenie] --> J[Pierwszy osąd<br/>zapisany przed odpowiedzią modelu]\n  J --> P[Propozycja modelu<br/>MAGI i ACHIRAL, jeden model]\n  P --> D{Właściciel decyduje}\n  D --> L[Dziennik decyzji<br/>własny nagłówek, zamknięte pola]\n  L --> W[Praca w Git<br/>gałąź, commit, PR]\n  L --> K[Data sprawdzenia]\n  K --> S[Ocena — trafienie albo chybienie]\n  S --> J",
+   "source": "docs/research-piernikowski-method-plan.md, GitOps section (D-029); engine lenses.operator",
+   "image": "data/research/piernikowski-method/figures/F1-pl.svg"
+  },
+  {
+   "id": "F3",
+   "alt": "Graf zgłoszeń programu, które zasilają publikację",
+   "kind": "mermaid",
+   "title": "Program jako graf zgłoszeń",
+   "caption": "Dziewięć z dwunastu zgłoszeń podrzędnych epiku głównego. Sześć zasila publikację, graf zespołu zasila model, a wyszukiwanie AI zasila stronę. Pominięto podstawy, rejestr metod i backlog v2",
+   "label": "struktura zgłoszeń według planu (D-006, D-011, D-027)",
+   "definition": "flowchart TB\n  E[Epik główny BRO-307] --> L[BRO-300 soczewka]\n  E --> W[BRO-301 rejestr pracy]\n  E --> M[BRO-302 model]\n  E --> G[BRO-305 graf zespołu]\n  E --> X[BRO-306 macierz GitHub]\n  E --> F[BRO-308 przepływy jako kod]\n  E --> R[BRO-309 prototypy]\n  E --> S[BRO-304 wyszukiwanie AI]\n  L --> P[BRO-303 publikacja]\n  W --> P\n  M --> P\n  G --> M\n  X --> P\n  F --> P\n  R --> P\n  P --> O1[PDF i kopia Markdown]\n  P --> O2[Strona i ściąga]\n  P --> O3[Dziennik dowodów EDZIO Ledger]\n  S --> O2",
+   "source": "pequdev/bro issues #441 to #455, plan ticket table",
+   "image": "data/research/piernikowski-method/figures/F3-pl.svg"
+  },
+  {
+   "id": "F5",
+   "alt": "Wykres słupkowy zapisanych decyzji i przeglądów według rodzaju",
+   "kind": "chart",
+   "title": "Decyzje i przeglądy według rodzaju",
+   "image": "data/research/piernikowski-method/figures/F5-pl.png",
+   "caption": "Wykres słupkowy 53 zapisów według rodzaju: przegląd 15, metoda 11, dane wejściowe 10, zapis 9, zakres 5, granica 3",
+   "label": "liczby zapisów — rodzaj nadał autor",
+   "table": {
+    "columns": [
+     "Rodzaj",
+     "Zapisy"
+    ],
+    "rows": [
+     [
+      "przegląd",
+      "15"
+     ],
+     [
+      "metoda",
+      "11"
+     ],
+     [
+      "dane wejściowe",
+      "10"
+     ],
+     [
+      "zapis",
+      "9"
+     ],
+     [
+      "zakres",
+      "5"
+     ],
+     [
+      "granica",
+      "3"
+     ]
+    ]
+   },
+   "source": "corpus/decisions.json"
+  },
+  {
+   "id": "F7",
+   "alt": "Mapa cieplna dziewięciu rodzin metod ocenionych według pięciu kryteriów",
+   "kind": "chart",
+   "title": "Metody wobec pięciu kryteriów",
+   "image": "data/research/piernikowski-method/figures/F7-pl.png",
+   "caption": "Szacunki jednego modelu dla C2–C5, metodę proponowaną ocenił ten sam model. Pasma — 11 górne, 9 środkowe, 7 dolne. Metoda proponowana ma 0 za dowody",
+   "label": "C1 mechaniczne — C2 do C5 to szacunki jednego modelu (jeden model w sześciu rolach)",
+   "table": {
+    "columns": [
+     "Rodzina",
+     "C1 dowody",
+     "C2 śledzalność",
+     "C3 użycie agentów",
+     "C4 osąd człowieka",
+     "C5 zakres skali",
+     "Suma",
+     "Pasmo"
+    ],
+    "rows": [
+     [
+      "F6 Zarządzanie oparte na planie",
+      "1",
+      "3",
+      "2",
+      "3",
+      "2",
+      "11",
+      "górne"
+     ],
+     [
+      "F2 Dostarczanie iteracyjne",
+      "2",
+      "1",
+      "2",
+      "2",
+      "2",
+      "9",
+      "środkowe"
+     ],
+     [
+      "F3 Walidowane uczenie się",
+      "2",
+      "2",
+      "2",
+      "1",
+      "2",
+      "9",
+      "środkowe"
+     ],
+     [
+      "F8 Pomiar dostarczania",
+      "2",
+      "1",
+      "3",
+      "1",
+      "2",
+      "9",
+      "środkowe"
+     ],
+     [
+      "M Metoda proponowana: praca prowadzona przez agentów z rejestrem dowodów",
+      "0",
+      "3",
+      "3",
+      "2",
+      "1",
+      "9",
+      "środkowe"
+     ],
+     [
+      "F1 Odkrywanie i ramowanie projektu",
+      "1",
+      "1",
+      "1",
+      "2",
+      "2",
+      "7",
+      "dolne"
+     ],
+     [
+      "F4 Przepływ, koszt opóźnienia i cele",
+      "1",
+      "1",
+      "2",
+      "1",
+      "2",
+      "7",
+      "dolne"
+     ],
+     [
+      "F5 Skalowany agile",
+      "1",
+      "2",
+      "1",
+      "2",
+      "1",
+      "7",
+      "dolne"
+     ],
+     [
+      "F7 Nadawanie sensu i projektowanie organizacji",
+      "2",
+      "1",
+      "1",
+      "1",
+      "2",
+      "7",
+      "dolne"
+     ]
+    ]
+   },
+   "source": "corpus/methods.json"
+  },
+  {
+   "id": "F9",
+   "alt": "Skumulowany wykres słupkowy zgłoszeń na kwartał, zamkniętych i otwartych",
+   "kind": "chart",
+   "title": "Rejestr pracy według kwartałów",
+   "image": "data/research/piernikowski-method/figures/F9-pl.png",
+   "caption": "Skumulowany wykres słupkowy 657 zgłoszeń według kwartału otwarcia, zamknięte wobec wciąż otwartych. Większość przypada na ostatni kwartał 2026, łącznie 414 zamkniętych",
+   "label": "liczby z GitHub — bez szacunku modelu",
+   "table": {
+    "columns": [
+     "Kwartał",
+     "Zgłoszenia",
+     "Zamknięte",
+     "Otwarte"
+    ],
+    "rows": [
+     [
+      "2024-Q3",
+      "1",
+      "1",
+      "0"
+     ],
+     [
+      "2025-Q4",
+      "34",
+      "34",
+      "0"
+     ],
+     [
+      "2026-Q1",
+      "110",
+      "35",
+      "75"
+     ],
+     [
+      "2026-Q2",
+      "11",
+      "0",
+      "11"
+     ],
+     [
+      "2026-Q4",
+      "501",
+      "344",
+      "157"
+     ]
+    ]
+   },
+   "source": "corpus/work-ledger.json"
+  },
+  {
+   "id": "F11",
+   "alt": "Wykres punktowy wagi planistycznej decyzji jednego operatora, z pasmem",
+   "kind": "chart",
+   "title": "Waga planistyczna decyzji jednego operatora",
+   "image": "data/research/piernikowski-method/figures/F11-pl.png",
+   "caption": "Wynik modelu, nie ocena osoby. Pasmo 90% od 0 do 0,68 przy 20 000 losowań, mediana 0,38. Sześć szacunków zastępczych od 0,26 do 0,40",
+   "label": "wynik modelu ze wskaźników zastępczych — retrospektywny rozkład a priori, 1 wynik prospektywny",
+   "table": {
+    "columns": [
+     "Szacunek",
+     "Waga"
+    ],
+    "rows": [
+     [
+      "Mediana Monte Carlo (20 000 losowań)",
+      "0,38"
+     ],
+     [
+      "Pasmo 90% Monte Carlo",
+      "0 do 0,68"
+     ],
+     [
+      "regularność 0,3, zamknięte zgłoszenia",
+      "0,30"
+     ],
+     [
+      "regularność 0,3, wszystkie zgłoszenia",
+      "0,26"
+     ],
+     [
+      "regularność 0,5, zamknięte zgłoszenia",
+      "0,35"
+     ],
+     [
+      "regularność 0,5, wszystkie zgłoszenia",
+      "0,30"
+     ],
+     [
+      "regularność 0,7, zamknięte zgłoszenia",
+      "0,40"
+     ],
+     [
+      "regularność 0,7, wszystkie zgłoszenia",
+      "0,34"
+     ]
+    ]
+   },
+   "source": "corpus/model-run.json"
+  },
+  {
+   "id": "F14",
+   "alt": "Wykres słupkowy przeciążenia według reguły przydziału w syntetycznym zespole",
+   "kind": "chart",
+   "title": "Syntetyczny graf zespołu — przeciążenie według reguły przydziału",
+   "image": "data/research/piernikowski-method/figures/F14-pl.png",
+   "caption": "Test kodu, nie wynik (R-005). W syntetycznym zespole pięciu ról przydział według deklarowanej pojemności daje przeciążenie 0,17, według rodzaju 0,78 i 0,83, po kolei 0,53, losowo 1,19",
+   "label": "symulacja syntetyczna — wygrana wynika z konstrukcji",
+   "table": {
+    "columns": [
+     "Reguła przydziału",
+     "Średnie przeciążenie",
+     "Pasmo 90%"
+    ],
+    "rows": [
+     [
+      "losowo",
+      "1,19",
+      "0 do 2,8"
+     ],
+     [
+      "według rodzaju, najmniejsza entropia",
+      "0,83",
+      "0,14 do 1,75"
+     ],
+     [
+      "według rodzaju, najmniej zgłoszeń",
+      "0,78",
+      "0 do 1,82"
+     ],
+     [
+      "po kolei (round-robin)",
+      "0,53",
+      "0 do 1,34"
+     ],
+     [
+      "według deklarowanej pojemności",
+      "0,17",
+      "0 do 1,01"
+     ]
+    ]
+   },
+   "comparisons": {
+    "matched_vs_kind_only": {
+     "less": 0.895,
+     "equal": 0.087,
+     "greater": 0.018
+    },
+    "matched_vs_kind_balanced": {
+     "less": 0.969,
+     "equal": 0.021,
+     "greater": 0.01
+    }
+   },
+   "source": "corpus/team-graph.json"
+  },
+  {
+   "id": "F12",
+   "alt": "Wykres jednostkowy jedenastu pierwszych osądów: trafienie, chybienie albo w toku",
+   "kind": "chart",
+   "title": "Zapis intuicji",
+   "image": "data/research/piernikowski-method/figures/F12-pl.png",
+   "caption": "Jedenaście pierwszych osądów: trafienia 8, chybienia 2. Dziewięć ocenionych po fakcie i jedno trafienie prospektywne, jeden przypadek prospektywny czeka na datę sprawdzenia",
+   "label": "oceny odczytane ze źródeł (D-021) — relacje retrospektywne ważą połowę, a I-10 oceniono dzień przed datą sprawdzenia (R-006, rozdział 12)",
+   "table": {
+    "columns": [
+     "Przypadek",
+     "Studium przypadku",
+     "Lata",
+     "Podstawa",
+     "Pewność",
+     "Moment",
+     "Data sprawdzenia",
+     "Ocena"
+    ],
+    "rows": [
+     [
+      "I-01",
+      "scigacz",
+      "2011",
+      "tylko intuicja",
+      "wysoka",
+      "retrospektywny",
+      "",
+      "trafienie"
+     ],
+     [
+      "I-02",
+      "rocket-internet",
+      "2010-2012",
+      "wbrew danym",
+      "wysoka",
+      "retrospektywny",
+      "",
+      "trafienie"
+     ],
+     [
+      "I-03",
+      "rocket-internet",
+      "2010-2012",
+      "intuicja z danymi",
+      "niska",
+      "retrospektywny",
+      "",
+      "trafienie"
+     ],
+     [
+      "I-04",
+      "nu-3",
+      "2012-2013",
+      "wbrew danym",
+      "średnia",
+      "retrospektywny",
+      "",
+      "trafienie"
+     ],
+     [
+      "I-05",
+      "kiveda",
+      "2013",
+      "intuicja z danymi",
+      "średnia",
+      "retrospektywny",
+      "",
+      "trafienie"
+     ],
+     [
+      "I-06",
+      "amerano",
+      "2011",
+      "tylko intuicja",
+      "wysoka",
+      "retrospektywny",
+      "",
+      "chybienie"
+     ],
+     [
+      "I-07",
+      "spool",
+      "2022-2023",
+      "intuicja z danymi",
+      "niska",
+      "retrospektywny",
+      "",
+      "trafienie"
+     ],
+     [
+      "I-08",
+      "acheron",
+      "2026",
+      "intuicja z danymi",
+      "niska",
+      "retrospektywny",
+      "",
+      "trafienie"
+     ],
+     [
+      "I-11",
+      "acheron",
+      "2026",
+      "tylko intuicja",
+      "wysoka",
+      "retrospektywny",
+      "",
+      "chybienie"
+     ],
+     [
+      "I-09",
+      "piernikowski-method",
+      "2026-12-19",
+      "intuicja z danymi",
+      "",
+      "prospektywny",
+      "2026-12-21",
+      "bez oceny"
+     ],
+     [
+      "I-10",
+      "piernikowski-method",
+      "2026-12-19",
+      "intuicja z danymi",
+      "średnia",
+      "prospektywny",
+      "2026-12-20",
+      "trafienie"
+     ]
+    ]
+   },
+   "source": "corpus/intuition-record.json (derived fields only, D-035)"
+  }
+ ]
+}

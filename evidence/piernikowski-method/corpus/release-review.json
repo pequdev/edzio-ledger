@@ -1,0 +1,332 @@
+{
+ "study": "piernikowski-method",
+ "generated_at": "2026-12-19",
+ "model": "sonnet, one model in six roles: not independent",
+ "note": "Review of the release work: the Polish figures, the PDF against the draft, and the EURO claims and correction (R-013, BRO-307). Proposals for the owner.",
+ "items": [
+  {
+   "lens": "casper",
+   "kind": "magi",
+   "Pi": [
+    0.05,
+    0.98,
+    0.02,
+    0.1,
+    0.05,
+    0.0
+   ],
+   "findings": [
+    {
+     "id": "C-1",
+     "item": "F12 intuition record (en and pl), plus the F1 label",
+     "finding": "Row I-10 (piernikowski-method) has check date 2026-12-20 and is scored \"hit\" / \"trafienie\". The snapshot is dated 2026-12-19, so the check date has not passed. A prospective case cannot be scored before its check date. Both captions count this row as the \"one prospective hit\" (\"jedno trafienie prospektywne\") and give 8 hits. The F1 label says \"10 accounts, 1 prospective (F11)\". Nine rows are retrospective, so \"10 accounts\" reads as 10 retrospective plus 1 prospective. F11 is the planning weight, and the case table is F12. I-09 has an empty Confidence cell. I assume the empty cell is an open field and not a missing value.",
+     "fix": "Set I-10 to unscored (\"bez oceny\") until 2026-12-20, or correct the date if it is a typo. Log the change. Then the totals are 7 hits and 2 misses, all nine retrospective, with two prospective cases pending. Update both captions (\"trafienia 7, chybienia 2\"). Reword the F1 label to give the same split. Point the cross-reference to F12. Fill or explain the empty Confidence cell on I-09.",
+     "outcome": "upheld",
+     "severity": "P1"
+    },
+    {
+     "id": "C-2",
+     "item": "EURO correction (BRO-312): lens claim C1, correction record, 2,7% to 2,6%",
+     "finding": "C1 still says \"Euro-net spada (−2,7%)\", which is the figure the correction withdrew. It also says Media Expert grows \"+17,1%\". The values in sources_yaml give 21.54 / 18.38 = +17.2%, not 17.1%. I recomputed this. The report quote says 17%, so it is not wrong. The 2.6 is right against the unrounded filing: 10.9129 / 11.2 gives −2.56%. The old 2.7 is what you get from the rounded 10.9. That is my inference. The record does not say this. It gives only before and after, the file lines and \"PDF rebuilt\". It does not say what was wrong, which sources were used, the date, or whether readers got a new dated edition with a visible note or an edit in place. The prior-year 11.2 is a rounded press figure. It is compared with a KRS filing. A one-decimal denominator allows roughly −2.1% to −3.0%. So 2.6 versus 2.7 sits inside the source's own rounding, and the claim is more precise than the source.",
+     "fix": "Change C1 to −2,6%, and to +17,2% or \"około 17%\". Add to the correction: the cause (the rate was computed from the rounded 10.9), the inputs (10 912 906 136 zł; 11,2 mld zł from the press), the date, and the new PDF edition or version id with a short change note. Show the decline as \"ok. 2,6%\" and name the source of the 2024 figure. Keep the old PDF listed as superseded.",
+     "outcome": "upheld",
+     "severity": "P1"
+    },
+    {
+     "id": "C-3",
+     "item": "PDF against draft: word check (16 missing)",
+     "finding": "The check is a one-way bag of words, and it reports 16 missing words. The note explains only hyphen joins such as R-005. The list holds 'r' (2), '005', '006' and '001', which look like artefacts of that kind. It also holds 'commerce', 'discovery', 'continuous', 'content', 'resources', 'legal', 'minute', 'two', 'our' and '12' (2). I infer these are hyphenated compounds, but nothing shows it. The report does not say whether the 16 are accepted. A bag of words cannot see a changed digit, a swapped table cell, or a repeated chunk. The earlier fault ('corpu/s', repeated table heads) was of exactly this kind. All 14 section headings are present, which is good. Table numbers are not checked.",
+     "fix": "Apply the same hyphen-join rule to the draft before comparing, so artefacts drop out. Print each remaining missing word with its line context and mark it accepted or fixed. Add a sequence-aware diff (words in order) and a count of number tokens per table. Check the cell text of the F5, F7, F9 and F12 tables against the figure tables.",
+     "outcome": "unresolved",
+     "severity": "P2"
+    },
+    {
+     "id": "C-4",
+     "item": "EURO allow-list: text versus quote, and the matcher",
+     "finding": "Several 'text' labels say more than their Polish quote. \"Ma 140 ocen.\" does not name the app or October 2026. \"Media Expert ma ich 122 992.\" does not name the app or the ratings. \"HY1 (0.71)\" does not say the number is a probability. It may be a model estimate, and the label does not say so. The stability labels state \"rank moves by one place at most … 1,000 perturbed runs\", but the quote shows only \"99%\". The Media Expert and Euro revenue labels drop the period (FY Apr–Mar 2024/25 against calendar 2025). C1 warned that the periods differ. Opportunity numbers in the labels follow rank (o6 is 'Opportunity 3', o3 is 'Opportunity 4'). The ids follow data order. The matcher has two gaps. First, it drops the sign. \"traci 2,6%\" matches the claim 2.6, so the direction rests on one verb. If the data flipped to growth, the quote would still pass. Second, ice and stability (and revenue and growth) share one quote, and the matcher only looks for the number. Swapped values would pass. The decimal point in \"0.71\" and \"8.3\" inside Polish quotes is also off the Polish register.",
+     "fix": "Quote the sentence that carries the subject, for example the \"Aplikacja … ma 140 ocen\" sentence. Or cut the label to what the quote states. Add \"model estimate\" to the HY labels if the file says so. Move the stability definition into a quote from the PDF method note. Add the period to the revenue labels. Make the matcher bind each value to its role: store a signed value, or the direction word with the number, and match the number next to its unit or word in the quote. Show the rank and the id together (\"O6, nr 3 na liście\").",
+     "outcome": "upheld",
+     "severity": "P2"
+    },
+    {
+     "id": "C-5",
+     "item": "F12 Polish table (figures-pl.json)",
+     "finding": "The Polish table still shows English tokens in the Basis and Confidence columns: intuition-only, against-data, intuition-plus-data, high, medium, low. The other columns (Moment, Ocena) are translated. A Polish reader gets a mixed table. The edition is meant to say what its source says, in its own language.",
+     "fix": "Translate the tokens in the pl edition: tylko intuicja, wbrew danym, intuicja z danymi, wysoka, średnia, niska. Keep the English tokens in the en edition and in the log.",
+     "outcome": "upheld",
+     "severity": "P3"
+    }
+   ]
+  },
+  {
+   "lens": "melchior",
+   "kind": "magi",
+   "Pi": [
+    0.15,
+    0.85,
+    0.2,
+    0.4,
+    0.25,
+    -0.3
+   ],
+   "findings": [
+    {
+     "id": "M-1",
+     "item": "F12 caption and table, row I-10 (EN and PL). Also the F1 and F11 labels.",
+     "finding": "Row I-10 is scored \"hit\" (PL \"trafienie\"). Its check date is 2026-12-20. The snapshot is 2026-12-19, and so is the case date. A prospective judgement cannot be scored before its check date. The captions repeat this: \"8 hits and 2 misses ... one prospective hit\" and \"Osiem trafień ... jedno trafienie prospektywne\". The F1 label (\"10 accounts, 1 prospective\") and the F11 label (\"1 prospective outcome\") rest on the same score. The F1 label also points to F11, but the intuition record is F12. I infer the F1 pointer is a slip. The F1 count is also ambiguous: it is not clear whether the 1 prospective sits inside the 10.",
+     "fix": "Set I-10 to unscored (PL \"bez oceny\") until 2026-12-20, or move the snapshot date past it. Until then the counts read: 7 hits, 2 misses, 2 pending, 9 retrospective. Change the F12 caption in both languages. Change the F1 label to \"9 retrospective accounts, 0 prospective scored\". Change the F11 label to \"0 prospective outcomes\". Replace \"(F11)\" with \"(F12)\" in F1. Record the I-10 score with its date once the check date has passed.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "M-2",
+     "item": "Correction BRO-312: \"traci 2,7%\" to \"traci 2,6%\"",
+     "finding": "The record says the public PDF was \"rebuilt\" at lines 151 and 230 of 06_report.py. That is an edit in place. It gives no edition number, no date and no reader-facing erratum. It gives no cause, either. The sources suggest one. 10,9/11,2 gives 2,7%, which uses the rounded figure. 10,91/11,2 (10 912 906 136 zł, from KRS) gives 2,6%. This is my inference. The record also says the figure sits as literal text in two lines of the script. Lens claim C1 still reads \"Euro-net spada (−2,7%)\", so the wrong figure remains in the review record. The 2024 base of 11,2 mld comes from a press source (rp.pl), not from KRS. The record does not say so.",
+     "fix": "Publish the PDF as a new dated edition, for example v2, with an erratum line: \"2,7% corrected to 2,6%; the earlier figure came from the rounded 10,9 mld zł\". Keep the old PDF reachable by its commit. Update claim C1 to −2,6%. Name the 2024 source as a press figure. Derive the percentage from competitors.json at build time instead of typing it into lines 151 and 230.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "M-3",
+     "item": "Allow-list text labels vs Polish quotes: hy1-p to hy4-p, o*-stability, euro-app-ratings, and the revenue and decline pairs",
+     "finding": "Several English labels say more than the Polish quote does. (a) The o*-stability labels read \"rank moves by one place at most in N% of 1,000 perturbed runs\". The quote holds only \"99%\" in a table row. The definition and the 1,000 runs are not in it. (b) The hy*-p labels read \"probability 0.71\". The quote says only \"HY1 (0.71)\". (c) The euro-app-ratings label says \"out since October 2026\". The quote is \"Ma 140 ocen.\". (d) The revenue and decline labels carry no period or entity. The sources differ: Media Expert FY 2024/25 (Apr–Mar), Euro-net calendar 2025. Claim C1 notes this (\"Okresy obrotowe się różnią\"), but the quotes and labels do not. The two growth figures sit side by side as if comparable. Also, the labels say \"Opportunity 4\" for id o3 and \"Opportunity 3\" for id o6. The numbers are ranks, not source IDs. A reader will take them for IDs. The quoted numbers \"0.71\" and \"8.3\" use a decimal point in Polish text. That breaks the decimal-comma register.",
+     "fix": "Cut each label to what its quote states, or lengthen the quote until it states the label. For stability, quote the PDF sentence that defines it, if one exists. If none exists, write \"rank stability 99%\". For HY, quote the passage that says what the number is. Drop \"out since October 2026\" unless a quote carries it. Add the period and entity to the revenue and decline labels from sources.yaml, but only where the PDF also says them. Use \"rank 4 (O3)\" in the opportunity labels. Change the PDF decimals to commas and re-quote.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "M-4",
+     "item": "Matcher rule in export-public (publication.lang pl)",
+     "finding": "The rule checks a number in the quote against the claim value. It does not compare the claim value with competitors.json. The 2,7 error was exactly a rounding mismatch with the source. A claim value of 2.7 would have passed the matcher with the old quote. The matcher is also blind to direction and unit. \"Euro ma 10,9 mld zł i rośnie o 2,6%\" would pass as euro-decline 2.6. The rule \"a printed sign is kept\" makes the decline a positive 2.6. The source field is revenue_growth, which I assume is negative. The sign convention is not written down anywhere. The thousands pattern needs a plain space. A non-breaking space in the PDF would fail to match. That fails safe, but it is a silent miss. Dot decimals such as \"0.71\" pass unchanged, so a Polish PDF with dots raises no flag.",
+     "fix": "Add a second check: round the source value to the quote's precision and require equality. For example, 10,91 gives 10,9 and −2,59 gives −2,6. Require the quote's verb (\"traci\" or \"rośnie\") to match the sign of the source value. Document that decline is stored as a positive number against a negative source value. Accept U+00A0 and a thin space as thousands separators. Warn on a dot decimal in a Polish quote.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "M-5",
+     "item": "PDF check B: 16 missing words",
+     "finding": "The check is a bag of words. It reports only missing words and does not look for extra, repeated, reordered or altered ones. The earlier table bug (heads repeated, words broken) is the kind that would not show here. Of the 16 words, \"r\", \"005\", \"006\" and \"001\" fit the stated hyphen-join cause (R-005). Compounds such as e-commerce, two-minute and continuous-discovery probably explain \"commerce\", \"two\", \"minute\", \"continuous\" and \"discovery\". That is my assumption, not shown. \"12\" (twice), \"legal\", \"content\", \"our\" and \"resources\" are not explained. A lost number such as \"12\" could change a claim. The note says the join happens on the PDF side only. The draft side may still hold the hyphens.",
+     "fix": "For each of the 16 words, print the draft context and the PDF context. Normalise hyphens on both sides and recount. Compare multisets in both directions. Compare numbers as exact tokens, and per section in order (a diff). Fail the check unless every missing word has a stated cause. Run the same check on the Polish EURO PDF before release.",
+     "severity": "P2",
+     "outcome": "unresolved"
+    }
+   ]
+  },
+  {
+   "lens": "balthasar",
+   "kind": "magi",
+   "Pi": [
+    0.1,
+    0.9,
+    0.1,
+    0.0,
+    0.1,
+    0.0
+   ],
+   "findings": [
+    {
+     "id": "B1",
+     "item": "figures.json and figures-pl.json, F12 row I-10 (also F1 label, F11 label)",
+     "finding": "I-10 is a prospective case scored 'hit' / 'trafienie', but its check date is 2026-12-20 and the snapshot is 2026-12-19. A judgement can't be scored before its check date. The score feeds the F12 caption ('8 hits', 'one prospective hit'), the F1 label ('1 prospective') and the F11 label ('1 prospective outcome'), in both languages. The F1 label also points to F11 for the scoring, but the intuition record is F12 (inference). I assume the date is not a typo. If it is, the date is what's wrong.",
+     "fix": "Use only what the log holds. Either (a) show I-10 as pending ('unscored' / 'bez oceny') until 2026-12-20, which gives 7 hits, 2 misses and 2 pending, and update the EN and PL captions of F12 and the F1 and F11 labels together. Or (b) if the check date is wrong, correct it in the decision log and publish a new edition. Point F1 at F12. Cheapest check: read the I-10 log entry and compare the timestamp of the scoring commit with the check date.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "B2",
+     "item": "EURO correction (BRO-312) and lens_claim_C1",
+     "finding": "The correction record gives before (2,7%), after (2,6%) and file lines. It doesn't give the cause, the date of the change or a version notice. The PDF was 'rebuilt' under the same filename, so it is an edit in place, not a new edition. lens_claim_C1 still says −2,7% and +17,1%. Those numbers conflict with the corrected 2,6% (and with the 17% in the report claim). The −2.6% itself rests on the KRS 10.91 bn against the press figure 11.2 bn for 2024. That figure is rounded and comes from a different source (rp.pl). A 0.05 bn rounding step moves the decline from about −2.1% to −3.0%, so 'traci 2,6%' shows more precision than the sources give (inference from the numbers). The 2.7 may come from the rounded 10.9 (10.9/11.2 = −2.68). This is an assumption, not in the record.",
+     "fix": "Publish the PDF as a dated new edition (v2) with a correction note: what was wrong, the new value, the source pair (KRS 10 912 906 136 zł against 11,2 mld zł from rp.pl, 2025 against 2024) and the date. Keep the old file or its hash. Update lens_claim_C1 to the corrected value. Say in the text that the 2024 base is a rounded press figure, or write 'około 2,6%'.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "B3",
+     "item": "Pre-release PDF word check (section B)",
+     "finding": "16 words are still missing. The note explains only the hyphen artefact ('R005'). Nine are plain words: commerce, discovery, two, legal, minute, content, our, resources, continuous. They could be joined compounds like 'e-commerce' (assumption), or they could be lost text. The check counts words as a bag. It doesn't test order, doesn't count extra or altered words and doesn't test digits in context. So a changed number or a swapped cell that uses words already present would pass. 'Fixed before this review' rests on a count that went from 21 to 16, not to 0.",
+     "fix": "For every missing word, print its line in the draft and mark it 'artefact' or 'lost'. Add an ordered per-section diff of the token sequence (draft against PDF) and report extra tokens as well as missing ones. Do a separate check that every number in the draft also appears in the PDF in the same section.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "B4",
+     "item": "allow-list 'text' labels against their Polish quotes",
+     "finding": "Several English labels say more than the quote that backs them. (1) 'Euro ma 10,9 mld zł i traci 2,6%.' never names RTV EURO AGD, and 'Euro' also reads as the currency. It states no period. The sources differ: Euro-net is calendar 2025, Media Expert (owner Terg) is FY Apr–Mar. The quote also joins revenue and growth in one sentence. (2) 'Ma 140 ocen.' doesn't say 'out since October 2026'. (3) 'Opportunity 4/5/8/3/6' for o3/o4/o5/o6/o8 doesn't match the ids in opportunities.json (O3, O4, ...), and the quote shows no number. It looks like a rank by ICE (inference). (4) The stability quotes show only '99%'. They don't state 'rank moves by one place at most in 1,000 perturbed runs'. (5) HY 'probability 0.71' and 'ICE' are same-model estimates. The labels don't say so, so a reader may take them for measurements. Only the 61% label carries 'a simulation, not a measurement'.",
+     "fix": "Shorten each label to what its quote states. Where context is needed, put it in a field that the export checks (entity, period) or in the quote. Use the source id (O3) or write 'ranked 4th by ICE'. Add 'model estimate' to HY, ICE and stability labels. Quote the sentence that defines the stability measure, or drop the clause.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "B5",
+     "item": "Matcher rule and Polish register in the PDF quotes",
+     "finding": "The matcher checks number tokens only. (a) Revenue and decline share one quote, as do ICE and stability (for example '8.3 naprawić teraz 99%'). Swapped values would pass. (b) Direction words aren't checked. 'traci 2,6%' and a wrong 'rośnie o 2,6%' both yield 2.6, and the dropped minus makes the sign unverifiable. (c) The Polish quotes mix decimal points ('0.71', '8.3', '5.0') with commas ('21,5'), against the decimal-comma register of figures-pl.json. The regex converts only the comma forms. Fail-open cases are untested (inference from the regex). The lookahead (?![\\w,]) rejects '10,9,' and a non-breaking space in '122 992' fails the plain-space pattern. Both fail closed, but they may stop valid claims.",
+     "fix": "Require the quote to hold the number together with its unit or anchor word ('traci', 'rośnie', 'ICE', 'stabilność'), or use one quote per claim. Print the matched token with its position. Add tests with a swapped value, a flipped verb and a NBSP. Use the decimal comma in the Polish PDF for hypotheses and ICE, or record the exception.",
+     "severity": "P2",
+     "outcome": "upheld"
+    }
+   ]
+  },
+  {
+   "lens": "samael",
+   "kind": "achiral",
+   "Pi": [
+    0.85,
+    0.3,
+    0.9,
+    0.95,
+    0.8,
+    0.85
+   ],
+   "findings": [
+    {
+     "id": "S-1 (merges C-1, M-1, B1)",
+     "item": "F12 row I-10, EN and PL. Also the captions and the F1 and F11 labels.",
+     "finding": "I-10 is scored hit (PL trafienie). It is a prospective case with check date 2026-12-20, and the snapshot is 2026-12-19. I tried to explain this as a capture artefact and could not. A timezone shift cannot explain it, because both dates are plain dates in the same table. A stale or later-edited score could only explain it if the score came after the snapshot, and that would break the freeze. So the score is ahead of its check date, or the date is a typo. Both captions then say '8 hits' and 'one prospective hit'. The F11 label says '1 prospective outcome', and the F1 label says '10 accounts, 1 prospective'. I read the F1 count as 9 retrospective plus 1 prospective, so Casper's ambiguity is weaker than stated. The pointer '(F11)' in F1 should be F12 (inference). The empty Confidence on I-09 is probably an open field for a pending case (assumption). My own check found that the other sums agree in EN and PL: F5 is 49, F7 totals and bands, and F9 is 657, 414 and 243. The PL F12 table still shows the English tokens intuition-only, against-data, intuition-plus-data, high, medium and low (P3).",
+     "fix": "Show I-10 as 'unscored' / 'bez oceny' until 2026-12-20. Or fix the check date in the decision log and republish. The counts then read 7 hits, 2 misses and 2 pending. Update both F12 captions and the F1 and F11 labels, and point F1 at F12. In the PL table, translate the tokens: tylko intuicja, wbrew danym, intuicja z danymi, wysoka, średnia, niska.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S-2 (merges C-2, M-2, B2)",
+     "item": "EURO correction BRO-312 (2,7% to 2,6%) and lens claim C1",
+     "finding": "The record gives only before, after, file lines and 'PDF rebuilt'. That is an edit in place. It has no cause, no date, no inputs and no edition id. The sources suggest a cause (my inference, not recorded). 10,912906/11,2 gives −2,56%, which rounds to 2,6. The rounded 10,9/11,2 gives −2,68%, which rounds to 2,7. The 2024 base of 11,2 is a rounded press figure from rp.pl. It is compared with a KRS filing. One-decimal rounding allows about −2,1% to −3,0%, so '2,6%' is more precise than its source. The periods also differ (Euro-net calendar 2025, Terg FY Apr–Mar). Lens claim C1 still says −2,7%, the value the correction withdrew. It also says +17,1%. The sources_yaml values give 21,54/18,38 = +17,2%, and the report says 17%. An artefact explanation does not apply: the stale values are in the supplied record itself.",
+     "fix": "Issue the PDF as a dated v2 with an erratum line. It should say that 2,7% became 2,6%, that the earlier figure came from the rounded 10,9 mld zł, and that the inputs were 10 912 906 136 zł (KRS) and 11,2 mld zł (rp.pl, a press figure). Keep the old file or its hash and mark it superseded. Change C1 to −2,6% and to +17,2% or 'około 17%'. Write 'około 2,6%'. Compute the percentage from competitors.json at build time, not as literal text in lines 151 and 230.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S-3 (merges C-4 matcher part, M-4, B5)",
+     "item": "export-public matcher for publication.lang pl",
+     "finding": "The matcher checks number tokens only. This is a property of the rule, not of the capture, so no capture condition can excuse it. (a) The sign is dropped. 'rośnie o 2,6%' would pass as euro-decline 2.6. The sign convention is not written down. (b) Pairs share one quote: me-revenue with me-growth, euro-revenue with euro-decline, and each ICE with its stability (for example '8.3 … 99%'). Swapped values would pass. (c) It compares the quote with the claim, not with competitors.json. The 2,7 error was a rounding mismatch with the source, and the matcher would have passed it. (d) A non-breaking space in '122 992' fails the plain-space pattern. This fails closed but is a silent miss. (e) Dot decimals ('0.71', '8.3', '5.0') in Polish quotes pass with no flag. The Polish register wants commas. The fail-open cases are inferred from the regex and are untested.",
+     "fix": "Bind each value to its role: require the unit or anchor word ('traci', 'rośnie', 'ICE', 'mld zł') next to the number. Or use one quote per claim. Require the verb to match the sign of the source value. Add a second check: round the source value to the quote's precision and require equality. Accept U+00A0 and a thin space. Warn on a dot decimal in a Polish quote. Add tests with a swapped value, a flipped verb and a non-breaking space.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S-4 (merges C-4 labels part, M-3, B4)",
+     "item": "Allow-list 'text' labels against their Polish quotes",
+     "finding": "Several English labels state more than the quote that backs them. 'Ma 140 ocen.' does not name the app or 'out since October 2026'. 'Media Expert ma ich 122 992.' does not say what is counted. The HY quotes show '(0.71)' only, with no word 'probability' and no mark that it is a model estimate. The same applies to ICE. Only the 61% label says 'a simulation, not a measurement'. The stability labels say 'rank moves by one place at most in N% of 1,000 perturbed runs'. The quote holds only '99%'. The revenue and decline labels carry no entity or period, although C1 says the periods differ. 'Euro' in the quote also reads as the currency. The labels 'Opportunity 3/4/5/6/8' for o6/o3/o4/o8/o5 follow ICE order, not the ids. The quotes show no such number (inference). A reader will take them for source ids.",
+     "fix": "Cut each label to what its quote states. Or lengthen the quote to the sentence that carries the subject, for example the sentence that names the app. Add 'model estimate' to the HY, ICE and stability labels. For stability, quote the PDF sentence that defines it, or write 'rank stability 99%'. Add the entity and period to the revenue labels only where the PDF also says them. Show 'O6, nr 3 wg ICE'.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S-5 (merges C-3, M-5, B3)",
+     "item": "Pre-release PDF word check, 16 missing words",
+     "finding": "The check is a bag of words that reports only missing words. The stated artefact (pdfplumber joins a line-end hyphen, so 'R-005' reads as 'R005') explains 'r' (2), '005', '006' and '001' well. That is a capture artefact of the check, not lost text. Compounds such as e-commerce, two-minute and continuous-discovery plausibly explain 'commerce', 'two', 'minute', 'continuous' and 'discovery' in the same way (assumption, not shown). 'content', 'legal', 'our', 'resources' and '12' (twice) have no stated cause. A lost '12' could change a claim. The check cannot see extra, repeated, reordered or altered tokens, or a changed digit in a table cell. The earlier table fault ('corpu/s', repeated heads) was of that kind. Count 21 to 16 is not 0. I cannot rule out lost text with this evidence.",
+     "fix": "Normalise hyphens on both sides and recount. Print the draft and PDF context for each remaining word and mark it 'artefact' or 'lost'. Add an ordered per-section token diff that reports extra tokens too. Compare number tokens exactly per section. Compare the F5, F7, F9 and F12 table cells with the figure tables. Fail the check unless every missing word has a stated cause.",
+     "severity": "P2",
+     "outcome": "unresolved"
+    }
+   ]
+  },
+  {
+   "lens": "asmodeus",
+   "kind": "achiral",
+   "Pi": [
+    0.95,
+    0.2,
+    0.95,
+    0.9,
+    0.95,
+    -0.9
+   ],
+   "findings": [
+    {
+     "id": "A-1",
+     "item": "F12 row I-10 (figures.json, figures-pl.json), the F12 captions, the F1 label and the F11 label",
+     "finding": "Status quo case: the judgement was written on 2026-12-19, and its outcome may have been observable that day. The 'hit' may record a result already seen, and the check date may be only the scheduled review. This defence fails on the evidence. The row says Timing 'prospective' with Check date 2026-12-20. The snapshot is 2026-12-19. A prospective case cannot be scored before its check date. Nothing in the figures says the outcome was observed early. The wrong score feeds 'one prospective hit' in both captions (EN and PL), '8 hits', and 'trafienia 8'. It also feeds the F1 label ('1 prospective') and the F11 label ('1 prospective outcome'). The F1 label has a second flaw. It says '10 accounts, 1 prospective'. The table has 9 retrospective and 2 prospective rows, which makes 11. It points to F11 where the case table is F12 (inference: slip). The recommendation survives. Hardest question for the team: what did you observe on the 19th that made the check on the 20th unnecessary, and where is it logged?",
+     "fix": "Set I-10 to 'unscored' / 'bez oceny' until 2026-12-20. Totals then read 7 hits, 2 misses, 9 retrospective, 2 prospective pending. Update both F12 captions, the F1 label ('9 retrospective, 0 prospective scored'; point to F12) and the F11 label ('0 prospective outcomes'). Score I-10 in the log on or after its check date. If the date is a typo, correct it in the log with a note and republish. Fill or explain the empty Confidence cell on I-09.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A-2",
+     "item": "EURO correction BRO-312 and lens claim C1",
+     "finding": "Status quo case: the wrong figure appeared only in the PDF. The page text never had it. A 0.1-point fix in a PDF rebuilt from source is proportionate. A full versioned edition with an erratum may be more than the error needs. That holds for the size of the edition notice. It does not hold for the record. The correction gives before, after and file lines. It gives no cause, no date and no source pair. The numbers suggest a cause (inference): 10,9 / 11,2 gives −2,68%, which rounds to 2,7. The unrounded 10,9129 / 11,2 gives −2,56%, which rounds to 2,6. The 2024 base of 11,2 is a rounded press figure (rp.pl). It is set against a KRS filing. So '2,6%' is more precise than its base. C1 still says 'Euro-net spada (−2,7%)', the withdrawn figure. C1 also says '+17,1%'. The sources_yaml values give 21,54 / 18,38 = +17,2%. The report quote says 17%, so the report is right and C1 is stale. Hardest question: if a reader holds the old PDF, how do they learn it is superseded?",
+     "fix": "Extend the correction record with the cause (rate computed from the rounded 10,9), the inputs (10 912 906 136 zł; 11,2 mld zł from rp.pl), the date, and the commit or file hash of the superseded PDF. Add one dated line to the public PDF's data note or the publication page. A full v2 is optional. Change C1 to −2,6% and to +17,2% or 'około 17%'. Say that the 2024 base is a rounded press figure, or write 'ok. 2,6%'. Derive the percentage from competitors.json at build time, not as literal text in lines 151 and 230.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A-3",
+     "item": "Matcher rule in export-public (publication.lang pl) and the shared quotes",
+     "finding": "Status quo case: the quote is the checked artefact. The matcher only has to prove that the number is stated verbatim in the public PDF. A human reviews the allow-list ('reviewed.by: draft', so that review is still pending). Keeping the printed sign out is a deliberate choice, because 'traci 2,6%' states a decline. That defence is partly sound. It still leaves gaps the evidence shows. First, the matcher compares the quote with the claim value, not with the source. The 2,7 error was a rounding mismatch with competitors.json, and a claim of 2.7 would have passed against the old quote. Second, the match is on a number only. me-revenue and me-growth share one quote, as do euro-revenue and euro-decline, and each ice and stability pair. Swapped values would pass. 'rośnie o 2,6%' would pass as a decline of 2.6. Third, Polish quotes use decimal points ('0.71', '8.3', '5.0') next to commas ('21,5'). That breaks the decimal-comma register, and the regex does not flag it. A non-breaking space in '122 992' fails to match. That fails closed but silently. Hardest question: what would make this matcher reject a wrong number that the PDF states?",
+     "fix": "Add a second check: round the source value to the precision of the quote and require equality (−2,56 gives 2,6; 10,91 gives 10,9). Require the quote's direction word ('traci' or 'rośnie') to agree with the sign of revenue_growth, and write down that a decline is stored as a positive number. Bind each value to its anchor word or unit, or give each claim its own quote. Accept U+00A0 and the thin space as thousands separators. Warn on a dot decimal in a Polish quote and move the PDF to the decimal comma. Add tests: a swapped value, a flipped verb, a non-breaking space.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A-4",
+     "item": "Allow-list 'text' labels against their Polish quotes",
+     "finding": "Status quo case, part refuted. The labels are an English gloss for the ledger. The values come from competitors.json and hypotheses.json, where the unit is 'probability', so 'probability 0.71' is the data file's own wording. The publication section also names the entity. 'Euro' beside 'Media Expert' reads as the company, and the periods are kept in sources.yaml and in C1. Those parts of the criticism do not hold. Other parts hold. 'out since October 2026' is not in the quote 'Ma 140 ocen.'. The stability clause ('rank moves by one place at most in N% of 1,000 perturbed runs') is not in the quote, which shows only '99%'. 'Opportunity 4' for id o3 and 'Opportunity 3' for id o6 are ranks. The quotes show no number, and the ids in opportunities.json are O3 and O6, so a reader will take them for ids. The labels do not carry the period for revenue (calendar 2025 against FY Apr–Mar). They also do not say 'model estimate' for HY, ICE and stability, while 61% does say it is a simulation. A reader may take these for measurements. Hardest question: which of these facts can a reader check in the Polish PDF?",
+     "fix": "Cut each label to what its quote states, or extend the quote until it states the label. Remove 'out since October 2026' unless a quote carries it. For stability, quote the PDF sentence that defines it, or write 'rank stability 99%'. Write 'ranked 4th by ICE (O3)' instead of 'Opportunity 4'. Add 'model estimate' to the HY, ICE and stability labels. Add the period to the revenue labels, with the note that the periods differ.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A-5",
+     "item": "Pre-release PDF word check (section B)",
+     "finding": "Status quo case: the check went from 21 missing words to 16. All 14 section headings are present. The table bug is fixed at its cause (the wrap-anywhere style and the repeated chunks). Most of the 16 look like hyphen artefacts: 'r', '005', '006' and '001' fit 'R-005', and 'commerce', 'discovery', 'continuous', 'minute' and 'two' fit compounds such as e-commerce (assumption, not shown). That is a fair reading. It is not proof. '12' (twice), 'legal', 'content', 'our' and 'resources' have no stated cause. A lost digit such as '12' could change a claim. The check is a one-way bag of words. It cannot see extra, repeated, reordered or altered words. The earlier fault was of exactly that kind, and the fix is untested by the check. Table numbers are not compared with the figure tables. The report does not say whether the 16 are accepted. Outcome stays unresolved until the contexts are shown. Hardest question: can you show each of the 16 in the draft and in the PDF?",
+     "fix": "Join hyphens on the draft side too, and recount. Print each remaining missing word with its draft line and PDF line, and mark it 'artefact' or 'lost'. Compare multisets in both directions, so extra and repeated tokens show. Add an ordered per-section diff. Compare number tokens as exact values per section. Check the cells of the F5, F7, F9 and F12 tables in the PDF against figures.json. Fail the release check unless each missing word has a stated cause.",
+     "severity": "P2",
+     "outcome": "unresolved"
+    }
+   ]
+  },
+  {
+   "lens": "lilith",
+   "kind": "achiral",
+   "Pi": [
+    0.7,
+    0.1,
+    0.8,
+    1.0,
+    0.9,
+    1.0
+   ],
+   "findings": [
+    {
+     "id": "L-1",
+     "item": "Group A: I-10 scored before its check date (C-1, M-1, B1). Also the F1 and F11 labels and the F1 pointer to F11.",
+     "finding": "Three lenses report one fault: the I-10 row is scored hit/trafienie, but its check date 2026-12-20 is after the snapshot 2026-12-19. This is one source row in figures.json and figures-pl.json (F12). The F12 caption count (8 hits, one prospective hit), the F1 label and the F11 label all inherit it. They are knock-on effects, not separate faults. The F1 pointer to F11 instead of F12 is a small slip that rides on the same label, so count it once, as part of this group. The lenses share one model and read the same rows, so three reports are not three confirmations. Count the group once. It is still a real P1 because the published score is wrong.",
+     "fix": "Set I-10 to unscored (bez oceny) in both languages until its check date. Then the counts are 7 hits, 2 misses, 2 pending. Update the F12 captions, the F1 label and the F11 label in one change, and point F1 at F12.",
+     "severity": "P1",
+     "outcome": "merged"
+    },
+    {
+     "id": "L-2",
+     "item": "Group B: BRO-312 correction recorded as an edit in place (C-2, M-2, B2). Includes the stale lens claim C1.",
+     "finding": "Three lenses report one issue: 2,7% was changed to 2,6%, and the record gives no cause, date, edition or erratum. The PDF was rebuilt under the same name. The stale -2,7% in lens claim C1 is part of the same record gap, not a fourth finding. C-2 also adds that +17,1% differs from the 17,2% that sources_yaml gives (21.54/18.38). That is a small distinct detail, but it sits in the same claim C1 and the same fix covers it. The rounding-precision remark (the 2024 base is a rounded press figure) is also part of this group. The shared inference (2,7 comes from the rounded 10,9) is an assumption that all three made, not independent evidence. Count it once.",
+     "fix": "Publish a dated new edition with an erratum line (what was wrong, the new value, the source pair, the date) and keep the old file listed as superseded. Change C1 to -2,6% and to about 17%. Name the 2024 base as a press figure.",
+     "severity": "P2",
+     "outcome": "merged"
+    },
+    {
+     "id": "L-3",
+     "item": "Group C: PDF word check, 16 words missing (C-3, M-5, B3)",
+     "finding": "Three lenses make the same point: it is a one-way bag of words. The hyphen note explains only r, 005, 006 and 001. Nine plain words and '12' (twice) are unexplained. The check cannot see changed digits, swapped cells or repeated chunks, which is the kind of fault that was just fixed. These are one gap read three times, and they propose the same fix. Count it once.",
+     "fix": "Join hyphens on both sides before comparing. Print the draft and PDF context for each remaining word and mark it artefact or lost. Add an ordered per-section diff, count extras as well as missing words, and compare number tokens inside tables.",
+     "severity": "P2",
+     "outcome": "merged"
+    },
+    {
+     "id": "L-4",
+     "item": "Group D: EURO allow-list labels and the number-only matcher (C-4, M-3, M-4, B4, B5)",
+     "finding": "Five findings come from two root causes. Cause 1 is that the English text labels say more than the Polish quotes. They add the app name, October 2026, the probability or stability definition, the period and entity, and they use rank numbers where the ids are different. They also give model estimates (HY, ICE, stability) without a flag. Cause 2 is that the matcher looks only at number tokens. Revenue and growth share one quote, as do ICE and stability, so swapped values would pass. The sign is dropped, so direction rests on one verb. Dot decimals in Polish quotes are not flagged. The rounding check against the source is missing. Report these as two items, not five. The pair is linked: shared quotes make the label overreach hard to catch. I count it as one cluster for ranking, so it cannot lead the list on repetition.",
+     "fix": "Cut each label to what its quote states, or lengthen the quote. Add 'model estimate' to the HY, ICE and stability labels. Show the id (O3) with the rank. Bind each value to its role (unit or anchor word, verb with sign). Compare the source value rounded to the quote's precision. Warn on dot decimals and accept NBSP.",
+     "severity": "P2",
+     "outcome": "merged"
+    },
+    {
+     "id": "L-5",
+     "item": "C-5: English tokens in the Polish F12 table (figures-pl.json)",
+     "finding": "Distinct and not repeated by other lenses. The Basis and Confidence columns keep intuition-only, against-data, intuition-plus-data, high, medium and low, while the Moment and Ocena columns are translated. No other finding covers this, and it is a cosmetic mix with no effect on the numbers.",
+     "fix": "Translate the tokens in the pl edition (tylko intuicja, wbrew danym, intuicja z danymi, wysoka, średnia, niska). Keep the English tokens in the en edition and in the log.",
+     "severity": "P3",
+     "outcome": "upheld"
+    }
+   ]
+  }
+ ]
+}

@@ -3,7 +3,8 @@
 // remote's API on top of the schema, everything else here is the stable API. Contract 1.1.0 (BRO-240) added the
 // optional `quote` and `status`, and `check` and `shown` on the `filtered` event; 1.2.0 the optional `record`;
 // 1.3.0 the `federation` study; 1.4.0 the `1global` study; 1.5.0 the `piernikowski-method` study and the evidence
-// log (BRO-311): the manifest types, the optional `evidence` prop of ./mount and the `evidence-filtered` event.
+// log (BRO-311): the manifest types, the optional `evidence` prop of ./mount and the `evidence-filtered` event; 1.6.0
+// an evidence `file` may sit one folder below the study folder (D-038).
 import type { PublicClaimRecord } from './generated/public-claims';
 
 export type Verdict = PublicClaimRecord['verdict'];

@@ -31,11 +31,19 @@ describe('public claims contract', () => {
     expect(fixtures.map((f) => f.file).sort()).toEqual([
       '1global.json',
       'federation.json',
+      'piernikowski-method.json',
       's3.json',
       'tickmill.json',
       'zalando.json',
     ]);
-    expect(Object.keys(typed).sort()).toEqual(['_1global', 'federation', 's3', 'tickmill', 'zalando']);
+    expect(Object.keys(typed).sort()).toEqual([
+      '_1global',
+      'federation',
+      'piernikowskiMethod',
+      's3',
+      'tickmill',
+      'zalando',
+    ]);
   });
 
   test.each(fixtures)('$file is valid against EDZIO’s schema (ajv)', ({ data }) => {
@@ -61,6 +69,7 @@ describe('public claims contract', () => {
       'tickmill',
       'federation',
       '1global',
+      'piernikowski-method',
     ] satisfies PublicClaim['study'][];
     for (const set of Object.values(typed)) {
       for (const item of set.items) {

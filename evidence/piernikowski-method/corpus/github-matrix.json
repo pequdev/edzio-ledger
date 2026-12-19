@@ -1,0 +1,1201 @@
+{
+ "study": "piernikowski-method",
+ "epic": "BRO-306",
+ "generated_at": "2026-12-19",
+ "prereg": "piernikowski-method-github-matrix-prereg",
+ "rules": "D-036, D-037",
+ "ecb": {
+  "date": "2026-12-18",
+  "USD": 1.0704,
+  "PLN": 4.4383,
+  "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+ },
+ "klm_operators": {
+  "M": 1.35,
+  "P": 1.3,
+  "K": 0.28
+ },
+ "label": "vendor pages read on the date; k1 keystroke counts are same-model estimates from written procedures, not timed runs; unknowns scored both ways",
+ "inputs": {
+  "klm": {
+   "github": {
+    "T1": [
+     4,
+     8,
+     6
+    ],
+    "T2": [
+     1,
+     2,
+     0
+    ],
+    "T3": [
+     1,
+     2,
+     0
+    ],
+    "T4": [
+     2,
+     4,
+     0
+    ],
+    "T5": [
+     2,
+     6,
+     0
+    ]
+   },
+   "gitlab": {
+    "T1": [
+     4,
+     9,
+     6
+    ],
+    "T2": [
+     1,
+     2,
+     0
+    ],
+    "T3": null,
+    "T4": [
+     2,
+     4,
+     0
+    ],
+    "T5": null
+   },
+   "jira-confluence": {
+    "T1": [
+     3,
+     11,
+     12
+    ],
+    "T2": [
+     2,
+     3,
+     0
+    ],
+    "T3": [
+     1,
+     3,
+     0
+    ],
+    "T4": [
+     1,
+     3,
+     6
+    ],
+    "T5": [
+     2,
+     7,
+     6
+    ]
+   },
+   "notion": {
+    "T1": null,
+    "T2": [
+     2,
+     4,
+     6
+    ],
+    "T3": [
+     1,
+     2,
+     0
+    ],
+    "T4": null,
+    "T5": null
+   },
+   "google-workspace": {
+    "T1": null,
+    "T2": null,
+    "T3": [
+     1,
+     2,
+     0
+    ],
+    "T4": null,
+    "T5": null
+   }
+  },
+  "coverage": {
+   "github": {
+    "T1": 2,
+    "T2": 2,
+    "T3": 2,
+    "T4": 2,
+    "T5": 2
+   },
+   "gitlab": {
+    "T1": 2,
+    "T2": 2,
+    "T3": null,
+    "T4": 2,
+    "T5": null
+   },
+   "jira-confluence": {
+    "T1": 2,
+    "T2": 1,
+    "T3": 2,
+    "T4": 1,
+    "T5": 2
+   },
+   "notion": {
+    "T1": null,
+    "T2": 1,
+    "T3": 2,
+    "T4": null,
+    "T5": null
+   },
+   "google-workspace": {
+    "T1": null,
+    "T2": null,
+    "T3": 2,
+    "T4": null,
+    "T5": null
+   }
+  },
+  "coverage_basis": {
+   "github": "T1 sub-issues, dependencies, milestones; T2 branch for an issue (public preview); T3 comment edit history for anyone with read access; T4 Mermaid in Markdown, diffs in Git; T5 PR line comments and approval",
+   "gitlab": "T1 child items, blocking links (Premium), milestones; T2 branch from an issue; T3 description history not stated; T4 Mermaid in Markdown; T5 approvals, line comments on the diff not stated",
+   "jira-confluence": "T1 subtasks, parent, blocks link, versions; T2 branch through a connected code tool (integration); T3 page history; T4 Mermaid through a Marketplace app (add-on); T5 inline comments and Confluence Approvals (Premium; both from a page summary)",
+   "notion": "T1 sub-items and dependencies, milestone not stated; T2 GitHub sync on Business, read-only (integration); T3 page history with highlighted changes; T4 Mermaid not stated; T5 comments, approval not stated",
+   "google-workspace": "T1 subtasks in Tasks, blocking and milestone not stated; T2 not stated; T3 version history with who and when; T4 not stated; T5 comments, Drive approvals page not found (404)"
+  },
+  "price_usd": {
+   "github": {
+    "S": [
+     "range",
+     21.0,
+     0.0
+    ],
+    "M": [
+     "range",
+     21.0,
+     0.0
+    ],
+    "L": [
+     "range",
+     21.0,
+     0.0
+    ]
+   },
+   "gitlab": {
+    "S": 29.0,
+    "M": 29.0,
+    "L": 29.0
+   },
+   "jira-confluence": {
+    "S": 26.72,
+    "M": 26.72,
+    "L": 26.72
+   },
+   "notion": {
+    "S": [
+     "range",
+     null,
+     20.87
+    ],
+    "M": [
+     "range",
+     null,
+     20.87
+    ],
+    "L": [
+     "range",
+     null,
+     20.87
+    ]
+   },
+   "google-workspace": {
+    "S": 23.88,
+    "M": 23.88,
+    "L": null
+   }
+  },
+  "price_note": {
+   "github": "Free USD 0, Team USD 4, Enterprise USD 21; plan for sub-issues, dependencies and branch-for-issue not stated",
+   "notion": "Business EUR 19.50 = USD 20.87; T4 and T5 unknown on every plan",
+   "google-workspace": "Business Plus PLN 99 = USD 23.88; Enterprise contact sales"
+  },
+  "history": {
+   "github": 2,
+   "gitlab": 2,
+   "jira-confluence": [
+    "range",
+    1,
+    2
+   ],
+   "notion": [
+    "range",
+    1,
+    2
+   ],
+   "google-workspace": [
+    "range",
+    1,
+    2
+   ]
+  },
+  "audit": {
+   "github": [
+    "range",
+    1,
+    2
+   ],
+   "gitlab": 2,
+   "jira-confluence": 2,
+   "notion": 1,
+   "google-workspace": [
+    "range",
+    0,
+    2
+   ]
+  },
+  "plans": {
+   "github": {
+    "Free": [
+     0.0,
+     [
+      "range",
+      1,
+      2
+     ]
+    ],
+    "Team": [
+     4.0,
+     [
+      "range",
+      1,
+      2
+     ]
+    ],
+    "Enterprise": [
+     21.0,
+     2
+    ]
+   },
+   "notion": {
+    "Business": [
+     20.87,
+     1
+    ],
+    "Enterprise": [
+     null,
+     2
+    ]
+   }
+  },
+  "models": {
+   "github": 2,
+   "gitlab": 2,
+   "jira-confluence": 2,
+   "notion": 2,
+   "google-workspace": 2
+  },
+  "notes": {
+   "k4": "Confluence: page history and compare versions, no diff described; Google: version history, compare documents gives suggested edits; Notion: highlighted changes",
+   "k5": "GitHub: organization audit log of who, what and when on all plans, export from a page summary only, API on Enterprise; GitLab: group and project audit events on Premium with an API; Atlassian: audit logs with CSV export on Standard and above; Notion: audit log on Enterprise only; Google: Drive log events not read",
+   "k6": "documented APIs for all five (GitHub REST and GraphQL, GitLab REST, Atlassian REST, Notion public API, Google Docs API)"
+  }
+ },
+ "unknowns_per_tool": {
+  "github": 2,
+  "gitlab": 2,
+  "jira-confluence": 1,
+  "notion": 5,
+  "google-workspace": 7
+ },
+ "decided_by_bound": [
+  "S W1_equal",
+  "S W3_enterprise",
+  "M W1_equal",
+  "M W3_enterprise",
+  "L W1_equal",
+  "L W2_startup",
+  "L W3_enterprise"
+ ],
+ "result": {
+  "S": {
+   "adverse": {
+    "W1_equal": {
+     "scores": {
+      "github": 4.913,
+      "gitlab": 4.797,
+      "jira-confluence": 3.091,
+      "notion": 4.995,
+      "google-workspace": 5.205
+     },
+     "rank": [
+      "google-workspace",
+      "notion",
+      "github",
+      "gitlab",
+      "jira-confluence"
+     ],
+     "github_first": false,
+     "best_click": "google-workspace",
+     "plans": {
+      "github": "Team",
+      "notion": "Enterprise"
+     },
+     "margin": -0.292
+    },
+    "W2_startup": {
+     "scores": {
+      "github": 7.826,
+      "gitlab": 5.093,
+      "jira-confluence": 2.736,
+      "notion": 6.991,
+      "google-workspace": 6.03
+     },
+     "rank": [
+      "github",
+      "notion",
+      "google-workspace",
+      "gitlab",
+      "jira-confluence"
+     ],
+     "github_first": true,
+     "best_click": "notion",
+     "plans": {
+      "github": "Free",
+      "notion": "Enterprise"
+     },
+     "margin": 0.835
+    },
+    "W3_enterprise": {
+     "scores": {
+      "github": 6.413,
+      "gitlab": 8.797,
+      "jira-confluence": 6.046,
+      "notion": 7.995,
+      "google-workspace": 9.102
+     },
+     "rank": [
+      "google-workspace",
+      "gitlab",
+      "notion",
+      "github",
+      "jira-confluence"
+     ],
+     "github_first": false,
+     "best_click": "google-workspace",
+     "plans": {
+      "github": "Team",
+      "notion": "Enterprise"
+     },
+     "margin": -2.689
+    }
+   },
+   "favourable": {
+    "W1_equal": {
+     "scores": {
+      "github": 6.0,
+      "gitlab": 4.565,
+      "jira-confluence": 2.285,
+      "notion": 1.78,
+      "google-workspace": 1.177
+     },
+     "rank": [
+      "github",
+      "gitlab",
+      "jira-confluence",
+      "notion",
+      "google-workspace"
+     ],
+     "github_first": true,
+     "best_click": "jira-confluence",
+     "plans": {
+      "github": "Free",
+      "notion": "Business"
+     },
+     "margin": 1.435
+    },
+    "W2_startup": {
+     "scores": {
+      "github": 8.5,
+      "gitlab": 4.631,
+      "jira-confluence": 2.149,
+      "notion": 1.5,
+      "google-workspace": 1.53
+     },
+     "rank": [
+      "github",
+      "gitlab",
+      "jira-confluence",
+      "google-workspace",
+      "notion"
+     ],
+     "github_first": true,
+     "best_click": "jira-confluence",
+     "plans": {
+      "github": "Free",
+      "notion": "Enterprise"
+     },
+     "margin": 3.869
+    },
+    "W3_enterprise": {
+     "scores": {
+      "github": 9.5,
+      "gitlab": 8.565,
+      "jira-confluence": 4.246,
+      "notion": 2.64,
+      "google-workspace": 1.088
+     },
+     "rank": [
+      "github",
+      "gitlab",
+      "jira-confluence",
+      "notion",
+      "google-workspace"
+     ],
+     "github_first": true,
+     "best_click": "jira-confluence",
+     "plans": {
+      "github": "Free",
+      "notion": "Business"
+     },
+     "margin": 0.935
+    }
+   }
+  },
+  "M": {
+   "adverse": {
+    "W1_equal": {
+     "scores": {
+      "github": 4.913,
+      "gitlab": 4.797,
+      "jira-confluence": 3.091,
+      "notion": 4.995,
+      "google-workspace": 5.205
+     },
+     "rank": [
+      "google-workspace",
+      "notion",
+      "github",
+      "gitlab",
+      "jira-confluence"
+     ],
+     "github_first": false,
+     "best_click": "google-workspace",
+     "plans": {
+      "github": "Team",
+      "notion": "Enterprise"
+     },
+     "margin": -0.292
+    },
+    "W2_startup": {
+     "scores": {
+      "github": 7.826,
+      "gitlab": 5.093,
+      "jira-confluence": 2.736,
+      "notion": 6.991,
+      "google-workspace": 6.03
+     },
+     "rank": [
+      "github",
+      "notion",
+      "google-workspace",
+      "gitlab",
+      "jira-confluence"
+     ],
+     "github_first": true,
+     "best_click": "notion",
+     "plans": {
+      "github": "Free",
+      "notion": "Enterprise"
+     },
+     "margin": 0.835
+    },
+    "W3_enterprise": {
+     "scores": {
+      "github": 6.413,
+      "gitlab": 8.797,
+      "jira-confluence": 6.046,
+      "notion": 7.995,
+      "google-workspace": 9.102
+     },
+     "rank": [
+      "google-workspace",
+      "gitlab",
+      "notion",
+      "github",
+      "jira-confluence"
+     ],
+     "github_first": false,
+     "best_click": "google-workspace",
+     "plans": {
+      "github": "Team",
+      "notion": "Enterprise"
+     },
+     "margin": -2.689
+    }
+   },
+   "favourable": {
+    "W1_equal": {
+     "scores": {
+      "github": 6.0,
+      "gitlab": 4.565,
+      "jira-confluence": 2.285,
+      "notion": 1.78,
+      "google-workspace": 1.177
+     },
+     "rank": [
+      "github",
+      "gitlab",
+      "jira-confluence",
+      "notion",
+      "google-workspace"
+     ],
+     "github_first": true,
+     "best_click": "jira-confluence",
+     "plans": {
+      "github": "Free",
+      "notion": "Business"
+     },
+     "margin": 1.435
+    },
+    "W2_startup": {
+     "scores": {
+      "github": 8.5,
+      "gitlab": 4.631,
+      "jira-confluence": 2.149,
+      "notion": 1.5,
+      "google-workspace": 1.53
+     },
+     "rank": [
+      "github",
+      "gitlab",
+      "jira-confluence",
+      "google-workspace",
+      "notion"
+     ],
+     "github_first": true,
+     "best_click": "jira-confluence",
+     "plans": {
+      "github": "Free",
+      "notion": "Enterprise"
+     },
+     "margin": 3.869
+    },
+    "W3_enterprise": {
+     "scores": {
+      "github": 9.5,
+      "gitlab": 8.565,
+      "jira-confluence": 4.246,
+      "notion": 2.64,
+      "google-workspace": 1.088
+     },
+     "rank": [
+      "github",
+      "gitlab",
+      "jira-confluence",
+      "notion",
+      "google-workspace"
+     ],
+     "github_first": true,
+     "best_click": "jira-confluence",
+     "plans": {
+      "github": "Free",
+      "notion": "Business"
+     },
+     "margin": 0.935
+    }
+   }
+  },
+  "L": {
+   "adverse": {
+    "W1_equal": {
+     "scores": {
+      "github": 4.913,
+      "gitlab": 4.797,
+      "jira-confluence": 3.079,
+      "notion": 4.995,
+      "google-workspace": 6.0
+     },
+     "rank": [
+      "google-workspace",
+      "notion",
+      "github",
+      "gitlab",
+      "jira-confluence"
+     ],
+     "github_first": false,
+     "best_click": "google-workspace",
+     "plans": {
+      "github": "Free",
+      "notion": "Enterprise"
+     },
+     "margin": -1.087
+    },
+    "W2_startup": {
+     "scores": {
+      "github": 7.826,
+      "gitlab": 5.093,
+      "jira-confluence": 2.736,
+      "notion": 6.991,
+      "google-workspace": 8.5
+     },
+     "rank": [
+      "google-workspace",
+      "github",
+      "notion",
+      "gitlab",
+      "jira-confluence"
+     ],
+     "github_first": false,
+     "best_click": "google-workspace",
+     "plans": {
+      "github": "Free",
+      "notion": "Enterprise"
+     },
+     "margin": -0.674
+    },
+    "W3_enterprise": {
+     "scores": {
+      "github": 6.413,
+      "gitlab": 8.797,
+      "jira-confluence": 6.039,
+      "notion": 7.995,
+      "google-workspace": 9.5
+     },
+     "rank": [
+      "google-workspace",
+      "gitlab",
+      "notion",
+      "github",
+      "jira-confluence"
+     ],
+     "github_first": false,
+     "best_click": "google-workspace",
+     "plans": {
+      "github": "Free",
+      "notion": "Enterprise"
+     },
+     "margin": -3.087
+    }
+   },
+   "favourable": {
+    "W1_equal": {
+     "scores": {
+      "github": 6.0,
+      "gitlab": 4.565,
+      "jira-confluence": 2.285,
+      "notion": 1.78,
+      "google-workspace": 1.0
+     },
+     "rank": [
+      "github",
+      "gitlab",
+      "jira-confluence",
+      "notion",
+      "google-workspace"
+     ],
+     "github_first": true,
+     "best_click": "jira-confluence",
+     "plans": {
+      "github": "Free",
+      "notion": "Business"
+     },
+     "margin": 1.435
+    },
+    "W2_startup": {
+     "scores": {
+      "github": 8.5,
+      "gitlab": 4.631,
+      "jira-confluence": 2.149,
+      "notion": 1.5,
+      "google-workspace": 1.0
+     },
+     "rank": [
+      "github",
+      "gitlab",
+      "jira-confluence",
+      "notion",
+      "google-workspace"
+     ],
+     "github_first": true,
+     "best_click": "jira-confluence",
+     "plans": {
+      "github": "Free",
+      "notion": "Enterprise"
+     },
+     "margin": 3.869
+    },
+    "W3_enterprise": {
+     "scores": {
+      "github": 9.5,
+      "gitlab": 8.565,
+      "jira-confluence": 4.246,
+      "notion": 2.64,
+      "google-workspace": 1.0
+     },
+     "rank": [
+      "github",
+      "gitlab",
+      "jira-confluence",
+      "notion",
+      "google-workspace"
+     ],
+     "github_first": true,
+     "best_click": "jira-confluence",
+     "plans": {
+      "github": "Free",
+      "notion": "Business"
+     },
+     "margin": 0.935
+    }
+   }
+  }
+ },
+ "one_at_a_time": {
+  "plan facts at best (sub-issues, dependencies, branch-for-issue on Free)": {
+   "S": {
+    "W1_equal": {
+     "scores": {
+      "github": 4.913,
+      "gitlab": 4.797,
+      "jira-confluence": 3.079,
+      "notion": 4.995,
+      "google-workspace": 5.177
+     },
+     "rank": [
+      "google-workspace",
+      "notion",
+      "github",
+      "gitlab",
+      "jira-confluence"
+     ],
+     "github_first": false,
+     "best_click": "google-workspace",
+     "plans": {
+      "github": "Free",
+      "notion": "Enterprise"
+     },
+     "margin": -0.264
+    },
+    "W2_startup": {
+     "scores": {
+      "github": 7.826,
+      "gitlab": 5.093,
+      "jira-confluence": 2.736,
+      "notion": 6.991,
+      "google-workspace": 6.03
+     },
+     "rank": [
+      "github",
+      "notion",
+      "google-workspace",
+      "gitlab",
+      "jira-confluence"
+     ],
+     "github_first": true,
+     "best_click": "notion",
+     "plans": {
+      "github": "Free",
+      "notion": "Enterprise"
+     },
+     "margin": 0.835
+    },
+    "W3_enterprise": {
+     "scores": {
+      "github": 6.413,
+      "gitlab": 8.797,
+      "jira-confluence": 6.039,
+      "notion": 7.995,
+      "google-workspace": 9.088
+     },
+     "rank": [
+      "google-workspace",
+      "gitlab",
+      "notion",
+      "github",
+      "jira-confluence"
+     ],
+     "github_first": false,
+     "best_click": "google-workspace",
+     "plans": {
+      "github": "Free",
+      "notion": "Enterprise"
+     },
+     "margin": -2.675
+    }
+   },
+   "M": {
+    "W1_equal": {
+     "scores": {
+      "github": 4.913,
+      "gitlab": 4.797,
+      "jira-confluence": 3.079,
+      "notion": 4.995,
+      "google-workspace": 5.177
+     },
+     "rank": [
+      "google-workspace",
+      "notion",
+      "github",
+      "gitlab",
+      "jira-confluence"
+     ],
+     "github_first": false,
+     "best_click": "google-workspace",
+     "plans": {
+      "github": "Free",
+      "notion": "Enterprise"
+     },
+     "margin": -0.264
+    },
+    "W2_startup": {
+     "scores": {
+      "github": 7.826,
+      "gitlab": 5.093,
+      "jira-confluence": 2.736,
+      "notion": 6.991,
+      "google-workspace": 6.03
+     },
+     "rank": [
+      "github",
+      "notion",
+      "google-workspace",
+      "gitlab",
+      "jira-confluence"
+     ],
+     "github_first": true,
+     "best_click": "notion",
+     "plans": {
+      "github": "Free",
+      "notion": "Enterprise"
+     },
+     "margin": 0.835
+    },
+    "W3_enterprise": {
+     "scores": {
+      "github": 6.413,
+      "gitlab": 8.797,
+      "jira-confluence": 6.039,
+      "notion": 7.995,
+      "google-workspace": 9.088
+     },
+     "rank": [
+      "google-workspace",
+      "gitlab",
+      "notion",
+      "github",
+      "jira-confluence"
+     ],
+     "github_first": false,
+     "best_click": "google-workspace",
+     "plans": {
+      "github": "Free",
+      "notion": "Enterprise"
+     },
+     "margin": -2.675
+    }
+   },
+   "L": {
+    "W1_equal": {
+     "scores": {
+      "github": 4.913,
+      "gitlab": 4.797,
+      "jira-confluence": 3.079,
+      "notion": 4.995,
+      "google-workspace": 6.0
+     },
+     "rank": [
+      "google-workspace",
+      "notion",
+      "github",
+      "gitlab",
+      "jira-confluence"
+     ],
+     "github_first": false,
+     "best_click": "google-workspace",
+     "plans": {
+      "github": "Free",
+      "notion": "Enterprise"
+     },
+     "margin": -1.087
+    },
+    "W2_startup": {
+     "scores": {
+      "github": 7.826,
+      "gitlab": 5.093,
+      "jira-confluence": 2.736,
+      "notion": 6.991,
+      "google-workspace": 8.5
+     },
+     "rank": [
+      "google-workspace",
+      "github",
+      "notion",
+      "gitlab",
+      "jira-confluence"
+     ],
+     "github_first": false,
+     "best_click": "google-workspace",
+     "plans": {
+      "github": "Free",
+      "notion": "Enterprise"
+     },
+     "margin": -0.674
+    },
+    "W3_enterprise": {
+     "scores": {
+      "github": 6.413,
+      "gitlab": 8.797,
+      "jira-confluence": 6.039,
+      "notion": 7.995,
+      "google-workspace": 9.5
+     },
+     "rank": [
+      "google-workspace",
+      "gitlab",
+      "notion",
+      "github",
+      "jira-confluence"
+     ],
+     "github_first": false,
+     "best_click": "google-workspace",
+     "plans": {
+      "github": "Free",
+      "notion": "Enterprise"
+     },
+     "margin": -3.087
+    }
+   }
+  },
+  "audit export at best (export on every plan)": {
+   "S": {
+    "W1_equal": {
+     "scores": {
+      "github": 5.913,
+      "gitlab": 4.797,
+      "jira-confluence": 3.285,
+      "notion": 4.995,
+      "google-workspace": 5.64
+     },
+     "rank": [
+      "github",
+      "google-workspace",
+      "notion",
+      "gitlab",
+      "jira-confluence"
+     ],
+     "github_first": true,
+     "best_click": "google-workspace",
+     "plans": {
+      "github": "Enterprise",
+      "notion": "Enterprise"
+     },
+     "margin": 0.273
+    },
+    "W2_startup": {
+     "scores": {
+      "github": 8.326,
+      "gitlab": 5.093,
+      "jira-confluence": 3.355,
+      "notion": 6.991,
+      "google-workspace": 7.42
+     },
+     "rank": [
+      "github",
+      "google-workspace",
+      "notion",
+      "gitlab",
+      "jira-confluence"
+     ],
+     "github_first": true,
+     "best_click": "google-workspace",
+     "plans": {
+      "github": "Enterprise",
+      "notion": "Enterprise"
+     },
+     "margin": 0.906
+    },
+    "W3_enterprise": {
+     "scores": {
+      "github": 9.413,
+      "gitlab": 8.797,
+      "jira-confluence": 6.143,
+      "notion": 7.995,
+      "google-workspace": 9.32
+     },
+     "rank": [
+      "github",
+      "google-workspace",
+      "gitlab",
+      "notion",
+      "jira-confluence"
+     ],
+     "github_first": true,
+     "best_click": "google-workspace",
+     "plans": {
+      "github": "Enterprise",
+      "notion": "Enterprise"
+     },
+     "margin": 0.093
+    }
+   },
+   "M": {
+    "W1_equal": {
+     "scores": {
+      "github": 5.913,
+      "gitlab": 4.797,
+      "jira-confluence": 3.285,
+      "notion": 4.995,
+      "google-workspace": 5.64
+     },
+     "rank": [
+      "github",
+      "google-workspace",
+      "notion",
+      "gitlab",
+      "jira-confluence"
+     ],
+     "github_first": true,
+     "best_click": "google-workspace",
+     "plans": {
+      "github": "Enterprise",
+      "notion": "Enterprise"
+     },
+     "margin": 0.273
+    },
+    "W2_startup": {
+     "scores": {
+      "github": 8.326,
+      "gitlab": 5.093,
+      "jira-confluence": 3.355,
+      "notion": 6.991,
+      "google-workspace": 7.42
+     },
+     "rank": [
+      "github",
+      "google-workspace",
+      "notion",
+      "gitlab",
+      "jira-confluence"
+     ],
+     "github_first": true,
+     "best_click": "google-workspace",
+     "plans": {
+      "github": "Enterprise",
+      "notion": "Enterprise"
+     },
+     "margin": 0.906
+    },
+    "W3_enterprise": {
+     "scores": {
+      "github": 9.413,
+      "gitlab": 8.797,
+      "jira-confluence": 6.143,
+      "notion": 7.995,
+      "google-workspace": 9.32
+     },
+     "rank": [
+      "github",
+      "google-workspace",
+      "gitlab",
+      "notion",
+      "jira-confluence"
+     ],
+     "github_first": true,
+     "best_click": "google-workspace",
+     "plans": {
+      "github": "Enterprise",
+      "notion": "Enterprise"
+     },
+     "margin": 0.093
+    }
+   },
+   "L": {
+    "W1_equal": {
+     "scores": {
+      "github": 5.913,
+      "gitlab": 4.797,
+      "jira-confluence": 3.079,
+      "notion": 4.995,
+      "google-workspace": 6.0
+     },
+     "rank": [
+      "google-workspace",
+      "github",
+      "notion",
+      "gitlab",
+      "jira-confluence"
+     ],
+     "github_first": false,
+     "best_click": "google-workspace",
+     "plans": {
+      "github": "Free",
+      "notion": "Enterprise"
+     },
+     "margin": -0.087
+    },
+    "W2_startup": {
+     "scores": {
+      "github": 8.326,
+      "gitlab": 5.093,
+      "jira-confluence": 2.736,
+      "notion": 6.991,
+      "google-workspace": 8.5
+     },
+     "rank": [
+      "google-workspace",
+      "github",
+      "notion",
+      "gitlab",
+      "jira-confluence"
+     ],
+     "github_first": false,
+     "best_click": "google-workspace",
+     "plans": {
+      "github": "Free",
+      "notion": "Enterprise"
+     },
+     "margin": -0.174
+    },
+    "W3_enterprise": {
+     "scores": {
+      "github": 9.413,
+      "gitlab": 8.797,
+      "jira-confluence": 6.039,
+      "notion": 7.995,
+      "google-workspace": 9.5
+     },
+     "rank": [
+      "google-workspace",
+      "github",
+      "gitlab",
+      "notion",
+      "jira-confluence"
+     ],
+     "github_first": false,
+     "best_click": "google-workspace",
+     "plans": {
+      "github": "Free",
+      "notion": "Enterprise"
+     },
+     "margin": -0.087
+    }
+   }
+  }
+ },
+ "verdict": {
+  "S": {
+   "adverse_wins": 1,
+   "favourable_wins": 3,
+   "thesis": "undecided: depends on unknowns"
+  },
+  "M": {
+   "adverse_wins": 1,
+   "favourable_wins": 3,
+   "thesis": "undecided: depends on unknowns"
+  },
+  "L": {
+   "adverse_wins": 0,
+   "favourable_wins": 3,
+   "thesis": "undecided: depends on unknowns"
+  }
+ }
+}
