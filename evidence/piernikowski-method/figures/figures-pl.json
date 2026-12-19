@@ -19,7 +19,7 @@
    "alt": "Graf zgłoszeń programu, które zasilają publikację",
    "kind": "mermaid",
    "title": "Program jako graf zgłoszeń",
-   "caption": "Osiem zgłoszeń wisi pod epikiem głównym. Sześć zasila publikację, graf zespołu zasila model, a wyszukiwanie AI zasila stronę",
+   "caption": "Dziewięć z dwunastu zgłoszeń podrzędnych epiku głównego. Sześć zasila publikację, graf zespołu zasila model, a wyszukiwanie AI zasila stronę. Pominięto podstawy, rejestr metod i backlog v2",
    "label": "struktura zgłoszeń według planu (D-006, D-011, D-027)",
    "definition": "flowchart TB\n  E[Epik główny BRO-307] --> L[BRO-300 soczewka]\n  E --> W[BRO-301 rejestr pracy]\n  E --> M[BRO-302 model]\n  E --> G[BRO-305 graf zespołu]\n  E --> X[BRO-306 macierz GitHub]\n  E --> F[BRO-308 przepływy jako kod]\n  E --> R[BRO-309 prototypy]\n  E --> S[BRO-304 wyszukiwanie AI]\n  L --> P[BRO-303 publikacja]\n  W --> P\n  M --> P\n  G --> M\n  X --> P\n  F --> P\n  R --> P\n  P --> O1[PDF i kopia Markdown]\n  P --> O2[Strona i ściąga]\n  P --> O3[Dziennik dowodów EDZIO Ledger]\n  S --> O2",
    "source": "pequdev/bro issues #441 to #455, plan ticket table",
@@ -31,7 +31,7 @@
    "kind": "chart",
    "title": "Decyzje i przeglądy według rodzaju",
    "image": "data/research/piernikowski-method/figures/F5-pl.png",
-   "caption": "Wykres słupkowy 50 zapisów według rodzaju: przegląd 13, metoda 11, dane wejściowe 10, zapis 8, zakres 5, granica 3",
+   "caption": "Wykres słupkowy 51 zapisów według rodzaju: przegląd 14, metoda 11, dane wejściowe 10, zapis 8, zakres 5, granica 3",
    "label": "liczby zapisów — rodzaj nadał autor",
    "table": {
     "columns": [
@@ -41,7 +41,7 @@
     "rows": [
      [
       "przegląd",
-      "13"
+      "14"
      ],
      [
       "metoda",

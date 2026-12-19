@@ -17,7 +17,7 @@
    "alt": "Graph of the programme tickets feeding the publication",
    "kind": "mermaid",
    "title": "The programme as a graph of tickets",
-   "caption": "Eight tickets hang from the root epic; six feed the publication, the team graph feeds the model, and AI search feeds the page",
+   "caption": "Nine of the root epic's twelve sub-tickets: six feed the publication, the team graph feeds the model and AI search feeds the page; the other three are not shown",
    "label": "ticket structure as planned (D-006, D-011, D-027)",
    "definition": "flowchart TB\n  E[Root epic BRO-307] --> L[BRO-300 lens]\n  E --> W[BRO-301 work ledger]\n  E --> M[BRO-302 model]\n  E --> G[BRO-305 team graph]\n  E --> X[BRO-306 GitHub matrix]\n  E --> F[BRO-308 flows as code]\n  E --> R[BRO-309 prototypes]\n  E --> S[BRO-304 AI search]\n  L --> P[BRO-303 publication]\n  W --> P\n  M --> P\n  G --> M\n  X --> P\n  F --> P\n  R --> P\n  P --> O1[PDF and Markdown copy]\n  P --> O2[Page and cheat sheet]\n  P --> O3[EDZIO Ledger evidence log]\n  S --> O2",
    "source": "pequdev/bro issues #441 to #455, plan ticket table"
@@ -28,7 +28,7 @@
    "kind": "chart",
    "title": "Decisions and reviews by kind",
    "image": "data/research/piernikowski-method/figures/F5.png",
-   "caption": "Bar chart of 50 logged records by kind: review 13, method 11, input 10, record 8, scope 5, boundary 3",
+   "caption": "Bar chart of 51 logged records by kind: review 14, method 11, input 10, record 8, scope 5, boundary 3",
    "label": "counts of logged records; the kind tag is the author's",
    "table": {
     "columns": [
@@ -38,7 +38,7 @@
     "rows": [
      [
       "review",
-      "13"
+      "14"
      ],
      [
       "method",
