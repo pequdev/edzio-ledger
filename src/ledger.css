@@ -313,3 +313,42 @@
     white-space: normal;
   }
 }
+
+/* Evidence log (BRO-311): the tier is a word in a badge; open is filled, held is outlined, so colour is never the only
+   cue. Hashes are monospace prefixes; the full value is in the manifest. */
+.edzio-evidence {
+  margin-top: 2.5rem;
+}
+
+.edzio-evidence h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.375rem;
+  line-height: 1.25;
+}
+
+.edzio-evidence__summary {
+  margin: 0 0 1rem;
+  color: var(--edzio-muted);
+}
+
+.edzio-evidence__scroll {
+  max-height: 40rem;
+  overflow: auto;
+}
+
+.edzio-evidence__tier {
+  display: inline-block;
+  padding: 0 0.4rem;
+  border: 1px solid var(--edzio-ink);
+  font-size: 0.875rem;
+  white-space: nowrap;
+}
+
+.edzio-evidence__tier[data-tier="open"] {
+  background: var(--edzio-secondary);
+}
+
+.edzio-evidence__hash {
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  font-size: 0.875rem;
+}

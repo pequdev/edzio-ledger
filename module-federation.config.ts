@@ -39,6 +39,7 @@ export const ledgerReact19Federation: ModuleFederationOptions = {
   manifest: { fileName: 'mf-manifest.json' },
   exposes: {
     './LedgerTable': './src/LedgerTable.tsx',
+    './EvidenceLog': './src/EvidenceLog.tsx',
     './types': './src/types.ts',
   },
   shared: {

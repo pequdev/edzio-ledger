@@ -32,10 +32,10 @@ describe.skipIf(!existsSync('dist/react-19/mf-manifest.json'))('built containers
     expect(carriesReactDom('dist', ['react-19'])).toBe(true);
   });
 
-  test('edzio_ledger_react19: ./LedgerTable and ./types, React consumed from the host as a singleton', () => {
+  test('edzio_ledger_react19: ./LedgerTable, ./EvidenceLog and ./types, React consumed from the host as a singleton', () => {
     const m = read('dist/react-19');
     expect(m.name).toBe('edzio_ledger_react19');
-    expect(m.exposes.map((e) => e.name).sort()).toEqual(['LedgerTable', 'types']);
+    expect(m.exposes.map((e) => e.name).sort()).toEqual(['EvidenceLog', 'LedgerTable', 'types']);
     const react = m.shared.filter((s) => s.name.startsWith('react'));
     expect(react.length).toBeGreaterThan(0);
     for (const s of react) {
