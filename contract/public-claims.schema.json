@@ -131,8 +131,8 @@
               "properties": {
                 "file": {
                   "type": "string",
-                  "pattern": "^[A-Za-z0-9_.-]+\\.json$",
-                  "description": "a record file in the study folder"
+                  "pattern": "^(?:[A-Za-z0-9_-]+/)?[A-Za-z0-9_.-]+\\.json$",
+                  "description": "a record file in the study folder, or one folder below it (contract 1.6.0, D-038)"
                 },
                 "path": {
                   "type": "string",
