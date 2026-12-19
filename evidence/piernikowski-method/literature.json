@@ -1,0 +1,973 @@
+{
+ "study": "piernikowski-method",
+ "generated_at": "2026-12-19",
+ "note": "18 entries copied unchanged from earlier studies (DRY, D-017); 26 new, checked 2026-12-19 through Crossref, Open Library or the source's page named in checked_via.",
+ "grades": {
+  "A": "meta-analysis, or a large randomised field experiment",
+  "B": "preregistered or replicated experiments, or a large observational study with a strong design",
+  "C": "a single experiment, a correlational or development study, or a review without new data",
+  "WP": "working paper, not yet peer-reviewed",
+  "N": "normative: a standard, law or regulator's guidance; states a requirement, not evidence of effect",
+  "P": "practice: an expert method, book or industry survey without a published method",
+  "M": "the owner's own method (ACHERON); never cited as evidence"
+ },
+ "statuses": {
+  "record": "the bibliographic record and abstract (or the official page) were read and match",
+  "catalogue": "a paywalled standard checked at its catalogue page (scope, edition), not the full text",
+  "secondary": "part of the entry rests on a secondary source; the caveat says which part",
+  "to-verify": "not yet checked; cannot be cited in the report"
+ },
+ "items": [
+  {
+   "id": "torres-2021",
+   "practice": "Continuous discovery: outcome, opportunities, solutions and assumption tests, weekly",
+   "source": {
+    "authors": "Torres T",
+    "year": 2021,
+    "title": "Continuous Discovery Habits",
+    "venue": "Product Talk LLC",
+    "doi": null,
+    "url": "https://www.producttalk.org/continuous-discovery-habits/"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "A practitioner book; no published evaluation.",
+   "finding": "A product trio maps one outcome to opportunities (the opportunity solution tree), compares solutions and tests assumptions every week.",
+   "rubrics": [],
+   "status": "record",
+   "checked_at": "2026-12-02",
+   "checked_via": [
+    "https://www.producttalk.org/2021/08/continuous-discovery-habits/"
+   ]
+  },
+  {
+   "id": "skelton-pais-2019",
+   "practice": "Run a shared capability as a platform team with a thin, self-service interface, and use enabling teams to lift others",
+   "source": {
+    "authors": "Skelton M, Pais M",
+    "year": 2019,
+    "title": "Team Topologies: Organizing Business and Technology Teams for Fast Flow",
+    "venue": "IT Revolution Press",
+    "url": "https://openlibrary.org/isbn/9781942788812"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "A practitioner book drawing on case experience; no controlled evaluation.",
+   "finding": "Four team types (stream-aligned, enabling, complicated-subsystem, platform) and three interaction modes; platforms reduce the cognitive load of stream-aligned teams.",
+   "status": "record",
+   "checked_at": "2026-12-04",
+   "checked_via": [
+    "https://openlibrary.org/api/books?bibkeys=ISBN:9781942788812&format=json&jscmd=data"
+   ]
+  },
+  {
+   "id": "conway-1968",
+   "practice": "Expect a system's structure to mirror the organisation that builds it",
+   "source": {
+    "authors": "Conway ME",
+    "year": 1968,
+    "title": "How Do Committees Invent?",
+    "venue": "Datamation 14(4), April 1968",
+    "url": "https://www.melconway.com/Home/Committees_Paper.html"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "An argued essay; no data.",
+   "finding": "Organisations which design systems produce designs that copy their own communication structures.",
+   "status": "record",
+   "checked_at": "2026-12-04",
+   "checked_via": [
+    "https://www.melconway.com/Home/Committees_Paper.html"
+   ]
+  },
+  {
+   "id": "forsgren-2018",
+   "practice": "Measure delivery by lead time, deployment frequency, change failure rate and time to restore",
+   "source": {
+    "authors": "Forsgren N, Humble J, Kim G",
+    "year": 2018,
+    "title": "Accelerate: The Science of Lean Software and DevOps",
+    "venue": "IT Revolution Press",
+    "url": "https://openlibrary.org/isbn/9781942788331"
+   },
+   "kind": "empirical",
+   "grade": "C",
+   "grade_reason": "Several years of cross-sectional surveys with construct validation; self-reported, no experiment.",
+   "finding": "Four delivery measures cluster with organisational performance in the State of DevOps surveys; lead time is measured from commit to production.",
+   "status": "record",
+   "checked_at": "2026-12-04",
+   "checked_via": [
+    "https://openlibrary.org/api/books?bibkeys=ISBN:9781942788331&format=json&jscmd=data"
+   ]
+  },
+  {
+   "id": "edmondson-1999",
+   "practice": "Build psychological safety so a team admits errors and asks for help",
+   "source": {
+    "authors": "Edmondson A",
+    "year": 1999,
+    "title": "Psychological Safety and Learning Behavior in Work Teams",
+    "venue": "Administrative Science Quarterly 44(2), 350–383",
+    "doi": "10.2307/2666999",
+    "url": "https://doi.org/10.2307/2666999"
+   },
+   "kind": "empirical",
+   "grade": "C",
+   "grade_reason": "One field study in one manufacturing company (51 teams); correlational.",
+   "finding": "Team psychological safety was associated with learning behaviour, which in turn was associated with team performance.",
+   "status": "secondary",
+   "checked_at": "2026-12-04",
+   "checked_via": [
+    "https://api.crossref.org/works/10.2307/2666999"
+   ],
+   "caveats": [
+    "Crossref record read; the team count and design are from the widely cited abstract, not re-read here."
+   ]
+  },
+  {
+   "id": "lee-see-2004",
+   "practice": "Design for appropriate reliance, not maximum trust: show what the automation can and cannot do",
+   "source": {
+    "authors": "Lee, J. D.; See, K. A.",
+    "year": 2004,
+    "title": "Trust in Automation: Designing for Appropriate Reliance",
+    "venue": "Human Factors 46(1)",
+    "url": "https://doi.org/10.1518/hfes.46.1.50_30392"
+   },
+   "kind": "review",
+   "grade": "C",
+   "grade_reason": "Review without new data; the field's reference model of trust calibration.",
+   "finding": "Reviews trust from several perspectives and how context, automation characteristics and cognitive processes affect the appropriateness of trust: the aim is calibrated reliance, not more trust.",
+   "status": "record",
+   "checked_at": "2026-12-08",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1518/hfes.46.1.50_30392",
+    "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1518/hfes.46.1.50_30392"
+   ],
+   "caveats": [
+    "Abstract read (Crossref or Semantic Scholar); full text not read."
+   ]
+  },
+  {
+   "id": "parasuraman-sheridan-wickens-2000",
+   "practice": "Set the level of automation per stage: information, analysis, decision, action",
+   "source": {
+    "authors": "Parasuraman, R.; Sheridan, T. B.; Wickens, C. D.",
+    "year": 2000,
+    "title": "A model for types and levels of human interaction with automation",
+    "venue": "IEEE Transactions on Systems, Man, and Cybernetics, Part A 30(3)",
+    "url": "https://doi.org/10.1109/3468.844354"
+   },
+   "kind": "review",
+   "grade": "C",
+   "grade_reason": "Conceptual model, no new data.",
+   "finding": "Types and levels of automation apply separately to four functions: information acquisition, information analysis, decision and action selection, action implementation.",
+   "status": "record",
+   "checked_at": "2026-12-08",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1109/3468.844354",
+    "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1109/3468.844354"
+   ],
+   "caveats": [
+    "Abstract read (Crossref or Semantic Scholar); full text not read."
+   ]
+  },
+  {
+   "id": "dietvorst-2015",
+   "practice": "Expect trust to drop sharply after the first visible error",
+   "source": {
+    "authors": "Dietvorst, B. J.; Simmons, J. P.; Massey, C.",
+    "year": 2015,
+    "title": "Algorithm aversion: People erroneously avoid algorithms after seeing them err",
+    "venue": "Journal of Experimental Psychology: General 144(1)",
+    "url": "https://doi.org/10.1037/xge0000033"
+   },
+   "kind": "empirical",
+   "grade": "B",
+   "grade_reason": "Several experiments in one paper.",
+   "finding": "People avoid algorithmic forecasters after seeing them err, even when the algorithm outperforms a human forecaster.",
+   "status": "record",
+   "checked_at": "2026-12-08",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1037/xge0000033",
+    "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1037/xge0000033"
+   ],
+   "caveats": [
+    "Abstract read (Crossref or Semantic Scholar); full text not read."
+   ]
+  },
+  {
+   "id": "amershi-2019",
+   "practice": "Make clear what the system can do, how well, and support efficient correction and dismissal",
+   "source": {
+    "authors": "Amershi, S.; Weld, D.; Vorvoreanu, M.; Fourney, A.; et al.",
+    "year": 2019,
+    "title": "Guidelines for Human-AI Interaction",
+    "venue": "CHI 2019",
+    "url": "https://doi.org/10.1145/3290605.3300233"
+   },
+   "kind": "empirical",
+   "grade": "C",
+   "grade_reason": "Guidelines with a user evaluation.",
+   "finding": "Proposes 18 generally applicable design guidelines for human-AI interaction, validated with practitioners.",
+   "status": "record",
+   "checked_at": "2026-12-08",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1145/3290605.3300233",
+    "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1145/3290605.3300233"
+   ],
+   "caveats": [
+    "Abstract read (Crossref or Semantic Scholar); full text not read."
+   ]
+  },
+  {
+   "id": "kalliamvakou-2014-perils",
+   "practice": "Check what a GitHub repository is before counting it: many are personal, inactive or misrecorded",
+   "source": {
+    "authors": "Kalliamvakou, E., Gousios, G., Blincoe, K., Singer, L., German, D. M., Damian, D.",
+    "year": 2014,
+    "title": "The promises and perils of mining GitHub",
+    "venue": "Proceedings of the 11th Working Conference on Mining Software Repositories (MSR 2014), 92–101",
+    "doi": "10.1145/2597073.2597074",
+    "url": "https://doi.org/10.1145/2597073.2597074"
+   },
+   "kind": "empirical",
+   "grade": "C",
+   "grade_reason": "A single observational study with a manual check of samples.",
+   "finding": "Most GitHub projects are personal and inactive, GitHub serves as storage and hosting too, and many pull requests appear unmerged although they were merged.",
+   "status": "secondary",
+   "checked_at": "2026-12-11",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1145/2597073.2597074",
+    "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1145/2597073.2597074"
+   ],
+   "caveats": [
+    "The finding rests on Semantic Scholar's summary; the abstract is not in Crossref."
+   ]
+  },
+  {
+   "id": "gilardi-2023-llm-annotation",
+   "practice": "A language model can label text at scale, but its labels need a measured check against people",
+   "source": {
+    "authors": "Gilardi, F., Alizadeh, M., Kubli, M.",
+    "year": 2023,
+    "title": "ChatGPT outperforms crowd workers for text-annotation tasks",
+    "venue": "Proceedings of the National Academy of Sciences 120(30)",
+    "doi": "10.1073/pnas.2305016120",
+    "url": "https://doi.org/10.1073/pnas.2305016120"
+   },
+   "kind": "empirical",
+   "grade": "C",
+   "grade_reason": "A single comparison on four samples of tweets and news articles; another domain and an older model.",
+   "finding": "On 6,183 tweets and news articles, ChatGPT outperformed crowd workers on several annotation tasks, including relevance, stance, topics and frame detection.",
+   "status": "record",
+   "checked_at": "2026-12-11",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1073/pnas.2305016120"
+   ],
+   "caveats": [
+    "Different domain and model; used only to justify checking, not to assume accuracy."
+   ],
+   "rubrics": []
+  },
+  {
+   "id": "eu-ai-act-2024-1689",
+   "practice": "Transparency and human oversight duties for AI systems",
+   "source": {
+    "authors": "European Parliament and Council",
+    "year": 2024,
+    "title": "Regulation (EU) 2024/1689 (Artificial Intelligence Act)",
+    "venue": "Official Journal of the European Union",
+    "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+   },
+   "kind": "normative",
+   "grade": "N",
+   "grade_reason": "Binding law or regulator's statement.",
+   "finding": "Art. 14(4)(d)–(e): people assigned oversight of a high-risk system must be able to decide not to use it, to 'disregard, override or reverse' its output, and to interrupt it through 'a stop button or a similar procedure' that halts it in a safe state; 14(4)(b) names automation bias. Art. 50(1): people must be informed they are interacting with an AI system unless obvious. Annex III point 5 lists creditworthiness and credit scoring (5(b)) and life and health insurance pricing, but no trading or investment use.",
+   "status": "record",
+   "checked_at": "2026-12-08",
+   "checked_via": [
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689"
+   ],
+   "caveats": [
+    "Read in the researcher's Chrome (the automated fetch returned an empty page). Whether a trading assistant is high-risk is an interpretation for legal review; on Annex III as read it is not listed, so Art. 14 is used as a design standard, Art. 50(1) as a duty."
+   ]
+  },
+  {
+   "id": "wcag-22",
+   "practice": "WCAG 2.2 AA: contrast, names and labels, zoom",
+   "source": {
+    "authors": "W3C",
+    "year": 2023,
+    "title": "Web Content Accessibility Guidelines (WCAG) 2.2",
+    "venue": "W3C Recommendation",
+    "url": "https://www.w3.org/TR/WCAG22/"
+   },
+   "kind": "normative",
+   "grade": "N",
+   "grade_reason": "The standard the EAA's harmonised standard (EN 301 549) points to.",
+   "finding": "1.4.3 contrast, 1.4.4 resize text, 1.3.1 and 4.1.2 names and roles.",
+   "status": "record",
+   "checked_at": "2026-12-05",
+   "checked_via": [
+    "https://www.w3.org/TR/WCAG22/"
+   ],
+   "rubrics": [
+    "enterprise-portal-decalogue"
+   ]
+  },
+  {
+   "id": "hayes-krippendorff-2007",
+   "practice": "Agreement between coders reported as Krippendorff's α",
+   "source": {
+    "authors": "Hayes AF, Krippendorff K",
+    "year": 2007,
+    "title": "Answering the call for a standard reliability measure for coding data",
+    "venue": "Commun Methods Meas 1(1):77–89",
+    "doi": "10.1080/19312450709336664",
+    "url": "https://doi.org/10.1080/19312450709336664"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "A methods paper; the thresholds are conventions, not findings.",
+   "finding": "α handles any number of coders, missing ratings and any level of measurement; Krippendorff's convention is α ≥ .800 to rely on data and ≥ .667 for tentative conclusions.",
+   "rubrics": [],
+   "status": "secondary",
+   "checked_at": "2026-12-02",
+   "checked_via": [
+    "https://www.tandfonline.com/doi/10.1080/19312450709336664",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10173677/table/TAB1"
+   ],
+   "caveats": [
+    "Paper confirmed; the .800 and .667 thresholds were read in a secondary source, not in Krippendorff's text."
+   ]
+  },
+  {
+   "id": "eaa-2019-882",
+   "practice": "Consumer banking services, MiFID order execution included, must make their websites and apps accessible",
+   "source": {
+    "authors": "European Parliament and Council",
+    "year": 2019,
+    "title": "Directive (EU) 2019/882 on the accessibility requirements for products and services",
+    "venue": "Official Journal of the European Union L 151",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L0882"
+   },
+   "kind": "normative",
+   "grade": "N",
+   "grade_reason": "Applies since 28 June 2025.",
+   "finding": "Art. 3(28)(b) counts services in points 1, 2, 4 and 5 of Section A of Annex I to MiFID II as consumer banking services; Art. 2(2)(d) brings them into scope.",
+   "rubrics": [
+    "trading-decalogue"
+   ],
+   "status": "record",
+   "checked_at": "2026-12-05",
+   "checked_via": [
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L0882"
+   ]
+  },
+  {
+   "id": "en-301-549-v321",
+   "practice": "Meet the harmonised European accessibility requirements for ICT products and services",
+   "source": {
+    "authors": "ETSI, CEN, CENELEC",
+    "year": 2021,
+    "title": "EN 301 549 V3.2.1 Accessibility requirements for ICT products and services",
+    "venue": "Harmonised European Standard",
+    "url": "https://www.etsi.org/deliver/etsi_en/301500_301599/301549/03.02.01_60/en_301549v030201p.pdf"
+   },
+   "kind": "normative",
+   "grade": "N",
+   "grade_reason": "A harmonised standard; its web clauses reference WCAG 2.1 AA.",
+   "finding": "The European standard for ICT accessibility; conformity with it gives a presumption of conformity under the Web Accessibility Directive.",
+   "status": "record",
+   "checked_at": "2026-12-04",
+   "checked_via": [
+    "https://www.etsi.org/deliver/etsi_en/301500_301599/301549/03.02.01_60/en_301549v030201p.pdf"
+   ],
+   "caveats": [
+    "The PDF was reached (HTTP 200); the summary is the standard's stated scope."
+   ],
+   "rubrics": []
+  },
+  {
+   "id": "taibi-2022-mfe",
+   "practice": "Micro-frontends let teams own a slice from database to frontend and decide within shared guardrails",
+   "source": {
+    "authors": "Taibi, D., Mezzalira, L.",
+    "year": 2022,
+    "title": "Micro-Frontends: Principles, Implementations, and Pitfalls",
+    "venue": "ACM SIGSOFT Software Engineering Notes 47(4), 25–29",
+    "doi": "10.1145/3561846.3561853",
+    "url": "https://doi.org/10.1145/3561846.3561853"
+   },
+   "kind": "review",
+   "grade": "C",
+   "grade_reason": "A short practitioner-oriented article without new data.",
+   "finding": "Describes micro-frontends as decomposing the frontend into semi-independent applications owned by full-stack teams, names adopters, and sets out advantages and drawbacks.",
+   "status": "record",
+   "checked_at": "2026-12-11",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1145/3561846.3561853"
+   ]
+  },
+  {
+   "id": "acheron-v17",
+   "practice": "The ACHERON Decalogue: invariants over records that cannot all be true, UNKNOWN never PASS",
+   "source": {
+    "authors": "pequ.dev",
+    "year": 2026,
+    "title": "ACHERON whitepaper v17, § 11.3 and § 13.1",
+    "venue": "unpublished whitepaper",
+    "doi": null,
+    "url": "https://pequ.dev/"
+   },
+   "kind": "method",
+   "grade": "M",
+   "grade_reason": "The owner's own method; not external evidence, and never presented as such.",
+   "finding": "Typed consistency checks that report observations, not conclusions; a check without its input is UNKNOWN.",
+   "rubrics": [
+    "enterprise-portal-decalogue"
+   ],
+   "status": "record",
+   "checked_at": "2026-12-02",
+   "checked_via": [
+    "https://pequ.dev/"
+   ],
+   "caveats": [
+    "Private whitepaper; Edzio credits it as the source of the method."
+   ]
+  },
+  {
+   "id": "design-council-2005",
+   "practice": "Double Diamond: diverge and converge twice, on the problem and on the solution",
+   "source": {
+    "authors": "Design Council",
+    "year": 2005,
+    "title": "The Double Diamond",
+    "venue": "Design Council (UK)",
+    "url": "https://www.designcouncil.org.uk/our-resources/the-double-diamond/"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "A design body's framework page; no published evaluation of effect.",
+   "finding": "Four phases, discover, define, develop and deliver, separate understanding the problem from making the solution.",
+   "status": "record",
+   "checked_via": [
+    "https://www.designcouncil.org.uk/our-resources/the-double-diamond/"
+   ],
+   "checked_at": "2026-12-19"
+  },
+  {
+   "id": "knapp-2016",
+   "practice": "Design Sprint: a five-day, time-boxed path from a question to a tested prototype",
+   "source": {
+    "authors": "Knapp J, Zeratsky J, Kowitz B",
+    "year": 2016,
+    "title": "Sprint",
+    "venue": "Simon & Schuster",
+    "url": "https://openlibrary.org/isbn/9781501121746"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "A practitioner's book that describes a method; no published evaluation of effect.",
+   "finding": "A team answers one question in five days, ending with a prototype tested with five users.",
+   "status": "record",
+   "checked_via": [
+    "https://openlibrary.org/api/books?bibkeys=ISBN:9781501121746&format=json&jscmd=data"
+   ],
+   "checked_at": "2026-12-19"
+  },
+  {
+   "id": "scrum-guide-2020",
+   "practice": "Scrum: a fixed-length sprint with three accountabilities, events and artefacts",
+   "source": {
+    "authors": "Schwaber K, Sutherland J",
+    "year": 2020,
+    "title": "The Scrum Guide",
+    "venue": "scrumguides.org",
+    "edition": "November 2020",
+    "url": "https://scrumguides.org/scrum-guide.html"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "The framework's own definition; not evidence of effect.",
+   "finding": "Work is planned, reviewed and adapted in sprints of one month or less, with a product goal and a definition of done.",
+   "status": "record",
+   "checked_via": [
+    "https://scrumguides.org/scrum-guide.html"
+   ],
+   "checked_at": "2026-12-19"
+  },
+  {
+   "id": "anderson-2010",
+   "practice": "Kanban: visualise work, limit work in progress, manage flow",
+   "source": {
+    "authors": "Anderson DJ",
+    "year": 2010,
+    "title": "Kanban",
+    "venue": "Blue Hole Press",
+    "url": "https://openlibrary.org/isbn/9780984521401"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "A practitioner's book that describes a method; no published evaluation of effect.",
+   "finding": "Limits on work in progress expose bottlenecks and shorten lead time without fixed iterations.",
+   "status": "record",
+   "checked_via": [
+    "https://openlibrary.org/api/books?bibkeys=ISBN:9780984521401&format=json&jscmd=data"
+   ],
+   "checked_at": "2026-12-19"
+  },
+  {
+   "id": "singer-2019",
+   "practice": "Shape Up: shaped work in six-week cycles, with appetite instead of estimates",
+   "source": {
+    "authors": "Singer R",
+    "year": 2019,
+    "title": "Shape Up: Stop Running in Circles and Ship Work that Matters",
+    "venue": "Basecamp",
+    "url": "https://basecamp.com/shapeup"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "A company's published method; no evaluation of effect.",
+   "finding": "Senior people shape a bounded pitch, a betting table picks it, and a small team builds it in a fixed cycle.",
+   "status": "record",
+   "checked_via": [
+    "https://basecamp.com/shapeup"
+   ],
+   "checked_at": "2026-12-19"
+  },
+  {
+   "id": "serrador-pinto-2015",
+   "practice": "Agile approaches and project success, measured across many projects",
+   "source": {
+    "authors": "Serrador P, Pinto JK",
+    "year": 2015,
+    "title": "Does Agile work? A quantitative analysis of agile project success",
+    "venue": "International Journal of Project Management",
+    "doi": "10.1016/j.ijproman.2015.01.006",
+    "url": "https://doi.org/10.1016/j.ijproman.2015.01.006"
+   },
+   "kind": "empirical",
+   "grade": "C",
+   "grade_reason": "A large cross-sectional survey of projects; self-reported, no experiment.",
+   "finding": "The degree of agile use was associated with higher reported project success; the effect was modest.",
+   "status": "record",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1016/j.ijproman.2015.01.006"
+   ],
+   "checked_at": "2026-12-19"
+  },
+  {
+   "id": "dingsoyr-2012",
+   "practice": "A decade of agile research, reviewed",
+   "source": {
+    "authors": "Dingsøyr T, Nerur S, Balijepally V, Moe NB",
+    "year": 2012,
+    "title": "A decade of agile methodologies: Towards explaining agile software development",
+    "venue": "Journal of Systems and Software",
+    "doi": "10.1016/j.jss.2012.02.033",
+    "url": "https://doi.org/10.1016/j.jss.2012.02.033"
+   },
+   "kind": "review",
+   "grade": "C",
+   "grade_reason": "A review without new data.",
+   "finding": "Agile research grew fast but stayed thin on theory explaining why the methods work.",
+   "status": "record",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1016/j.jss.2012.02.033"
+   ],
+   "checked_at": "2026-12-19"
+  },
+  {
+   "id": "ries-2011",
+   "practice": "Lean Startup: build, measure, learn with a minimum viable product",
+   "source": {
+    "authors": "Ries E",
+    "year": 2011,
+    "title": "The Lean Startup",
+    "venue": "Crown Business",
+    "url": "https://openlibrary.org/isbn/9780307887894"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "A practitioner's book that describes a method; no published evaluation of effect.",
+   "finding": "A product team tests its riskiest assumption with the smallest experiment that can falsify it.",
+   "status": "record",
+   "checked_via": [
+    "https://openlibrary.org/api/books?bibkeys=ISBN:9780307887894&format=json&jscmd=data"
+   ],
+   "checked_at": "2026-12-19"
+  },
+  {
+   "id": "goldratt-1986",
+   "practice": "Theory of Constraints: the system's output is set by its constraint",
+   "source": {
+    "authors": "Goldratt EM, Cox J",
+    "year": 1986,
+    "title": "The Goal",
+    "venue": "North River Press",
+    "url": "https://openlibrary.org/isbn/0884270610"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "A business novel that describes a method; no evaluation of effect.",
+   "finding": "Improving anything but the constraint does not raise throughput; find it, exploit it, subordinate the rest.",
+   "status": "record",
+   "checked_via": [
+    "https://openlibrary.org/api/books?bibkeys=ISBN:0884270610&format=json&jscmd=data"
+   ],
+   "checked_at": "2026-12-19"
+  },
+  {
+   "id": "doerr-2018",
+   "practice": "Objectives and key results: a qualitative goal with measurable results",
+   "source": {
+    "authors": "Doerr J",
+    "year": 2018,
+    "title": "Measure What Matters",
+    "venue": "Portfolio",
+    "url": "https://openlibrary.org/isbn/9780525536222"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "A practitioner's book that describes a method; no published evaluation of effect.",
+   "finding": "Each objective carries a few measurable key results, set and scored on a short cadence.",
+   "status": "record",
+   "checked_via": [
+    "https://openlibrary.org/api/books?bibkeys=ISBN:9780525536222&format=json&jscmd=data"
+   ],
+   "checked_at": "2026-12-19"
+  },
+  {
+   "id": "safe-6",
+   "practice": "SAFe: agile release trains and planning increments across many teams",
+   "source": {
+    "authors": "Scaled Agile, Inc.",
+    "year": 2023,
+    "title": "SAFe Framework",
+    "venue": "framework.scaledagile.com",
+    "edition": "6.0",
+    "url": "https://framework.scaledagile.com/"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "The vendor's own framework; no independent evaluation of effect.",
+   "finding": "Teams are grouped into release trains that plan together every increment, with portfolio-level governance.",
+   "status": "record",
+   "checked_via": [
+    "https://framework.scaledagile.com/"
+   ],
+   "checked_at": "2026-12-19"
+  },
+  {
+   "id": "pmbok-7",
+   "practice": "PMBOK 7: principles and performance domains for project management",
+   "source": {
+    "authors": "Project Management Institute",
+    "year": 2021,
+    "title": "A Guide to the Project Management Body of Knowledge (PMBOK Guide), Seventh Edition",
+    "venue": "Project Management Institute",
+    "url": "https://openlibrary.org/isbn/9781628256642"
+   },
+   "kind": "normative",
+   "grade": "N",
+   "grade_reason": "A standard; states practice, not evidence of effect.",
+   "finding": "The seventh edition replaces process groups with twelve principles and eight performance domains.",
+   "status": "catalogue",
+   "checked_via": [
+    "https://openlibrary.org/api/books?bibkeys=ISBN:9781628256642&format=json&jscmd=data"
+   ],
+   "checked_at": "2026-12-19"
+  },
+  {
+   "id": "cooper-1990",
+   "practice": "Stage-Gate: stages of work separated by go or kill decisions",
+   "source": {
+    "authors": "Cooper RG",
+    "year": 1990,
+    "title": "Stage-gate systems: A new tool for managing new products",
+    "venue": "Business Horizons",
+    "doi": "10.1016/0007-6813(90)90040-I",
+    "url": "https://doi.org/10.1016/0007-6813(90)90040-I"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "A descriptive article from practice; no controlled evaluation.",
+   "finding": "Each gate is a decision point with set deliverables and criteria, owned by named gatekeepers.",
+   "status": "record",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1016/0007-6813(90)90040-I"
+   ],
+   "checked_at": "2026-12-19"
+  },
+  {
+   "id": "kurtz-snowden-2003",
+   "practice": "Cynefin: match the way of deciding to the kind of system",
+   "source": {
+    "authors": "Kurtz CF, Snowden DJ",
+    "year": 2003,
+    "title": "The new dynamics of strategy: Sense-making in a complex and complicated world",
+    "venue": "IBM Systems Journal",
+    "doi": "10.1147/sj.423.0462",
+    "url": "https://doi.org/10.1147/sj.423.0462"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "A conceptual framework from practice; no evaluation of effect.",
+   "finding": "Ordered systems allow analysis first; complex ones need probing and sensing before a response.",
+   "status": "record",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1147/sj.423.0462"
+   ],
+   "checked_at": "2026-12-19"
+  },
+  {
+   "id": "cataldo-2008",
+   "practice": "Socio-technical congruence: coordination should follow the dependencies of the work",
+   "source": {
+    "authors": "Cataldo M, Herbsleb JD, Carley KM",
+    "year": 2008,
+    "title": "Socio-technical congruence",
+    "venue": "Proceedings of the Second ACM-IEEE International Symposium on Empirical Software Engineering and Measurement",
+    "doi": "10.1145/1414004.1414008",
+    "url": "https://doi.org/10.1145/1414004.1414008"
+   },
+   "kind": "empirical",
+   "grade": "C",
+   "grade_reason": "An observational study of development data; one organisation.",
+   "finding": "Where coordination matched the technical dependencies of the work, development productivity was higher.",
+   "status": "record",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1145/1414004.1414008"
+   ],
+   "checked_at": "2026-12-19"
+  },
+  {
+   "id": "forsgren-2021-space",
+   "practice": "SPACE: developer productivity on five dimensions, never one metric",
+   "source": {
+    "authors": "Forsgren N, Storey M-A, Maddila C, Zimmermann T, Houck B, Butler J",
+    "year": 2021,
+    "title": "The SPACE of Developer Productivity",
+    "venue": "ACM Queue",
+    "doi": "10.1145/3454122.3454124",
+    "url": "https://doi.org/10.1145/3454122.3454124"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "A framework article by researchers; no new evaluation of effect.",
+   "finding": "Satisfaction, performance, activity, communication and efficiency are measured together; activity alone misleads.",
+   "status": "record",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1145/3454122.3454124"
+   ],
+   "checked_at": "2026-12-19"
+  },
+  {
+   "id": "kahneman-klein-2009",
+   "practice": "Intuitive expertise is trustworthy only under valid cues and fast feedback",
+   "source": {
+    "authors": "Kahneman D, Klein G",
+    "year": 2009,
+    "title": "Conditions for intuitive expertise: A failure to disagree",
+    "venue": "American Psychologist",
+    "doi": "10.1037/a0016755",
+    "url": "https://doi.org/10.1037/a0016755"
+   },
+   "kind": "review",
+   "grade": "C",
+   "grade_reason": "A joint review without new data.",
+   "finding": "Intuition earns trust where the environment is regular and the expert gets timely feedback on outcomes.",
+   "status": "record",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1037/a0016755"
+   ],
+   "checked_at": "2026-12-19"
+  },
+  {
+   "id": "card-moran-newell-1980",
+   "practice": "Keystroke-level model: predict task time from counted operations",
+   "source": {
+    "authors": "Card SK, Moran TP, Newell A",
+    "year": 1980,
+    "title": "The keystroke-level model for user performance time with interactive systems",
+    "venue": "Communications of the ACM",
+    "doi": "10.1145/358886.358895",
+    "url": "https://doi.org/10.1145/358886.358895"
+   },
+   "kind": "empirical",
+   "grade": "C",
+   "grade_reason": "Laboratory validation against measured task times.",
+   "finding": "Counting keystrokes, pointing, homing and mental operators predicted expert task times closely enough to compare designs before building them.",
+   "status": "record",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1145/358886.358895"
+   ],
+   "checked_at": "2026-12-19"
+  },
+  {
+   "id": "kirchhoff-2018",
+   "practice": "Markov blanket: the statistical boundary that separates a system from its surroundings",
+   "source": {
+    "authors": "Kirchhoff M, Parr T, Palacios E, Friston K, Kiverstein J",
+    "year": 2018,
+    "title": "The Markov blankets of life: autonomy, active inference and the free energy principle",
+    "venue": "Journal of The Royal Society Interface",
+    "doi": "10.1098/rsif.2017.0792",
+    "url": "https://doi.org/10.1098/rsif.2017.0792"
+   },
+   "kind": "review",
+   "grade": "C",
+   "grade_reason": "A theoretical paper; no data on teams.",
+   "finding": "A Markov blanket makes internal states conditionally independent of external ones, given the blanket states.",
+   "status": "record",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1098/rsif.2017.0792"
+   ],
+   "checked_at": "2026-12-19"
+  },
+  {
+   "id": "cagan-2017",
+   "practice": "Product discovery by an empowered team before delivery",
+   "source": {
+    "authors": "Cagan M",
+    "year": 2017,
+    "title": "Inspired",
+    "venue": "Wiley",
+    "url": "https://openlibrary.org/isbn/9781119387503"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "A practitioner's book that describes a method; no published evaluation of effect. Graded WP in the enterprise-mobile-portals register; corrected here, since WP means working paper.",
+   "finding": "A product team tests value, usability, feasibility and viability before it commits engineering time.",
+   "status": "record",
+   "checked_via": [
+    "https://openlibrary.org/api/books?bibkeys=ISBN:9781119387503&format=json&jscmd=data"
+   ],
+   "checked_at": "2026-12-19"
+  },
+  {
+   "id": "kohavi-2020",
+   "practice": "Online controlled experiments as the test of a product change",
+   "source": {
+    "authors": "Kohavi R, Tang D, Xu Y",
+    "year": 2020,
+    "title": "Trustworthy Online Controlled Experiments",
+    "venue": "Cambridge University Press",
+    "url": "https://openlibrary.org/isbn/9781108724265"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "A practitioners' book drawn from large-scale experimentation; the book is not itself an evaluation. Graded B in the enterprise-mobile-portals register; P here, since the claims used are about method.",
+   "finding": "Most product ideas fail to improve their target metric when tested in a controlled experiment.",
+   "status": "record",
+   "checked_via": [
+    "https://openlibrary.org/api/books?bibkeys=ISBN:9781108724265&format=json&jscmd=data"
+   ],
+   "checked_at": "2026-12-19"
+  },
+  {
+   "id": "rodden-2010",
+   "practice": "HEART: user-experience metrics tied to goals and signals",
+   "source": {
+    "authors": "Rodden K, Hutchinson H, Fu X",
+    "year": 2010,
+    "title": "Measuring the user experience on a large scale",
+    "venue": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
+    "doi": "10.1145/1753326.1753687",
+    "url": "https://doi.org/10.1145/1753326.1753687"
+   },
+   "kind": "empirical",
+   "grade": "C",
+   "grade_reason": "Case studies from one company; no comparison group.",
+   "finding": "Happiness, engagement, adoption, retention and task success are each tied to a goal, a signal and a metric.",
+   "status": "record",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1145/1753326.1753687"
+   ],
+   "checked_at": "2026-12-19"
+  },
+  {
+   "id": "reinertsen-2009",
+   "practice": "Cost of delay, small batches and WSJF for product development flow",
+   "source": {
+    "authors": "Reinertsen DG",
+    "year": 2009,
+    "title": "The Principles of Product Development Flow",
+    "venue": "Celeritas Publishing",
+    "url": "https://openlibrary.org/isbn/9781935401001"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "A practitioner's book of economic reasoning, not empirical tests. Graded WP in the enterprise-mobile-portals register; corrected here.",
+   "finding": "Sequence work by cost of delay divided by duration; small batches cut queue cost.",
+   "status": "record",
+   "checked_via": [
+    "https://openlibrary.org/api/books?bibkeys=ISBN:9781935401001&format=json&jscmd=data"
+   ],
+   "checked_at": "2026-12-19"
+  },
+  {
+   "id": "nygard-2011",
+   "practice": "Architecture decision records: context, decision, status and consequences, kept with the code",
+   "source": {
+    "authors": "Nygard M",
+    "year": 2011,
+    "title": "Documenting Architecture Decisions",
+    "venue": "Cognitect blog",
+    "url": "https://www.cognitect.com/blog/2011/11/15/documenting-architecture-decisions"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "A practitioner's blog post that defines a format; no evaluation of effect.",
+   "finding": "Each significant decision is a short, numbered record of its context, the decision, its status and its consequences; a superseded record stays.",
+   "status": "record",
+   "checked_via": [
+    "https://www.cognitect.com/blog/2011/11/15/documenting-architecture-decisions"
+   ],
+   "checked_at": "2026-12-19"
+  },
+  {
+   "id": "gentle-2017",
+   "practice": "Docs like code: documentation in version control, reviewed and built like code",
+   "source": {
+    "authors": "Gentle A",
+    "year": 2017,
+    "title": "Docs Like Code",
+    "venue": "Lulu",
+    "url": "https://openlibrary.org/search?q=docs+like+code+gentle"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "A practitioner's book that describes a method; no published evaluation of effect.",
+   "finding": "Documentation kept in Git and reviewed through pull requests stays in step with the product it describes.",
+   "status": "record",
+   "checked_via": [
+    "https://openlibrary.org/search.json?q=docs+like+code+gentle"
+   ],
+   "checked_at": "2026-12-19"
+  },
+  {
+   "id": "humble-farley-2010",
+   "practice": "Continuous delivery: every change goes through an automated deployment pipeline",
+   "source": {
+    "authors": "Humble J, Farley D",
+    "year": 2010,
+    "title": "Continuous Delivery",
+    "venue": "Addison-Wesley",
+    "url": "https://openlibrary.org/isbn/9780321601919"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "A practitioner's book that describes a method; no published evaluation of effect.",
+   "finding": "Small changes, automated tests and a deployment pipeline make releases routine and reversible.",
+   "status": "record",
+   "checked_via": [
+    "https://openlibrary.org/api/books?bibkeys=ISBN:9780321601919&format=json&jscmd=data"
+   ],
+   "checked_at": "2026-12-19"
+  }
+ ]
+}

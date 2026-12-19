@@ -1,0 +1,322 @@
+{
+ "study": "piernikowski-method",
+ "generated_at": "2026-12-19",
+ "model": "sonnet, one model in six roles: not independent",
+ "note": "Review of GitOps, decision log and data access (R-006), rerun under D-034 with its own prompt and file, after the first run's fixes. Proposals for the owner.",
+ "items": [
+  {
+   "lens": "casper",
+   "kind": "magi",
+   "Pi": [
+    0.05,
+    0.98,
+    0.02,
+    0.1,
+    0.05,
+    0.0
+   ],
+   "findings": [
+    {
+     "id": "C-1",
+     "item": "Chapter 8 counts, and plan D-029 counts, against the decision index",
+     "finding": "The index lists 39 records. That is D-001 to D-033 (33) plus R-001 to R-006 (6). Chapter 8 and plan D-029 say 33 records, split 28 decisions and 5 reviews. They also say '21 table, 11 heading, 1 inside', and 'all 33 posted between 06:25 and 09:41 UTC'. The index tags 21 table rows, 1 inside R-005 (D-026) and 17 own-heading records. That adds up to 39, not 33. The chapter contradicts itself: its table says 33, and its F5 caption says 39. The plan also says the index is 'ordered by comment time and tagged by kind'. The listing is ordered by ID, with every D before every R. It carries only a date, with no time, and a format tag, with no kind tag. So the 06:25–09:41 window, the 'D-001 to D-007 posted together at 06:25' claim and the F5 kind counts (10/9/6/6/5/3) cannot be checked from the index. The plan's kind table names only 3 'Records' (D-012, D-029, D-030), while F5 says 6.",
+     "fix": "Restate every count from decisions.json: 39 records, 33 decisions and 6 reviews, formats 21/17/1. Add created_at (with time) and kind to each index row. Re-derive the time window and F5 from those fields. Have the script write the counts into the chapter text, so a later record such as D-033 cannot make them stale again.",
+     "severity": "P1"
+    },
+    {
+     "id": "C-2",
+     "item": "Open-data tier: decisions.json and the review files",
+     "finding": "The open tier publishes decisions.json and the review files. The index shows each record carries the private repository and ticket (pequdev/bro#441, #442, #444, #445, #447, #451) and a text snippet. D-004 names operator-questions.json, which is held privately. D-020 summarises 'the owner's answers… The private lens'. D-021 states the held intuition record's results ('11 cases, 9 scored (7 hits, 2 misses)'). The plan's scrub covers framing words in eight files and drops `use` fields that point to private tickets. It does not name decisions.json or say what it does to the repository and ticket identifiers. As written, the public edition would leak the existence and part of the content of the held tier. It would also link private tickets. This is an observation about the plan, not a legal conclusion.",
+     "fix": "Define a public decisions.json with only id, kind, created_at and a neutral title. Drop the repository and ticket references, and the text of D-004, D-020 and D-021. Put the D-021 numbers in as claims, as D-032 says for the intuition record. Name decisions.json and the review files in the scrub list. Make the leak check fail the export if a private ticket pattern or a held-file name appears in an open file.",
+     "severity": "P1"
+    },
+    {
+     "id": "C-3",
+     "item": "Held tier against the claims that need it: intuition-record.json (F11, F12, F1 label)",
+     "finding": "F12 (hits and misses, prospective and retrospective) has intuition-record.json as its source, and that file is held privately. F11's operator weight comes from scored outcomes of the same record. The plan promises that every chart has its numbers in a table beside it, but a reader cannot rebuild F12 from open data. The hash only shows that a file existed. The numbers also disagree. D-021 says 11 cases, 9 scored (7 hits, 2 misses). The F1 label says '10 accounts, 1 prospective'. The plan says I-10 was due on 20 Dec but was scored on 19 Dec, the day it was predicted, and 'tested no delay'. I-09 is not due until 21 Dec. So the 'prospective' count of 1 rests on a case that, by the plan's own words, did not test a delay.",
+     "fix": "Publish a derived table with one row per case: id, kind, prospective or retrospective, check date, scored date, hit or miss. Leave out the owner's wording. That keeps F12 and F11 checkable without the private accounts. Reconcile 11, 9 and 10 in one sentence. Label I-10 'scored early, no delay tested'. Count prospective cases as 0 until I-09 is scored on 21 Dec, or print both counts.",
+     "severity": "P2"
+    },
+    {
+     "id": "C-4",
+     "item": "GitOps loop steps the record does not show (D-029 steps 3 and 5)",
+     "finding": "D-029 says that from D-013 on every decision goes through MAGI and ACHIRAL, and that tickets and plan are updated in the same session. The index shows six review records (R-001 to R-006). They cover the plan, the methods, the timeline, the model and this section. Most decisions from D-013 on have no linked review in the index. D-031 and D-032 have none, and D-030 was reviewed in R-006 only as a proposal. No row links a decision to its commit, branch or pull request, though the plan says every change names its ticket in a commit. No row links a decision to a ticket update either. The plan admits that no record shows the owner changing a model proposal. So step 4 can be shown as a decision, but not as a decision made against a proposal.",
+     "fix": "Add three fields to each index row: `review` (R-id or 'none'), `commit` (the commit that names the ticket) and `checks` (the tickets or plan sections updated). Then state how many decisions from D-013 on went through MAGI and ACHIRAL. Say in chapter 8 that this was not every decision, if the field shows that.",
+     "severity": "P2"
+    },
+    {
+     "id": "C-5",
+     "item": "Chapter 8 sentences read from later practice, and sentences the plan or index does not support",
+     "finding": "Chapter 8 says that from the thirteenth record on the loop 'covered every kind of decision'. The index shows earlier records of the same kinds: D-003 (method), D-006 and D-011 (scope), D-007 (input). The plan adds that D-001 to D-007 were posted together at 06:25, after the decisions they record. So the kind coverage cannot show when the loop started. F1 draws a 'first judgement written before the model answers' and 'locked fields' step. Neither is among the six steps in D-029. They come from the operator lens (D-025). Applying them to D-013 on is hindsight. Other chapter sentences have no support in the evidence: 'set up in 72 GitHub operations (decision D-008)' (the index gives D-008 only the title 'programme setup on GitHub'), 'which exports to keep and which to derive' (no index row), and 'one account holds every ticket' (the plan says only that the owner closes tickets).",
+     "fix": "Change the sentence to: 'From D-013 on, the loop is applied as written; D-001 to D-007 were recorded afterwards.' Label F1's judgement and score steps 'added in D-025; applies from the first scored case'. Cut the 72-operations figure, or cite the D-008 record that contains it. Cite D-019 and D-015 for the evidence sentence, or remove it. Drop 'one account holds every ticket' unless a ticket list supports it.",
+     "severity": "P2"
+    }
+   ]
+  },
+  {
+   "lens": "melchior",
+   "kind": "magi",
+   "Pi": [
+    0.15,
+    0.85,
+    0.2,
+    0.4,
+    0.25,
+    -0.3
+   ],
+   "findings": [
+    {
+     "id": "M-01",
+     "item": "Chapter 8 table row 'Decisions', the sentence 'All 33 records were posted…', and the plan D-029 count of 33 records, against decisions.json",
+     "finding": "The record count contradicts itself. Chapter 8 says '33 records: 28 decisions and 5 reviews'. It also says 'All 33 records were posted between 06:25 and 09:41 UTC'. The formats line (21 table + 11 heading + 1 inside = 33) agrees with that. Two other places disagree. The decision index lists 39 records: D-001 to D-033 and R-001 to R-006. Figure F5 in the same chapter says '39 logged records', and its kinds sum to 39 (10+9+6+6+5+3). The plan's own kind table also lists D-029, D-030 and R-006 as records, and those fall outside 'D-001 to D-028, R-001 to R-005'. The 33 figure is a stale snapshot. The index carries dates only, not times, so the 06:25–09:41 window can't be checked for the six later records.",
+     "fix": "Recount from the index. It holds 39 records: 33 decisions (D-001 to D-033) and 6 reviews (R-001 to R-006). By format that is 21 table rows, 17 own headings (11 from the earlier count plus D-029 to D-033 and R-006) and 1 inside R-005. Say '39' everywhere, or state 'as of D-028' beside every 33. Add the created_at timestamp to the index so the time window can be checked, and have the build fail when the chapter count differs from the index count.",
+     "severity": "P1"
+    },
+    {
+     "id": "M-02",
+     "item": "Plan D-029 'decision-log loop' ('From D-013 on, every decision follows the same steps') and chapter 8 'From the thirteenth record on, it covered every kind of decision'",
+     "finding": "This reads later practice back into earlier records, and the index does not show the steps. (a) The loop's step 3 is MAGI proposing and ACHIRAL attacking. Only six reviews exist: R-001 plan, R-002 and R-003 methods, R-004 timeline, R-005 model, R-006 this section. Many decisions after D-013 have no linked review: D-017 scope cut, D-019, D-021, D-023, D-027 and D-029 to D-033. The index shows no review step for them. (b) The kind examples the chapter uses for 'every kind' are mostly later than D-013: D-017, D-019, D-021, D-023, D-024, D-025 and D-027. Only D-013 and D-015 sit near the claimed start. (c) D-014 to D-016 and D-019 stay in the older table format after D-013, so the format didn't change with the loop. (d) The index orders D-001 to D-007 by one shared posting time and dates them all 2026-12-19, so it hides that they were written after the decisions they record. 'From D-013' is the author's later description of the loop, not what the records show.",
+     "fix": "Add two fields to the index: a 'review' link (R-nnn or none) and a 'recorded after the fact' flag for D-001 to D-007. Then count how many of D-013 to D-033 link a review and report that number. Rewrite the sentence as 'the loop was adopted at D-013 and applied to N of 21 later decisions'. In chapter 8, replace 'covered every kind' with the kinds that actually appear after D-013, with their record numbers.",
+     "severity": "P2"
+    },
+    {
+     "id": "M-03",
+     "item": "Chapter 8 'What it found about itself' and the opening paragraph; F1 label",
+     "finding": "Several chapter sentences have no support in the plan or the index. 'Set up in 72 GitHub operations (decision D-008)': the index only shows D-008 as 'programme setup on GitHub', and the plan never gives 72. 'One account holds every ticket': nothing in the plan or index says this. The plan only says the owner closes tickets. 'Scripts that rerun every number' goes further than the plan, which says only that study scripts are re-runnable with --reuse and fixed seeds. The plan itself notes that I-10 was scored a day early and tested no delay. The plan's claim that 'a check can fail every change' names only `validate:data` for the data layer. No check is named for commit-to-ticket naming or for the decision log. The chapter says 'author' and the plan says 'owner' for the same person. The F1 label cites '(F11)' for the intuition record, but F11 is the operator weight and F12 is the intuition record. It says '10 accounts', but D-021 in the index says '11 cases, 9 scored'.",
+     "fix": "Cut the 72-operations and one-account sentences, or cite the record that holds the figure. Say 'the scripts rerun the scored numbers; some steps need a model call'. Name the check that fails a commit with no ticket, or drop that claim. Change the F1 reference from F11 to F12. Reconcile 10 accounts with 11 cases and 9 scored by naming which are accounts, which are cases and which are scored. Use one word, 'owner', for the decider throughout.",
+     "severity": "P2"
+    },
+    {
+     "id": "M-04",
+     "item": "D-030 open-data tier: decisions.json, the review files, and the manifest 'why held privately' field",
+     "finding": "The open tier can expose private material the plan says it excludes. decisions.json is rebuilt from ticket comments, but 'raw ticket bodies (private repositories)' are on the not-publishable list. The index shows titles that quote private content: D-020 'the owner's answers… The private lens', D-024 'human reviewer', and pointers to private tickets such as pequdev/bro#442 and #444. The scrub covers only framing words and `use` fields in eight files, and it is not tested against decisions.json text. The manifest also gives 'why it is held privately' for the private lens, and the plan names that reason as 'the personal-safety reason'. Publishing that reason in a public manifest tells readers something personal about the owner. The decision text is also the owner's 'own words', which makes it the owner's own account, yet it is open while `intuition-record.json` and `operator-questions.json` are held back for being 'the owner's own accounts'.",
+     "fix": "Before publishing, run the leak check on decisions.json and the review files, and publish the result. Replace private ticket links with their number only, or a neutral pointer. Use a fixed vocabulary for 'why held privately': 'copyright', 'owner's account', 'private repository'. Don't use the private reasons in the manifest. Treat decisions.json and the owner's accounts by the same rule: either both open after scrub, or both listed. Record the choice as a decision.",
+     "severity": "P2"
+    },
+    {
+     "id": "M-05",
+     "item": "D-032 'intuition-record.json is held privately; summary numbers appear as claims', against figure F12, F1's label and chapter 9's 'each chapter cites the dataset it rests on'",
+     "finding": "Data that a claim needs would be hidden. The loop's scoring step and the judgement layer rest on `intuition-record.json` (D-021 index: 7 hits, 2 misses of 9 scored). Figure F12 is a unit chart of hits and misses, prospective and retrospective, and the plan requires every chart to have its numbers in a table beside it. A per-case chart and table would publish most of the file that D-032 holds back, or the table would show only totals and the chart couldn't be checked. A reader of chapter 8 gets only a sha256 for the file the 'scored' claims rest on, so they can't check the one prospective score. The plan's own caveat, that I-10 was scored a day early and tested no delay, would also be invisible. Chapter 9 is an empty placeholder, so the citations aren't there yet.",
+     "fix": "Decide the F12 table before release. Either publish a per-prediction extract (id, kind, check date, hit or miss, prospective or retrospective, with no owner text), or draw F12 as totals only and say so in the caption. Put the early-scoring caveat in the same table. In chapter 9, mark each claim that rests on a held file as 'rests on held data' and give its hash.",
+     "severity": "P2"
+    }
+   ]
+  },
+  {
+   "lens": "balthasar",
+   "kind": "magi",
+   "Pi": [
+    0.1,
+    0.9,
+    0.1,
+    0.0,
+    0.1,
+    0.0
+   ],
+   "findings": [
+    {
+     "id": "B-01",
+     "item": "Chapter 8: record counts, window and F1 label",
+     "finding": "The chapter says there are 33 records (28 decisions and 5 reviews), all posted between 06:25 and 09:41 UTC. Its own F5 caption says 39. The index lists D-001 to D-033 (33 decisions) and R-001 to R-006 (6 reviews), which makes 39. The 33 figure comes from the plan's D-029 text, written before D-029 to D-033 and R-006 existed. The format split (21 table, 11 heading, 1 inside) also sums to 33, not 39. The F1 label says '10 accounts, 1 prospective (F11)'. F11 is the operator weight, and the intuition record is F12. D-021 says '11 cases, 9 scored (7 hits, 2 misses)', so 10 does not match either. The index shows dates only, so the 06:25 to 09:41 window can't be checked from it.",
+     "fix": "Recompute every count from decisions.json. That gives 33 decisions + 6 reviews = 39 records, and formats of 21 table + 17 heading + 1 inside. Take the time window from the min and max created_at, and add the time to the index. Point the F1 label at F12. Reconcile 10 against '11 cases, 9 scored' from D-021 and state which cases count as 'accounts'. Add a test that fails when a chapter number differs from the index.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "B-02",
+     "item": "D-029 GitOps claim vs where decisions live",
+     "finding": "D-029 says every change reaches Git through a commit that names its ticket. It also says 'Nothing that counts lives only in a chat... or a document outside Git'. But the Decisions layer is GitHub issue comments. 13_decisions.py rebuilds the index 'from GitHub', and the index is ordered by comment time. Comments can be edited or deleted and carry no commit or hash. The index rows show only date, ticket, format and title, with no comment id, updated_at or body hash. Intent (tickets) and Judgement are also checked only by 'closed by the owner' and 'locked', and no check that fails is named for them. The chapter's 'Check' column repeats this as if every layer had a failing check.",
+     "fix": "Add comment id, created_at, updated_at and a sha256 of the body to each record in decisions.json. Make 13_decisions.py fail when updated_at differs from created_at after a record is published, or when a hash changes. Reword the claim to say that the index of decisions, not the comments, is in Git. Name the failing check for each layer, or say that none exists.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "B-03",
+     "item": "D-030 open-data tier: decisions.json, review files, work-ledger",
+     "finding": "The open tier includes decisions.json, the review files, premises.json and work-ledger.json. The index titles already point at private material: D-020 'the owner's answers, seven premises... The private lens', and D-021, which summarises the private intuition record. The decision comments are the same ticket bodies that the plan says stay private. D-012 records the owner's own words. The leak check searches for framing words, so it can't catch quoted private answers, private ticket numbers, or the personal-safety reason. The manifest also has to say 'why held privately' for each file. If that text names the reason, it discloses it. The work-ledger gives tickets per month and time to close for one account, which the chapter itself calls the single holder of every ticket. That is person-level activity data, which the ledger rule excludes. Assumption: the file bodies are not in the snapshot, so this rests on the index titles and the plan text.",
+     "fix": "Use an allow-list per file instead of a word scan. For decisions.json publish only id, date, kind and a neutral title, and drop the ticket links and quoted bodies. Use a fixed vocabulary for manifest reasons: copyright, private answers, private repository. Publish work-ledger as aggregates only (per month and per repository, with no per-ticket timing). Have the owner sign off on each file before it moves to open data.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "B-04",
+     "item": "D-030/D-032 tiers vs claims and figures that need held-private data",
+     "finding": "D-032 holds intuition-record.json privately but publishes its summary numbers as claims. F12 (hits and misses, prospective and retrospective) and F11 (operator weight, which depends on scored outcomes) rest on that file. D-031 requires a table with each chart, so F12's table would either expose the per-case rows or show only aggregates. For open files, the plan puts the sha256 of the scrubbed public edition in the manifest, not of the file in bro-data. A reader cannot then check that the published edition came from the cited source. The chapter's 'rescoring without a model call' and 'fixed seeds' can't be rerun by an outsider if the inputs are private. The 'prospective' status of a prediction is only checkable if a hash of the locked file was published before the check date, and I-09 is due on 21 Dec.",
+     "fix": "In the manifest, record both sha256 values (source in bro-data, and public edition) and the scrub script's commit. For F12 show only the four counts (hit or miss × prospective or retrospective). Publish the dated sha256 of intuition-record.json now, before I-09 falls due on 21 Dec, and again after each lock. Say in chapter 9 which figures can be rerun only by the owner.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "B-05",
+     "item": "Chapter 8 and D-029: hindsight and unsupported sentences",
+     "finding": "The chapter says every decision was 'written down with its reason before the work moved on'. D-001 to D-007 were posted together at 06:25, after the decisions they record, and the index orders them by comment time. That gives them an order that is not the order of decision. The plan says the loop applies 'from D-013 on', but only reviews R-001 to R-006 show a MAGI/ACHIRAL step. D-022, D-024 and D-027 show none in the index. The chapter orders the loop as record, proposal, attack. The plan has proposal, owner decision, record. F1 adds a 'first judgement written before the model answers', which the plan's six steps don't list. The chapter says scoring happens 'on their check dates', yet I-10 was scored a day early, and D-021 scored cases from the records afterwards. Other sentences are not supported by the plan or the index: '72 GitHub operations' (the index title for D-008 is only 'programme setup on GitHub'), 'one account holds every ticket', 'which exports to keep and which to derive', and 'never from a profile of a person'. The R-006 line 'no record shows the owner rejecting or changing a proposal' predates D-032 and D-033, and nobody has rechecked it. The R-006 review and the D-029 text it reviews come from the same model.",
+     "fix": "Use the three distinct steps of the plan in the same order in F1 and the chapter, and add the first-judgement step to the plan's loop if it is kept. Add 'recorded retrospectively' to D-001 to D-007 and D-021 and mark them in the chapter. Replace 'on their check dates' with 'on or before'. Cut or source the 72-operations, one-account, exports and profile sentences. Reread D-032 and D-033 against their proposals and update the R-006 'decisions changed' line.",
+     "severity": "P2",
+     "outcome": "upheld"
+    }
+   ]
+  },
+  {
+   "lens": "samael",
+   "kind": "achiral",
+   "Pi": [
+    0.85,
+    0.3,
+    0.9,
+    0.95,
+    0.8,
+    0.85
+   ],
+   "findings": [
+    {
+     "id": "S-1",
+     "item": "Record counts in chapter 8 and plan D-029 (C-1, M-01, B-01)",
+     "finding": "Strongest artefact explanation: the 33 figure is a snapshot from before D-029 to D-033 and R-006 were posted. The plan text was captured at D-028, and the index at D-033. I tried to explain it as stale capture. That explains the plan text. It does not explain chapter 8. The chapter says 33 records in its table and 39 in the F5 caption, in one frozen draft. The formats also recount from the index to 21 table, 17 heading and 1 inside, which is 39. The count is wrong in the chapter, not in the capture.",
+     "fix": "Regenerate every count in chapter 8 and D-029 from decisions.json (39 records: 33 decisions, 6 reviews; formats 21/17/1). Or state 'as of D-028' beside each 33. Have the build fail when a chapter number differs from the index.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S-2",
+     "item": "Index has no time or kind, so the 06:25-09:41 window and F5 cannot be checked (C-1, M-01, B-01)",
+     "finding": "Artefact explanation: the listing in this snapshot is a display of decisions.json. It is sorted by ID and truncated, and it shows date and format tag only. The plan says the file is ordered by created_at and tagged by kind. So the file may hold time and kind, and the missing fields may come from the rendering. I cannot rule that out from this evidence. The window, the D-001 to D-007 'posted together' claim and the F5 counts stay unverified, not wrong. The plan's kind table names only 3 'Records' (D-012, D-029, D-030) against 6 in F5. That gap is in the plan text and is not a rendering effect.",
+     "fix": "Capture decisions.json itself, with created_at and kind, and recompute the window and F5 from it. Reconcile the kind table with F5 (6 'record' items).",
+     "severity": "P2",
+     "outcome": "unresolved"
+    },
+    {
+     "id": "S-3",
+     "item": "Unsupported chapter sentences: 72 operations, one account, exports to keep or derive (C-5, M-03, B-05)",
+     "finding": "Artefact explanation: index rows are cut to about 100 characters, and no record bodies are in the snapshot. A sentence such as '72 GitHub operations (D-008)' may sit in the D-008 body. A reviewer who sees only the title can't say it is unsupported. The claim 'unsupported' therefore partly comes from the capture. The plan does not give the figure, and the plan says only that the owner closes tickets, so 'one account holds every ticket' is not backed by the plan either. Check the body of D-008 before cutting anything.",
+     "fix": "Read the D-008 body and a ticket list. Cite the record for each sentence, or cut it. Don't call a sentence unsupported while only the titles are visible.",
+     "severity": "P3",
+     "outcome": "unresolved"
+    },
+    {
+     "id": "S-4",
+     "item": "Open tier leaks private tickets and held-file content through decisions.json (C-2, M-04, B-03)",
+     "finding": "The artefact explanation fails. The snippets come from the index itself, which is the open-tier file. They show private repository and ticket references (pequdev/bro#441 to #451). They show D-004 naming a held file, D-020 naming 'the private lens', and D-021 giving the held intuition record's results (11 cases, 9 scored, 7 hits, 2 misses). The plan's scrub names eight files and does not name decisions.json or the review files. This is an observation of the plan, not a legal conclusion. The 'why held privately' text in the manifest could also disclose the private reason.",
+     "fix": "Publish decisions.json from an allow-list (id, kind, created_at, neutral title). Strip repository and ticket pointers. Use a fixed vocabulary for manifest reasons: copyright, owner's account, private repository. Make the leak check fail on private ticket patterns and held-file names.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S-5",
+     "item": "Intuition record: held privately, yet F11, F12 and the F1 label rest on it (C-3, M-05, B-04, M-03)",
+     "finding": "Part of the number mismatch is a capture-time effect. D-021's '11 cases, 9 scored' was written earlier than the F1 label's '10 accounts', and the I-10 rescore ran on 19 Dec. So the counts may belong to different moments and may not be an error. Two items are not artefacts: the F1 label cites F11, but the figure list gives F12 for the intuition record, and F12's table cannot be rebuilt from a held file. The plan also says I-10 'tested no delay', so a prospective count of 1 is open to challenge. I-09 is due on 21 Dec.",
+     "fix": "Publish a per-case derived table with no owner text: id, kind, prospective or retrospective, check date, scored date, hit or miss. Label I-10 'scored early'. Date-stamp the counts. Point the F1 label to F12. Publish the sha256 of the file before 21 Dec.",
+     "severity": "P2",
+     "outcome": "upheld"
+    }
+   ]
+  },
+  {
+   "lens": "asmodeus",
+   "kind": "achiral",
+   "Pi": [
+    0.95,
+    0.2,
+    0.95,
+    0.9,
+    0.95,
+    -0.9
+   ],
+   "findings": [
+    {
+     "id": "A-01",
+     "item": "Record counts in chapter 8 and plan D-029 (merges C-1, M-01, B-01)",
+     "finding": "Seen: chapter 8 says 33 records (28 decisions, 5 reviews) and 21+11+1 formats. Its F5 caption says 39 records, with kinds 10+9+6+6+5+3 = 39. The decision index lists D-001 to D-033 and R-001 to R-006, which is 39. By format that is 21 table, 17 heading and 1 inside R-005. Case for the status quo: the plan's 33 was correct when D-029 was written (D-001 to D-028 plus R-001 to R-005). It is a stale snapshot, not an error of method. The count is still wrong in a chapter that claims to apply the method to itself. It contradicts the F5 caption on the same page. The lenses are right, but the defect is in the chapter only. The plan is dated. Inference: the 06:25–09:41 window cannot be checked, because the index shows dates and no times. Hardest question for the team: if the loop is automated, why was a hand-typed count allowed to go stale within hours?",
+     "fix": "Write the counts from decisions.json by script: 39 records, 33 decisions, 6 reviews, formats 21/17/1. Add created_at with time and kind to each index row. Derive the time window and the F5 kinds from those fields. Fail the build when a chapter number differs from the index. Add 'as of D-028' to any count in the plan that stays at 33.",
+     "severity": "P1",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A-02",
+     "item": "Open-data tier: decisions.json and the review files (merges C-2, M-04, B-03)",
+     "finding": "Seen: index rows carry private repository and ticket references (pequdev/bro#441 to #451). Titles name held material: D-020 'the owner's answers… The private lens' and D-021 with the intuition-record results. The plan's scrub names framing words in eight files and `use` fields. It does not name decisions.json or ticket links. Case for the status quo: the held tier is meant to be listed by name, so the existence of held files is not a leak. D-032 says the intuition summary numbers become claims. D-030 has a leak check and a scrub. Ticket numbers in a private repository expose no content. Parts of the lenses' claims are weak. 'Work-ledger is person-level' rests on the unsupported chapter sentence 'one account holds every ticket', and the plan says the ledger publishes derived fields. What stays: no named check covers decisions.json text, and the manifest 'why held' field could state the personal-safety reason. Assumption: the file bodies are not in this snapshot. Hardest question: does the owner want his own words in D-012 and D-020 published when he holds his own accounts back? Test: run the leak check on decisions.json before release.",
+     "fix": "Name decisions.json and the review files in the scrub list. Publish an allow-list per file: id, kind, created_at and a neutral title. Strip repository and ticket links to a bare number. Use a fixed vocabulary for 'why held': copyright, owner's account, private repository. The export must fail if a private ticket pattern or a held-file name appears in an open file. The owner signs off each file before it moves to open data.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A-03",
+     "item": "GitOps loop steps and hindsight: D-029 'from D-013 on', chapter 8 and F1 (merges C-4, C-5, M-02, B-05)",
+     "finding": "Seen: D-029 says every decision from D-013 on goes through MAGI and ACHIRAL. The index links a review to few decisions: D-014 (R-001), D-018 (R-002, R-003), D-019 (R-004), D-026 (inside R-005) and D-028 (author review). D-017, D-021, D-023, D-027 and D-029 to D-033 show none. Chapter 8 says each decision was 'written down with its reason before the work moved on'. It also says D-001 to D-007 were posted together, afterwards. F1 adds 'first judgement written before the model answers' and 'locked fields'. D-029's six steps do not list these. They come from the operator lens (D-025). Case for the status quo: a MAGI proposal need not be an R-record, so a missing R-link does not prove a missing step. The plan itself states the late posting of D-001 to D-007, the mixed formats and the lack of changed decisions (R-006). The chapter is candid in places. So the lenses show the step is unverifiable from the index, not that it was skipped. Some lens points are weak. The claim that ordering by comment time misorders D-001 to D-007 is not supported. They share one time. Hardest question: for D-031 to D-033, where is the MAGI proposal and the ACHIRAL attack?",
+     "fix": "Add `review` (R-id or none), `proposal` (where the model proposal sits) and `recorded_after` (true for D-001 to D-007) to each index row. Report 'applied to N of the decisions from D-013 on'. Replace 'covered every kind of decision' with the kinds that appear after D-013, with record numbers. Drop 'before the work moved on' for D-001 to D-007. Label F1's judgement and lock steps 'added in D-025'. Re-read D-032 and D-033 against their proposals before keeping R-006's 'no changed decision' line.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A-04",
+     "item": "Decision log held as GitHub comments, and the held intuition record behind F11, F12 and the 'prospective' claim (merges B-02, B-04, C-3, M-05)",
+     "finding": "Seen: decisions live in editable issue comments, and the index shows no comment id, updated_at or body hash. D-029 says nothing that counts lives outside Git. Case for the status quo: the rebuilt index corpus/decisions.json is in Git, and GitHub keeps timestamps. The claim is partly about wording. Fixing it is cheap. On the intuition record, two lens claims fail. First, '10 accounts' against D-021's '11 cases, 9 scored' is not a contradiction. Nine scored at D-021 plus I-10, scored on 19 Dec, makes 10. I-09 is due on 21 Dec. That leaves 1 unscored. The label only omits 'of 11'. Second, 'count prospective as 0' would change the plan's own definition, where the outcome was unknown when the prediction was written. D-032 holds the file privately, and F12 can be a counts-only unit chart with a table of counts. That satisfies D-031 without per-case rows. What holds: an outsider cannot check that I-10 was predicted before it was scored. A dated hash of the locked file would let them. Hardest question: what shows that the prediction text did not change after the outcome?",
+     "fix": "Store comment id, created_at, updated_at and sha256 of the body for each record in decisions.json. Fail 13_decisions.py if a published record's hash changes. Publish the dated sha256 of intuition-record.json now, before I-09 is due on 21 Dec, and again after each lock. Keep F12 as counts only and say so in the caption. Label F1 '10 of 11 scored, 1 prospective (I-10, scored early, no delay tested)'. Point it to F12, not F11.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A-05",
+     "item": "Chapter 8 sentences: '72 GitHub operations', 'one account holds every ticket', 'which exports to keep and which to derive', 'never from a profile of a person'",
+     "finding": "Seen: the index gives D-008 only the title 'programme setup on GitHub'. The plan does not state 72. Case for the status quo: record bodies are not in this snapshot. The 72 figure may sit in D-008's comment. The 'exports' sentence plausibly rests on D-015 and D-022. 'Never from a profile' paraphrases D-021 'scoring from sources only', which is in the Boundaries kind. 'One account' may come from R-006's weak-point note. So 'unsupported' is too strong. The sentences are unverifiable from this snapshot. Two defects are real and checkable: the F1 label cites F11 where the intuition record is F12, and the chapter says 'author' where the plan says 'owner'. Hardest question: where in the log can a reader find the 72?",
+     "fix": "Cite the comment or record id after each of the four sentences. Remove any sentence whose record does not contain it. Change F11 to F12 in the F1 label. Use 'owner' throughout. Chapter 9 should mark each claim that rests on a held file.",
+     "severity": "P3",
+     "outcome": "unresolved"
+    }
+   ]
+  },
+  {
+   "lens": "lilith",
+   "kind": "achiral",
+   "Pi": [
+    0.7,
+    0.1,
+    0.8,
+    1.0,
+    0.9,
+    1.0
+   ],
+   "findings": [
+    {
+     "id": "L-1",
+     "item": "Record count 33 vs 39 (C-1, M-01, B-01)",
+     "finding": "Three lenses report one defect. Chapter 8 and plan D-029 say 33 records (28 decisions, 5 reviews, formats 21/11/1). The index and the F5 caption give 39 (33 D + 6 R, formats 21/17/1). The same index was read three times, so this is one finding, not three confirmations. The lenses share a model. The 06:25–09:41 window, which cannot be checked without created_at times, is the same issue. The F1 label points at F11 where F12 is meant. It also says '10 accounts' where D-021 says '11 cases, 9 scored'. B-01 and M-03 both repeat the F1 slip. Count the whole group once. It is the top priority only once, not three times.",
+     "fix": "Keep M-01 as the single record. Merge C-1 and B-01 into it. Regenerate the counts and the time window from decisions.json. Add created_at with time and kind to each index row. Fail the build if a chapter number differs from the index. Fix the F1 label to F12 and reconcile 10, 11 and 9 in one sentence.",
+     "severity": "P1",
+     "outcome": "merged"
+    },
+    {
+     "id": "L-2",
+     "item": "decisions.json and review files in the open tier (C-2, M-04, B-03)",
+     "finding": "All three lenses make the same claim from the same evidence: index titles such as D-020 and D-021 and the private ticket pointers (pequdev/bro#441 to #451). Their point is that the scrub covers framing words in eight files and says nothing on decisions.json. The three versions add only wording differences. B-03 adds work-ledger as person-level data. That rests on the lens's own assumption, 'one account holds every ticket', and the plan does not say it. Treat that part as unresolved. Count the leak once.",
+     "fix": "Merge C-2 and B-03 (decisions part) into M-04. Name decisions.json and the review files in the scrub list. Publish only id, kind, date and a neutral title. Drop ticket links. Use a fixed vocabulary for the manifest's 'why held privately'. Check work-ledger.json separately for person-level fields.",
+     "severity": "P2",
+     "outcome": "merged"
+    },
+    {
+     "id": "L-3",
+     "item": "intuition-record.json held privately while F11 and F12 and the F1 label depend on it (C-3, M-05, B-04)",
+     "finding": "One issue counted three times: the chart table for F12 cannot be rebuilt from a held file. The I-10 early-scoring caveat appears in C-3 and M-05 alone and in the plan text. Those two also share the point about the prospective count. B-04 adds a distinct point: the manifest should hold both hashes, source and public edition. It also says to publish the dated hash before I-09 on 21 Dec. That is a separate fix and does not duplicate the others.",
+     "fix": "Merge C-3 and M-05 into B-04's claim. Publish a per-case derived table with no owner text: id, kind, prospective or retrospective, check date, scored date, hit or miss. Label I-10 'scored early, no delay tested'. Keep B-04's dual-hash and pre-21 Dec hash fix as its own action.",
+     "severity": "P2",
+     "outcome": "merged"
+    },
+    {
+     "id": "L-4",
+     "item": "Loop 'from D-013' read back, plus unsupported chapter sentences (C-4, C-5, M-02, M-03, B-05)",
+     "finding": "Five findings repeat one thing: only six reviews exist, most decisions after D-013 show no MAGI/ACHIRAL link, D-001 to D-007 were recorded after the fact, and F1 adds steps not in D-029. The unsupported sentences ('72 operations', 'one account holds every ticket', 'exports to keep') appear in C-5, M-03 and B-05. They are one list and should be counted once. The 'decisions changed' line in B-05 is a separate minor point. The ranking is inflated if these five are counted as five problems. It is two problems: a hindsight claim and a list of unsourced sentences.",
+     "fix": "Merge them into M-02 (hindsight) and M-03 (unsourced sentences). Add review and recorded-after-the-fact fields to the index. Report N of the decisions after D-013 that link a review. Cut or cite each unsourced sentence from its D-nnn record. Use 'owner' throughout.",
+     "severity": "P2",
+     "outcome": "merged"
+    },
+    {
+     "id": "L-5",
+     "item": "Decision comments are not hashed and can be edited (B-02)",
+     "finding": "Only B-02 makes this point. The index is rebuilt from GitHub comments, which can be edited. The index rows carry no comment id, updated_at or body hash. D-029 also says 'nothing that counts lives only in a chat'. The point differs from the others because it is about integrity, not counts or leaks. It is genuinely distinct. It has no corroboration from another lens. The shared model does not add any.",
+     "fix": "Add comment id, updated_at and body sha256 to each record in decisions.json. Make 13_decisions.py fail when a published record's hash changes. Name the failing check for each layer in the chapter table, or say that none exists.",
+     "severity": "P2",
+     "outcome": "upheld"
+    }
+   ]
+  }
+ ]
+}

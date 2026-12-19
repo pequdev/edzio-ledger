@@ -32,7 +32,7 @@ The consumer test drives the installed Chrome (`CHROME_CHANNEL` to pick another)
 Releases: tag `v<version>` (matching `package.json`) and the release workflow publishes `/v<version>/` and moves
 `/contract-<major>.json` on the `gh-pages` branch, served by GitHub Pages.
 
-Data: only claims the published reports already state. No private research data, no person-level data.
+Data: the claims the published reports state, and in `evidence/` the open editions of the research files with a manifest of every file by tier (open or held; [evidence/README.md](evidence/README.md)). No private research data, no person-level data. Open data is CC BY 4.0.
 
 Licence: [MIT](LICENSE). The EDZIO name, logo and header graphic (`docs/assets/`) are © 2026 pequ.dev, all rights
 reserved, and are not covered by the MIT licence.

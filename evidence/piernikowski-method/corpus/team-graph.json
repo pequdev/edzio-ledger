@@ -1,0 +1,191 @@
+{
+ "status": "synthetic: role-level nodes, declared capacities, no person and no inferred trait (D-014, § 10.4)",
+ "nodes": [
+  {
+   "role": "lead",
+   "kinds": [
+    "design",
+    "plan"
+   ],
+   "capacity": 4.0
+  },
+  {
+   "role": "design",
+   "kinds": [
+    "design"
+   ],
+   "capacity": 3.0
+  },
+  {
+   "role": "front-end",
+   "kinds": [
+    "fe"
+   ],
+   "capacity": 3.0
+  },
+  {
+   "role": "back-end",
+   "kinds": [
+    "be"
+   ],
+   "capacity": 3.0
+  },
+  {
+   "role": "model agent",
+   "kinds": [
+    "be",
+    "fe",
+    "plan"
+   ],
+   "capacity": 2.0
+  }
+ ],
+ "tickets": {
+  "per_sprint": 30,
+  "entropy": "Beta(2, 3)",
+  "kinds": [
+   "design",
+   "plan",
+   "fe",
+   "be"
+  ]
+ },
+ "seed": 4242,
+ "sprints": 2000,
+ "policies": {
+  "random": {
+   "overload": {
+    "mean": 1.19,
+    "p90": [
+     0.0,
+     2.8
+    ]
+   },
+   "hand_offs": {
+    "mean": 18.02,
+    "p90": [
+     14.0,
+     23.0
+    ]
+   },
+   "surprise": {
+    "mean": 2.99,
+    "p90": [
+     1.74,
+     4.68
+    ]
+   }
+  },
+  "round-robin": {
+   "overload": {
+    "mean": 0.53,
+    "p90": [
+     0.0,
+     1.34
+    ]
+   },
+   "hand_offs": {
+    "mean": 18.05,
+    "p90": [
+     14.0,
+     22.0
+    ]
+   },
+   "surprise": {
+    "mean": 2.33,
+    "p90": [
+     1.6,
+     3.23
+    ]
+   }
+  },
+  "kind-only": {
+   "overload": {
+    "mean": 0.78,
+    "p90": [
+     0.0,
+     1.82
+    ]
+   },
+   "hand_offs": {
+    "mean": 0.0,
+    "p90": [
+     0.0,
+     0.0
+    ]
+   },
+   "surprise": {
+    "mean": 0.78,
+    "p90": [
+     0.0,
+     1.82
+    ]
+   }
+  },
+  "kind-balanced": {
+   "overload": {
+    "mean": 0.83,
+    "p90": [
+     0.14,
+     1.75
+    ]
+   },
+   "hand_offs": {
+    "mean": 0.0,
+    "p90": [
+     0.0,
+     0.0
+    ]
+   },
+   "surprise": {
+    "mean": 0.83,
+    "p90": [
+     0.14,
+     1.75
+    ]
+   }
+  },
+  "matched": {
+   "overload": {
+    "mean": 0.17,
+    "p90": [
+     0.0,
+     1.01
+    ]
+   },
+   "hand_offs": {
+    "mean": 0.0,
+    "p90": [
+     0.0,
+     0.0
+    ]
+   },
+   "surprise": {
+    "mean": 0.17,
+    "p90": [
+     0.0,
+     1.01
+    ]
+   }
+  }
+ },
+ "overload_comparisons": {
+  "matched_vs_kind_only": {
+   "less": 0.895,
+   "equal": 0.087,
+   "greater": 0.018
+  },
+  "matched_vs_kind_balanced": {
+   "less": 0.969,
+   "equal": 0.021,
+   "greater": 0.01
+  }
+ },
+ "circularity": "matched routing places tickets by spare capacity, the quantity overload measures, so its win is a check that the code does what it says, not a finding (R-005)",
+ "reading": "hand-offs fall to 0 under kind-aware routing by construction, so they show nothing. The informative comparison is overload: routing by spare entropy capacity against routing by kind and ticket count, in this synthetic team. It shows the notation computes; it does not show that real teams behave this way. A validation study needs declared capacities agreed with members, ticket entropy recorded before work starts, and outcomes over several projects.",
+ "boundaries": [
+  "never inferred from text, voice, video or biometrics",
+  "never used for recruitment, pay, promotion or dismissal",
+  "named people need a legal review first (Annex III point 4)"
+ ]
+}

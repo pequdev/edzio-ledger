@@ -1,0 +1,120 @@
+{
+ "id": "programme-decalogue",
+ "title": "The Programme Decalogue: ten checks for running a complex IT programme when models act as operational actors (BRO-300)",
+ "scope": "Any IT programme with several teams, markets or regulators: a platform migration, a multi-market product, an enterprise portal, a design system. From a team of 3 to a multinational programme.",
+ "source": "The methodology ledger (D-018): the strongest property of each method family, plus the proposed method's evidence register (ACHERON whitepaper v17 § 11.3: a check without its input is UNKNOWN).",
+ "verdicts": {
+  "PASS": "the programme's own records show it",
+  "FAIL": "the records show the opposite, or the step is skipped",
+  "UNKNOWN": "no record was found; never read as PASS"
+ },
+ "note": "Verdicts are read from a programme's records (plans, tickets, decision logs), never from conversations or impressions. The lens checks a programme, never a person.",
+ "items": [
+  {
+   "id": "PD1",
+   "label": "Named decision owners",
+   "family": "F6",
+   "literature": [
+    "cooper-1990",
+    "parasuraman-sheridan-wickens-2000"
+   ],
+   "check": "every gate names the person who decides, the criteria, and what a model may not decide"
+  },
+  {
+   "id": "PD2",
+   "label": "Decision records",
+   "family": "F6, M",
+   "literature": [
+    "acheron-v17",
+    "kahneman-klein-2009"
+   ],
+   "check": "each decision is recorded with its author, time, reason, expected outcome and a date to check it; a revision is a new record"
+  },
+  {
+   "id": "PD3",
+   "label": "One versioned work system",
+   "family": "M",
+   "literature": [
+    "acheron-v17",
+    "kalliamvakou-2014-perils"
+   ],
+   "check": "tickets, documents, diagrams and decisions live in one versioned system and link to each other"
+  },
+  {
+   "id": "PD4",
+   "label": "Problem before solution",
+   "family": "F1",
+   "literature": [
+    "design-council-2005",
+    "torres-2021",
+    "cagan-2017"
+   ],
+   "check": "the problem, its users and the question are written down and agreed before a solution is built"
+  },
+  {
+   "id": "PD5",
+   "label": "Riskiest assumption tested",
+   "family": "F3",
+   "literature": [
+    "ries-2011",
+    "kohavi-2020",
+    "rodden-2010"
+   ],
+   "check": "the assumption that would sink the work is named and tested first, by experiment where traffic allows"
+  },
+  {
+   "id": "PD6",
+   "label": "Small batches by cost of delay",
+   "family": "F4, F2",
+   "literature": [
+    "reinertsen-2009",
+    "anderson-2010",
+    "scrum-guide-2020"
+   ],
+   "check": "work ships in small, time-boxed batches ordered by cost of delay, with a stated minimum release"
+  },
+  {
+   "id": "PD7",
+   "label": "Teams follow the dependencies",
+   "family": "F7",
+   "literature": [
+    "conway-1968",
+    "cataldo-2008",
+    "skelton-pais-2019"
+   ],
+   "check": "team and ticket boundaries match the technical and market dependencies, and the dependencies are recorded"
+  },
+  {
+   "id": "PD8",
+   "label": "Delivery measured on several dimensions",
+   "family": "F8",
+   "literature": [
+    "forsgren-2018",
+    "forsgren-2021-space"
+   ],
+   "check": "outcome measures are defined before the work (lead time, rework, decisions reversed, escaped defects), never one activity count"
+  },
+  {
+   "id": "PD9",
+   "label": "Model output checked before it counts",
+   "family": "M",
+   "literature": [
+    "lee-see-2004",
+    "dietvorst-2015",
+    "gilardi-2023-llm-annotation",
+    "acheron-v17"
+   ],
+   "check": "a model's output is checked by another lens, a test or a person before it counts, and same-model reviews are labelled as not independent"
+  },
+  {
+   "id": "PD10",
+   "label": "Rules are acceptance criteria",
+   "family": "N",
+   "literature": [
+    "eu-ai-act-2024-1689",
+    "wcag-22"
+   ],
+   "check": "accessibility, data-protection and AI rules are acceptance criteria from the first ticket, not a late audit"
+  }
+ ]
+}

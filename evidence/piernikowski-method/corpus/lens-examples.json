@@ -1,0 +1,215 @@
+{
+ "study": "piernikowski-method",
+ "generated_at": "2026-12-19",
+ "lens": "programme-decalogue",
+ "model": "sonnet, one reader; quotes checked verbatim against the plan",
+ "examples": {
+  "zalando-design-systems": {
+   "plan": "the zalando-design-systems study plan",
+   "verdicts": [
+    {
+     "id": "PD1",
+     "verdict": "UNKNOWN",
+     "quote": "The owner approves the PDFs and the email.",
+     "reason": "not shown in the plan; tickets and decision logs not read in v1. Model: The only gate names the owner but gives no criteria. It also doesn't say what a model may not decide. Other gates, such as ticket closure, have no named decider.",
+     "model_verdict": "FAIL"
+    },
+    {
+     "id": "PD2",
+     "verdict": "UNKNOWN",
+     "quote": "Decisions append, as design-system decision records.",
+     "reason": "(reason withheld: names the study's private framing)",
+     "model_verdict": "FAIL"
+    },
+    {
+     "id": "PD3",
+     "verdict": "PASS",
+     "quote": "Study folder: `tools/edzio/studies/zalando/`. Data: `data/research/zalando/`. PDFs: `data/research/zalando/documents/`. Branch: `research-zalando-design-systems`.",
+     "reason": "Tickets, data, PDFs and code are in one versioned repo, and tickets link to each other. Decisions and diagrams are not explicitly covered, so this is a weak pass."
+    },
+    {
+     "id": "PD4",
+     "verdict": "UNKNOWN",
+     "quote": "",
+     "reason": "(reason withheld: names the study's private framing)",
+     "model_verdict": "FAIL"
+    },
+    {
+     "id": "PD5",
+     "verdict": "UNKNOWN",
+     "quote": "First signals worth checking:",
+     "reason": "not shown in the plan; tickets and decision logs not read in v1. Model: It lists several signals to check. None is named as the assumption that would sink the work, and none is ordered or tested first.",
+     "model_verdict": "FAIL"
+    },
+    {
+     "id": "PD6",
+     "verdict": "UNKNOWN",
+     "quote": "Epic: the study, its ground rules and the toolkit additions",
+     "reason": "not shown in the plan; tickets and decision logs not read in v1. Model: The plan has no time-boxed batches, no ordering by cost of delay and no stated minimum release. The tickets are scoped by topic.",
+     "model_verdict": "FAIL"
+    },
+    {
+     "id": "PD7",
+     "verdict": "PASS",
+     "quote": "Depends on",
+     "reason": "The ticket table records dependencies between tickets. Each ticket maps to a distinct body of work: matrix, ecosystem, surfaces, benchmark and synthesis. A solo study makes team boundaries moot."
+    },
+    {
+     "id": "PD8",
+     "verdict": "UNKNOWN",
+     "quote": "The EDZIO suite passes with the coverage gate, including golden reruns of the new steps.",
+     "reason": "not shown in the plan; tickets and decision logs not read in v1. Model: The done-when criteria are pass/fail gates. No outcome measures such as lead time, rework, reversed decisions or escaped defects are defined for the programme.",
+     "model_verdict": "FAIL"
+    },
+    {
+     "id": "PD9",
+     "verdict": "UNKNOWN",
+     "quote": "Every number in the PDFs passes the claims guard: from the study data or the reference matrix's pointers.",
+     "reason": "not shown in the plan; tickets and decision logs not read in v1. Model: The claims guard is a test, and the owner approves the output. But hexad lenses and agent reviewers are used, and the plan never labels same-model reviews as not independent.",
+     "model_verdict": "FAIL"
+    },
+    {
+     "id": "PD10",
+     "verdict": "UNKNOWN",
+     "quote": "§ 10.8: no person-level data.",
+     "reason": "not shown in the plan; tickets and decision logs not read in v1. Model: This is a data rule, but it isn't an acceptance criterion on tickets. Accessibility and AI rules appear only as audit subjects for Zalando's surfaces. The done-when list has no accessibility, data-protection or AI criteria for the study's own outputs.",
+     "model_verdict": "FAIL"
+    }
+   ]
+  },
+  "enterprise-mobile-portals": {
+   "plan": "the enterprise-mobile-portals study plan",
+   "verdicts": [
+    {
+     "id": "PD1",
+     "verdict": "UNKNOWN",
+     "quote": "",
+     "reason": "The plan names no gates, decision owners, criteria, or limits on what a model may decide."
+    },
+    {
+     "id": "PD2",
+     "verdict": "UNKNOWN",
+     "quote": "",
+     "reason": "No decision records with author, time, reason, expected outcome and check date are described. Corrections appear in the plan text, but not as records."
+    },
+    {
+     "id": "PD3",
+     "verdict": "PASS",
+     "quote": "Epic #420 (BRO-279). Branch `a private branch` (bro, `data`; engine PRs in `pequdev/edzio`).",
+     "reason": "Tickets (BRO-), a branch and engine PRs are in versioned repos and cross-referenced. The plan doesn't say that documents and decisions live there too, so this is a partial pass."
+    },
+    {
+     "id": "PD4",
+     "verdict": "PASS",
+     "quote": "What does an enterprise admin actually do in each provider's portal, and what do the public pages promise?",
+     "reason": "The plan has a written question section with the user (enterprise admin) and the buyer. It does not show that the question was agreed before the build, but the problem is written down."
+    },
+    {
+     "id": "PD5",
+     "verdict": "UNKNOWN",
+     "quote": "",
+     "reason": "No riskiest assumption is named or tested first."
+    },
+    {
+     "id": "PD6",
+     "verdict": "UNKNOWN",
+     "quote": "",
+     "reason": "The plan has waves, but no small time-boxed batches, cost-of-delay ordering or minimum release."
+    },
+    {
+     "id": "PD7",
+     "verdict": "UNKNOWN",
+     "quote": "",
+     "reason": "No team or ticket boundaries tied to recorded dependencies are described."
+    },
+    {
+     "id": "PD8",
+     "verdict": "UNKNOWN",
+     "quote": "",
+     "reason": "No outcome measures such as lead time, rework, reversed decisions or escaped defects are defined."
+    },
+    {
+     "id": "PD9",
+     "verdict": "PASS",
+     "quote": "Model reviews (MAGI, the persona panel) are recorded as model work, never as people.",
+     "reason": "Model reviews are labelled as model work. The plan also has a stored capture and a test that reproduces v1's numbers, which is a check by test."
+    },
+    {
+     "id": "PD10",
+     "verdict": "UNKNOWN",
+     "quote": "",
+     "reason": "Accessibility is studied as a subject (BRO-290), but the plan doesn't make accessibility, data-protection or AI rules acceptance criteria from the first ticket."
+    }
+   ]
+  },
+  "piernikowski-method": {
+   "plan": "the piernikowski-method study plan",
+   "verdicts": [
+    {
+     "id": "PD1",
+     "verdict": "PASS",
+     "quote": "The review is a packet for the human, never applied automatically.",
+     "reason": "The owner decides at every gate. Findings are graded P1 to P3 as criteria. Models may not apply anything. The owner is named by role, not by personal name."
+    },
+    {
+     "id": "PD2",
+     "verdict": "PASS",
+     "quote": "The first judgement is never edited; a revision is a new record (§ 10.8).",
+     "reason": "Records hold id, date, owner's words, reason, author, expected outcome and a check date. Revisions are new records."
+    },
+    {
+     "id": "PD3",
+     "verdict": "PASS",
+     "quote": "GitHub is the work system: tickets, plans, documents, diagrams, assets and the decision log. No Google Docs.",
+     "reason": "One versioned system. Sub-issues and blocked-by links connect the items."
+    },
+    {
+     "id": "PD4",
+     "verdict": "UNKNOWN",
+     "quote": "How do you manage IT projects and the people who build them (developers, designers, researchers) effectively when models are capable enough to act as operational actors, not only as tools?",
+     "reason": "not shown in the plan; tickets and decision logs not read in v1. Model: The question is written down. The plan names no problem users, and it records no agreement on the problem before building. Premises are still \"under discussion\", and the GitHub thesis starts from a solution.",
+     "model_verdict": "FAIL"
+    },
+    {
+     "id": "PD5",
+     "verdict": "UNKNOWN",
+     "quote": "Premises, checked before we build on them",
+     "reason": "not shown in the plan; tickets and decision logs not read in v1. Model: Premises are listed but still ungraded. The plan names no single riskiest assumption and tests none first. The refutation rule covers only the GitHub thesis.",
+     "model_verdict": "FAIL"
+    },
+    {
+     "id": "PD6",
+     "verdict": "UNKNOWN",
+     "quote": "Minimum release (D-014, R-001 item 1). By Monday 16:00 these ship:",
+     "reason": "not shown in the plan; tickets and decision logs not read in v1. Model: There are time-boxed sessions and a minimum release. Order follows dependencies and the schedule, not cost of delay.",
+     "model_verdict": "FAIL"
+    },
+    {
+     "id": "PD7",
+     "verdict": "PASS",
+     "quote": "The critical path is in the tickets, not in a separate chart",
+     "reason": "A blocked-by table records the dependencies between epics. Ticket boundaries follow them."
+    },
+    {
+     "id": "PD8",
+     "verdict": "PASS",
+     "quote": "rework, meaning reopened or reverted work;",
+     "reason": "Several outcome measures are defined before the work: lead time, rework, decisions reversed, escaped defects and review time."
+    },
+    {
+     "id": "PD9",
+     "verdict": "PASS",
+     "quote": "Each review file states its model, and model reviews are never presented as human or independent review.",
+     "reason": "Same-model reviews are labelled. Gates are marked mechanical, same-model or human. A human reviewer outside the programme reads the publication before release."
+    },
+    {
+     "id": "PD10",
+     "verdict": "UNKNOWN",
+     "quote": "Quality gates (fact check, MAGI and ACHIRAL, stylometry, a11y) may get smaller, but none is dropped to meet the date.",
+     "reason": "not shown in the plan; tickets and decision logs not read in v1. Model: Accessibility is a late gate that may shrink. Data-protection and AI rules appear as team-graph boundaries. None is an acceptance criterion from the first ticket.",
+     "model_verdict": "FAIL"
+    }
+   ]
+  }
+ }
+}
