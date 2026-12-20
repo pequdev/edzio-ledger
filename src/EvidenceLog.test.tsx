@@ -4,6 +4,7 @@ import { cleanup, fireEvent, render, screen, within } from '@testing-library/rea
 import real from '../evidence/manifest.json';
 import { violations } from './axe';
 import { defaultBaseUrl, EvidenceLog } from './EvidenceLog';
+import { strings } from './strings';
 import type { EvidenceManifest } from './types';
 
 afterEach(() => {
@@ -69,6 +70,15 @@ describe('EvidenceLog', () => {
     expect(screen.getByRole('heading', { name: 'Rejestr dowodów' })).toBeTruthy();
     expect(screen.getByLabelText('Dostęp')).toBeTruthy();
     expect(await violations(container)).toEqual([]);
+  });
+
+  test('Polish kinds and held reasons, every one the manifest uses (BRO-311)', () => {
+    render(<EvidenceLog manifest={manifest} locale="pl" baseUrl={BASE} />);
+    const pl = strings.pl.evidence;
+    for (const k of new Set(manifest.entries.map((e) => e.kind))) expect(pl.kinds[k]).toBeTruthy();
+    for (const r of new Set(held.map((e) => e.reason ?? ''))) expect(pl.reasons[r]).toBeTruthy();
+    expect(screen.getAllByText('rysunek').length).toBe(manifest.entries.filter((e) => e.kind === 'figure').length);
+    expect(screen.queryByText('working file in a private repository')).toBeNull();
   });
 
   test('links point at the release tag, or main in development', () => {

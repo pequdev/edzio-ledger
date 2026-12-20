@@ -157,13 +157,15 @@ export function EvidenceLog({ manifest, locale, study, baseUrl, onEvent }: Evide
                       {te.tiers[e.tier]}
                     </span>
                   </td>
-                  <td data-label={te.kind}>{e.kind}</td>
+                  <td data-label={te.kind}>{te.kinds[e.kind] ?? e.kind}</td>
                   <td data-label={te.rows}>{e.rows == null ? '' : formatCount(e.rows, locale)}</td>
                   <td data-label={te.size}>{size(e.bytes, locale)}</td>
                   <td data-label={te.hash}>
                     <code className="edzio-evidence__hash">{e.sha256.slice(0, 12)}</code>
                   </td>
-                  <td data-label={te.terms}>{e.tier === 'open' ? te.licence(e.licence ?? '') : e.reason}</td>
+                  <td data-label={te.terms}>
+                    {e.tier === 'open' ? te.licence(e.licence ?? '') : (te.reasons[e.reason ?? ''] ?? e.reason)}
+                  </td>
                 </tr>
               ))}
             </tbody>

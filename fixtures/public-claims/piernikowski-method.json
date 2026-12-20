@@ -1,6 +1,6 @@
 {
   "study": "piernikowski-method",
-  "generated_at": "2026-12-20T07:32:02+00:00",
+  "generated_at": "2026-12-20T10:08:39+00:00",
   "publication": {
     "url": "https://pequ.dev/publications/the-piernikowski-method/",
     "pdf": "the-piernikowski-method.pdf"
@@ -14,8 +14,8 @@
       "id": "piernikowski-method:case-studies",
       "study": "piernikowski-method",
       "check": "timeline",
-      "claim": "24 dated case studies and publications, 44 graded sources, 657 GitHub tickets planned with models and 60 logged decisions and reviews.",
-      "quote": "24 dated case studies and publications, 44 graded sources, 657 GitHub tickets planned with models and 60 logged decisions and reviews.",
+      "claim": "24 dated case studies and publications, 44 graded sources, 657 GitHub tickets planned with models and 62 logged decisions and reviews.",
+      "quote": "24 dated case studies and publications, 44 graded sources, 657 GitHub tickets planned with models and 62 logged decisions and reviews.",
       "value": 24,
       "unit": "case studies and publications",
       "source": {
@@ -168,9 +168,9 @@
       "id": "piernikowski-method:records",
       "study": "piernikowski-method",
       "check": "decision-log",
-      "claim": "Of the 60 records, 53 were posted on one working day, 19 Dec 2026, between 06:25 and 17:32 UTC; the other seven followed on 20 Dec, with editions 2 and 3, the Polish edition and the Mermaid figures (index rebuilt at release).",
-      "quote": "Of the 60 records, 53 were posted on one working day, 19 Dec 2026, between 06:25 and 17:32 UTC; the other seven followed on 20 Dec, with editions 2 and 3, the Polish edition and the Mermaid figures (index rebuilt at release).",
-      "value": 60,
+      "claim": "Of the 62 records, 53 were posted on one working day, 19 Dec 2026, between 06:25 and 17:32 UTC; the other nine followed on 20 Dec, with editions 2 to 4, the Polish edition and the Mermaid figures (index rebuilt at release).",
+      "quote": "Of the 62 records, 53 were posted on one working day, 19 Dec 2026, between 06:25 and 17:32 UTC; the other nine followed on 20 Dec, with editions 2 to 4, the Polish edition and the Mermaid figures (index rebuilt at release).",
+      "value": 62,
       "unit": "records",
       "source": {
         "url": "https://pequ.dev/publications/the-piernikowski-method/",
@@ -181,8 +181,8 @@
         {
           "file": "corpus/decisions.json",
           "path": "records",
-          "sha256": "85d712c701506f6cbb059212922f742267d099194dc8cc059495ecd40e7ecdc5",
-          "count": 60
+          "sha256": "9d3fea9273e81e747b7da077e22f83347a448296d39f1f346d5ed74b17a12f03",
+          "count": 62
         }
       ]
     },
@@ -190,9 +190,9 @@
       "id": "piernikowski-method:reviews",
       "study": "piernikowski-method",
       "check": "decision-log",
-      "claim": "Bar chart of 60 logged records by kind: review 19, method 12, record 10, input 10, scope 6, boundary 3.",
-      "quote": "Bar chart of 60 logged records by kind: review 19, method 12, record 10, input 10, scope 6, boundary 3.",
-      "value": 19,
+      "claim": "Bar chart of 62 logged records by kind: review 20, method 13, record 10, input 10, scope 6, boundary 3.",
+      "quote": "Bar chart of 62 logged records by kind: review 20, method 13, record 10, input 10, scope 6, boundary 3.",
+      "value": 20,
       "unit": "reviews",
       "source": {
         "url": "https://pequ.dev/publications/the-piernikowski-method/",
@@ -203,8 +203,8 @@
         {
           "file": "corpus/decisions.json",
           "path": "records",
-          "sha256": "85d712c701506f6cbb059212922f742267d099194dc8cc059495ecd40e7ecdc5",
-          "count": 60
+          "sha256": "9d3fea9273e81e747b7da077e22f83347a448296d39f1f346d5ed74b17a12f03",
+          "count": 62
         }
       ]
     },

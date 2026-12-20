@@ -28,7 +28,7 @@
    "kind": "chart",
    "title": "Decisions and reviews by kind",
    "image": "data/research/piernikowski-method/figures/F5.png",
-   "caption": "Bar chart of 60 logged records by kind: review 19, method 12, record 10, input 10, scope 6, boundary 3",
+   "caption": "Bar chart of 62 logged records by kind: review 20, method 13, record 10, input 10, scope 6, boundary 3",
    "label": "counts of logged records; the kind tag is the author's",
    "table": {
     "columns": [
@@ -38,11 +38,11 @@
     "rows": [
      [
       "review",
-      "19"
+      "20"
      ],
      [
       "method",
-      "12"
+      "13"
      ],
      [
       "record",
@@ -467,6 +467,606 @@
     ]
    },
    "source": "corpus/intuition-record.json (derived fields only, D-035)"
+  },
+  {
+   "id": "F6",
+   "alt": "Timeline of case studies, publications and the work system, with a gap from 2019 to 2021",
+   "kind": "chart",
+   "title": "Twenty years in lanes",
+   "image": "data/research/piernikowski-method/figures/F6.png",
+   "caption": "18 case studies by year, the 6 publications of December 2026 and the work system, GitHub from 2024-09; no case study from 2019 to 2021",
+   "label": "dates from the timeline; no model estimate",
+   "table": {
+    "columns": [
+     "Work",
+     "Kind",
+     "From",
+     "To"
+    ],
+    "rows": [
+     [
+      "PEQU.dsg",
+      "case-study",
+      "2006",
+      "2011"
+     ],
+     [
+      "Rocket Internet",
+      "case-study",
+      "2010",
+      "2012"
+     ],
+     [
+      "Zalora",
+      "case-study",
+      "2010",
+      "2012"
+     ],
+     [
+      "Amerano",
+      "case-study",
+      "2011",
+      "2012"
+     ],
+     [
+      "DropGifts",
+      "case-study",
+      "2011",
+      "2012"
+     ],
+     [
+      "Ścigacz",
+      "case-study",
+      "2011",
+      "2011"
+     ],
+     [
+      "Lazada",
+      "case-study",
+      "2012",
+      "2012"
+     ],
+     [
+      "nu3",
+      "case-study",
+      "2012",
+      "2013"
+     ],
+     [
+      "Kiveda",
+      "case-study",
+      "2013",
+      "2013"
+     ],
+     [
+      "Delivery Hero",
+      "case-study",
+      "2014",
+      "2015"
+     ],
+     [
+      "ZenMate",
+      "case-study",
+      "2014",
+      "2014"
+     ],
+     [
+      "Siroop",
+      "case-study",
+      "2016",
+      "2018"
+     ],
+     [
+      "Spool",
+      "case-study",
+      "2022",
+      "2023"
+     ],
+     [
+      "KASU",
+      "case-study",
+      "2024",
+      "2024"
+     ],
+     [
+      "TVA",
+      "case-study",
+      "2025",
+      "2025"
+     ],
+     [
+      "ACHERON",
+      "case-study",
+      "2026",
+      "2026"
+     ],
+     [
+      "EDZIO",
+      "case-study",
+      "2026",
+      "2026"
+     ],
+     [
+      "assistant prototype",
+      "case-study",
+      "2026",
+      "2026"
+     ],
+     [
+      "study, 2026-12-01",
+      "publication",
+      "2026",
+      "2026-12-01"
+     ],
+     [
+      "study, 2026-12-04",
+      "publication",
+      "2026",
+      "2026-12-04"
+     ],
+     [
+      "study, 2026-12-04",
+      "publication",
+      "2026",
+      "2026-12-04"
+     ],
+     [
+      "study, 2026-12-05",
+      "publication",
+      "2026",
+      "2026-12-05"
+     ],
+     [
+      "study, 2026-12-12",
+      "publication",
+      "2026",
+      "2026-12-12"
+     ],
+     [
+      "study, 2026-12-15",
+      "publication",
+      "2026",
+      "2026-12-15"
+     ]
+    ]
+   },
+   "source": "corpus/timeline.json, corpus/work-ledger.json (first ticket per repository)"
+  },
+  {
+   "id": "F8",
+   "alt": "Dot matrix of ten Decalogue checks on three study plans, PASS or UNKNOWN",
+   "kind": "chart",
+   "title": "The Programme Decalogue on three plans",
+   "image": "data/research/piernikowski-method/figures/F8.png",
+   "caption": "Dot matrix of the ten checks on three study plans: 2, 3 and 6 PASS; the model said FAIL 12 times, read as UNKNOWN because only plans were read",
+   "label": "same-model reading of plans, one reader",
+   "table": {
+    "columns": [
+     "Check",
+     "Zalando design systems",
+     "Enterprise mobile portals",
+     "This study"
+    ],
+    "rows": [
+     [
+      "PD1 Named decision owners",
+      "UNKNOWN (model: FAIL)",
+      "UNKNOWN",
+      "PASS"
+     ],
+     [
+      "PD2 Decision records",
+      "UNKNOWN (model: FAIL)",
+      "UNKNOWN",
+      "PASS"
+     ],
+     [
+      "PD3 One versioned work system",
+      "PASS",
+      "PASS",
+      "PASS"
+     ],
+     [
+      "PD4 Problem before solution",
+      "UNKNOWN (model: FAIL)",
+      "PASS",
+      "UNKNOWN (model: FAIL)"
+     ],
+     [
+      "PD5 Riskiest assumption tested",
+      "UNKNOWN (model: FAIL)",
+      "UNKNOWN",
+      "UNKNOWN (model: FAIL)"
+     ],
+     [
+      "PD6 Small batches by cost of delay",
+      "UNKNOWN (model: FAIL)",
+      "UNKNOWN",
+      "UNKNOWN (model: FAIL)"
+     ],
+     [
+      "PD7 Teams follow the dependencies",
+      "PASS",
+      "UNKNOWN",
+      "PASS"
+     ],
+     [
+      "PD8 Delivery measured on several dimensions",
+      "UNKNOWN (model: FAIL)",
+      "UNKNOWN",
+      "PASS"
+     ],
+     [
+      "PD9 Model output checked before it counts",
+      "UNKNOWN (model: FAIL)",
+      "PASS",
+      "PASS"
+     ],
+     [
+      "PD10 Rules are acceptance criteria",
+      "UNKNOWN (model: FAIL)",
+      "UNKNOWN",
+      "UNKNOWN (model: FAIL)"
+     ]
+    ]
+   },
+   "source": "corpus/lens-examples.json (verdict, model_verdict), data/publications.json (check names)"
+  },
+  {
+   "id": "F10",
+   "alt": "Bar charts of agent API time against keystroke estimates, for 72 operations and per tool",
+   "kind": "chart",
+   "title": "The measured case",
+   "image": "data/research/piernikowski-method/figures/F10.png",
+   "caption": "72 operations: 317 seconds of agent API time against a keystroke estimate of 875; per tool, GitHub's 5 tasks take 43.8 seconds by the same estimate",
+   "label": "agent time measured (D-008); hand times keystroke-level estimates",
+   "table": {
+    "columns": [
+     "Side or tool",
+     "Seconds",
+     "Basis"
+    ],
+    "rows": [
+     [
+      "agent, measured",
+      "317",
+      "72 operations"
+     ],
+     [
+      "person, estimate",
+      "875",
+      "72 operations"
+     ],
+     [
+      "GitHub",
+      "43.8",
+      "5 of 5 tasks"
+     ],
+     [
+      "GitLab",
+      "30.6",
+      "3 of 5 tasks"
+     ],
+     [
+      "Jira with Confluence",
+      "54.0",
+      "5 of 5 tasks"
+     ],
+     [
+      "Notion",
+      "13.5",
+      "2 of 5 tasks"
+     ],
+     [
+      "Google Workspace",
+      "4.0",
+      "1 of 5 tasks"
+     ]
+    ]
+   },
+   "source": "corpus/work-ledger.json (measured_case), corpus/github-matrix.json (inputs.klm, klm_operators)"
+  },
+  {
+   "id": "F15",
+   "alt": "Three bar charts of AI crawler requests to the site: by crawler, by target and by answer",
+   "kind": "chart",
+   "title": "AI crawlers on the site",
+   "image": "data/research/piernikowski-method/figures/F15.png",
+   "caption": "1,940 sampled requests from 8 AI crawlers in 29 days, most for hashed assets; 120 asked for the Markdown copies, 1410 answered 200",
+   "label": "Cloudflare sampled counts; no model estimate",
+   "table": {
+    "columns": [
+     "Crawler, kind or answer",
+     "Requests"
+    ],
+    "rows": [
+     [
+      "OpenAI / GPTBot",
+      "990"
+     ],
+     [
+      "OpenAI / OAI-SearchBot",
+      "310"
+     ],
+     [
+      "Anthropic / ClaudeBot",
+      "250"
+     ],
+     [
+      "Anthropic / Claude-User",
+      "210"
+     ],
+     [
+      "Meta / meta-externalagent",
+      "80"
+     ],
+     [
+      "Anthropic / Claude-SearchBot",
+      "60"
+     ],
+     [
+      "OpenAI / ChatGPT-User",
+      "30"
+     ],
+     [
+      "Perplexity / PerplexityBot",
+      "10"
+     ],
+     [
+      "asset (image, script)",
+      "950"
+     ],
+     [
+      "crawl policy (robots.txt)",
+      "300"
+     ],
+     [
+      "page",
+      "290"
+     ],
+     [
+      "secret-file probe",
+      "210"
+     ],
+     [
+      "Markdown copy",
+      "120"
+     ],
+     [
+      "data JSON",
+      "40"
+     ],
+     [
+      "llms.txt",
+      "20"
+     ],
+     [
+      "PDF",
+      "10"
+     ],
+     [
+      "200 OK",
+      "1410"
+     ],
+     [
+      "404 not found",
+      "250"
+     ],
+     [
+      "403 refused",
+      "160"
+     ],
+     [
+      "301 moved",
+      "120"
+     ]
+    ]
+   },
+   "source": "corpus/crawl-summary.json"
+  },
+  {
+   "id": "F16",
+   "alt": "Heat map of five tools' scores by weight set and GitHub's unknowns, with large-team values",
+   "kind": "chart",
+   "title": "The GitHub matrix by scale and weight set",
+   "image": "data/research/piernikowski-method/figures/F16.png",
+   "caption": "Heat map of the pre-registered matrix: GitHub is first in every column when its unknowns are at best, and in one or none when they are at worst",
+   "label": "vendor pages read on the date; k1 keystroke counts are same-model estimates from written procedures, not timed runs; unknowns scored both ways",
+   "table": {
+    "columns": [
+     "Scale",
+     "Bound",
+     "Weights",
+     "GitHub",
+     "GitLab",
+     "Jira with Confluence",
+     "Notion",
+     "Google Workspace"
+    ],
+    "rows": [
+     [
+      "1 to 3",
+      "unknowns at best",
+      "Equal",
+      "6.0",
+      "4.6",
+      "2.3",
+      "1.8",
+      "1.2"
+     ],
+     [
+      "1 to 3",
+      "unknowns at best",
+      "Start-up",
+      "8.5",
+      "4.6",
+      "2.1",
+      "1.5",
+      "1.5"
+     ],
+     [
+      "1 to 3",
+      "unknowns at best",
+      "Enterprise",
+      "9.5",
+      "8.6",
+      "4.2",
+      "2.6",
+      "1.1"
+     ],
+     [
+      "1 to 3",
+      "unknowns at worst",
+      "Equal",
+      "4.9",
+      "4.8",
+      "3.1",
+      "5.0",
+      "5.2"
+     ],
+     [
+      "1 to 3",
+      "unknowns at worst",
+      "Start-up",
+      "7.8",
+      "5.1",
+      "2.7",
+      "7.0",
+      "6.0"
+     ],
+     [
+      "1 to 3",
+      "unknowns at worst",
+      "Enterprise",
+      "6.4",
+      "8.8",
+      "6.0",
+      "8.0",
+      "9.1"
+     ],
+     [
+      "10 to 50",
+      "unknowns at best",
+      "Equal",
+      "6.0",
+      "4.6",
+      "2.3",
+      "1.8",
+      "1.2"
+     ],
+     [
+      "10 to 50",
+      "unknowns at best",
+      "Start-up",
+      "8.5",
+      "4.6",
+      "2.1",
+      "1.5",
+      "1.5"
+     ],
+     [
+      "10 to 50",
+      "unknowns at best",
+      "Enterprise",
+      "9.5",
+      "8.6",
+      "4.2",
+      "2.6",
+      "1.1"
+     ],
+     [
+      "10 to 50",
+      "unknowns at worst",
+      "Equal",
+      "4.9",
+      "4.8",
+      "3.1",
+      "5.0",
+      "5.2"
+     ],
+     [
+      "10 to 50",
+      "unknowns at worst",
+      "Start-up",
+      "7.8",
+      "5.1",
+      "2.7",
+      "7.0",
+      "6.0"
+     ],
+     [
+      "10 to 50",
+      "unknowns at worst",
+      "Enterprise",
+      "6.4",
+      "8.8",
+      "6.0",
+      "8.0",
+      "9.1"
+     ],
+     [
+      "1,000+",
+      "unknowns at best",
+      "Equal",
+      "6.0",
+      "4.6",
+      "2.3",
+      "1.8",
+      "1.0"
+     ],
+     [
+      "1,000+",
+      "unknowns at best",
+      "Start-up",
+      "8.5",
+      "4.6",
+      "2.1",
+      "1.5",
+      "1.0"
+     ],
+     [
+      "1,000+",
+      "unknowns at best",
+      "Enterprise",
+      "9.5",
+      "8.6",
+      "4.2",
+      "2.6",
+      "1.0"
+     ],
+     [
+      "1,000+",
+      "unknowns at worst",
+      "Equal",
+      "4.9",
+      "4.8",
+      "3.1",
+      "5.0",
+      "6.0"
+     ],
+     [
+      "1,000+",
+      "unknowns at worst",
+      "Start-up",
+      "7.8",
+      "5.1",
+      "2.7",
+      "7.0",
+      "8.5"
+     ],
+     [
+      "1,000+",
+      "unknowns at worst",
+      "Enterprise",
+      "6.4",
+      "8.8",
+      "6.0",
+      "8.0",
+      "9.5"
+     ]
+    ]
+   },
+   "source": "corpus/github-matrix.json"
   }
  ]
 }

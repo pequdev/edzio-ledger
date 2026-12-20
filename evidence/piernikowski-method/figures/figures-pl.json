@@ -31,7 +31,7 @@
    "kind": "chart",
    "title": "Decyzje i przeglądy według rodzaju",
    "image": "data/research/piernikowski-method/figures/F5-pl.png",
-   "caption": "Wykres słupkowy 60 zapisów według rodzaju: przegląd 19, metoda 12, zapis 10, dane wejściowe 10, zakres 6, granica 3",
+   "caption": "Wykres słupkowy 62 zapisy według rodzaju: przegląd 20, metoda 13, zapis 10, dane wejściowe 10, zakres 6, granica 3",
    "label": "liczby zapisów — rodzaj nadał autor",
    "table": {
     "columns": [
@@ -41,11 +41,11 @@
     "rows": [
      [
       "przegląd",
-      "19"
+      "20"
      ],
      [
       "metoda",
-      "12"
+      "13"
      ],
      [
       "zapis",
@@ -470,6 +470,606 @@
     ]
    },
    "source": "corpus/intuition-record.json (derived fields only, D-035)"
+  },
+  {
+   "id": "F6",
+   "alt": "Oś czasu case studies, publikacji i systemu pracy z luką w latach 2019–2021",
+   "kind": "chart",
+   "title": "Dwadzieścia lat w torach",
+   "image": "data/research/piernikowski-method/figures/F6-pl.png",
+   "caption": "18 case studies według lat, 6 publikacji z grudnia 2026 i system pracy, GitHub od 2024-09. Brak case study w latach 2019–2021",
+   "label": "daty z osi czasu — bez szacunku modelu",
+   "table": {
+    "columns": [
+     "Praca",
+     "Rodzaj",
+     "Od",
+     "Do"
+    ],
+    "rows": [
+     [
+      "PEQU.dsg",
+      "case study",
+      "2006",
+      "2011"
+     ],
+     [
+      "Rocket Internet",
+      "case study",
+      "2010",
+      "2012"
+     ],
+     [
+      "Zalora",
+      "case study",
+      "2010",
+      "2012"
+     ],
+     [
+      "Amerano",
+      "case study",
+      "2011",
+      "2012"
+     ],
+     [
+      "DropGifts",
+      "case study",
+      "2011",
+      "2012"
+     ],
+     [
+      "Ścigacz",
+      "case study",
+      "2011",
+      "2011"
+     ],
+     [
+      "Lazada",
+      "case study",
+      "2012",
+      "2012"
+     ],
+     [
+      "nu3",
+      "case study",
+      "2012",
+      "2013"
+     ],
+     [
+      "Kiveda",
+      "case study",
+      "2013",
+      "2013"
+     ],
+     [
+      "Delivery Hero",
+      "case study",
+      "2014",
+      "2015"
+     ],
+     [
+      "ZenMate",
+      "case study",
+      "2014",
+      "2014"
+     ],
+     [
+      "Siroop",
+      "case study",
+      "2016",
+      "2018"
+     ],
+     [
+      "Spool",
+      "case study",
+      "2022",
+      "2023"
+     ],
+     [
+      "KASU",
+      "case study",
+      "2024",
+      "2024"
+     ],
+     [
+      "TVA",
+      "case study",
+      "2025",
+      "2025"
+     ],
+     [
+      "ACHERON",
+      "case study",
+      "2026",
+      "2026"
+     ],
+     [
+      "EDZIO",
+      "case study",
+      "2026",
+      "2026"
+     ],
+     [
+      "prototyp asystenta",
+      "case study",
+      "2026",
+      "2026"
+     ],
+     [
+      "badanie, 2026-12-01",
+      "publikacja",
+      "2026",
+      "2026-12-01"
+     ],
+     [
+      "badanie, 2026-12-04",
+      "publikacja",
+      "2026",
+      "2026-12-04"
+     ],
+     [
+      "badanie, 2026-12-04",
+      "publikacja",
+      "2026",
+      "2026-12-04"
+     ],
+     [
+      "badanie, 2026-12-05",
+      "publikacja",
+      "2026",
+      "2026-12-05"
+     ],
+     [
+      "badanie, 2026-12-12",
+      "publikacja",
+      "2026",
+      "2026-12-12"
+     ],
+     [
+      "badanie, 2026-12-15",
+      "publikacja",
+      "2026",
+      "2026-12-15"
+     ]
+    ]
+   },
+   "source": "corpus/timeline.json, corpus/work-ledger.json (first ticket per repository)"
+  },
+  {
+   "id": "F8",
+   "alt": "Macierz kropek dziesięciu testów Dekalogu na trzech planach badań, PASS albo UNKNOWN",
+   "kind": "chart",
+   "title": "Dekalog programu na trzech planach",
+   "image": "data/research/piernikowski-method/figures/F8-pl.png",
+   "caption": "Macierz kropek dziesięciu testów na trzech planach badań: 2, 3 i 6 PASS. Model ocenił FAIL 12 razy — to UNKNOWN, bo czytano tylko plany",
+   "label": "odczyt planów przez jeden model, jeden czytelnik",
+   "table": {
+    "columns": [
+     "Test",
+     "Zalando design systems",
+     "Enterprise mobile portals",
+     "To badanie"
+    ],
+    "rows": [
+     [
+      "PD1 Nazwani właściciele decyzji",
+      "UNKNOWN (model: FAIL)",
+      "UNKNOWN",
+      "PASS"
+     ],
+     [
+      "PD2 Zapisy decyzji",
+      "UNKNOWN (model: FAIL)",
+      "UNKNOWN",
+      "PASS"
+     ],
+     [
+      "PD3 Jeden wersjonowany system pracy",
+      "PASS",
+      "PASS",
+      "PASS"
+     ],
+     [
+      "PD4 Problem przed rozwiązaniem",
+      "UNKNOWN (model: FAIL)",
+      "PASS",
+      "UNKNOWN (model: FAIL)"
+     ],
+     [
+      "PD5 Najbardziej ryzykowne założenie sprawdzone",
+      "UNKNOWN (model: FAIL)",
+      "UNKNOWN",
+      "UNKNOWN (model: FAIL)"
+     ],
+     [
+      "PD6 Małe partie według kosztu opóźnienia",
+      "UNKNOWN (model: FAIL)",
+      "UNKNOWN",
+      "UNKNOWN (model: FAIL)"
+     ],
+     [
+      "PD7 Zespoły idą za zależnościami",
+      "PASS",
+      "UNKNOWN",
+      "PASS"
+     ],
+     [
+      "PD8 Dostarczanie mierzone w kilku wymiarach",
+      "UNKNOWN (model: FAIL)",
+      "UNKNOWN",
+      "PASS"
+     ],
+     [
+      "PD9 Wynik modelu sprawdzony, zanim się liczy",
+      "UNKNOWN (model: FAIL)",
+      "PASS",
+      "PASS"
+     ],
+     [
+      "PD10 Przepisy jako kryteria akceptacji",
+      "UNKNOWN (model: FAIL)",
+      "UNKNOWN",
+      "UNKNOWN (model: FAIL)"
+     ]
+    ]
+   },
+   "source": "corpus/lens-examples.json (verdict, model_verdict), data/publications.json (check names)"
+  },
+  {
+   "id": "F10",
+   "alt": "Wykresy słupkowe czasu API agenta wobec szacunków naciśnięć, dla 72 operacji i na narzędzie",
+   "kind": "chart",
+   "title": "Przypadek zmierzony",
+   "image": "data/research/piernikowski-method/figures/F10-pl.png",
+   "caption": "72 operacje: 317 sekund API agenta wobec szacunku 875. Na narzędzie 5 zadań GitHuba zajmuje 43,8 sekundy w tym samym szacunku",
+   "label": "czas agenta zmierzony (D-008) — czasy ręczne to szacunki naciśnięć klawiszy",
+   "table": {
+    "columns": [
+     "Strona albo narzędzie",
+     "Sekundy",
+     "Podstawa"
+    ],
+    "rows": [
+     [
+      "agent, pomiar",
+      "317",
+      "72 operacje"
+     ],
+     [
+      "człowiek, szacunek",
+      "875",
+      "72 operacje"
+     ],
+     [
+      "GitHub",
+      "43,8",
+      "5 z 5 zadań"
+     ],
+     [
+      "GitLab",
+      "30,6",
+      "3 z 5 zadań"
+     ],
+     [
+      "Jira z Confluence",
+      "54,0",
+      "5 z 5 zadań"
+     ],
+     [
+      "Notion",
+      "13,5",
+      "2 z 5 zadań"
+     ],
+     [
+      "Google Workspace",
+      "4,0",
+      "1 z 5 zadań"
+     ]
+    ]
+   },
+   "source": "corpus/work-ledger.json (measured_case), corpus/github-matrix.json (inputs.klm, klm_operators)"
+  },
+  {
+   "id": "F15",
+   "alt": "Trzy wykresy słupkowe zapytań crawlerów AI do strony: według crawlera, celu i odpowiedzi",
+   "kind": "chart",
+   "title": "Crawlery AI na stronie",
+   "image": "data/research/piernikowski-method/figures/F15-pl.png",
+   "caption": "1940 próbkowanych zapytań od 8 crawlerów AI w 29 dni, najwięcej o zasoby. 120 o kopie w Markdown, 1410 z odpowiedzią 200",
+   "label": "próbkowane liczby Cloudflare — bez szacunku modelu",
+   "table": {
+    "columns": [
+     "Crawler, rodzaj albo odpowiedź",
+     "Zapytania"
+    ],
+    "rows": [
+     [
+      "OpenAI / GPTBot",
+      "990"
+     ],
+     [
+      "OpenAI / OAI-SearchBot",
+      "310"
+     ],
+     [
+      "Anthropic / ClaudeBot",
+      "250"
+     ],
+     [
+      "Anthropic / Claude-User",
+      "210"
+     ],
+     [
+      "Meta / meta-externalagent",
+      "80"
+     ],
+     [
+      "Anthropic / Claude-SearchBot",
+      "60"
+     ],
+     [
+      "OpenAI / ChatGPT-User",
+      "30"
+     ],
+     [
+      "Perplexity / PerplexityBot",
+      "10"
+     ],
+     [
+      "zasób (obraz, skrypt)",
+      "950"
+     ],
+     [
+      "zasady (robots.txt)",
+      "300"
+     ],
+     [
+      "strona",
+      "290"
+     ],
+     [
+      "próba pliku z sekretami",
+      "210"
+     ],
+     [
+      "kopia Markdown",
+      "120"
+     ],
+     [
+      "dane JSON",
+      "40"
+     ],
+     [
+      "llms.txt",
+      "20"
+     ],
+     [
+      "PDF",
+      "10"
+     ],
+     [
+      "200 OK",
+      "1410"
+     ],
+     [
+      "404 nie znaleziono",
+      "250"
+     ],
+     [
+      "403 odmowa",
+      "160"
+     ],
+     [
+      "301 przeniesiono",
+      "120"
+     ]
+    ]
+   },
+   "source": "corpus/crawl-summary.json"
+  },
+  {
+   "id": "F16",
+   "alt": "Mapa cieplna ocen pięciu narzędzi według wag i niewiadomych GitHuba, z wartościami dla dużych zespołów",
+   "kind": "chart",
+   "title": "Macierz GitHuba według skali i zestawu wag",
+   "image": "data/research/piernikowski-method/figures/F16-pl.png",
+   "caption": "Mapa cieplna zarejestrowanej z góry macierzy: GitHub jest pierwszy w każdej kolumnie, gdy jego niewiadome są w najlepszym razie, i w jednej albo żadnej w najgorszym",
+   "label": "strony dostawców czytane w dniu odczytu — liczby naciśnięć to szacunki jednego modelu, niewiadome oceniane w obie strony",
+   "table": {
+    "columns": [
+     "Skala",
+     "Granica",
+     "Wagi",
+     "GitHub",
+     "GitLab",
+     "Jira z Confluence",
+     "Notion",
+     "Google Workspace"
+    ],
+    "rows": [
+     [
+      "1–3",
+      "niewiadome najlepiej",
+      "Równe",
+      "6,0",
+      "4,6",
+      "2,3",
+      "1,8",
+      "1,2"
+     ],
+     [
+      "1–3",
+      "niewiadome najlepiej",
+      "Start-up",
+      "8,5",
+      "4,6",
+      "2,1",
+      "1,5",
+      "1,5"
+     ],
+     [
+      "1–3",
+      "niewiadome najlepiej",
+      "Enterprise",
+      "9,5",
+      "8,6",
+      "4,2",
+      "2,6",
+      "1,1"
+     ],
+     [
+      "1–3",
+      "niewiadome najgorzej",
+      "Równe",
+      "4,9",
+      "4,8",
+      "3,1",
+      "5,0",
+      "5,2"
+     ],
+     [
+      "1–3",
+      "niewiadome najgorzej",
+      "Start-up",
+      "7,8",
+      "5,1",
+      "2,7",
+      "7,0",
+      "6,0"
+     ],
+     [
+      "1–3",
+      "niewiadome najgorzej",
+      "Enterprise",
+      "6,4",
+      "8,8",
+      "6,0",
+      "8,0",
+      "9,1"
+     ],
+     [
+      "10–50",
+      "niewiadome najlepiej",
+      "Równe",
+      "6,0",
+      "4,6",
+      "2,3",
+      "1,8",
+      "1,2"
+     ],
+     [
+      "10–50",
+      "niewiadome najlepiej",
+      "Start-up",
+      "8,5",
+      "4,6",
+      "2,1",
+      "1,5",
+      "1,5"
+     ],
+     [
+      "10–50",
+      "niewiadome najlepiej",
+      "Enterprise",
+      "9,5",
+      "8,6",
+      "4,2",
+      "2,6",
+      "1,1"
+     ],
+     [
+      "10–50",
+      "niewiadome najgorzej",
+      "Równe",
+      "4,9",
+      "4,8",
+      "3,1",
+      "5,0",
+      "5,2"
+     ],
+     [
+      "10–50",
+      "niewiadome najgorzej",
+      "Start-up",
+      "7,8",
+      "5,1",
+      "2,7",
+      "7,0",
+      "6,0"
+     ],
+     [
+      "10–50",
+      "niewiadome najgorzej",
+      "Enterprise",
+      "6,4",
+      "8,8",
+      "6,0",
+      "8,0",
+      "9,1"
+     ],
+     [
+      "1000+",
+      "niewiadome najlepiej",
+      "Równe",
+      "6,0",
+      "4,6",
+      "2,3",
+      "1,8",
+      "1,0"
+     ],
+     [
+      "1000+",
+      "niewiadome najlepiej",
+      "Start-up",
+      "8,5",
+      "4,6",
+      "2,1",
+      "1,5",
+      "1,0"
+     ],
+     [
+      "1000+",
+      "niewiadome najlepiej",
+      "Enterprise",
+      "9,5",
+      "8,6",
+      "4,2",
+      "2,6",
+      "1,0"
+     ],
+     [
+      "1000+",
+      "niewiadome najgorzej",
+      "Równe",
+      "4,9",
+      "4,8",
+      "3,1",
+      "5,0",
+      "6,0"
+     ],
+     [
+      "1000+",
+      "niewiadome najgorzej",
+      "Start-up",
+      "7,8",
+      "5,1",
+      "2,7",
+      "7,0",
+      "8,5"
+     ],
+     [
+      "1000+",
+      "niewiadome najgorzej",
+      "Enterprise",
+      "6,4",
+      "8,8",
+      "6,0",
+      "8,0",
+      "9,5"
+     ]
+    ]
+   },
+   "source": "corpus/github-matrix.json"
   }
  ]
 }
