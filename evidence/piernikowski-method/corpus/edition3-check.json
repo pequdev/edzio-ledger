@@ -69,17 +69,17 @@
   {
    "check": "chapter 8 en: record counts",
    "pass": true,
-   "detail": "60 records: 41 decisions and 19 reviews"
+   "detail": "62 records: 42 decisions and 20 reviews"
   },
   {
    "check": "chapter 8 pl: record counts",
    "pass": true,
-   "detail": "60 zapisów: 41 decyzji i 19 przeglądów"
+   "detail": "62 zapisy: 42 decyzje i 20 przeglądów"
   },
   {
    "check": "page en: record counts",
    "pass": true,
-   "detail": "60 records: 41 decisions and 19 reviews"
+   "detail": "62 records: 42 decisions and 20 reviews"
   },
   {
    "check": "page pl: record counts",
@@ -89,12 +89,12 @@
   {
    "check": "F5 en: caption in the draft, table equals the index tags",
    "pass": true,
-   "detail": "Bar chart of 60 logged records by kind: review 19, method 12, record 10, input 10, scope 6"
+   "detail": "Bar chart of 62 logged records by kind: review 20, method 13, record 10, input 10, scope 6"
   },
   {
    "check": "F5 pl: caption in the draft, table equals the index tags",
    "pass": true,
-   "detail": "Wykres słupkowy 60 zapisów według rodzaju: przegląd 19, metoda 12, zapis 10, dane wejściow"
+   "detail": "Wykres słupkowy 62 zapisy według rodzaju: przegląd 20, metoda 13, zapis 10, dane wejściowe"
   },
   {
    "check": "chapter 8 en: record formats",
@@ -119,7 +119,7 @@
   {
    "check": "chapter 8: records by day",
    "pass": true,
-   "detail": "{'2026-12-19': 53, '2026-12-20': 7}"
+   "detail": "{'2026-12-19': 53, '2026-12-20': 9}"
   },
   {
    "check": "no edition-2 count left",

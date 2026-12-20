@@ -1,6 +1,6 @@
 {
  "generated_from": "gh issue comments of the programme issues (D-029)",
- "order_note": "53 records fall on 2026-12-19, 7 records fall on 2026-12-20; created_at is the GitHub comment time, which orders them within the day (a record posted later than the decision it records shows the posting time)",
+ "order_note": "53 records fall on 2026-12-19, 9 records fall on 2026-12-20; created_at is the GitHub comment time, which orders them within the day (a record posted later than the decision it records shows the posting time)",
  "formats": {
   "heading": [
    "D-017",
@@ -26,6 +26,7 @@
    "D-039",
    "D-040",
    "D-041",
+   "D-042",
    "R-005",
    "R-006",
    "R-007",
@@ -39,7 +40,8 @@
    "R-015",
    "R-016",
    "R-017",
-   "R-019"
+   "R-019",
+   "R-020"
   ],
   "inside D-040": [
    "R-018"
@@ -647,6 +649,20 @@
    "body_sha256": "87657c02ba15a45d1093c96bf7e271077d6e2e2a0ba3db048595f352fa5faefe"
   },
   {
+   "id": "D-042",
+   "kind": "decision",
+   "tag": "method",
+   "title": "data charts and Polish manifest terms published as edition 4 (20 Dec 2026)",
+   "date": "2026-12-20",
+   "created_at": "2026-12-20T10:02:16Z",
+   "issue": "pequdev/bro#455",
+   "url": "https://github.com/pequdev/bro/issues/455#issuecomment-7884659006",
+   "format": "heading",
+   "comment_id": "IC_kwDOHwkHDs8AAAAB1fZZPg",
+   "edited": false,
+   "body_sha256": "4473ff1ccad6e4fbbd1e42abe5a0401bbef3b2766180a99a786bd4e51e87b4cf"
+  },
+  {
    "id": "R-001",
    "kind": "review",
    "tag": "review",
@@ -911,6 +927,20 @@
    "comment_id": "IC_kwDOHwkHDs8AAAAB1ddQDg",
    "edited": false,
    "body_sha256": "87de107f2f03c4a93a1e12a5846ae92db64fad61176a0e1e947223134a7db80f"
+  },
+  {
+   "id": "R-020",
+   "kind": "review",
+   "tag": "review",
+   "title": "edition 4 chart check",
+   "date": "2026-12-20",
+   "created_at": "2026-12-20T10:03:41Z",
+   "issue": "pequdev/bro#455",
+   "url": "https://github.com/pequdev/bro/issues/455#issuecomment-7884678192",
+   "format": "heading",
+   "comment_id": "IC_kwDOHwkHDs8AAAAB1fakMA",
+   "edited": false,
+   "body_sha256": "772fcf299274988df8f6ac7cb4a9d9cacd7c39f6bf4f8c28657fc6cd72c6b2f3"
   }
  ]
 }

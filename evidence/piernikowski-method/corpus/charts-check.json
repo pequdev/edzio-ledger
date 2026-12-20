@@ -1,0 +1,132 @@
+{
+ "id": "R-020",
+ "label": "mechanical",
+ "ticket": "BRO-310 (#455)",
+ "date": "2026-12-20",
+ "decision": "D-042",
+ "scope": "edition 4: the five data charts against their corpus files, the figure blocks in both drafts, the page gallery, the Polish register, image widths and the index",
+ "checks": [
+  {
+   "check": "en F6: block matches figures.json and sits in chapter 2",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "en F8: block matches figures.json and sits in chapter 3",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "en F10: block matches figures.json and sits in chapter 5",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "en F15: block matches figures.json and sits in chapter 7",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "en F16: block matches figures.json and sits in chapter 5",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "pl F6: block matches figures-pl.json and sits in chapter 2",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "pl F8: block matches figures-pl.json and sits in chapter 3",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "pl F10: block matches figures-pl.json and sits in chapter 5",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "pl F15: block matches figures-pl.json and sits in chapter 7",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "pl F16: block matches figures-pl.json and sits in chapter 5",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "every chart image 1800 px wide (9 in at 200 dpi)",
+   "pass": true,
+   "detail": "{'F6': 1800, 'F6-pl': 1800, 'F8': 1800, 'F8-pl': 1800, 'F10': 1800, 'F10-pl': 1800, 'F15': 1800, 'F15-pl': 1800, 'F16': 1800, 'F16-pl': 1800}"
+  },
+  {
+   "check": "page gallery: five charts, identical images, alt from the figure files",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F6: one row per timeline item, the gap from the timeline, steps from the ledger rows",
+   "pass": true,
+   "detail": "{'bro': '2024-09-16', 'tva': '2025-12-21', 'acheron': '2026-03-18'}"
+  },
+  {
+   "check": "F8: PASS per plan and the model's FAIL count from lens-examples, as chapter 3 states them",
+   "pass": true,
+   "detail": "[2, 3, 6], 12"
+  },
+  {
+   "check": "F10: measured case from work-ledger, per-tool estimate from the matrix inputs",
+   "pass": true,
+   "detail": "{'github': 43.8, 'gitlab': 30.6, 'jira-confluence': 54.0, 'notion': 13.5, 'google-workspace': 4.0}"
+  },
+  {
+   "check": "F10 en: GitHub and Jira estimates as chapter 5 states them",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F10 pl: GitHub and Jira estimates as chapter 5 states them",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F15: crawler, kind and answer panels each sum to the sampled total in crawl-summary",
+   "pass": true,
+   "detail": "1940"
+  },
+  {
+   "check": "F16: 18 rows from github-matrix; GitHub first in every column at best, in one or none at worst",
+   "pass": true,
+   "detail": "{('S', 'favourable'): 3, ('S', 'adverse'): 1, ('M', 'favourable'): 3, ('M', 'adverse'): 1, ('L', 'favourable'): 3, ('L', 'adverse'): 0}"
+  },
+  {
+   "check": "F16: GitHub's lead row reads the matrix's margins (positive where GitHub is first)",
+   "pass": true,
+   "detail": "[1.435, 3.869, 0.935, -0.292, 0.835, -2.689]"
+  },
+  {
+   "check": "Polish fields: no semicolons, no decimal point in a number",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "Polish F10: 72 in the nominative is „72 operacje”",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "no banned word in the charts or the gallery (the prototype is named by its kind)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "the index holds D-042 and R-020",
+   "pass": true,
+   "detail": ""
+  }
+ ],
+ "passed": 24,
+ "total": 24
+}

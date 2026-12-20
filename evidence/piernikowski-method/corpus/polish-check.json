@@ -99,12 +99,12 @@
   {
    "check": "every picture is the Polish render",
    "pass": true,
-   "detail": "F7-pl.png, F9-pl.png, F11-pl.png, F12-pl.png, F14-pl.png, F5-pl.png"
+   "detail": "F6-pl.png, F8-pl.png, F7-pl.png, F10-pl.png, F16-pl.png, F9-pl.png, F11-pl.png, F12-pl.png, F14-pl.png, F15-pl.png, F5-pl.png"
   },
   {
    "check": "as many figures as the English",
    "pass": true,
-   "detail": "pl 12, en 12"
+   "detail": "pl 17, en 17"
   },
   {
    "check": "no banned word",
