@@ -1,0 +1,137 @@
+{
+ "id": "R-019",
+ "label": "mechanical",
+ "ticket": "BRO-310 (#455)",
+ "date": "2026-12-20",
+ "decision": "D-041",
+ "scope": "edition 3: Table 6.1 and the sweep text against model-run.json, record counts, F5, formats and chapter 12 against the rebuilt decisions.json, in both editions and on the page",
+ "checks": [
+  {
+   "check": "Table 6.1 en: regularity median range and swing",
+   "pass": true,
+   "detail": "0.255 to 0.530 | 0.275"
+  },
+  {
+   "check": "Table 6.1 en: retro_discount median range and swing",
+   "pass": true,
+   "detail": "0.423 to 0.439 | 0.016"
+  },
+  {
+   "check": "Table 6.1 en: prior median range and swing",
+   "pass": true,
+   "detail": "0.342 to 0.492 | 0.150"
+  },
+  {
+   "check": "Table 6.1 en: feedback_proxy median range and swing",
+   "pass": true,
+   "detail": "0.342 to 0.433 | 0.091"
+  },
+  {
+   "check": "Table 6.1 en: practice_cap median range and swing",
+   "pass": true,
+   "detail": "0.386 to 0.433 | 0.047"
+  },
+  {
+   "check": "sweep paragraph en: grid, shares, band ends and draws",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "Table 6.1 pl: regularity median range and swing",
+   "pass": true,
+   "detail": "0,255–0,530 | 0,275"
+  },
+  {
+   "check": "Table 6.1 pl: retro_discount median range and swing",
+   "pass": true,
+   "detail": "0,423–0,439 | 0,016"
+  },
+  {
+   "check": "Table 6.1 pl: prior median range and swing",
+   "pass": true,
+   "detail": "0,342–0,492 | 0,150"
+  },
+  {
+   "check": "Table 6.1 pl: feedback_proxy median range and swing",
+   "pass": true,
+   "detail": "0,342–0,433 | 0,091"
+  },
+  {
+   "check": "Table 6.1 pl: practice_cap median range and swing",
+   "pass": true,
+   "detail": "0,386–0,433 | 0,047"
+  },
+  {
+   "check": "sweep paragraph pl: grid, shares, band ends and draws",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "chapter 8 en: record counts",
+   "pass": true,
+   "detail": "60 records: 41 decisions and 19 reviews"
+  },
+  {
+   "check": "chapter 8 pl: record counts",
+   "pass": true,
+   "detail": "60 zapisów: 41 decyzji i 19 przeglądów"
+  },
+  {
+   "check": "page en: record counts",
+   "pass": true,
+   "detail": "60 records: 41 decisions and 19 reviews"
+  },
+  {
+   "check": "page pl: record counts",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F5 en: caption in the draft, table equals the index tags",
+   "pass": true,
+   "detail": "Bar chart of 60 logged records by kind: review 19, method 12, record 10, input 10, scope 6"
+  },
+  {
+   "check": "F5 pl: caption in the draft, table equals the index tags",
+   "pass": true,
+   "detail": "Wykres słupkowy 60 zapisów według rodzaju: przegląd 19, metoda 12, zapis 10, dane wejściow"
+  },
+  {
+   "check": "chapter 8 en: record formats",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "chapter 8 pl: record formats",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "chapter 12 en: a row for every review in the index",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "chapter 12 pl: a row for every review in the index",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "chapter 8: records by day",
+   "pass": true,
+   "detail": "{'2026-12-19': 53, '2026-12-20': 7}"
+  },
+  {
+   "check": "no edition-2 count left",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "no banned word",
+   "pass": true,
+   "detail": ""
+  }
+ ],
+ "passed": 25,
+ "total": 25
+}

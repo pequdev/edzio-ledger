@@ -1,0 +1,117 @@
+{
+ "id": "R-017",
+ "label": "mechanical",
+ "ticket": "BRO-310 (#455)",
+ "date": "2026-12-20",
+ "decision": "D-039",
+ "scope": "the Polish edition (draft-pl.md) against the English edition 2 (draft.md) and figures-pl.json",
+ "checks": [
+  {
+   "check": "same chapters in both editions",
+   "pass": true,
+   "detail": "en ['0', '1', '10', '11', '12', '2', '3', '4', '5', '6', '7', '8', '9'], pl ['0', '1', '10', '11', '12', '2', '3', '4', '5', '6', '7', '8', '9']"
+  },
+  {
+   "check": "chapter 0: every English number is in the Polish",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "chapter 1: every English number is in the Polish",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "chapter 2: every English number is in the Polish",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "chapter 3: every English number is in the Polish",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "chapter 4: every English number is in the Polish",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "chapter 5: every English number is in the Polish",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "chapter 6: every English number is in the Polish",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "chapter 7: every English number is in the Polish",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "chapter 8: every English number is in the Polish",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "chapter 9: every English number is in the Polish",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "chapter 10: every English number is in the Polish",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "chapter 11: every English number is in the Polish",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "chapter 12: every English number is in the Polish",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "no semicolon in Polish prose",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "check": "no straight double quote in Polish prose",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "check": "no spaced hyphen as a connector",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "figure titles, captions and labels are figures-pl.json's",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "every picture is the Polish render",
+   "pass": true,
+   "detail": "F7-pl.png, F9-pl.png, F11-pl.png, F12-pl.png, F14-pl.png, F5-pl.png"
+  },
+  {
+   "check": "as many figures as the English",
+   "pass": true,
+   "detail": "pl 12, en 12"
+  },
+  {
+   "check": "no banned word",
+   "pass": true,
+   "detail": ""
+  }
+ ],
+ "passed": 21,
+ "total": 21
+}
