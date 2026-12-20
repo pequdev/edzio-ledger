@@ -30,6 +30,7 @@ describe('public claims contract', () => {
   test('the real export is in fixtures, one file per public study', () => {
     expect(fixtures.map((f) => f.file).sort()).toEqual([
       '1global.json',
+      'euro.json',
       'federation.json',
       'piernikowski-method.json',
       's3.json',
@@ -38,6 +39,7 @@ describe('public claims contract', () => {
     ]);
     expect(Object.keys(typed).sort()).toEqual([
       '_1global',
+      'euro',
       'federation',
       'piernikowskiMethod',
       's3',

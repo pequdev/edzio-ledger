@@ -1,0 +1,607 @@
+{
+  "study": "euro",
+  "generated_at": "2026-12-20T05:14:00+00:00",
+  "publication": {
+    "url": "https://pequ.dev/publications/rtv-euro-agd/",
+    "pdf": "gdzie-kupujacy-sie-wahaja.pdf"
+  },
+  "reviewed": {
+    "by": "owner",
+    "at": "2026-12-20"
+  },
+  "items": [
+    {
+      "id": "euro:me-revenue",
+      "study": "euro",
+      "check": "mediaexpert",
+      "claim": "Media Expert's revenue is PLN 21.5 bn.",
+      "quote": "Media Expert ma 21,5 mld zł przychodów i rośnie o 17%.",
+      "value": 21.5,
+      "unit": "mld zł",
+      "source": {
+        "url": "https://pequ.dev/publications/rtv-euro-agd/",
+        "captured": "2026-12-01T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "competitors.json",
+          "path": "items[site=mediaexpert].attributes.revenue_pln_bn.value",
+          "sha256": "bb509efcf36a6e194b910c28879170dcb6a81cf61c2f939979c97f8c80892080",
+          "value": 21.54
+        }
+      ]
+    },
+    {
+      "id": "euro:me-growth",
+      "study": "euro",
+      "check": "mediaexpert",
+      "claim": "Media Expert's revenue grows by 17%.",
+      "quote": "Media Expert ma 21,5 mld zł przychodów i rośnie o 17%.",
+      "value": 17,
+      "unit": "%",
+      "source": {
+        "url": "https://pequ.dev/publications/rtv-euro-agd/",
+        "captured": "2026-12-01T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "competitors.json",
+          "path": "items[site=mediaexpert].attributes.revenue_growth.value",
+          "sha256": "bb509efcf36a6e194b910c28879170dcb6a81cf61c2f939979c97f8c80892080",
+          "value": 0.172
+        }
+      ]
+    },
+    {
+      "id": "euro:euro-revenue",
+      "study": "euro",
+      "check": "euro",
+      "claim": "Euro's revenue is PLN 10.9 bn.",
+      "quote": "Euro ma 10,9 mld zł i traci 2,6%.",
+      "value": 10.9,
+      "unit": "mld zł",
+      "source": {
+        "url": "https://pequ.dev/publications/rtv-euro-agd/",
+        "captured": "2026-12-01T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "competitors.json",
+          "path": "items[site=euro].attributes.revenue_pln_bn.value",
+          "sha256": "bb509efcf36a6e194b910c28879170dcb6a81cf61c2f939979c97f8c80892080",
+          "value": 10.91
+        }
+      ]
+    },
+    {
+      "id": "euro:euro-decline",
+      "study": "euro",
+      "check": "euro",
+      "claim": "Euro's revenue falls by 2.6%.",
+      "quote": "Euro ma 10,9 mld zł i traci 2,6%.",
+      "value": 2.6,
+      "unit": "%",
+      "source": {
+        "url": "https://pequ.dev/publications/rtv-euro-agd/",
+        "captured": "2026-12-01T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "competitors.json",
+          "path": "items[site=euro].attributes.revenue_growth.value",
+          "sha256": "bb509efcf36a6e194b910c28879170dcb6a81cf61c2f939979c97f8c80892080",
+          "value": -0.026
+        }
+      ]
+    },
+    {
+      "id": "euro:euro-app-ratings",
+      "study": "euro",
+      "check": "euro",
+      "claim": "The Euro app, live since October 2026, has 140 ratings.",
+      "quote": "Aplikacja Euro działa od października 2026. Ma 140 ocen.",
+      "value": 140,
+      "unit": "ratings",
+      "source": {
+        "url": "https://pequ.dev/publications/rtv-euro-agd/",
+        "captured": "2026-12-01T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "competitors.json",
+          "path": "items[site=euro].attributes",
+          "sha256": "bb509efcf36a6e194b910c28879170dcb6a81cf61c2f939979c97f8c80892080",
+          "count": 28
+        }
+      ]
+    },
+    {
+      "id": "euro:me-app-ratings",
+      "study": "euro",
+      "check": "mediaexpert",
+      "claim": "Media Expert's app has 122,992 ratings.",
+      "quote": "Ma 140 ocen. Media Expert ma ich 122 992.",
+      "value": 122992,
+      "unit": "ratings",
+      "source": {
+        "url": "https://pequ.dev/publications/rtv-euro-agd/",
+        "captured": "2026-12-01T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "competitors.json",
+          "path": "items[site=mediaexpert].attributes",
+          "sha256": "bb509efcf36a6e194b910c28879170dcb6a81cf61c2f939979c97f8c80892080",
+          "count": 28
+        }
+      ]
+    },
+    {
+      "id": "euro:post-purchase-loss",
+      "study": "euro",
+      "check": "euro",
+      "claim": "After the purchase, 61% of simulated shoppers get lost (a simulation, not a measurement).",
+      "quote": "Po zakupie gubi się 61% symulowanych osób.",
+      "value": 61,
+      "unit": "%",
+      "source": {
+        "url": "https://pequ.dev/publications/rtv-euro-agd/",
+        "captured": "2026-12-01T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "hypotheses.json",
+          "path": "items[id=HY2].evidence[0].ref",
+          "sha256": "ee44d2227cf90b6a287cc4d136da4c26df39bc0d0a135533fb8045269b79eaec"
+        }
+      ]
+    },
+    {
+      "id": "euro:hy1-p",
+      "study": "euro",
+      "check": "euro",
+      "claim": "Hypothesis HY1, Choosing on the list is the biggest barrier for large appliances: estimated probability 0.71.",
+      "quote": "HY1 (0.71) — Wybór na liście (filtry, wymiary) to największa bariera dużego AGD.",
+      "value": 0.71,
+      "unit": "probability",
+      "source": {
+        "url": "https://pequ.dev/publications/rtv-euro-agd/",
+        "captured": "2026-12-01T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "hypotheses.json",
+          "path": "items[id=HY1].probability",
+          "sha256": "ee44d2227cf90b6a287cc4d136da4c26df39bc0d0a135533fb8045269b79eaec",
+          "value": 0.7059
+        }
+      ]
+    },
+    {
+      "id": "euro:hy2-p",
+      "study": "euro",
+      "check": "euro",
+      "claim": "Hypothesis HY2, Post-purchase self-service is missing: estimated probability 0.59.",
+      "quote": "HY2 (0.59) — Po zakupie brakuje samoobsługi (status, termin, reklamacja).",
+      "value": 0.59,
+      "unit": "probability",
+      "source": {
+        "url": "https://pequ.dev/publications/rtv-euro-agd/",
+        "captured": "2026-12-01T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "hypotheses.json",
+          "path": "items[id=HY2].probability",
+          "sha256": "ee44d2227cf90b6a287cc4d136da4c26df39bc0d0a135533fb8045269b79eaec",
+          "value": 0.5928
+        }
+      ]
+    },
+    {
+      "id": "euro:hy3-p",
+      "study": "euro",
+      "check": "euro",
+      "claim": "Hypothesis HY3, The code price erodes trust at the cart: estimated probability 0.47.",
+      "quote": "HY3 (0.47) — Cena z kodem budzi nieufność przy koszyku.",
+      "value": 0.47,
+      "unit": "probability",
+      "source": {
+        "url": "https://pequ.dev/publications/rtv-euro-agd/",
+        "captured": "2026-12-01T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "hypotheses.json",
+          "path": "items[id=HY3].probability",
+          "sha256": "ee44d2227cf90b6a287cc4d136da4c26df39bc0d0a135533fb8045269b79eaec",
+          "value": 0.4687
+        }
+      ]
+    },
+    {
+      "id": "euro:hy4-p",
+      "study": "euro",
+      "check": "euro",
+      "claim": "Hypothesis HY4, The new app needs entry points from the web: estimated probability 0.79.",
+      "quote": "HY4 (0.79) — Nowa aplikacja potrzebuje wejść z webu, by zbudować bazę.",
+      "value": 0.79,
+      "unit": "probability",
+      "source": {
+        "url": "https://pequ.dev/publications/rtv-euro-agd/",
+        "captured": "2026-12-01T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "hypotheses.json",
+          "path": "items[id=HY4].probability",
+          "sha256": "ee44d2227cf90b6a287cc4d136da4c26df39bc0d0a135533fb8045269b79eaec",
+          "value": 0.7895
+        }
+      ]
+    },
+    {
+      "id": "euro:o1-ice",
+      "study": "euro",
+      "check": "euro",
+      "claim": "Opportunity 1, Accessible templates: <main>, button names: ICE 8.3 (an estimate).",
+      "quote": "Szablony dostępne: <main>, nazwy przycisków 8.3 naprawić teraz 99%",
+      "value": 8.3,
+      "unit": "ICE",
+      "source": {
+        "url": "https://pequ.dev/publications/rtv-euro-agd/",
+        "captured": "2026-12-01T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "opportunities.json",
+          "path": "items[id=O1].ice",
+          "sha256": "5636d8f383c41aa357a1d536effadaab63855ed6ec5e9b125686085ad5e3da40",
+          "value": 8.28
+        }
+      ]
+    },
+    {
+      "id": "euro:o1-stability",
+      "study": "euro",
+      "check": "euro",
+      "claim": "Opportunity 1, Accessible templates: <main>, button names: rank stability 99%.",
+      "quote": "Szablony dostępne: <main>, nazwy przycisków 8.3 naprawić teraz 99%",
+      "value": 99,
+      "unit": "%",
+      "source": {
+        "url": "https://pequ.dev/publications/rtv-euro-agd/",
+        "captured": "2026-12-01T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "opportunities.json",
+          "path": "items[id=O1].rank_stability",
+          "sha256": "5636d8f383c41aa357a1d536effadaab63855ed6ec5e9b125686085ad5e3da40",
+          "value": 0.99
+        }
+      ]
+    },
+    {
+      "id": "euro:o2-ice",
+      "study": "euro",
+      "check": "euro",
+      "claim": "Opportunity 2, Dimensions block and fit helper on large-appliance lists: ICE 7.3 (an estimate).",
+      "quote": "Blok wymiarów i „czy się zmieści?” na liście dużego AGD 7.3 naprawić teraz 94%",
+      "value": 7.3,
+      "unit": "ICE",
+      "source": {
+        "url": "https://pequ.dev/publications/rtv-euro-agd/",
+        "captured": "2026-12-01T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "opportunities.json",
+          "path": "items[id=O2].ice",
+          "sha256": "5636d8f383c41aa357a1d536effadaab63855ed6ec5e9b125686085ad5e3da40",
+          "value": 7.32
+        }
+      ]
+    },
+    {
+      "id": "euro:o2-stability",
+      "study": "euro",
+      "check": "euro",
+      "claim": "Opportunity 2, Dimensions block and fit helper on large-appliance lists: rank stability 94%.",
+      "quote": "Blok wymiarów i „czy się zmieści?” na liście dużego AGD 7.3 naprawić teraz 94%",
+      "value": 94,
+      "unit": "%",
+      "source": {
+        "url": "https://pequ.dev/publications/rtv-euro-agd/",
+        "captured": "2026-12-01T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "opportunities.json",
+          "path": "items[id=O2].rank_stability",
+          "sha256": "5636d8f383c41aa357a1d536effadaab63855ed6ec5e9b125686085ad5e3da40",
+          "value": 0.944
+        }
+      ]
+    },
+    {
+      "id": "euro:o3-ice",
+      "study": "euro",
+      "check": "euro",
+      "claim": "Opportunity 4, Transparent price: with and without the code, code in the cart: ICE 6.2 (an estimate).",
+      "quote": "Przejrzysta cena: z kodem i bez, kod w koszyku 6.2 najpierw zweryfikować 80%",
+      "value": 6.2,
+      "unit": "ICE",
+      "source": {
+        "url": "https://pequ.dev/publications/rtv-euro-agd/",
+        "captured": "2026-12-01T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "opportunities.json",
+          "path": "items[id=O3].ice",
+          "sha256": "5636d8f383c41aa357a1d536effadaab63855ed6ec5e9b125686085ad5e3da40",
+          "value": 6.21
+        }
+      ]
+    },
+    {
+      "id": "euro:o3-stability",
+      "study": "euro",
+      "check": "euro",
+      "claim": "Opportunity 4, Transparent price: with and without the code, code in the cart: rank stability 80%.",
+      "quote": "Przejrzysta cena: z kodem i bez, kod w koszyku 6.2 najpierw zweryfikować 80%",
+      "value": 80,
+      "unit": "%",
+      "source": {
+        "url": "https://pequ.dev/publications/rtv-euro-agd/",
+        "captured": "2026-12-01T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "opportunities.json",
+          "path": "items[id=O3].rank_stability",
+          "sha256": "5636d8f383c41aa357a1d536effadaab63855ed6ec5e9b125686085ad5e3da40",
+          "value": 0.796
+        }
+      ]
+    },
+    {
+      "id": "euro:o4-ice",
+      "study": "euro",
+      "check": "euro",
+      "claim": "Opportunity 5, A calmer list tile: ICE 5.7 (an estimate).",
+      "quote": "Spokojniejszy kafelek listy 5.7 najpierw zweryfikować 69%",
+      "value": 5.7,
+      "unit": "ICE",
+      "source": {
+        "url": "https://pequ.dev/publications/rtv-euro-agd/",
+        "captured": "2026-12-01T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "opportunities.json",
+          "path": "items[id=O4].ice",
+          "sha256": "5636d8f383c41aa357a1d536effadaab63855ed6ec5e9b125686085ad5e3da40",
+          "value": 5.65
+        }
+      ]
+    },
+    {
+      "id": "euro:o4-stability",
+      "study": "euro",
+      "check": "euro",
+      "claim": "Opportunity 5, A calmer list tile: rank stability 69%.",
+      "quote": "Spokojniejszy kafelek listy 5.7 najpierw zweryfikować 69%",
+      "value": 69,
+      "unit": "%",
+      "source": {
+        "url": "https://pequ.dev/publications/rtv-euro-agd/",
+        "captured": "2026-12-01T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "opportunities.json",
+          "path": "items[id=O4].rank_stability",
+          "sha256": "5636d8f383c41aa357a1d536effadaab63855ed6ec5e9b125686085ad5e3da40",
+          "value": 0.69
+        }
+      ]
+    },
+    {
+      "id": "euro:o5-ice",
+      "study": "euro",
+      "check": "euro",
+      "claim": "Opportunity 8, Menu: products apart from campaigns, task labels: ICE 4.9 (an estimate).",
+      "quote": "Menu: produkty oddzielone od kampanii, etykiety zadaniowe 4.9 najpierw zweryfikować 66%",
+      "value": 4.9,
+      "unit": "ICE",
+      "source": {
+        "url": "https://pequ.dev/publications/rtv-euro-agd/",
+        "captured": "2026-12-01T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "opportunities.json",
+          "path": "items[id=O5].ice",
+          "sha256": "5636d8f383c41aa357a1d536effadaab63855ed6ec5e9b125686085ad5e3da40",
+          "value": 4.93
+        }
+      ]
+    },
+    {
+      "id": "euro:o5-stability",
+      "study": "euro",
+      "check": "euro",
+      "claim": "Opportunity 8, Menu: products apart from campaigns, task labels: rank stability 66%.",
+      "quote": "Menu: produkty oddzielone od kampanii, etykiety zadaniowe 4.9 najpierw zweryfikować 66%",
+      "value": 66,
+      "unit": "%",
+      "source": {
+        "url": "https://pequ.dev/publications/rtv-euro-agd/",
+        "captured": "2026-12-01T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "opportunities.json",
+          "path": "items[id=O5].rank_stability",
+          "sha256": "5636d8f383c41aa357a1d536effadaab63855ed6ec5e9b125686085ad5e3da40",
+          "value": 0.658
+        }
+      ]
+    },
+    {
+      "id": "euro:o6-ice",
+      "study": "euro",
+      "check": "euro",
+      "claim": "Opportunity 3, App: contextual entry from the web and order tracking: ICE 6.3 (an estimate).",
+      "quote": "Aplikacja: kontekstowe wejścia z webu i śledzenie zamówienia 6.3 najpierw zweryfikować 76%",
+      "value": 6.3,
+      "unit": "ICE",
+      "source": {
+        "url": "https://pequ.dev/publications/rtv-euro-agd/",
+        "captured": "2026-12-01T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "opportunities.json",
+          "path": "items[id=O6].ice",
+          "sha256": "5636d8f383c41aa357a1d536effadaab63855ed6ec5e9b125686085ad5e3da40",
+          "value": 6.26
+        }
+      ]
+    },
+    {
+      "id": "euro:o6-stability",
+      "study": "euro",
+      "check": "euro",
+      "claim": "Opportunity 3, App: contextual entry from the web and order tracking: rank stability 76%.",
+      "quote": "Aplikacja: kontekstowe wejścia z webu i śledzenie zamówienia 6.3 najpierw zweryfikować 76%",
+      "value": 76,
+      "unit": "%",
+      "source": {
+        "url": "https://pequ.dev/publications/rtv-euro-agd/",
+        "captured": "2026-12-01T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "opportunities.json",
+          "path": "items[id=O6].rank_stability",
+          "sha256": "5636d8f383c41aa357a1d536effadaab63855ed6ec5e9b125686085ad5e3da40",
+          "value": 0.765
+        }
+      ]
+    },
+    {
+      "id": "euro:o7-ice",
+      "study": "euro",
+      "check": "euro",
+      "claim": "Opportunity 7, Post-purchase self-service: status, rescheduling, complaints: ICE 5.0 (an estimate).",
+      "quote": "Samoobsługa po zakupie: status, zmiana terminu, reklamacja 5.0 najpierw zweryfikować 80%",
+      "value": 5.0,
+      "unit": "ICE",
+      "source": {
+        "url": "https://pequ.dev/publications/rtv-euro-agd/",
+        "captured": "2026-12-01T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "opportunities.json",
+          "path": "items[id=O7].ice",
+          "sha256": "5636d8f383c41aa357a1d536effadaab63855ed6ec5e9b125686085ad5e3da40",
+          "value": 5.04
+        }
+      ]
+    },
+    {
+      "id": "euro:o7-stability",
+      "study": "euro",
+      "check": "euro",
+      "claim": "Opportunity 7, Post-purchase self-service: status, rescheduling, complaints: rank stability 80%.",
+      "quote": "Samoobsługa po zakupie: status, zmiana terminu, reklamacja 5.0 najpierw zweryfikować 80%",
+      "value": 80,
+      "unit": "%",
+      "source": {
+        "url": "https://pequ.dev/publications/rtv-euro-agd/",
+        "captured": "2026-12-01T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "opportunities.json",
+          "path": "items[id=O7].rank_stability",
+          "sha256": "5636d8f383c41aa357a1d536effadaab63855ed6ec5e9b125686085ad5e3da40",
+          "value": 0.798
+        }
+      ]
+    },
+    {
+      "id": "euro:o8-ice",
+      "study": "euro",
+      "check": "euro",
+      "claim": "Opportunity 6, Brand voice: a calm big purchase instead of shouting promotions: ICE 5.2 (an estimate).",
+      "quote": "Głos marki: spokojny duży zakup zamiast krzyku promocji 5.2 najpierw zweryfikować 66%",
+      "value": 5.2,
+      "unit": "ICE",
+      "source": {
+        "url": "https://pequ.dev/publications/rtv-euro-agd/",
+        "captured": "2026-12-01T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "opportunities.json",
+          "path": "items[id=O8].ice",
+          "sha256": "5636d8f383c41aa357a1d536effadaab63855ed6ec5e9b125686085ad5e3da40",
+          "value": 5.19
+        }
+      ]
+    },
+    {
+      "id": "euro:o8-stability",
+      "study": "euro",
+      "check": "euro",
+      "claim": "Opportunity 6, Brand voice: a calm big purchase instead of shouting promotions: rank stability 66%.",
+      "quote": "Głos marki: spokojny duży zakup zamiast krzyku promocji 5.2 najpierw zweryfikować 66%",
+      "value": 66,
+      "unit": "%",
+      "source": {
+        "url": "https://pequ.dev/publications/rtv-euro-agd/",
+        "captured": "2026-12-01T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "opportunities.json",
+          "path": "items[id=O8].rank_stability",
+          "sha256": "5636d8f383c41aa357a1d536effadaab63855ed6ec5e9b125686085ad5e3da40",
+          "value": 0.663
+        }
+      ]
+    }
+  ]
+}

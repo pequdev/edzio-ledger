@@ -9,7 +9,7 @@
    "kind": "mermaid",
    "title": "Pętla decyzji",
    "caption": "Przepływ od zgłoszenia przez pierwszy osąd, propozycję modelu i decyzję właściciela do zapisu w dzienniku i daty sprawdzenia, która ocenia osąd",
-   "label": "pętla zaprojektowana i stosowana od D-013 (kształtowana od D-008 do D-015) — dotąd 10 relacji, 1 prospektywna (F11)",
+   "label": "pętla zaprojektowana i stosowana od D-013 (kształtowana od D-008 do D-015) — dotąd 9 relacji, 2 prospektywne (F11)",
    "definition": "flowchart LR\n  T[Zgłoszenie] --> J[Pierwszy osąd<br/>zapisany przed odpowiedzią modelu]\n  J --> P[Propozycja modelu<br/>MAGI i ACHIRAL, jeden model]\n  P --> D{Właściciel decyduje}\n  D --> L[Dziennik decyzji<br/>własny nagłówek, zamknięte pola]\n  L --> W[Praca w Git<br/>gałąź, commit, PR]\n  L --> K[Data sprawdzenia]\n  K --> S[Ocena — trafienie albo chybienie]\n  S --> J",
    "source": "docs/research-piernikowski-method-plan.md, GitOps section (D-029); engine lenses.operator",
    "image": "data/research/piernikowski-method/figures/F1-pl.svg"
@@ -31,7 +31,7 @@
    "kind": "chart",
    "title": "Decyzje i przeglądy według rodzaju",
    "image": "data/research/piernikowski-method/figures/F5-pl.png",
-   "caption": "Wykres słupkowy 53 zapisów według rodzaju: przegląd 15, metoda 11, dane wejściowe 10, zapis 9, zakres 5, granica 3",
+   "caption": "Wykres słupkowy 54 zapisy według rodzaju: przegląd 16, metoda 11, dane wejściowe 10, zapis 9, zakres 5, granica 3",
    "label": "liczby zapisów — rodzaj nadał autor",
    "table": {
     "columns": [
@@ -41,7 +41,7 @@
     "rows": [
      [
       "przegląd",
-      "15"
+      "16"
      ],
      [
       "metoda",
@@ -237,8 +237,8 @@
    "kind": "chart",
    "title": "Waga planistyczna decyzji jednego operatora",
    "image": "data/research/piernikowski-method/figures/F11-pl.png",
-   "caption": "Wynik modelu, nie ocena osoby. Pasmo 90% od 0 do 0,68 przy 20 000 losowań, mediana 0,38. Sześć szacunków zastępczych od 0,26 do 0,40",
-   "label": "wynik modelu ze wskaźników zastępczych — retrospektywny rozkład a priori, 1 wynik prospektywny",
+   "caption": "Wynik modelu, nie ocena osoby. Pasmo 90% od 0,005 do 0,69 przy 20 000 losowań, mediana 0,428. Sześć szacunków zastępczych od 0,29 do 0,45",
+   "label": "wynik modelu ze wskaźników zastępczych — retrospektywny rozkład a priori, wyniki prospektywne: 2",
    "table": {
     "columns": [
      "Szacunek",
@@ -247,35 +247,35 @@
     "rows": [
      [
       "Mediana Monte Carlo (20 000 losowań)",
-      "0,38"
+      "0,428"
      ],
      [
       "Pasmo 90% Monte Carlo",
-      "0 do 0,68"
+      "0,005 do 0,69"
      ],
      [
       "regularność 0,3, zamknięte zgłoszenia",
-      "0,30"
+      "0,34"
      ],
      [
       "regularność 0,3, wszystkie zgłoszenia",
-      "0,26"
+      "0,29"
      ],
      [
       "regularność 0,5, zamknięte zgłoszenia",
-      "0,35"
-     ],
-     [
-      "regularność 0,5, wszystkie zgłoszenia",
-      "0,30"
-     ],
-     [
-      "regularność 0,7, zamknięte zgłoszenia",
       "0,40"
      ],
      [
-      "regularność 0,7, wszystkie zgłoszenia",
+      "regularność 0,5, wszystkie zgłoszenia",
       "0,34"
+     ],
+     [
+      "regularność 0,7, zamknięte zgłoszenia",
+      "0,45"
+     ],
+     [
+      "regularność 0,7, wszystkie zgłoszenia",
+      "0,39"
      ]
     ]
    },
@@ -343,8 +343,8 @@
    "kind": "chart",
    "title": "Zapis intuicji",
    "image": "data/research/piernikowski-method/figures/F12-pl.png",
-   "caption": "Jedenaście pierwszych osądów: trafienia 8, chybienia 2. Dziewięć ocenionych po fakcie i jedno trafienie prospektywne, jeden przypadek prospektywny czeka na datę sprawdzenia",
-   "label": "oceny odczytane ze źródeł (D-021) — relacje retrospektywne ważą połowę, a I-10 oceniono dzień przed datą sprawdzenia (R-006, rozdział 12)",
+   "caption": "Jedenaście pierwszych osądów: trafienia 9, chybienia 2. Dziewięć ocenionych po fakcie i dwa trafienia prospektywne, każde ocenione przed datą sprawdzenia",
+   "label": "oceny odczytane ze źródeł (D-021) — relacje retrospektywne ważą połowę, a I-10 i I-09 oceniono dzień przed datą sprawdzenia, gdy wynik był już przesądzony (R-006, rozdział 12)",
    "table": {
     "columns": [
      "Przypadek",
@@ -452,10 +452,10 @@
       "piernikowski-method",
       "2026-12-19",
       "intuicja z danymi",
-      "",
+      "średnia",
       "prospektywny",
       "2026-12-21",
-      "bez oceny"
+      "trafienie"
      ],
      [
       "I-10",
