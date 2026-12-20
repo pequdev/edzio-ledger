@@ -1,6 +1,6 @@
 {
  "generated_from": "gh issue comments of the programme issues (D-029)",
- "order_note": "53 records fall on 19 Dec 2026 and R-016 on 20 Dec; created_at is the GitHub comment time, which orders them within the day (a record posted later than the decision it records shows the posting time)",
+ "order_note": "53 records fall on 2026-12-19, 7 records fall on 2026-12-20; created_at is the GitHub comment time, which orders them within the day (a record posted later than the decision it records shows the posting time)",
  "formats": {
   "heading": [
    "D-017",
@@ -23,6 +23,9 @@
    "D-036",
    "D-037",
    "D-038",
+   "D-039",
+   "D-040",
+   "D-041",
    "R-005",
    "R-006",
    "R-007",
@@ -34,7 +37,12 @@
    "R-013",
    "R-014",
    "R-015",
-   "R-016"
+   "R-016",
+   "R-017",
+   "R-019"
+  ],
+  "inside D-040": [
+   "R-018"
   ],
   "inside R-005": [
    "D-026"
@@ -597,6 +605,48 @@
    "body_sha256": "05aa7971439b32d4d8b6c2a01f6effc6eea6555c285ab7905b7e25aeb633fb88"
   },
   {
+   "id": "D-039",
+   "kind": "decision",
+   "tag": "scope",
+   "title": "Polish edition of the publication",
+   "date": "2026-12-20",
+   "created_at": "2026-12-20T06:03:41Z",
+   "issue": "pequdev/bro#455",
+   "url": "https://github.com/pequdev/bro/issues/455#issuecomment-7881592081",
+   "format": "heading",
+   "comment_id": "IC_kwDOHwkHDs8AAAAB1ceNEQ",
+   "edited": false,
+   "body_sha256": "0b60bd688590cfcf7dc42ea745c007be608e9ad5d3b573b4936abdb463fc7d1b"
+  },
+  {
+   "id": "D-040",
+   "kind": "decision",
+   "tag": "record",
+   "title": "/R-018, Mermaid figures F2, F4, F13 and F18 (20 Dec 2026)",
+   "date": "2026-12-20",
+   "created_at": "2026-12-20T07:02:48Z",
+   "issue": "pequdev/bro#455",
+   "url": "https://github.com/pequdev/bro/issues/455#issuecomment-7882306582",
+   "format": "heading",
+   "comment_id": "IC_kwDOHwkHDs8AAAAB1dJ0Fg",
+   "edited": false,
+   "body_sha256": "7ee04cb88e84a27462090e2328cba299012def03c1e07999f09c87e3c8c39d6f"
+  },
+  {
+   "id": "D-041",
+   "kind": "decision",
+   "tag": "method",
+   "title": "Monte Carlo sweeps published as edition 3 (20 Dec 2026)",
+   "date": "2026-12-20",
+   "created_at": "2026-12-20T07:25:36Z",
+   "issue": "pequdev/bro#455",
+   "url": "https://github.com/pequdev/bro/issues/455#issuecomment-7882587531",
+   "format": "heading",
+   "comment_id": "IC_kwDOHwkHDs8AAAAB1da9iw",
+   "edited": false,
+   "body_sha256": "87657c02ba15a45d1093c96bf7e271077d6e2e2a0ba3db048595f352fa5faefe"
+  },
+  {
    "id": "R-001",
    "kind": "review",
    "tag": "review",
@@ -819,6 +869,48 @@
    "comment_id": "IC_kwDOHwkHDs8AAAAB1cGTlg",
    "edited": false,
    "body_sha256": "de6964f2487e3ac50cd916cf7bcffae7acd7309399b0b8dbc5a56c6fc5ab34ed"
+  },
+  {
+   "id": "R-017",
+   "kind": "review",
+   "tag": "review",
+   "title": "Polish edition mechanical check",
+   "date": "2026-12-20",
+   "created_at": "2026-12-20T06:11:46Z",
+   "issue": "pequdev/bro#455",
+   "url": "https://github.com/pequdev/bro/issues/455#issuecomment-7881692948",
+   "format": "heading",
+   "comment_id": "IC_kwDOHwkHDs8AAAAB1ckXFA",
+   "edited": false,
+   "body_sha256": "35e9e5adbd19978a59f38cd3cc0ee3a79aefdb0cf339e500088cde1d44ed3926"
+  },
+  {
+   "id": "R-018",
+   "kind": "decision",
+   "tag": "review",
+   "title": "recorded inside D-040: /R-018, Mermaid figures F2, F4, F13 and F18 (20 Dec 2026)",
+   "date": "2026-12-20",
+   "created_at": "2026-12-20T07:02:48Z",
+   "issue": "pequdev/bro#455",
+   "url": "https://github.com/pequdev/bro/issues/455#issuecomment-7882306582",
+   "format": "inside D-040",
+   "comment_id": "IC_kwDOHwkHDs8AAAAB1dJ0Fg",
+   "edited": false,
+   "body_sha256": "7ee04cb88e84a27462090e2328cba299012def03c1e07999f09c87e3c8c39d6f"
+  },
+  {
+   "id": "R-019",
+   "kind": "review",
+   "tag": "review",
+   "title": "edition 3 mechanical check",
+   "date": "2026-12-20",
+   "created_at": "2026-12-20T07:28:47Z",
+   "issue": "pequdev/bro#455",
+   "url": "https://github.com/pequdev/bro/issues/455#issuecomment-7882625038",
+   "format": "heading",
+   "comment_id": "IC_kwDOHwkHDs8AAAAB1ddQDg",
+   "edited": false,
+   "body_sha256": "87de107f2f03c4a93a1e12a5846ae92db64fad61176a0e1e947223134a7db80f"
   }
  ]
 }

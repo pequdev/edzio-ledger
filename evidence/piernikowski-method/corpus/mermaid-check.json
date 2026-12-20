@@ -1,0 +1,162 @@
+{
+ "id": "R-018",
+ "label": "mechanical",
+ "ticket": "BRO-310 (#455)",
+ "date": "2026-12-20",
+ "decision": "D-040",
+ "scope": "Mermaid figures F2, F4, F13 and F18 in draft.md and draft-pl.md",
+ "checks": [
+  {
+   "check": "F2 en: caption and Mermaid block",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F4 en: caption and Mermaid block",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F13 en: caption and Mermaid block",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F18 en: caption and Mermaid block",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F2 pl: caption and Mermaid block",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F4 pl: caption and Mermaid block",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F13 pl: caption and Mermaid block",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F18 pl: caption and Mermaid block",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F2 en: renders in the site's Mermaid",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F4 en: renders in the site's Mermaid",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F13 en: renders in the site's Mermaid",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F18 en: renders in the site's Mermaid",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F2 pl: renders in the site's Mermaid",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F4 pl: renders in the site's Mermaid",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F13 pl: renders in the site's Mermaid",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F18 pl: renders in the site's Mermaid",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F2: Polish keeps the nodes and edges",
+   "pass": true,
+   "detail": "en ['D', 'D2', 'G', 'I', 'I2', 'J', 'J2', 'L', 'L2', 'M', 'M2', 'R', 'R2', 'W', 'W2'] 14, pl ['D', 'D2', 'G', 'I', 'I2', 'J', 'J2', 'L', 'L2', 'M', 'M2', 'R', 'R2', 'W', 'W2'] 14"
+  },
+  {
+   "check": "F4: Polish keeps the nodes and edges",
+   "pass": true,
+   "detail": "en ['A', 'ACH', 'B', 'C', 'F', 'L', 'M', 'MAGI', 'O', 'R', 'S', 'SA', 'U'] 6, pl ['A', 'ACH', 'B', 'C', 'F', 'L', 'M', 'MAGI', 'O', 'R', 'S', 'SA', 'U'] 6"
+  },
+  {
+   "check": "F13: Polish keeps the nodes and edges",
+   "pass": true,
+   "detail": "en [] 6, pl [] 6"
+  },
+  {
+   "check": "F18: Polish keeps the nodes and edges",
+   "pass": true,
+   "detail": "en ['C', 'H', 'L', 'M', 'O', 'R', 'S'] 6, pl ['C', 'H', 'L', 'M', 'O', 'R', 'S'] 6"
+  },
+  {
+   "check": "F4 en: the six roles of chapter 3",
+   "pass": true,
+   "detail": "Casper, Melchior, Balthasar, Samael, Asmodeus, Lilith"
+  },
+  {
+   "check": "F4 pl: the six roles of chapter 3",
+   "pass": true,
+   "detail": "Casper, Melchior, Balthasar, Samael, Asmodeus, Lilith"
+  },
+  {
+   "check": "F2 en: the six layers of chapter 8 and release (D-029)",
+   "pass": true,
+   "detail": "Intent, Work, Data, Method, Decisions, Judgement, Release"
+  },
+  {
+   "check": "F2 pl: the six layers of chapter 8 and release (D-029)",
+   "pass": true,
+   "detail": "Intencja, Praca, Dane, Metoda, Decyzje, Osąd, Wydanie"
+  },
+  {
+   "check": "F13 en: every locked and write-once field of edzio.lenses.operator",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F13 pl: every locked and write-once field of edzio.lenses.operator",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F18 en: every count is chapter 11's",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F18 pl: every count is chapter 11's",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "Polish captions: no semicolon, no straight double quote",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "no banned word in the new figures",
+   "pass": true,
+   "detail": ""
+  }
+ ],
+ "passed": 30,
+ "total": 30
+}
