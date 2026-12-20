@@ -8,7 +8,7 @@
    "kind": "mermaid",
    "title": "The decision loop",
    "caption": "Flow from a ticket through a first judgement, a model proposal, the owner's decision, the logged record and a dated check that scores the judgement",
-   "label": "loop as designed and run from D-013 (shaped across D-008 to D-015); scoring so far: 10 accounts, 1 prospective (F11)",
+   "label": "loop as designed and run from D-013 (shaped across D-008 to D-015); scoring so far: 9 accounts, 2 prospective (F11)",
    "definition": "flowchart LR\n  T[Ticket] --> J[First judgement<br/>written before the model answers]\n  J --> P[Model proposal<br/>same-model MAGI and ACHIRAL]\n  P --> D{Owner decides}\n  D --> L[Decision log<br/>own heading, locked fields]\n  L --> W[Work in Git<br/>branch, commit, PR]\n  L --> K[Check date]\n  K --> S[Score: hit or miss]\n  S --> J",
    "source": "docs/research-piernikowski-method-plan.md, GitOps section (D-029); engine lenses.operator"
   },
@@ -28,7 +28,7 @@
    "kind": "chart",
    "title": "Decisions and reviews by kind",
    "image": "data/research/piernikowski-method/figures/F5.png",
-   "caption": "Bar chart of 53 logged records by kind: review 15, method 11, input 10, record 9, scope 5, boundary 3",
+   "caption": "Bar chart of 54 logged records by kind: review 16, method 11, input 10, record 9, scope 5, boundary 3",
    "label": "counts of logged records; the kind tag is the author's",
    "table": {
     "columns": [
@@ -38,7 +38,7 @@
     "rows": [
      [
       "review",
-      "15"
+      "16"
      ],
      [
       "method",
@@ -234,8 +234,8 @@
    "kind": "chart",
    "title": "Planning weight for one operator's decisions",
    "image": "data/research/piernikowski-method/figures/F11.png",
-   "caption": "Model output, not a score of a person: 90% band 0 to 0.68 over 20,000 draws, median 0.38; six proxy estimates 0.26 to 0.40",
-   "label": "model output from proxies; retrospective prior, 1 prospective outcome",
+   "caption": "Model output, not a score of a person: 90% band 0.005 to 0.69 over 20,000 draws, median 0.428; six proxy estimates 0.29 to 0.45",
+   "label": "model output from proxies; retrospective prior, 2 prospective outcomes",
    "table": {
     "columns": [
      "Estimate",
@@ -244,35 +244,35 @@
     "rows": [
      [
       "Monte Carlo median (20,000 draws)",
-      "0.38"
+      "0.428"
      ],
      [
       "Monte Carlo 90% band",
-      "0 to 0.68"
+      "0.005 to 0.69"
      ],
      [
       "regularity 0.3, closed tickets",
-      "0.30"
+      "0.34"
      ],
      [
       "regularity 0.3, all tickets",
-      "0.26"
+      "0.29"
      ],
      [
       "regularity 0.5, closed tickets",
-      "0.35"
-     ],
-     [
-      "regularity 0.5, all tickets",
-      "0.30"
-     ],
-     [
-      "regularity 0.7, closed tickets",
       "0.40"
      ],
      [
-      "regularity 0.7, all tickets",
+      "regularity 0.5, all tickets",
       "0.34"
+     ],
+     [
+      "regularity 0.7, closed tickets",
+      "0.45"
+     ],
+     [
+      "regularity 0.7, all tickets",
+      "0.39"
      ]
     ]
    },
@@ -340,8 +340,8 @@
    "kind": "chart",
    "title": "The intuition record",
    "image": "data/research/piernikowski-method/figures/F12.png",
-   "caption": "Eleven first judgements: 8 hits and 2 misses, nine scored in hindsight and one prospective hit, with one prospective case pending its check date",
-   "label": "scores read from sources (D-021); retrospective accounts weigh half; I-10 was scored a day before its check date (R-006, chapter 12)",
+   "caption": "Eleven first judgements: 9 hits and 2 misses, nine scored in hindsight and two prospective hits, each scored before its check date",
+   "label": "scores read from sources (D-021); retrospective accounts weigh half; I-10 and I-09 were scored a day before their check dates, when the outcome was settled (R-006, chapter 12)",
    "table": {
     "columns": [
      "Case",
@@ -449,10 +449,10 @@
       "piernikowski-method",
       "2026-12-19",
       "intuition-plus-data",
-      "",
+      "medium",
       "prospective",
       "2026-12-21",
-      "unscored"
+      "hit"
      ],
      [
       "I-10",

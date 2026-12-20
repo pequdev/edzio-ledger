@@ -1,6 +1,6 @@
 {
   "study": "piernikowski-method",
-  "generated_at": "2026-12-19T17:47:14+00:00",
+  "generated_at": "2026-12-20T05:33:24+00:00",
   "publication": {
     "url": "https://pequ.dev/publications/the-piernikowski-method/",
     "pdf": "the-piernikowski-method.pdf"
@@ -14,8 +14,8 @@
       "id": "piernikowski-method:case-studies",
       "study": "piernikowski-method",
       "check": "timeline",
-      "claim": "24 dated case studies and publications, 44 graded sources, 657 GitHub tickets planned with models and 53 logged decisions and reviews.",
-      "quote": "24 dated case studies and publications, 44 graded sources, 657 GitHub tickets planned with models and 53 logged decisions and reviews.",
+      "claim": "24 dated case studies and publications, 44 graded sources, 657 GitHub tickets planned with models and 54 logged decisions and reviews.",
+      "quote": "24 dated case studies and publications, 44 graded sources, 657 GitHub tickets planned with models and 54 logged decisions and reviews.",
       "value": 24,
       "unit": "case studies and publications",
       "source": {
@@ -168,9 +168,9 @@
       "id": "piernikowski-method:records",
       "study": "piernikowski-method",
       "check": "decision-log",
-      "claim": "All 53 records were posted on one working day, between 06:25 and 17:32 UTC (index rebuilt at release).",
-      "quote": "All 53 records were posted on one working day, between 06:25 and 17:32 UTC (index rebuilt at release).",
-      "value": 53,
+      "claim": "Of the 54 records, 53 were posted on one working day, 19 Dec 2026, between 06:25 and 17:32 UTC; the edition 2 check (R-016) followed on 20 Dec (index rebuilt at release).",
+      "quote": "Of the 54 records, 53 were posted on one working day, 19 Dec 2026, between 06:25 and 17:32 UTC; the edition 2 check (R-016) followed on 20 Dec (index rebuilt at release).",
+      "value": 54,
       "unit": "records",
       "source": {
         "url": "https://pequ.dev/publications/the-piernikowski-method/",
@@ -181,8 +181,8 @@
         {
           "file": "corpus/decisions.json",
           "path": "records",
-          "sha256": "d498506231a3d016d6c161665d36df46eb3a33f3d511bed6deed1359c213262a",
-          "count": 53
+          "sha256": "3a712350802c283f3d649b56ed3fcda638e573e7e82b6cea1cf7e907bcab265e",
+          "count": 54
         }
       ]
     },
@@ -190,9 +190,9 @@
       "id": "piernikowski-method:reviews",
       "study": "piernikowski-method",
       "check": "decision-log",
-      "claim": "Bar chart of 53 logged records by kind: review 15, method 11, input 10, record 9, scope 5, boundary 3.",
-      "quote": "Bar chart of 53 logged records by kind: review 15, method 11, input 10, record 9, scope 5, boundary 3.",
-      "value": 15,
+      "claim": "Bar chart of 54 logged records by kind: review 16, method 11, input 10, record 9, scope 5, boundary 3.",
+      "quote": "Bar chart of 54 logged records by kind: review 16, method 11, input 10, record 9, scope 5, boundary 3.",
+      "value": 16,
       "unit": "reviews",
       "source": {
         "url": "https://pequ.dev/publications/the-piernikowski-method/",
@@ -203,8 +203,8 @@
         {
           "file": "corpus/decisions.json",
           "path": "records",
-          "sha256": "d498506231a3d016d6c161665d36df46eb3a33f3d511bed6deed1359c213262a",
-          "count": 53
+          "sha256": "3a712350802c283f3d649b56ed3fcda638e573e7e82b6cea1cf7e907bcab265e",
+          "count": 54
         }
       ]
     },
@@ -212,9 +212,9 @@
       "id": "piernikowski-method:intuition-hits",
       "study": "piernikowski-method",
       "check": "intuition-record",
-      "claim": "Ten of eleven cases are scored from sources: 8 hits, 2 misses, one of them prospective (corpus/intuition-record.json).",
-      "quote": "Ten of eleven cases are scored from sources: 8 hits, 2 misses, one of them prospective (corpus/intuition-record.json).",
-      "value": 8,
+      "claim": "All eleven cases are scored from sources: 9 hits, 2 misses, two of them prospective (corpus/intuition-record.json).",
+      "quote": "All eleven cases are scored from sources: 9 hits, 2 misses, two of them prospective (corpus/intuition-record.json).",
+      "value": 9,
       "unit": "hits",
       "source": {
         "url": "https://pequ.dev/publications/the-piernikowski-method/",
@@ -225,8 +225,8 @@
         {
           "file": "corpus/intuition-record.json",
           "path": "summary.hits",
-          "sha256": "8e023e80510f0c3e1d1da9262553189eb69706592a5cccbf4e1b2bb517af97c8",
-          "value": 8
+          "sha256": "e4bd3f71db08bb148a65fc9e05eb1f8f0ee6dd3f387a57f343fa5c329a15dc0c",
+          "value": 9
         }
       ]
     },
@@ -234,8 +234,8 @@
       "id": "piernikowski-method:intuition-misses",
       "study": "piernikowski-method",
       "check": "intuition-record",
-      "claim": "Ten of eleven cases are scored from sources: 8 hits, 2 misses, one of them prospective (corpus/intuition-record.json).",
-      "quote": "Ten of eleven cases are scored from sources: 8 hits, 2 misses, one of them prospective (corpus/intuition-record.json).",
+      "claim": "All eleven cases are scored from sources: 9 hits, 2 misses, two of them prospective (corpus/intuition-record.json).",
+      "quote": "All eleven cases are scored from sources: 9 hits, 2 misses, two of them prospective (corpus/intuition-record.json).",
       "value": 2,
       "unit": "misses",
       "source": {
@@ -247,7 +247,7 @@
         {
           "file": "corpus/intuition-record.json",
           "path": "summary.misses",
-          "sha256": "8e023e80510f0c3e1d1da9262553189eb69706592a5cccbf4e1b2bb517af97c8",
+          "sha256": "e4bd3f71db08bb148a65fc9e05eb1f8f0ee6dd3f387a57f343fa5c329a15dc0c",
           "value": 2
         }
       ]
@@ -256,8 +256,8 @@
       "id": "piernikowski-method:mc-draws",
       "study": "piernikowski-method",
       "check": "model",
-      "claim": "The weight is 0.30 to 0.40 depending on the declared regularity, and its 90% band includes 0 (20,000 Monte Carlo draws).",
-      "quote": "The weight is 0.30 to 0.40 depending on the declared regularity, and its 90% band includes 0 (20,000 Monte Carlo draws).",
+      "claim": "The weight is 0.34 to 0.45 depending on the declared regularity, and its 90% band runs from 0.005 to 0.69 (20,000 Monte Carlo draws), close to 0.",
+      "quote": "The weight is 0.34 to 0.45 depending on the declared regularity, and its 90% band runs from 0.005 to 0.69 (20,000 Monte Carlo draws), close to 0.",
       "value": 20000,
       "unit": "draws",
       "source": {
@@ -269,7 +269,7 @@
         {
           "file": "corpus/model-run.json",
           "path": "monte_carlo.draws",
-          "sha256": "b31da28b64e153234be52439951f9f8d72296ee1f84eb06b676b04e603947b4d",
+          "sha256": "3e56e71b8bb713a9e71069fd589c58b6ac9a16d4dff7b8c2fc14b70331115d1e",
           "value": 20000
         }
       ]

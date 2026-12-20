@@ -1,0 +1,101 @@
+{
+ "id": "R-016",
+ "label": "mechanical",
+ "ticket": "BRO-310 (#455)",
+ "date": "2026-12-20",
+ "scope": "edition 2: I-09 outcome, model run, chapters 6, 7 and 12, F1, F11, F12, page text, claim quotes",
+ "checks": [
+  {
+   "check": "I-09 scored from cited sources",
+   "pass": true,
+   "detail": "hit"
+  },
+  {
+   "check": "record summary matches its cases",
+   "pass": true,
+   "detail": "9 hits, 2 misses, 11 scored"
+  },
+  {
+   "check": "model run reads the record",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "draft: hits and misses",
+   "pass": true,
+   "detail": "9 hits, 2 misses"
+  },
+  {
+   "check": "draft: weight range by regularity",
+   "pass": true,
+   "detail": "0.34 to 0.45"
+  },
+  {
+   "check": "draft: 90% band",
+   "pass": true,
+   "detail": "0.005 to 0.69"
+  },
+  {
+   "check": "page: hits and misses",
+   "pass": true,
+   "detail": "9 hits, 2 misses"
+  },
+  {
+   "check": "page: weight range by regularity",
+   "pass": true,
+   "detail": "0.34 to 0.45"
+  },
+  {
+   "check": "page: 90% band",
+   "pass": true,
+   "detail": "0.005 to 0.69"
+  },
+  {
+   "check": "F1 label in the draft as rendered",
+   "pass": true,
+   "detail": "loop as designed and run from D-013 (shaped across D-008 to D-015); scoring so f"
+  },
+  {
+   "check": "F11 caption in the draft as rendered",
+   "pass": true,
+   "detail": "Model output, not a score of a person: 90% band 0.005 to 0.69 over 20,000 draws,"
+  },
+  {
+   "check": "F11 label in the draft as rendered",
+   "pass": true,
+   "detail": "model output from proxies; retrospective prior, 2 prospective outcomes"
+  },
+  {
+   "check": "F12 caption in the draft as rendered",
+   "pass": true,
+   "detail": "Eleven first judgements: 9 hits and 2 misses, nine scored in hindsight and two p"
+  },
+  {
+   "check": "F12 label in the draft as rendered",
+   "pass": true,
+   "detail": "scores read from sources (D-021); retrospective accounts weigh half; I-10 and I-"
+  },
+  {
+   "check": "draft: no edition-1 phrase left",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "page: no edition-1 phrase left",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "every allow-listed chapter quote is in the draft",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "no banned word in draft or page",
+   "pass": true,
+   "detail": ""
+  }
+ ],
+ "passed": 18,
+ "total": 18
+}
