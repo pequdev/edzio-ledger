@@ -59,6 +59,9 @@ export const strings = {
         'enterprise-mobile-portals': 'Enterprise mobile portals',
         'tickmill-ai': 'TM Mob assistant',
       } as Record<string, string>,
+      // BRO-311: file kinds and held reasons in the reader's language; the manifest keeps English, a missing term shows it
+      kinds: {} as Record<string, string>,
+      reasons: {} as Record<string, string>,
     },
   },
   pl: {
@@ -116,6 +119,33 @@ export const strings = {
       studies: {
         'enterprise-mobile-portals': 'Portale mobilne dla firm',
         'tickmill-ai': 'Asystent TM Mob',
+      } as Record<string, string>,
+      // BRO-311: the terms chapter 11 of the Piernikowski Method uses (bro 23_data_chapter.py KIND_PL, REASON_PL)
+      kinds: {
+        corpus: 'korpus',
+        diagram: 'diagram',
+        document: 'dokument',
+        draft: 'szkic',
+        'draft section': 'część szkicu',
+        figure: 'rysunek',
+        'page capture': 'zrzut strony',
+        presentation: 'prezentacja',
+        'site log': 'log strony',
+        'working data': 'dane robocze',
+        'working notes': 'notatki robocze',
+      } as Record<string, string>,
+      reasons: {
+        'draft; the published edition replaces it': 'szkic — zastępuje go opublikowane wydanie',
+        'raw site logs': 'surowe logi strony',
+        'refers to private tickets and a private lens throughout':
+          'w całości odwołuje się do prywatnych zgłoszeń i prywatnej soczewki',
+        "the owner's own accounts": 'własne relacje właściciela',
+        "the owner's own accounts; F12 publishes a derived per-case table (D-035)":
+          'własne relacje właściciela — F12 publikuje pochodną tabelę przypadków (D-035)',
+        'third-party content (copyright)': 'treści osób trzecich (prawo autorskie)',
+        'working file in a private repository': 'plik roboczy w prywatnym repozytorium',
+        'working file in a private repository; public editions are on pequ.dev':
+          'plik roboczy w prywatnym repozytorium — publiczne wydania są na pequ.dev',
       } as Record<string, string>,
     },
   },
