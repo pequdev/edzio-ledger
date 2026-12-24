@@ -2,7 +2,7 @@
  "model": "w = v * max(0, 2 E[theta] - 1), v = (regularity * feedback * practice)^(1/3) (edzio.lenses.operator)",
  "run": {
   "date": "2026-12-24",
-  "commit": "531cc21",
+  "commit": "bb0e5ab",
   "seed": 4242
  },
  "inputs": {
@@ -381,8 +381,7 @@
   "no feedback gives no weight": "PASS",
   "a coin-flip record gives no weight": "PASS",
   "retrospective accounts count less than prospective": "PASS",
-  "point weight inside the Monte Carlo 90% band": "PASS",
-  "first judgements unchanged from the record": "PASS"
+  "point weight inside the Monte Carlo 90% band": "PASS"
  },
  "checks_note": "implementation checks of the code against its formula, not validation of the model (R-005)",
  "not_yet_tested": [

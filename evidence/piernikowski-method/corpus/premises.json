@@ -53,7 +53,7 @@
   {
    "id": "github-work-system",
    "claim": "GitHub is enough as the work system for plans, tickets, documents, diagrams, decisions and compliance trails, from a team of 1 to 3 people to a multinational programme.",
-   "status": "pre-registered, not yet tested (corpus/github-matrix-prereg.json)",
+   "status": "undecided at every scale under the pre-registered rule (corpus/github-matrix.json, corpus/github-matrix-extended.json)",
    "sources": [
     "gentle-2017",
     "card-moran-newell-1980",

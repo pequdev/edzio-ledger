@@ -1,6 +1,6 @@
 {
  "generated_from": "gh issue comments of the programme issues (D-029)",
- "order_note": "53 records fall on 2026-12-19, 9 records fall on 2026-12-20, 9 records fall on 2026-12-24; created_at is the GitHub comment time, which orders them within the day (a record posted later than the decision it records shows the posting time)",
+ "order_note": "53 records fall on 2026-12-19, 9 records fall on 2026-12-20, 15 records fall on 2026-12-24; created_at is the GitHub comment time, which orders them within the day (a record posted later than the decision it records shows the posting time)",
  "formats": {
   "heading": [
    "D-017",
@@ -32,6 +32,10 @@
    "D-045",
    "D-046",
    "D-047",
+   "D-048",
+   "D-049",
+   "D-050",
+   "D-051",
    "R-005",
    "R-006",
    "R-007",
@@ -48,7 +52,8 @@
    "R-019",
    "R-020",
    "R-021",
-   "R-022"
+   "R-022",
+   "R-025"
   ],
   "inside D-040": [
    "R-018"
@@ -56,6 +61,9 @@
   "inside D-047": [
    "R-023",
    "R-024"
+  ],
+  "inside D-051": [
+   "R-026"
   ],
   "inside R-005": [
    "D-026"
@@ -744,6 +752,62 @@
    "body_sha256": "a8cd0a848a75fbbb830ec4092ebe0d62332187556b5347b35770e0064064fdb5"
   },
   {
+   "id": "D-048",
+   "kind": "decision",
+   "tag": "record",
+   "title": "edition 5 and EDZIO Ledger v0.6.7 released (24 Dec 2026)",
+   "date": "2026-12-24",
+   "created_at": "2026-12-24T08:57:28Z",
+   "issue": "pequdev/bro#455",
+   "url": "https://github.com/pequdev/bro/issues/455#issuecomment-8027345593",
+   "format": "heading",
+   "comment_id": "IC_kwDOHwkHDs8AAAAB3neSuQ",
+   "edited": false,
+   "body_sha256": "92de778419e6c8b99481a37735492e6325ad6a216af3a9f407ba7152f3986ddb"
+  },
+  {
+   "id": "D-049",
+   "kind": "decision",
+   "tag": "scope",
+   "title": "the backlog is closed (24 Dec 2026)",
+   "date": "2026-12-24",
+   "created_at": "2026-12-24T08:58:34Z",
+   "issue": "pequdev/bro#455",
+   "url": "https://github.com/pequdev/bro/issues/455#issuecomment-8027373662",
+   "format": "heading",
+   "comment_id": "IC_kwDOHwkHDs8AAAAB3ngAXg",
+   "edited": false,
+   "body_sha256": "8ebf2c3513442c26c18fd03a1f8984f11c644a799b253b2753a0327753742c1a"
+  },
+  {
+   "id": "D-050",
+   "kind": "decision",
+   "tag": "record",
+   "title": "the outside review gets its own ticket (24 Dec 2026)",
+   "date": "2026-12-24",
+   "created_at": "2026-12-24T08:59:20Z",
+   "issue": "pequdev/bro#455",
+   "url": "https://github.com/pequdev/bro/issues/455#issuecomment-8027392936",
+   "format": "heading",
+   "comment_id": "IC_kwDOHwkHDs8AAAAB3nhLqA",
+   "edited": false,
+   "body_sha256": "7e0347a605ce2c8efaf50930f751568afa906b4b60094b1969151831874a1ebc"
+  },
+  {
+   "id": "D-051",
+   "kind": "decision",
+   "tag": "record",
+   "title": "edition 6, the final edition (24 Dec 2026)",
+   "date": "2026-12-24",
+   "created_at": "2026-12-24T09:21:19Z",
+   "issue": "pequdev/bro#455",
+   "url": "https://github.com/pequdev/bro/issues/455#issuecomment-8027984360",
+   "format": "heading",
+   "comment_id": "IC_kwDOHwkHDs8AAAAB3oFR6A",
+   "edited": false,
+   "body_sha256": "6608978c260521be5aacb1dd9ba6e6e1538573b58f37f3bb43cec2fb06fbfc30"
+  },
+  {
    "id": "R-001",
    "kind": "review",
    "tag": "review",
@@ -1078,6 +1142,34 @@
    "comment_id": "IC_kwDOHwkHDs8AAAAB3mqOVA",
    "edited": false,
    "body_sha256": "a8cd0a848a75fbbb830ec4092ebe0d62332187556b5347b35770e0064064fdb5"
+  },
+  {
+   "id": "R-025",
+   "kind": "review",
+   "tag": "review",
+   "title": "closing MAGI and ACHIRAL review of the whole programme (24 Dec 2026)",
+   "date": "2026-12-24",
+   "created_at": "2026-12-24T09:18:35Z",
+   "issue": "pequdev/bro#455",
+   "url": "https://github.com/pequdev/bro/issues/455#issuecomment-8027911993",
+   "format": "heading",
+   "comment_id": "IC_kwDOHwkHDs8AAAAB3oA3OQ",
+   "edited": true,
+   "body_sha256": "0eba92908c5a7cf09ec03879925f3176fa3d21496cbaf4574ec1d1e95e3f243c"
+  },
+  {
+   "id": "R-026",
+   "kind": "review",
+   "tag": "review",
+   "title": "mechanical check of edition 6",
+   "date": "2026-12-24",
+   "created_at": "2026-12-24T09:21:19Z",
+   "issue": "pequdev/bro#455",
+   "url": "https://github.com/pequdev/bro/issues/455#issuecomment-8027984360",
+   "format": "inside D-051",
+   "comment_id": "IC_kwDOHwkHDs8AAAAB3oFR6A",
+   "edited": false,
+   "body_sha256": "6608978c260521be5aacb1dd9ba6e6e1538573b58f37f3bb43cec2fb06fbfc30"
   }
  ]
 }
