@@ -28,7 +28,7 @@
    "kind": "chart",
    "title": "Decisions and reviews by kind",
    "image": "data/research/piernikowski-method/figures/F5.png",
-   "caption": "Bar chart of 71 logged records by kind: review 24, method 16, record 12, input 10, scope 6, boundary 3",
+   "caption": "Bar chart of 77 logged records by kind: review 26, method 16, record 15, input 10, scope 7, boundary 3",
    "label": "counts of logged records; the kind tag is the author's",
    "table": {
     "columns": [
@@ -38,7 +38,7 @@
     "rows": [
      [
       "review",
-      "24"
+      "26"
      ],
      [
       "method",
@@ -46,7 +46,7 @@
      ],
      [
       "record",
-      "12"
+      "15"
      ],
      [
       "input",
@@ -54,7 +54,7 @@
      ],
      [
       "scope",
-      "6"
+      "7"
      ],
      [
       "boundary",
@@ -772,7 +772,7 @@
    "kind": "chart",
    "title": "AI crawlers on the site",
    "image": "data/research/piernikowski-method/figures/F15.png",
-   "caption": "1,940 sampled requests from 8 AI crawlers in 29 days, most for hashed assets; 120 asked for the Markdown copies, 1410 answered 200",
+   "caption": "1,940 sampled requests from 8 AI crawlers in 29 days, nearly half for assets; 120 asked for the Markdown copies, 1410 answered 200",
    "label": "Cloudflare sampled counts; no model estimate",
    "table": {
     "columns": [

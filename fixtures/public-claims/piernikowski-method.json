@@ -1,26 +1,26 @@
 {
   "study": "piernikowski-method",
-  "generated_at": "2026-12-24T08:34:58+00:00",
+  "generated_at": "2026-12-24T09:45:11+00:00",
   "publication": {
     "url": "https://pequ.dev/publications/the-piernikowski-method/",
     "pdf": "the-piernikowski-method.pdf"
   },
   "reviewed": {
     "by": "owner",
-    "at": "2026-12-19"
+    "at": "2026-12-24"
   },
   "items": [
     {
       "id": "piernikowski-method:case-studies",
       "study": "piernikowski-method",
       "check": "timeline",
-      "claim": "24 dated case studies and publications, 44 graded sources, 657 GitHub tickets planned with models and 71 logged decisions and reviews.",
-      "quote": "24 dated case studies and publications, 44 graded sources, 657 GitHub tickets planned with models and 71 logged decisions and reviews.",
+      "claim": "24 dated case studies and publications, 44 graded sources, 657 GitHub tickets planned with models and 77 logged decisions and reviews.",
+      "quote": "24 dated case studies and publications, 44 graded sources, 657 GitHub tickets planned with models and 77 logged decisions and reviews.",
       "value": 24,
       "unit": "case studies and publications",
       "source": {
         "url": "https://pequ.dev/publications/the-piernikowski-method/",
-        "captured": "2026-12-19T12:00:00Z"
+        "captured": "2026-12-24T12:00:00Z"
       },
       "verdict": "PASS",
       "evidence": [
@@ -42,7 +42,7 @@
       "unit": "graded sources",
       "source": {
         "url": "https://pequ.dev/publications/the-piernikowski-method/",
-        "captured": "2026-12-19T12:00:00Z"
+        "captured": "2026-12-24T12:00:00Z"
       },
       "verdict": "PASS",
       "evidence": [
@@ -58,13 +58,13 @@
       "id": "piernikowski-method:tickets",
       "study": "piernikowski-method",
       "check": "work-ledger",
-      "claim": "Half of the 414 closed tickets closed within 0.18 days (about four hours), and 243 of the 657 are still open; a model drafts tickets in batches, a person reviews and closes them.",
-      "quote": "Half of the 414 closed tickets closed within 0.18 days (about four hours), and 243 of the 657 are still open; a model drafts tickets in batches, a person reviews and closes them.",
+      "claim": "Half of the 414 closed tickets closed within 0.18 days (about four hours), and 243 of the 657 are still open; the working practice is that a model drafts tickets in batches and a person reviews and closes them.",
+      "quote": "Half of the 414 closed tickets closed within 0.18 days (about four hours), and 243 of the 657 are still open; the working practice is that a model drafts tickets in batches and a person reviews and closes them.",
       "value": 657,
       "unit": "tickets",
       "source": {
         "url": "https://pequ.dev/publications/the-piernikowski-method/",
-        "captured": "2026-12-19T12:00:00Z"
+        "captured": "2026-12-24T12:00:00Z"
       },
       "verdict": "PASS",
       "evidence": [
@@ -80,13 +80,13 @@
       "id": "piernikowski-method:tickets-closed",
       "study": "piernikowski-method",
       "check": "work-ledger",
-      "claim": "Half of the 414 closed tickets closed within 0.18 days (about four hours), and 243 of the 657 are still open; a model drafts tickets in batches, a person reviews and closes them.",
-      "quote": "Half of the 414 closed tickets closed within 0.18 days (about four hours), and 243 of the 657 are still open; a model drafts tickets in batches, a person reviews and closes them.",
+      "claim": "Half of the 414 closed tickets closed within 0.18 days (about four hours), and 243 of the 657 are still open; the working practice is that a model drafts tickets in batches and a person reviews and closes them.",
+      "quote": "Half of the 414 closed tickets closed within 0.18 days (about four hours), and 243 of the 657 are still open; the working practice is that a model drafts tickets in batches and a person reviews and closes them.",
       "value": 414,
       "unit": "tickets",
       "source": {
         "url": "https://pequ.dev/publications/the-piernikowski-method/",
-        "captured": "2026-12-19T12:00:00Z"
+        "captured": "2026-12-24T12:00:00Z"
       },
       "verdict": "PASS",
       "evidence": [
@@ -102,13 +102,13 @@
       "id": "piernikowski-method:median-cycle",
       "study": "piernikowski-method",
       "check": "work-ledger",
-      "claim": "Half of the 414 closed tickets closed within 0.18 days (about four hours), and 243 of the 657 are still open; a model drafts tickets in batches, a person reviews and closes them.",
-      "quote": "Half of the 414 closed tickets closed within 0.18 days (about four hours), and 243 of the 657 are still open; a model drafts tickets in batches, a person reviews and closes them.",
+      "claim": "Half of the 414 closed tickets closed within 0.18 days (about four hours), and 243 of the 657 are still open; the working practice is that a model drafts tickets in batches and a person reviews and closes them.",
+      "quote": "Half of the 414 closed tickets closed within 0.18 days (about four hours), and 243 of the 657 are still open; the working practice is that a model drafts tickets in batches and a person reviews and closes them.",
       "value": 0.18,
       "unit": "days",
       "source": {
         "url": "https://pequ.dev/publications/the-piernikowski-method/",
-        "captured": "2026-12-19T12:00:00Z"
+        "captured": "2026-12-24T12:00:00Z"
       },
       "verdict": "PASS",
       "evidence": [
@@ -130,7 +130,7 @@
       "unit": "tickets",
       "source": {
         "url": "https://pequ.dev/publications/the-piernikowski-method/",
-        "captured": "2026-12-19T12:00:00Z"
+        "captured": "2026-12-24T12:00:00Z"
       },
       "verdict": "PASS",
       "evidence": [
@@ -152,7 +152,7 @@
       "unit": "ratio",
       "source": {
         "url": "https://pequ.dev/publications/the-piernikowski-method/",
-        "captured": "2026-12-19T12:00:00Z"
+        "captured": "2026-12-24T12:00:00Z"
       },
       "verdict": "PASS",
       "evidence": [
@@ -168,21 +168,21 @@
       "id": "piernikowski-method:records",
       "study": "piernikowski-method",
       "check": "decision-log",
-      "claim": "Of the 71 records, 53 were posted on one working day, 19 Dec 2026, between 06:25 and 17:32 UTC; the other nine followed on 20 Dec, with editions 2 to 4, the Polish edition and the Mermaid figures. Nine more came on 24 Dec, with the closing review, the team graph module and edition 5 (index rebuilt at release).",
-      "quote": "Of the 71 records, 53 were posted on one working day, 19 Dec 2026, between 06:25 and 17:32 UTC; the other nine followed on 20 Dec, with editions 2 to 4, the Polish edition and the Mermaid figures. Nine more came on 24 Dec, with the closing review, the team graph module and edition 5 (index rebuilt at release).",
-      "value": 71,
+      "claim": "Of the 77 records, 53 were posted on one working day, 19 Dec 2026, between 06:25 and 17:32 UTC; the other nine followed on 20 Dec, with editions 2 to 4, the Polish edition and the Mermaid figures. Fifteen more came on 24 Dec, with the closing reviews, the team graph module and editions 5 and 6 (index rebuilt at release).",
+      "quote": "Of the 77 records, 53 were posted on one working day, 19 Dec 2026, between 06:25 and 17:32 UTC; the other nine followed on 20 Dec, with editions 2 to 4, the Polish edition and the Mermaid figures. Fifteen more came on 24 Dec, with the closing reviews, the team graph module and editions 5 and 6 (index rebuilt at release).",
+      "value": 77,
       "unit": "records",
       "source": {
         "url": "https://pequ.dev/publications/the-piernikowski-method/",
-        "captured": "2026-12-19T12:00:00Z"
+        "captured": "2026-12-24T12:00:00Z"
       },
       "verdict": "PASS",
       "evidence": [
         {
           "file": "corpus/decisions.json",
           "path": "records",
-          "sha256": "80c9cc4311acbf6f2d7d8ac7ede1a44fa059d1a82c8603e3d760afadda8ac069",
-          "count": 71
+          "sha256": "86d30a4f332a69affe418be6958fcb97382662553206a5d3682667203aecd8b5",
+          "count": 77
         }
       ]
     },
@@ -190,21 +190,21 @@
       "id": "piernikowski-method:reviews",
       "study": "piernikowski-method",
       "check": "decision-log",
-      "claim": "Bar chart of 71 logged records by kind: review 24, method 16, record 12, input 10, scope 6, boundary 3.",
-      "quote": "Bar chart of 71 logged records by kind: review 24, method 16, record 12, input 10, scope 6, boundary 3.",
-      "value": 24,
+      "claim": "Bar chart of 77 logged records by kind: review 26, method 16, record 15, input 10, scope 7, boundary 3.",
+      "quote": "Bar chart of 77 logged records by kind: review 26, method 16, record 15, input 10, scope 7, boundary 3.",
+      "value": 26,
       "unit": "reviews",
       "source": {
         "url": "https://pequ.dev/publications/the-piernikowski-method/",
-        "captured": "2026-12-19T12:00:00Z"
+        "captured": "2026-12-24T12:00:00Z"
       },
       "verdict": "PASS",
       "evidence": [
         {
           "file": "corpus/decisions.json",
           "path": "records",
-          "sha256": "80c9cc4311acbf6f2d7d8ac7ede1a44fa059d1a82c8603e3d760afadda8ac069",
-          "count": 71
+          "sha256": "86d30a4f332a69affe418be6958fcb97382662553206a5d3682667203aecd8b5",
+          "count": 77
         }
       ]
     },
@@ -218,7 +218,7 @@
       "unit": "hits",
       "source": {
         "url": "https://pequ.dev/publications/the-piernikowski-method/",
-        "captured": "2026-12-19T12:00:00Z"
+        "captured": "2026-12-24T12:00:00Z"
       },
       "verdict": "PASS",
       "evidence": [
@@ -240,7 +240,7 @@
       "unit": "misses",
       "source": {
         "url": "https://pequ.dev/publications/the-piernikowski-method/",
-        "captured": "2026-12-19T12:00:00Z"
+        "captured": "2026-12-24T12:00:00Z"
       },
       "verdict": "PASS",
       "evidence": [
@@ -256,20 +256,20 @@
       "id": "piernikowski-method:mc-draws",
       "study": "piernikowski-method",
       "check": "model",
-      "claim": "The weight is 0.34 to 0.45 depending on the declared regularity, and its 90% band runs from 0.005 to 0.69 (20,000 Monte Carlo draws), close to 0.",
-      "quote": "The weight is 0.34 to 0.45 depending on the declared regularity, and its 90% band runs from 0.005 to 0.69 (20,000 Monte Carlo draws), close to 0.",
+      "claim": "The weight is 0.34 to 0.45 depending on the declared regularity, counting closed tickets only (0.29 to 0.45 when open tickets count as no feedback, as in figure F11), and its 90% band runs from 0.005 to 0.69 (20,000 Monte Carlo draws), so its lower end is close to 0.",
+      "quote": "The weight is 0.34 to 0.45 depending on the declared regularity, counting closed tickets only (0.29 to 0.45 when open tickets count as no feedback, as in figure F11), and its 90% band runs from 0.005 to 0.69 (20,000 Monte Carlo draws), so its lower end is close to 0.",
       "value": 20000,
       "unit": "draws",
       "source": {
         "url": "https://pequ.dev/publications/the-piernikowski-method/",
-        "captured": "2026-12-19T12:00:00Z"
+        "captured": "2026-12-24T12:00:00Z"
       },
       "verdict": "PASS",
       "evidence": [
         {
           "file": "corpus/model-run.json",
           "path": "monte_carlo.draws",
-          "sha256": "011557cd3617754e61c29b7f5778007af2f4a863f79b3aae0088504aa335509e",
+          "sha256": "b0e0d60025355d307a885838a386c5130c8bb347f52175e6e8be2120ed1d041f",
           "value": 20000
         }
       ]
@@ -284,7 +284,7 @@
       "unit": "points",
       "source": {
         "url": "https://pequ.dev/publications/the-piernikowski-method/",
-        "captured": "2026-12-19T12:00:00Z"
+        "captured": "2026-12-24T12:00:00Z"
       },
       "verdict": "PASS",
       "evidence": [

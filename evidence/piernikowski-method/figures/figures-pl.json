@@ -31,7 +31,7 @@
    "kind": "chart",
    "title": "Decyzje i przeglądy według rodzaju",
    "image": "data/research/piernikowski-method/figures/F5-pl.png",
-   "caption": "Wykres słupkowy 71 zapisów według rodzaju: przegląd 24, metoda 16, zapis 12, dane wejściowe 10, zakres 6, granica 3",
+   "caption": "Wykres słupkowy 77 zapisów według rodzaju: przegląd 26, metoda 16, zapis 15, dane wejściowe 10, zakres 7, granica 3",
    "label": "liczby zapisów — rodzaj nadał autor",
    "table": {
     "columns": [
@@ -41,7 +41,7 @@
     "rows": [
      [
       "przegląd",
-      "24"
+      "26"
      ],
      [
       "metoda",
@@ -49,7 +49,7 @@
      ],
      [
       "zapis",
-      "12"
+      "15"
      ],
      [
       "dane wejściowe",
@@ -57,7 +57,7 @@
      ],
      [
       "zakres",
-      "6"
+      "7"
      ],
      [
       "granica",

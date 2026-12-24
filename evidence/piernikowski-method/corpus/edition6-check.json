@@ -1,0 +1,117 @@
+{
+ "id": "R-026",
+ "label": "mechanical",
+ "ticket": "BRO-310 (#455)",
+ "date": "2026-12-24",
+ "decision": "D-051",
+ "scope": "edition 6 in draft.md and draft-pl.md, the index and the data files, against edition 5",
+ "checks": [
+  {
+   "check": "chapter 7, GitHub among seven tools",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "chapter 7, three years",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "chapter 9, Mermaid figures",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "chapter 3, the fixes of R-005",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "chapter 5, the ticket practice",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "chapter 6, two ranges of the weight",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "chapter 12, what the author approved",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F15, share of assets",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "Polish chapter 12, what R-017 checked",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "0.29 to 0.45 is the range of the six proxy estimates",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "assets are the largest group and under half",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "seven figures from Mermaid",
+   "pass": true,
+   "detail": "['F1', 'F13', 'F17', 'F18', 'F2', 'F3', 'F4']"
+  },
+  {
+   "check": "index ends at D-051 and R-026, no gap",
+   "pass": true,
+   "detail": "77"
+  },
+  {
+   "check": "no untagged record",
+   "pass": true,
+   "detail": "Counter({'review': 26, 'method': 16, 'record': 15, 'input': 10, 'scope': 7, 'boundary': 3})"
+  },
+  {
+   "check": "records, decisions and reviews in both texts",
+   "pass": true,
+   "detail": "(77, 26)"
+  },
+  {
+   "check": "F5 by kind",
+   "pass": true,
+   "detail": "Counter({'review': 26, 'method': 16, 'record': 15, 'input': 10, 'scope': 7, 'boundary': 3})"
+  },
+  {
+   "check": "records per day",
+   "pass": true,
+   "detail": "Counter({'2026-12-19': 53, '2026-12-24': 15, '2026-12-20': 9})"
+  },
+  {
+   "check": "R-025's tally",
+   "pass": true,
+   "detail": "Counter({'upheld': 12, 'partly': 10, 'refuted': 6})"
+  },
+  {
+   "check": "the model run's numbers are edition 5's",
+   "pass": true,
+   "detail": "(['implementation_checks', 'run'], ['first judgements unchanged from the record'], ['commit'])"
+  },
+  {
+   "check": "no other data file changed",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "no banned word",
+   "pass": true,
+   "detail": ""
+  }
+ ],
+ "passed": 21,
+ "total": 21
+}
