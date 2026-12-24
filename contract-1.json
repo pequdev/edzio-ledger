@@ -1,7 +1,7 @@
 {
-  "release": "0.6.7",
+  "release": "0.6.8",
   "contract": "1.6.0",
-  "manifest": "v0.6.7/mf-manifest.json",
-  "react19Manifest": "v0.6.7/react-19/mf-manifest.json",
-  "sha256": "f58528361df2079e7aacb26a93d672a5bcb2b5756b2be8d0c1a2219e514b7b7b"
+  "manifest": "v0.6.8/mf-manifest.json",
+  "react19Manifest": "v0.6.8/react-19/mf-manifest.json",
+  "sha256": "b875366f497409d535b41911b73d3ee0b805182039def70ec524a9714d36f5fe"
 }
