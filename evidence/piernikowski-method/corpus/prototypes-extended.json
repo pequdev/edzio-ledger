@@ -1,0 +1,123 @@
+{
+ "study": "piernikowski-method",
+ "generated_at": "2026-12-24",
+ "edition": "edition 5",
+ "epic": "BRO-309",
+ "scope": "Framer, Axure RP and ProtoPie on the topics used for Figma (D-045); beside prototypes-sources.json",
+ "facts": [
+  {
+   "source": "Framer",
+   "topic": "output",
+   "value": "code components in React for the site it publishes",
+   "quote": "Custom React Components with visual controls",
+   "quote_kind": "verbatim",
+   "url": "https://www.framer.com/developers/",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "source": "Framer",
+   "topic": "price",
+   "value": "Free, then Basic USD 10 and Pro USD 30 a month as listed; editors extra",
+   "quote": "$20 per editor",
+   "quote_kind": "verbatim",
+   "url": "https://www.framer.com/pricing",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "source": "Framer",
+   "topic": "accessibility",
+   "value": "semantic tags set per text style, overridden in an accessibility panel; contrast is checked outside, in Lighthouse",
+   "quote": "automatically assigned semantic tags like h1, h2, h3, or p",
+   "quote_kind": "verbatim",
+   "url": "https://www.framer.com/help/articles/guide-to-web-accessibility-in-framer",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "source": "Axure RP",
+   "topic": "output",
+   "value": "HTML that outside accessibility checkers can read (vendor blog, 2017)",
+   "quote": "it outputs HTML",
+   "quote_kind": "verbatim",
+   "url": "https://www.axure.com/blog/approachable-guide-prototyping-accessibility-axure-rp",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "source": "Axure RP",
+   "topic": "keyboard",
+   "value": "tab order follows the order in the Outline pane (vendor blog, 2017)",
+   "quote": "determined by the order of elements in the Outline pane",
+   "quote_kind": "verbatim",
+   "url": "https://www.axure.com/blog/approachable-guide-prototyping-accessibility-axure-rp",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "source": "Axure RP",
+   "topic": "price",
+   "value": "Pro USD 29 and Team USD 49 per user per month; revision history on Team",
+   "quote": "$29month/per user",
+   "quote_kind": "verbatim",
+   "url": "https://www.axure.com/pricing",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "source": "Axure RP",
+   "topic": "models",
+   "value": "a local MCP server, called experimental, since 24 September 2026",
+   "quote": "MCP is currently experimental",
+   "quote_kind": "verbatim",
+   "url": "https://www.axure.com/release-history",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "source": "ProtoPie",
+   "topic": "price",
+   "value": "Free, then USD 25 and USD 47 a month as listed",
+   "quote": "$25",
+   "quote_kind": "verbatim",
+   "url": "https://www.protopie.io/pricing",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "source": "ProtoPie",
+   "topic": "hand-off",
+   "value": "developer handoff by recordings: one on Basic, unlimited on Pro, none listed on Free",
+   "quote": "1 handoff recording",
+   "quote_kind": "verbatim",
+   "url": "https://www.protopie.io/pricing",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "source": "ProtoPie",
+   "topic": "models",
+   "value": "a Code MCP is listed on the plans page",
+   "quote": "Code MCP",
+   "quote_kind": "verbatim",
+   "url": "https://www.protopie.io/pricing",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "source": "Figma",
+   "topic": "accessibility",
+   "value": "prototypes can be read with a screen reader, on the desktop only",
+   "quote": "navigate through content using a screen reader",
+   "quote_kind": "verbatim",
+   "url": "https://help.figma.com/hc/en-us/articles/7810391964695-Accessible-prototypes-in-Figma",
+   "retrieved": "2026-12-24"
+  }
+ ],
+ "gaps": [
+  {
+   "topic": "ProtoPie accessibility",
+   "note": "no page of its own found by search on the date"
+  },
+  {
+   "topic": "Axure RP 11 accessibility output",
+   "note": "only a 2017 vendor blog found; not verified for RP 11"
+  },
+  {
+   "topic": "none of the tools was tested",
+   "note": "pages only, as for Figma"
+  }
+ ],
+ "corrects": "prototypes-sources.json said the accessibility article of Figma was not read; it is read here"
+}

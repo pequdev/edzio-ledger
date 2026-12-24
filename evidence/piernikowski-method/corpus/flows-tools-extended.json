@@ -1,0 +1,157 @@
+{
+ "study": "piernikowski-method",
+ "generated_at": "2026-12-24",
+ "edition": "edition 5",
+ "epic": "BRO-308",
+ "scope": "Whimsical, Visio and dated tool history (D-045); beside flows-tools.json",
+ "facts": [
+  {
+   "tool": "Whimsical",
+   "item": "price",
+   "value": "Free; Pro USD 10 and Business USD 20 per editor per month, billed yearly",
+   "quote": "$10 per editor per month with annual billing",
+   "quote_kind": "verbatim",
+   "url": "https://whimsical.com/pricing",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "tool": "Whimsical",
+   "topic": "version history",
+   "value": "7 days on Free, 90 days on Pro, unlimited on Business",
+   "quote": "90-day version history",
+   "quote_kind": "verbatim",
+   "url": "https://whimsical.com/pricing",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "tool": "Whimsical",
+   "topic": "diagrams from text",
+   "value": "Mermaid code is supported on boards",
+   "quote": "Mermaid code in Whimsical",
+   "quote_kind": "verbatim",
+   "url": "https://whimsical.com/learn/boards/mermaid",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "tool": "Visio",
+   "item": "price",
+   "value": "Visio Plan 1 USD 5 and Plan 2 USD 15 per user per month, as listed",
+   "quote": "Visio Plan 2",
+   "quote_kind": "verbatim",
+   "url": "https://www.microsoft.com/en-us/microsoft-365/visio/microsoft-visio-plans-and-pricing-compare-visio-options",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "tool": "Visio",
+   "topic": "export",
+   "value": "diagrams export to Word and PowerPoint, and as SVG",
+   "quote": "Export diagrams into Word and PowerPoint",
+   "quote_kind": "verbatim",
+   "url": "https://www.microsoft.com/en-us/microsoft-365/visio/microsoft-visio-plans-and-pricing-compare-visio-options",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "tool": "Visio",
+   "topic": "web app",
+   "value": "a light web and Teams app for basic diagrams",
+   "quote": "viewing, editing, and creating basic diagrams",
+   "quote_kind": "verbatim",
+   "url": "https://www.microsoft.com/en-us/microsoft-365/visio/microsoft-visio-plans-and-pricing-compare-visio-options",
+   "retrieved": "2026-12-24"
+  }
+ ],
+ "history": [
+  {
+   "year": "1992",
+   "tool": "Visio",
+   "topic": "history",
+   "value": "version 1.0 shipped",
+   "quote": "version 1.0 shipped in 1992",
+   "quote_kind": "verbatim",
+   "url": "https://en.wikipedia.org/wiki/Microsoft_Visio",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "year": "2005",
+   "tool": "draw.io",
+   "topic": "history",
+   "value": "its makers begin building diagramming software",
+   "quote": "Since 2005",
+   "quote_kind": "verbatim",
+   "url": "https://www.drawio.com/about",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "year": "2008",
+   "tool": "Lucidchart",
+   "topic": "history",
+   "value": "first release, December 2008",
+   "quote": "December 2008",
+   "quote_kind": "verbatim",
+   "url": "https://en.wikipedia.org/wiki/Lucidchart",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "year": "2011",
+   "tool": "Miro",
+   "topic": "history",
+   "value": "founded as RealtimeBoard",
+   "quote": "That first iteration, called RealtimeBoard",
+   "quote_kind": "verbatim",
+   "url": "https://miro.com/about/",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "year": "2014",
+   "tool": "Mermaid",
+   "topic": "history",
+   "value": "first version; the repository was created on 1 November 2014 (GitHub API)",
+   "quote": "Created by Knut Sveidqvist in 2014",
+   "quote_kind": "verbatim",
+   "url": "https://en.wikipedia.org/wiki/Mermaid_(software)",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "year": "2021",
+   "tool": "FigJam",
+   "topic": "history",
+   "value": "introduced by Figma on 21 April 2021",
+   "quote": "April 21, 2021",
+   "quote_kind": "verbatim",
+   "url": "https://www.figma.com/blog/introducing-figjam/",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "year": "2022",
+   "tool": "Mermaid in GitHub Markdown",
+   "topic": "history",
+   "value": "announced on 14 February 2022",
+   "quote": "February 14, 2022",
+   "quote_kind": "verbatim",
+   "url": "https://github.blog/developer-skills/github/include-diagrams-markdown-files-mermaid/",
+   "retrieved": "2026-12-24"
+  }
+ ],
+ "gaps": [
+  {
+   "tool": "Visio",
+   "topic": "Mermaid or text diff",
+   "note": "not stated on the page read"
+  },
+  {
+   "tool": "Whimsical",
+   "topic": "text diff between versions",
+   "note": "not stated on the pages read"
+  },
+  {
+   "tool": "history",
+   "topic": "sources",
+   "note": "five of the seven dates rest on the pages of the makers or repository; Visio (1992) and Lucidchart (2008) rest on Wikipedia, because the pages of the makers could not be read"
+  },
+  {
+   "tool": "the owner",
+   "topic": "which tools he used, and when",
+   "note": "not in the record; only he can date them"
+  }
+ ]
+}

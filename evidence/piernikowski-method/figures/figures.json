@@ -28,7 +28,7 @@
    "kind": "chart",
    "title": "Decisions and reviews by kind",
    "image": "data/research/piernikowski-method/figures/F5.png",
-   "caption": "Bar chart of 62 logged records by kind: review 20, method 13, record 10, input 10, scope 6, boundary 3",
+   "caption": "Bar chart of 71 logged records by kind: review 24, method 16, record 12, input 10, scope 6, boundary 3",
    "label": "counts of logged records; the kind tag is the author's",
    "table": {
     "columns": [
@@ -38,15 +38,15 @@
     "rows": [
      [
       "review",
-      "20"
+      "24"
      ],
      [
       "method",
-      "13"
+      "16"
      ],
      [
       "record",
-      "10"
+      "12"
      ],
      [
       "input",
@@ -367,7 +367,7 @@
      [
       "I-02",
       "rocket-internet",
-      "2010-2012",
+      "2011-2012",
       "against-data",
       "high",
       "retrospective",
@@ -377,7 +377,7 @@
      [
       "I-03",
       "rocket-internet",
-      "2010-2012",
+      "2011-2012",
       "intuition-plus-data",
       "low",
       "retrospective",
@@ -491,18 +491,6 @@
       "2011"
      ],
      [
-      "Rocket Internet",
-      "case-study",
-      "2010",
-      "2012"
-     ],
-     [
-      "Zalora",
-      "case-study",
-      "2010",
-      "2012"
-     ],
-     [
       "Amerano",
       "case-study",
       "2011",
@@ -515,10 +503,22 @@
       "2012"
      ],
      [
+      "Rocket Internet",
+      "case-study",
+      "2011",
+      "2012"
+     ],
+     [
       "Ścigacz",
       "case-study",
       "2011",
       "2011"
+     ],
+     [
+      "Zalora",
+      "case-study",
+      "2011",
+      "2012"
      ],
      [
       "Lazada",

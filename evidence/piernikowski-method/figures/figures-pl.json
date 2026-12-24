@@ -31,7 +31,7 @@
    "kind": "chart",
    "title": "Decyzje i przeglądy według rodzaju",
    "image": "data/research/piernikowski-method/figures/F5-pl.png",
-   "caption": "Wykres słupkowy 62 zapisy według rodzaju: przegląd 20, metoda 13, zapis 10, dane wejściowe 10, zakres 6, granica 3",
+   "caption": "Wykres słupkowy 71 zapisów według rodzaju: przegląd 24, metoda 16, zapis 12, dane wejściowe 10, zakres 6, granica 3",
    "label": "liczby zapisów — rodzaj nadał autor",
    "table": {
     "columns": [
@@ -41,15 +41,15 @@
     "rows": [
      [
       "przegląd",
-      "20"
+      "24"
      ],
      [
       "metoda",
-      "13"
+      "16"
      ],
      [
       "zapis",
-      "10"
+      "12"
      ],
      [
       "dane wejściowe",
@@ -370,7 +370,7 @@
      [
       "I-02",
       "rocket-internet",
-      "2010-2012",
+      "2011-2012",
       "wbrew danym",
       "wysoka",
       "retrospektywny",
@@ -380,7 +380,7 @@
      [
       "I-03",
       "rocket-internet",
-      "2010-2012",
+      "2011-2012",
       "intuicja z danymi",
       "niska",
       "retrospektywny",
@@ -494,18 +494,6 @@
       "2011"
      ],
      [
-      "Rocket Internet",
-      "case study",
-      "2010",
-      "2012"
-     ],
-     [
-      "Zalora",
-      "case study",
-      "2010",
-      "2012"
-     ],
-     [
       "Amerano",
       "case study",
       "2011",
@@ -518,10 +506,22 @@
       "2012"
      ],
      [
+      "Rocket Internet",
+      "case study",
+      "2011",
+      "2012"
+     ],
+     [
       "Ścigacz",
       "case study",
       "2011",
       "2011"
+     ],
+     [
+      "Zalora",
+      "case study",
+      "2011",
+      "2012"
      ],
      [
       "Lazada",
