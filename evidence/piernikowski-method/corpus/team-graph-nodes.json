@@ -1,0 +1,435 @@
+{
+ "status": "synthetic: role-level nodes, declared capacities, no person and no inferred trait (D-014, § 10.4)",
+ "source": "the run of team-graph.json, by node (edzio.lenses.teamgraph)",
+ "seed": 4242,
+ "sprints": 2000,
+ "edition": "edition 5",
+ "fields": {
+  "items, load, overload": "means per sprint; load is the sum of ticket entropy h routed to the node",
+  "overloaded": "share of sprints in which the node exceeds its capacity",
+  "share": "the node's part of the policy's total overload"
+ },
+ "policies": {
+  "random": [
+   {
+    "role": "lead",
+    "capacity": 4.0,
+    "items": 6.002,
+    "load": 2.4,
+    "overload": 0.035,
+    "overloaded": 0.064,
+    "share": 0.029
+   },
+   {
+    "role": "design",
+    "capacity": 3.0,
+    "items": 6.008,
+    "load": 2.405,
+    "overload": 0.175,
+    "overloaded": 0.252,
+    "share": 0.147
+   },
+   {
+    "role": "front-end",
+    "capacity": 3.0,
+    "items": 5.966,
+    "load": 2.387,
+    "overload": 0.171,
+    "overloaded": 0.247,
+    "share": 0.144
+   },
+   {
+    "role": "back-end",
+    "capacity": 3.0,
+    "items": 6.072,
+    "load": 2.452,
+    "overload": 0.202,
+    "overloaded": 0.275,
+    "share": 0.17
+   },
+   {
+    "role": "model agent",
+    "capacity": 2.0,
+    "items": 5.952,
+    "load": 2.389,
+    "overload": 0.604,
+    "overloaded": 0.641,
+    "share": 0.509
+   }
+  ],
+  "round-robin": [
+   {
+    "role": "lead",
+    "capacity": 4.0,
+    "items": 6.0,
+    "load": 2.42,
+    "overload": 0.0,
+    "overloaded": 0.002,
+    "share": 0.0
+   },
+   {
+    "role": "design",
+    "capacity": 3.0,
+    "items": 6.0,
+    "load": 2.405,
+    "overload": 0.028,
+    "overloaded": 0.121,
+    "share": 0.053
+   },
+   {
+    "role": "front-end",
+    "capacity": 3.0,
+    "items": 6.0,
+    "load": 2.425,
+    "overload": 0.032,
+    "overloaded": 0.122,
+    "share": 0.06
+   },
+   {
+    "role": "back-end",
+    "capacity": 3.0,
+    "items": 6.0,
+    "load": 2.402,
+    "overload": 0.027,
+    "overloaded": 0.117,
+    "share": 0.052
+   },
+   {
+    "role": "model agent",
+    "capacity": 2.0,
+    "items": 6.0,
+    "load": 2.38,
+    "overload": 0.44,
+    "overloaded": 0.77,
+    "share": 0.835
+   }
+  ],
+  "kind-only": [
+   {
+    "role": "lead",
+    "capacity": 4.0,
+    "items": 6.689,
+    "load": 2.678,
+    "overload": 0.003,
+    "overloaded": 0.013,
+    "share": 0.004
+   },
+   {
+    "role": "design",
+    "capacity": 3.0,
+    "items": 5.212,
+    "load": 2.106,
+    "overload": 0.029,
+    "overloaded": 0.089,
+    "share": 0.037
+   },
+   {
+    "role": "front-end",
+    "capacity": 3.0,
+    "items": 5.807,
+    "load": 2.323,
+    "overload": 0.065,
+    "overloaded": 0.165,
+    "share": 0.083
+   },
+   {
+    "role": "back-end",
+    "capacity": 3.0,
+    "items": 5.851,
+    "load": 2.336,
+    "overload": 0.058,
+    "overloaded": 0.164,
+    "share": 0.075
+   },
+   {
+    "role": "model agent",
+    "capacity": 2.0,
+    "items": 6.441,
+    "load": 2.59,
+    "overload": 0.627,
+    "overloaded": 0.865,
+    "share": 0.802
+   }
+  ],
+  "kind-balanced": [
+   {
+    "role": "lead",
+    "capacity": 4.0,
+    "items": 6.531,
+    "load": 2.62,
+    "overload": 0.001,
+    "overloaded": 0.002,
+    "share": 0.001
+   },
+   {
+    "role": "design",
+    "capacity": 3.0,
+    "items": 5.338,
+    "load": 2.145,
+    "overload": 0.015,
+    "overloaded": 0.063,
+    "share": 0.018
+   },
+   {
+    "role": "front-end",
+    "capacity": 3.0,
+    "items": 5.586,
+    "load": 2.238,
+    "overload": 0.024,
+    "overloaded": 0.09,
+    "share": 0.029
+   },
+   {
+    "role": "back-end",
+    "capacity": 3.0,
+    "items": 5.662,
+    "load": 2.265,
+    "overload": 0.025,
+    "overloaded": 0.106,
+    "share": 0.03
+   },
+   {
+    "role": "model agent",
+    "capacity": 2.0,
+    "items": 6.883,
+    "load": 2.765,
+    "overload": 0.767,
+    "overloaded": 0.981,
+    "share": 0.922
+   }
+  ],
+  "matched": [
+   {
+    "role": "lead",
+    "capacity": 4.0,
+    "items": 7.819,
+    "load": 3.523,
+    "overload": 0.027,
+    "overloaded": 0.128,
+    "share": 0.164
+   },
+   {
+    "role": "design",
+    "capacity": 3.0,
+    "items": 5.455,
+    "load": 1.917,
+    "overload": 0.005,
+    "overloaded": 0.025,
+    "share": 0.03
+   },
+   {
+    "role": "front-end",
+    "capacity": 3.0,
+    "items": 5.854,
+    "load": 2.383,
+    "overload": 0.031,
+    "overloaded": 0.123,
+    "share": 0.186
+   },
+   {
+    "role": "back-end",
+    "capacity": 3.0,
+    "items": 5.89,
+    "load": 2.408,
+    "overload": 0.034,
+    "overloaded": 0.136,
+    "share": 0.204
+   },
+   {
+    "role": "model agent",
+    "capacity": 2.0,
+    "items": 4.982,
+    "load": 1.804,
+    "overload": 0.069,
+    "overloaded": 0.277,
+    "share": 0.416
+   }
+  ]
+ },
+ "counterfactuals": {
+  "declared": {
+   "random": {
+    "overload": 1.187,
+    "model_agent_items": 5.952,
+    "model_agent_load": 2.389,
+    "model_agent_overload": 0.604,
+    "model_agent_share": 0.509
+   },
+   "round-robin": {
+    "overload": 0.527,
+    "model_agent_items": 6.0,
+    "model_agent_load": 2.38,
+    "model_agent_overload": 0.44,
+    "model_agent_share": 0.835
+   },
+   "kind-only": {
+    "overload": 0.781,
+    "model_agent_items": 6.441,
+    "model_agent_load": 2.59,
+    "model_agent_overload": 0.627,
+    "model_agent_share": 0.802
+   },
+   "kind-balanced": {
+    "overload": 0.832,
+    "model_agent_items": 6.883,
+    "model_agent_load": 2.765,
+    "model_agent_overload": 0.767,
+    "model_agent_share": 0.922
+   },
+   "matched": {
+    "overload": 0.166,
+    "model_agent_items": 4.982,
+    "model_agent_load": 1.804,
+    "model_agent_overload": 0.069,
+    "model_agent_share": 0.416
+   }
+  },
+  "capacity 3.0": {
+   "random": {
+    "overload": 0.746,
+    "model_agent_items": 5.952,
+    "model_agent_load": 2.389,
+    "model_agent_overload": 0.164,
+    "model_agent_share": 0.22
+   },
+   "round-robin": {
+    "overload": 0.112,
+    "model_agent_items": 6.0,
+    "model_agent_load": 2.38,
+    "model_agent_overload": 0.025,
+    "model_agent_share": 0.221
+   },
+   "kind-only": {
+    "overload": 0.234,
+    "model_agent_items": 6.441,
+    "model_agent_load": 2.59,
+    "model_agent_overload": 0.08,
+    "model_agent_share": 0.34
+   },
+   "kind-balanced": {
+    "overload": 0.138,
+    "model_agent_items": 6.883,
+    "model_agent_load": 2.765,
+    "model_agent_overload": 0.073,
+    "model_agent_share": 0.529
+   },
+   "matched": {
+    "overload": 0.046,
+    "model_agent_items": 6.178,
+    "model_agent_load": 2.541,
+    "model_agent_overload": 0.019,
+    "model_agent_share": 0.421
+   }
+  },
+  "one kind (plan)": {
+   "random": {
+    "overload": 1.187,
+    "model_agent_items": 5.952,
+    "model_agent_load": 2.389,
+    "model_agent_overload": 0.604,
+    "model_agent_share": 0.509
+   },
+   "round-robin": {
+    "overload": 0.527,
+    "model_agent_items": 6.0,
+    "model_agent_load": 2.38,
+    "model_agent_overload": 0.44,
+    "model_agent_share": 0.835
+   },
+   "kind-only": {
+    "overload": 1.086,
+    "model_agent_items": 4.65,
+    "model_agent_load": 1.871,
+    "model_agent_overload": 0.193,
+    "model_agent_share": 0.178
+   },
+   "kind-balanced": {
+    "overload": 1.076,
+    "model_agent_items": 4.808,
+    "model_agent_load": 1.924,
+    "model_agent_overload": 0.189,
+    "model_agent_share": 0.176
+   },
+   "matched": {
+    "overload": 0.897,
+    "model_agent_items": 3.3,
+    "model_agent_load": 1.05,
+    "model_agent_overload": 0.006,
+    "model_agent_share": 0.007
+   }
+  },
+  "capacity 3.0, one kind (plan)": {
+   "random": {
+    "overload": 0.746,
+    "model_agent_items": 5.952,
+    "model_agent_load": 2.389,
+    "model_agent_overload": 0.164,
+    "model_agent_share": 0.22
+   },
+   "round-robin": {
+    "overload": 0.112,
+    "model_agent_items": 6.0,
+    "model_agent_load": 2.38,
+    "model_agent_overload": 0.025,
+    "model_agent_share": 0.221
+   },
+   "kind-only": {
+    "overload": 0.905,
+    "model_agent_items": 4.65,
+    "model_agent_load": 1.871,
+    "model_agent_overload": 0.012,
+    "model_agent_share": 0.013
+   },
+   "kind-balanced": {
+    "overload": 0.894,
+    "model_agent_items": 4.808,
+    "model_agent_load": 1.924,
+    "model_agent_overload": 0.007,
+    "model_agent_share": 0.008
+   },
+   "matched": {
+    "overload": 0.883,
+    "model_agent_items": 4.495,
+    "model_agent_load": 1.603,
+    "model_agent_overload": 0.001,
+    "model_agent_share": 0.001
+   }
+  }
+ },
+ "even_minus_fewest": {
+  "seeds": 20,
+  "sprints_per_seed": 2000,
+  "cases": {
+   "declared": {
+    "min": 0.044,
+    "mean": 0.058,
+    "max": 0.073,
+    "even_worse": 20
+   },
+   "capacity 3.0": {
+    "min": -0.106,
+    "mean": -0.097,
+    "max": -0.091,
+    "even_worse": 0
+   },
+   "one kind (plan)": {
+    "min": -0.021,
+    "mean": -0.013,
+    "max": -0.001,
+    "even_worse": 0
+   },
+   "capacity 3.0, one kind (plan)": {
+    "min": -0.015,
+    "mean": -0.013,
+    "max": -0.01,
+    "even_worse": 0
+   }
+  }
+ },
+ "boundaries": [
+  "a node is a role in a planning model, and its figures never describe the person who fills it",
+  "declared values only: nothing is inferred from text, voice, video or biometrics",
+  "never used for recruitment, pay, promotion, dismissal or any other evaluation of a person",
+  "a synthetic run is a judgement, not evidence about real teams"
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "id": "piernikowski-method-timeline",
- "built": "2026-12-19",
+ "built": "2026-12-23",
  "undated": [],
  "gaps": [
   {
@@ -38,46 +38,11 @@
    ]
   },
   {
-   "id": "rocket-internet",
-   "kind": "case-study",
-   "start": 2010,
-   "end": 2012,
-   "line": "Rocket Internet, founded in Berlin in 2007, built online shops at factory speed across Europe, Asia, Latin America and Russia.",
-   "task": "Launch fast, in any market, without starting over",
-   "decisions": [
-    "Blueprints, not one-off shops",
-    "One component library, every vertical",
-    "Zalando checkout, tested live",
-    "Three experiments, built to learn fast",
-    "Rocket's own website: three directions, one red",
-    "Retrospective: how we sold shoes online"
-   ],
-   "url": "https://pequ.dev/case-studies/rocket-internet/",
-   "work_system": null
-  },
-  {
-   "id": "zalora",
-   "kind": "case-study",
-   "start": 2010,
-   "end": 2012,
-   "line": "Zalora is a fashion retailer for Southeast Asia, built by Rocket Internet.",
-   "task": "See, tap and buy in three thumb-presses",
-   "decisions": [
-    "Every screen specified before development began",
-    "The product fills the screen, the interface steps back",
-    "Two ways to check out, and a plan for a lost signal",
-    "Retrospective: one app, two continents"
-   ],
-   "url": "https://pequ.dev/case-studies/zalora/",
-   "approx": "early 2010s, with Rocket Internet (case study text)",
-   "work_system": null
-  },
-  {
    "id": "amerano",
    "kind": "case-study",
    "start": 2011,
    "end": 2012,
-   "line": "Amerano was an online made-to-measure shirt shop for men in Germany; I designed it and its configurator in 2011 and 2012 as a freelance Senior UI/UX Designer.",
+   "line": "Amerano was an online made-to-measure shirt shop for men in Germany; I designed it with the founder's team in 2011 and 2012 as a freelance designer.",
    "task": "A tailored shirt without the tailor",
    "decisions": [
     "Research first: men want less choice, not more",
@@ -94,7 +59,7 @@
    "kind": "case-study",
    "start": 2011,
    "end": 2012,
-   "line": "DropGifts let people send gift cards to friends on Facebook, web and iPhone; I designed it as Web Design Expert at Rocket Internet in 2011 and 2012.",
+   "line": "DropGifts let people send gift cards to friends on Facebook, web and iPhone; I designed it with two other designers at Rocket Internet in 2011 and 2012.",
    "task": "Make a gift card feel like a present",
    "decisions": [
     "The plain concept beat the pretty one",
@@ -107,11 +72,29 @@
    "work_system": null
   },
   {
+   "id": "rocket-internet",
+   "kind": "case-study",
+   "start": 2011,
+   "end": 2012,
+   "line": "Rocket Internet, founded in Berlin in 2007, built online shops at factory speed across Europe, Asia, Latin America and Russia.",
+   "task": "Launch fast, in any market, without starting over",
+   "decisions": [
+    "Blueprints, not one-off shops",
+    "One component library, every vertical",
+    "Zalando checkout, tested live",
+    "Three experiments, built to learn fast",
+    "Rocket's own website: three directions, one red",
+    "Retrospective: how we sold shoes online"
+   ],
+   "url": "https://pequ.dev/case-studies/rocket-internet/",
+   "work_system": null
+  },
+  {
    "id": "scigacz",
    "kind": "case-study",
    "start": 2011,
    "end": 2011,
-   "line": "Ścigacz.pl is one of Poland's best-known motorcycling portals, online for over 20 years; I redesigned it in 2011 as a freelance UX/UI Designer and consultant.",
+   "line": "Ścigacz.pl is one of Poland's best-known motorcycling portals, online for over 20 years; I redesigned it with the portal's team in 2011, as a freelancer.",
    "task": "Paid for by ads, read by riders",
    "decisions": [
     "Ads as building blocks, not interruptions",
@@ -120,6 +103,22 @@
     "Retrospective: the Holy Grab years"
    ],
    "url": "https://pequ.dev/case-studies/scigacz/",
+   "work_system": null
+  },
+  {
+   "id": "zalora",
+   "kind": "case-study",
+   "start": 2011,
+   "end": 2012,
+   "line": "Zalora is a fashion retailer for Southeast Asia, built by Rocket Internet.",
+   "task": "See, tap and buy in three thumb-presses",
+   "decisions": [
+    "Every screen specified before development began",
+    "The product fills the screen, the interface steps back",
+    "Two ways to check out, and a plan for a lost signal",
+    "Retrospective: one app, two continents"
+   ],
+   "url": "https://pequ.dev/case-studies/zalora/",
    "work_system": null
   },
   {
@@ -193,7 +192,7 @@
    "kind": "case-study",
    "start": 2014,
    "end": 2014,
-   "line": "ZenMate is a VPN (virtual private network) that encrypts traffic and hides your location; I designed it in 2014, freelance, as its Senior UI/UX Designer.",
+   "line": "ZenMate is a VPN (virtual private network) that encrypts traffic and hides your location; I designed it with the founders' team in 2014, as a freelancer.",
    "task": "Make encryption feel as simple as one click",
    "decisions": [
     "A security tool that looks friendly, not technical",
@@ -210,10 +209,11 @@
    "kind": "case-study",
    "start": 2016,
    "end": 2018,
-   "line": "Siroop was a Swiss multi-vendor marketplace, a joint venture of Coop and Swisscom, where I was Design Engineer from 2016 to 2018.",
+   "line": "Siroop was a Swiss multi-vendor marketplace, a joint venture of Coop and Swisscom, where I was Design Engineer in the product team from 2016 to 2018.",
    "task": "Many sellers, one shop window",
    "decisions": [
     "One catalogue from many sellers",
+    "Tracking the page the shopper saw",
     "Mobile first, one component library",
     "Online and offline, one story"
    ],
@@ -287,14 +287,14 @@
    "kind": "case-study",
    "start": 2026,
    "end": 2026,
-   "line": "Acheron is a specification for forensic AI, which I designed alone in 2026 as its founder and product architect.",
+   "line": "Acheron is a specification for forensic AI, which I designed in 2026 as its founder and product architect, with AI agents as the team.",
    "task": "Find the records that can't all be true",
    "decisions": [
     "AI proposes, a person decides",
     "A referee that can say \"not yet\"",
     "Contradiction is the signal, not the verdict",
     "A console for analysts, Noir for everyone else",
-    "Built alone, with AI agents as reviewers",
+    "A team of AI agents, with tickets and reviews",
     "Infrastructure written by agents, under a contract",
     "Case 0: ten steps through a made-up case",
     "The market, and what the research said",
@@ -319,14 +319,14 @@
    "kind": "case-study",
    "start": 2026,
    "end": 2026,
-   "line": "EDZIO is a research engine and a React and TypeScript Module Federation remote, built alone in 2026 as its designer and engineer.",
+   "line": "EDZIO is a research engine and a React and TypeScript Module Federation remote, which I designed in 2026 and built with AI agents.",
    "task": "Make outside-in research checkable",
    "decisions": [
     "A remote the host can refuse",
     "Tests where failures show up first",
     "Every claim has a source and two dates",
     "Two validators, then a guard",
-    "One engine, four domains",
+    "One engine, many domains",
     "Ported from ACHERON, with parity tests",
     "Retrospective: what this is not"
    ],
@@ -338,7 +338,7 @@
    "kind": "case-study",
    "start": 2026,
    "end": 2026,
-   "line": "TM Mob assistant is a concept AI trading assistant for a broker's app, which I designed and built alone in December 2026.",
+   "line": "TM Mob assistant is a concept AI trading assistant for a broker's app, which I designed in December 2026 and built with AI agents.",
    "task": "Give an AI the money, keep the client in charge",
    "decisions": [
     "Rules as code, screens as clients",

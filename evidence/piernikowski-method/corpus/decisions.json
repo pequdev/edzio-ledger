@@ -1,6 +1,6 @@
 {
  "generated_from": "gh issue comments of the programme issues (D-029)",
- "order_note": "53 records fall on 2026-12-19, 9 records fall on 2026-12-20; created_at is the GitHub comment time, which orders them within the day (a record posted later than the decision it records shows the posting time)",
+ "order_note": "53 records fall on 2026-12-19, 9 records fall on 2026-12-20, 9 records fall on 2026-12-24; created_at is the GitHub comment time, which orders them within the day (a record posted later than the decision it records shows the posting time)",
  "formats": {
   "heading": [
    "D-017",
@@ -27,6 +27,11 @@
    "D-040",
    "D-041",
    "D-042",
+   "D-043",
+   "D-044",
+   "D-045",
+   "D-046",
+   "D-047",
    "R-005",
    "R-006",
    "R-007",
@@ -41,10 +46,16 @@
    "R-016",
    "R-017",
    "R-019",
-   "R-020"
+   "R-020",
+   "R-021",
+   "R-022"
   ],
   "inside D-040": [
    "R-018"
+  ],
+  "inside D-047": [
+   "R-023",
+   "R-024"
   ],
   "inside R-005": [
    "D-026"
@@ -663,6 +674,76 @@
    "body_sha256": "4473ff1ccad6e4fbbd1e42abe5a0401bbef3b2766180a99a786bd4e51e87b4cf"
   },
   {
+   "id": "D-043",
+   "kind": "decision",
+   "tag": "record",
+   "title": "final review of the programme (24 Dec 2026)",
+   "date": "2026-12-24",
+   "created_at": "2026-12-24T07:21:54Z",
+   "issue": "pequdev/bro#455",
+   "url": "https://github.com/pequdev/bro/issues/455#issuecomment-8024833279",
+   "format": "heading",
+   "comment_id": "IC_kwDOHwkHDs8AAAAB3lE8_w",
+   "edited": false,
+   "body_sha256": "def6867aef8e8ef9b54a602ff392bcaefa59e96ffdfb13ca1d1e3eba93bede87"
+  },
+  {
+   "id": "D-044",
+   "kind": "decision",
+   "tag": "method",
+   "title": "the team graph becomes an engine module (24 Dec 2026)",
+   "date": "2026-12-24",
+   "created_at": "2026-12-24T07:52:51Z",
+   "issue": "pequdev/bro#455",
+   "url": "https://github.com/pequdev/bro/issues/455#issuecomment-8025642149",
+   "format": "heading",
+   "comment_id": "IC_kwDOHwkHDs8AAAAB3l2UpQ",
+   "edited": true,
+   "body_sha256": "25281f620783628764c5a6f320c902ac5f8937a4e98b9f3d5d97baa5bb6df454"
+  },
+  {
+   "id": "D-045",
+   "kind": "decision",
+   "tag": "method",
+   "title": "a route to resolve every open item, and an amendment to the matrix pre-registration (24 Dec 2026)",
+   "date": "2026-12-24",
+   "created_at": "2026-12-24T07:54:58Z",
+   "issue": "pequdev/bro#455",
+   "url": "https://github.com/pequdev/bro/issues/455#issuecomment-8025696615",
+   "format": "heading",
+   "comment_id": "IC_kwDOHwkHDs8AAAAB3l5pZw",
+   "edited": false,
+   "body_sha256": "04cf11501b038c9803685916ae78e70068b958c62ed894b956c610f13eeedc80"
+  },
+  {
+   "id": "D-046",
+   "kind": "decision",
+   "tag": "record",
+   "title": "the v2 backlog worked through (24 Dec 2026)",
+   "date": "2026-12-24",
+   "created_at": "2026-12-24T08:06:39Z",
+   "issue": "pequdev/bro#455",
+   "url": "https://github.com/pequdev/bro/issues/455#issuecomment-8025995446",
+   "format": "heading",
+   "comment_id": "IC_kwDOHwkHDs8AAAAB3mL4tg",
+   "edited": false,
+   "body_sha256": "0c6b6d94cb8f8065942dc2ab742b1d86e7cdae6cc41298d9b23ed5926af39fca"
+  },
+  {
+   "id": "D-047",
+   "kind": "decision",
+   "tag": "method",
+   "title": "edition 5 prepared, not published (24 Dec 2026)",
+   "date": "2026-12-24",
+   "created_at": "2026-12-24T08:25:24Z",
+   "issue": "pequdev/bro#455",
+   "url": "https://github.com/pequdev/bro/issues/455#issuecomment-8026492500",
+   "format": "heading",
+   "comment_id": "IC_kwDOHwkHDs8AAAAB3mqOVA",
+   "edited": false,
+   "body_sha256": "a8cd0a848a75fbbb830ec4092ebe0d62332187556b5347b35770e0064064fdb5"
+  },
+  {
    "id": "R-001",
    "kind": "review",
    "tag": "review",
@@ -941,6 +1022,62 @@
    "comment_id": "IC_kwDOHwkHDs8AAAAB1fakMA",
    "edited": false,
    "body_sha256": "772fcf299274988df8f6ac7cb4a9d9cacd7c39f6bf4f8c28657fc6cd72c6b2f3"
+  },
+  {
+   "id": "R-021",
+   "kind": "review",
+   "tag": "review",
+   "title": "MAGI and ACHIRAL review of the closing pull requests (24 Dec 2026)",
+   "date": "2026-12-24",
+   "created_at": "2026-12-24T07:40:24Z",
+   "issue": "pequdev/bro#455",
+   "url": "https://github.com/pequdev/bro/issues/455#issuecomment-8025307635",
+   "format": "heading",
+   "comment_id": "IC_kwDOHwkHDs8AAAAB3lh58w",
+   "edited": false,
+   "body_sha256": "c37c9c7294202ea6ff43f5c3a5b04746935ad17e8cb4bbf8f24fc029708aa828"
+  },
+  {
+   "id": "R-022",
+   "kind": "review",
+   "tag": "review",
+   "title": "MAGI and ACHIRAL review of the team graph (24 Dec 2026)",
+   "date": "2026-12-24",
+   "created_at": "2026-12-24T07:57:50Z",
+   "issue": "pequdev/bro#455",
+   "url": "https://github.com/pequdev/bro/issues/455#issuecomment-8025769983",
+   "format": "heading",
+   "comment_id": "IC_kwDOHwkHDs8AAAAB3l-H_w",
+   "edited": false,
+   "body_sha256": "0242e48dc7acd674826f3d3c47380576da77114b0f01461de0ba159b01d41e04"
+  },
+  {
+   "id": "R-023",
+   "kind": "review",
+   "tag": "review",
+   "title": "mechanical",
+   "date": "2026-12-24",
+   "created_at": "2026-12-24T08:25:24Z",
+   "issue": "pequdev/bro#455",
+   "url": "https://github.com/pequdev/bro/issues/455#issuecomment-8026492500",
+   "format": "inside D-047",
+   "comment_id": "IC_kwDOHwkHDs8AAAAB3mqOVA",
+   "edited": false,
+   "body_sha256": "a8cd0a848a75fbbb830ec4092ebe0d62332187556b5347b35770e0064064fdb5"
+  },
+  {
+   "id": "R-024",
+   "kind": "review",
+   "tag": "review",
+   "title": "same-model review (MAGI and ACHIRAL, one model in six roles, not independent)",
+   "date": "2026-12-24",
+   "created_at": "2026-12-24T08:25:24Z",
+   "issue": "pequdev/bro#455",
+   "url": "https://github.com/pequdev/bro/issues/455#issuecomment-8026492500",
+   "format": "inside D-047",
+   "comment_id": "IC_kwDOHwkHDs8AAAAB3mqOVA",
+   "edited": false,
+   "body_sha256": "a8cd0a848a75fbbb830ec4092ebe0d62332187556b5347b35770e0064064fdb5"
   }
  ]
 }

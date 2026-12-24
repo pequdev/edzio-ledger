@@ -1,0 +1,226 @@
+{
+ "study": "piernikowski-method",
+ "generated_at": "2026-12-24",
+ "edition": "edition 5",
+ "epic": "BRO-306",
+ "prereg": "D-045, registered before the pages were read",
+ "facts": [
+  {
+   "tool": "azure-devops",
+   "item": "price",
+   "value": "Basic: first 5 users free, then USD 6 per user per month; Boards and Repos included",
+   "quote": "then $6 per user per month",
+   "quote_kind": "verbatim",
+   "url": "https://azure.microsoft.com/en-us/pricing/details/devops/azure-devops-services/",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "tool": "azure-devops",
+   "item": "T1",
+   "value": "parent, predecessor and successor link types",
+   "quote": "Manage parent/child links",
+   "quote_kind": "verbatim",
+   "url": "https://learn.microsoft.com/en-us/azure/devops/boards/backlogs/add-link?view=azure-devops",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "tool": "azure-devops",
+   "item": "T1",
+   "value": "iteration paths stand for sprints or milestones",
+   "quote": "sprints, milestones, or other time-related periods",
+   "quote_kind": "verbatim",
+   "url": "https://learn.microsoft.com/en-us/azure/devops/organizations/settings/about-areas-iterations?view=azure-devops",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "tool": "azure-devops",
+   "item": "T2",
+   "value": "branch created from the work item and linked to it",
+   "quote": "The branch links to the work item automatically",
+   "quote_kind": "verbatim",
+   "url": "https://learn.microsoft.com/en-us/azure/devops/boards/backlogs/connect-work-items-to-git-dev-ops?view=azure-devops",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "tool": "azure-devops",
+   "item": "T3",
+   "value": "work item history: who created it, what changed and why",
+   "quote": "records who created the item, what changed, and why",
+   "quote_kind": "verbatim",
+   "url": "https://learn.microsoft.com/en-us/azure/devops/boards/queries/history-and-auditing?view=azure-devops",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "tool": "azure-devops",
+   "item": "T4",
+   "value": "Mermaid in the wiki, with limited syntax support",
+   "quote": "Add Mermaid diagrams like sequences, flowcharts, and user journeys",
+   "quote_kind": "verbatim",
+   "url": "https://learn.microsoft.com/en-us/azure/devops/project/wiki/markdown-guidance?view=azure-devops",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "tool": "azure-devops",
+   "item": "T4",
+   "value": "wiki revisions with author, date and commit id",
+   "quote": "shows who made changes to the page",
+   "quote_kind": "verbatim",
+   "url": "https://learn.microsoft.com/en-us/azure/devops/project/wiki/wiki-view-history?view=azure-devops",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "tool": "azure-devops",
+   "item": "T4",
+   "value": "a wiki can be published from a Git repository",
+   "quote": "content that you already maintain in a Git repository",
+   "quote_kind": "verbatim",
+   "url": "https://learn.microsoft.com/en-us/azure/devops/project/wiki/publish-repo-to-wiki?view=azure-devops",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "tool": "azure-devops",
+   "item": "T5",
+   "value": "comments on a line or a range of lines",
+   "quote": "applies to a specific line or range of lines in a file",
+   "quote_kind": "verbatim",
+   "url": "https://learn.microsoft.com/en-us/azure/devops/repos/git/review-pull-requests?view=azure-devops",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "tool": "azure-devops",
+   "item": "T5",
+   "value": "required reviewers approve before a merge",
+   "quote": "All required reviewers must approve the changes",
+   "quote_kind": "verbatim",
+   "url": "https://learn.microsoft.com/en-us/azure/devops/repos/git/review-pull-requests?view=azure-devops",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "tool": "azure-devops",
+   "item": "audit",
+   "value": "organisation audit log with export, 90 days; needs an organisation backed by Microsoft Entra ID",
+   "quote": "only available for organizations backed by Microsoft Entra ID",
+   "quote_kind": "verbatim",
+   "url": "https://learn.microsoft.com/en-us/azure/devops/organizations/audit/azure-devops-auditing?view=azure-devops",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "tool": "azure-devops",
+   "item": "models",
+   "value": "MCP server",
+   "quote": "The Azure DevOps Model Context Protocol (MCP) Server",
+   "quote_kind": "verbatim",
+   "url": "https://learn.microsoft.com/en-us/azure/devops/mcp-server/mcp-server-overview?view=azure-devops",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "tool": "azure-devops",
+   "item": "models",
+   "value": "REST API",
+   "quote": "Azure DevOps Services REST API Reference",
+   "quote_kind": "verbatim",
+   "url": "https://learn.microsoft.com/en-us/rest/api/azure/devops/?view=azure-devops-rest-7.2",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "tool": "linear",
+   "item": "price",
+   "value": "Free (250 issues), Basic USD 10, Business USD 16, Enterprise custom; billed yearly",
+   "quote": "$10 per user/month",
+   "quote_kind": "verbatim",
+   "url": "https://linear.app/pricing",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "tool": "linear",
+   "item": "T1",
+   "value": "sub-issues",
+   "quote": "Parent and sub-issues",
+   "quote_kind": "verbatim",
+   "url": "https://linear.app/docs/parent-and-sub-issues",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "tool": "linear",
+   "item": "T1",
+   "value": "blocking relations",
+   "quote": "Mark issues as related, blocking, or blocked",
+   "quote_kind": "verbatim",
+   "url": "https://linear.app/docs/issue-relations",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "tool": "linear",
+   "item": "T1",
+   "value": "project milestones",
+   "quote": "add issues to milestones",
+   "quote_kind": "verbatim",
+   "url": "https://linear.app/docs/project-milestones",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "tool": "linear",
+   "item": "T2",
+   "value": "the branch name is copied from the issue and pasted into the connected GitHub",
+   "quote": "Include issue ID in the branch name",
+   "quote_kind": "verbatim",
+   "url": "https://linear.app/docs/github",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "tool": "linear",
+   "item": "T3",
+   "value": "document version history, with author names shown on request",
+   "quote": "review or restore an earlier version",
+   "quote_kind": "verbatim",
+   "url": "https://linear.app/docs/project-documents",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "tool": "linear",
+   "item": "T4",
+   "value": "Mermaid in the editor; a line diff of a document is not stated",
+   "quote": "paste a fenced Markdown code block with mermaid",
+   "quote_kind": "verbatim",
+   "url": "https://linear.app/docs/editor",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "tool": "linear",
+   "item": "T5",
+   "value": "inline comments on documents; approval of a document not stated",
+   "quote": "leave an inline comment",
+   "quote_kind": "verbatim",
+   "url": "https://linear.app/docs/project-documents",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "tool": "linear",
+   "item": "audit",
+   "value": "audit log on Enterprise, 90 days, read through the API; it covers access, subscriptions and settings",
+   "quote": "Available to workspaces on our Enterprise plan",
+   "quote_kind": "verbatim",
+   "url": "https://linear.app/docs/audit-log",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "tool": "linear",
+   "item": "models",
+   "value": "public GraphQL API",
+   "quote": "It’s the same API we use internally",
+   "quote_kind": "verbatim",
+   "url": "https://linear.app/developers/graphql",
+   "retrieved": "2026-12-24"
+  },
+  {
+   "tool": "linear",
+   "item": "models",
+   "value": "MCP server",
+   "quote": "MCP server",
+   "quote_kind": "verbatim",
+   "url": "https://linear.app/docs/mcp",
+   "retrieved": "2026-12-24"
+  }
+ ],
+ "note": "one read, by one model; second read in second-read.json (D-036 rule 2)"
+}

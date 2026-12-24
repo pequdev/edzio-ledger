@@ -1,0 +1,186 @@
+{
+ "study": "piernikowski-method",
+ "generated_at": "2026-12-24",
+ "edition": "edition 5",
+ "note": "Sources for the single-method ledger (D-045), beside literature.json. Abstracts or catalogue records were read, not full texts.",
+ "left_out": [
+  {
+   "source": "Hannay et al. 2009, doi 10.1016/j.infsof.2009.02.001",
+   "why": "no abstract readable at Crossref or OpenAlex"
+  },
+  {
+   "source": "MacCormack, Baldwin, Rusnak 2012, doi 10.1016/j.respol.2012.04.011",
+   "why": "the same"
+  },
+  {
+   "source": "Putta, Paasivaara, Lassenius 2018, doi 10.1007/978-3-030-03673-7_24",
+   "why": "the same"
+  }
+ ],
+ "items": [
+  {
+   "id": "beck-1999-xp",
+   "practice": "Extreme Programming",
+   "source": {
+    "authors": "Beck K",
+    "year": 1999,
+    "title": "Embracing change with extreme programming",
+    "venue": "Computer",
+    "url": "https://doi.org/10.1109/2.796139"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "The author's own description of the method.",
+   "finding": "XP plans, analyses and designs a little at a time through the whole of development, because the cost of changing software has fallen.",
+   "status": "record",
+   "checked_via": [
+    "https://api.openalex.org/works/doi:10.1109/2.796139"
+   ],
+   "checked_at": "2026-12-24"
+  },
+  {
+   "id": "poppendieck-2003",
+   "practice": "Lean software development",
+   "source": {
+    "authors": "Poppendieck M, Poppendieck T",
+    "year": 2003,
+    "title": "Lean Software Development",
+    "venue": "Addison-Wesley",
+    "url": "https://openlibrary.org/works/OL9188185W"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "A practitioner book.",
+   "finding": "Applies lean principles to software development.",
+   "status": "record",
+   "checked_via": [
+    "https://openlibrary.org/works/OL9188185W"
+   ],
+   "checked_at": "2026-12-24",
+   "caveat": "The catalogue record was read, not the book."
+  },
+  {
+   "id": "brown-2009",
+   "practice": "Design thinking",
+   "source": {
+    "authors": "Brown T",
+    "year": 2009,
+    "title": "Change by Design",
+    "venue": "HarperBusiness",
+    "url": "https://openlibrary.org/works/OL2329685W"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "A practitioner book.",
+   "finding": "Presents design thinking as a way for organisations to innovate.",
+   "status": "record",
+   "checked_via": [
+    "https://openlibrary.org/works/OL2329685W"
+   ],
+   "checked_at": "2026-12-24",
+   "caveat": "The catalogue record was read, not the book."
+  },
+  {
+   "id": "verwijs-russo-2023",
+   "practice": "Scrum team effectiveness",
+   "source": {
+    "authors": "Verwijs C, Russo D",
+    "year": 2023,
+    "title": "A Theory of Scrum Team Effectiveness",
+    "venue": "ACM Transactions on Software Engineering and Methodology",
+    "url": "https://doi.org/10.1145/3571849"
+   },
+   "kind": "study",
+   "grade": "C",
+   "grade_reason": "13 field studies, then a survey model: correlational.",
+   "finding": "In survey data from about 5,000 developers in 2,000 Scrum teams, effectiveness fits a model of responsiveness, stakeholder concern, continuous improvement, autonomy and management support.",
+   "status": "record",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1145/3571849"
+   ],
+   "checked_at": "2026-12-24"
+  },
+  {
+   "id": "ahmad-2013",
+   "practice": "Kanban in software development",
+   "source": {
+    "authors": "Ahmad MO, Markkula J, Oivo M",
+    "year": 2013,
+    "title": "Kanban in software development: A systematic literature review",
+    "venue": "Euromicro SEAA",
+    "url": "https://doi.org/10.1109/seaa.2013.28"
+   },
+   "kind": "review",
+   "grade": "C",
+   "grade_reason": "A review without new data.",
+   "finding": "In 19 primary studies the reported benefits are lead time, quality, communication and fewer customer-reported defects, and the reported challenges are missing knowledge and organisational issues.",
+   "status": "record",
+   "checked_via": [
+    "https://api.openalex.org/works/doi:10.1109/seaa.2013.28"
+   ],
+   "checked_at": "2026-12-24"
+  },
+  {
+   "id": "koning-2022",
+   "practice": "A/B testing in start-ups",
+   "source": {
+    "authors": "Koning R, Hasan S, Chatterji A",
+    "year": 2022,
+    "title": "Experimentation and Start-up Performance: Evidence from A/B Testing",
+    "venue": "Management Science",
+    "url": "https://doi.org/10.1287/mnsc.2021.4209"
+   },
+   "kind": "study",
+   "grade": "B",
+   "grade_reason": "A large observational sample with adoption that varies over time.",
+   "finding": "Among start-ups that adopt A/B testing, performance is 30% to 100% higher after a year of use. Few firms adopt it.",
+   "status": "record",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1287/mnsc.2021.4209"
+   ],
+   "checked_at": "2026-12-24",
+   "caveat": "Observational: adopters may differ from the rest."
+  },
+  {
+   "id": "mabin-balderstone-2003",
+   "practice": "Theory of Constraints",
+   "source": {
+    "authors": "Mabin VJ, Balderstone SJ",
+    "year": 2003,
+    "title": "The performance of the theory of constraints methodology",
+    "venue": "International Journal of Operations & Production Management",
+    "url": "https://doi.org/10.1108/01443570310476636"
+   },
+   "kind": "review",
+   "grade": "C",
+   "grade_reason": "Called a meta-analysis, but of successful cases only, so graded below A.",
+   "finding": "Over 80 successful applications report better operational and financial results, mainly in manufacturing. The search found no reports of failures.",
+   "status": "record",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1108/01443570310476636"
+   ],
+   "checked_at": "2026-12-24",
+   "caveat": "Selected on success."
+  },
+  {
+   "id": "stray-2022",
+   "practice": "OKRs in agile teams",
+   "source": {
+    "authors": "Stray V, Gundelsby JH, Ulfsnes R, Moe NB",
+    "year": 2022,
+    "title": "How agile teams make Objectives and Key Results (OKRs) work",
+    "venue": "ICSSP",
+    "url": "https://doi.org/10.1145/3529320.3529332"
+   },
+   "kind": "study",
+   "grade": "C",
+   "grade_reason": "A case study with interviews and a survey.",
+   "finding": "OKRs helped knowledge sharing and transparency between teams, and teams needed support in defining key outcomes.",
+   "status": "record",
+   "checked_via": [
+    "https://api.openalex.org/works/doi:10.1145/3529320.3529332"
+   ],
+   "checked_at": "2026-12-24"
+  }
+ ]
+}

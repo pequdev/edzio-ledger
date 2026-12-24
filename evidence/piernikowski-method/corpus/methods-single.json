@@ -1,0 +1,1651 @@
+{
+ "study": "piernikowski-method",
+ "generated_at": "2026-12-24",
+ "question": "How should IT projects and their people (developers, designers, product and delivery leads) be managed when models act as operational actors that propose, build and check work, and humans keep the decisions?",
+ "criteria": {
+  "c1": "evidence of effect: the best grade among the family's own sources (mechanical: A or B 3, C 2, P or WP 1, N or M 0)",
+  "c2": "decision traceability: the method leaves a record of who decided what, when and why, which can be checked later",
+  "c3": "agent operability: a model can run or check the method's steps from text artefacts, without a human in each step",
+  "c4": "human judgement kept: the method names where a person decides and what a model may not decide",
+  "c5": "scale range: works from a 1 to 3 person team to a multinational programme without a different method"
+ },
+ "model": "sonnet, one model in six roles: not independent",
+ "note": "C1 is mechanical. C2 to C5 are same-model estimates (median of three lenses), not measurements. ACHIRAL attacks are proposals for the owner, applied only after his decision.",
+ "sources": {
+  "unique": 40,
+  "pairs": 47
+ },
+ "decisions": [
+  "D-018 (19 Dec): R-002 accepted; C2 and C4 kept apart, F2 C2 kept at the median",
+  "D-018 (19 Dec): R-003 closes the review; M C4 capped by the same rule; bands, not ranks; single-cell attacks that contradict each other leave the median as it is",
+  "D-023 (19 Dec, PM S4): M's c2 and c3 caps lift on fixed work-ledger tests, c4 stays capped. One reading of c3 (R-003, Lilith A3): c3 means a model runs the steps, not only that a pipeline computes a measure. The batch flag is a proxy for model-run steps, and it also catches bulk migrations"
+ ],
+ "ledger_test": {
+  "lifted": {
+   "c2": "12 tickets with a decision log, every closed ticket dated",
+   "c3": "59% of 547 tickets outside the March 2026 migration batch-flagged"
+  },
+  "kept": [
+   "c4"
+  ],
+  "rule": "D-023: c2 and c3 lift on fixed ledger tests; c4 stays capped (one account, no person-level record)"
+ },
+ "reading": "Totals are bands of same-model estimates. A method with no study of its own scores 1 or less on C1, even where its family scores 2.",
+ "edition": "edition 5; methods.json stays the published ledger",
+ "rows": [
+  {
+   "id": "adr",
+   "members": "none",
+   "literature": [
+    "nygard-2011"
+   ],
+   "support": [],
+   "best_grade": "P",
+   "c1": 1,
+   "c2": 3,
+   "c2_spread": 0,
+   "c3": 3,
+   "c3_spread": 0,
+   "c4": 2,
+   "c4_spread": 1,
+   "c5": 3,
+   "c5_spread": 0,
+   "total": 12,
+   "band": "top",
+   "family_id": "none",
+   "method": "Architecture decision records"
+  },
+  {
+   "id": "experiments",
+   "members": "F3",
+   "literature": [
+    "kohavi-2020",
+    "koning-2022"
+   ],
+   "support": [],
+   "best_grade": "B",
+   "c1": 3,
+   "c2": 2,
+   "c2_spread": 0,
+   "c3": 3,
+   "c3_spread": 0,
+   "c4": 1,
+   "c4_spread": 1,
+   "c5": 2,
+   "c5_spread": 1,
+   "total": 11,
+   "band": "top",
+   "family_id": "F3",
+   "method": "Online controlled experiments"
+  },
+  {
+   "id": "okr",
+   "members": "F4",
+   "literature": [
+    "doerr-2018",
+    "stray-2022"
+   ],
+   "support": [],
+   "best_grade": "C",
+   "c1": 2,
+   "c2": 2,
+   "c2_spread": 1,
+   "c3": 2,
+   "c3_spread": 0,
+   "c4": 1,
+   "c4_spread": 0,
+   "c5": 3,
+   "c5_spread": 0,
+   "total": 10,
+   "band": "top",
+   "family_id": "F4",
+   "method": "OKR"
+  },
+  {
+   "id": "stage-gate",
+   "members": "F6",
+   "literature": [
+    "cooper-1990"
+   ],
+   "support": [],
+   "best_grade": "P",
+   "c1": 1,
+   "c2": 3,
+   "c2_spread": 0,
+   "c3": 1,
+   "c3_spread": 1,
+   "c4": 3,
+   "c4_spread": 0,
+   "c5": 2,
+   "c5_spread": 0,
+   "total": 10,
+   "band": "top",
+   "family_id": "F6",
+   "method": "Stage-Gate"
+  },
+  {
+   "id": "docs-as-code",
+   "members": "none",
+   "literature": [
+    "gentle-2017"
+   ],
+   "support": [],
+   "best_grade": "P",
+   "c1": 1,
+   "c2": 2,
+   "c2_spread": 1,
+   "c3": 3,
+   "c3_spread": 0,
+   "c4": 1,
+   "c4_spread": 0,
+   "c5": 3,
+   "c5_spread": 0,
+   "total": 10,
+   "band": "top",
+   "family_id": "none",
+   "method": "Docs as code"
+  },
+  {
+   "id": "continuous-delivery",
+   "members": "none",
+   "literature": [
+    "humble-farley-2010"
+   ],
+   "support": [
+    "forsgren-2018"
+   ],
+   "best_grade": "P",
+   "c1": 1,
+   "c2": 2,
+   "c2_spread": 0,
+   "c3": 3,
+   "c3_spread": 0,
+   "c4": 1,
+   "c4_spread": 0,
+   "c5": 3,
+   "c5_spread": 0,
+   "total": 10,
+   "band": "top",
+   "family_id": "none",
+   "method": "Continuous delivery"
+  },
+  {
+   "id": "scrum",
+   "members": "F2",
+   "literature": [
+    "scrum-guide-2020",
+    "verwijs-russo-2023"
+   ],
+   "support": [
+    "serrador-pinto-2015",
+    "dingsoyr-2012"
+   ],
+   "best_grade": "C",
+   "c1": 2,
+   "c2": 2,
+   "c2_spread": 1,
+   "c3": 1,
+   "c3_spread": 1,
+   "c4": 2,
+   "c4_spread": 0,
+   "c5": 1,
+   "c5_spread": 0,
+   "total": 8,
+   "band": "middle",
+   "family_id": "F2",
+   "method": "Scrum"
+  },
+  {
+   "id": "kanban",
+   "members": "F2",
+   "literature": [
+    "anderson-2010",
+    "ahmad-2013"
+   ],
+   "support": [],
+   "best_grade": "C",
+   "c1": 2,
+   "c2": 1,
+   "c2_spread": 0,
+   "c3": 2,
+   "c3_spread": 0,
+   "c4": 1,
+   "c4_spread": 0,
+   "c5": 2,
+   "c5_spread": 0,
+   "total": 8,
+   "band": "middle",
+   "family_id": "F2",
+   "method": "Kanban"
+  },
+  {
+   "id": "heart",
+   "members": "F3",
+   "literature": [
+    "rodden-2010"
+   ],
+   "support": [],
+   "best_grade": "C",
+   "c1": 2,
+   "c2": 1,
+   "c2_spread": 0,
+   "c3": 2,
+   "c3_spread": 0,
+   "c4": 1,
+   "c4_spread": 0,
+   "c5": 2,
+   "c5_spread": 0,
+   "total": 8,
+   "band": "middle",
+   "family_id": "F3",
+   "method": "HEART"
+  },
+  {
+   "id": "safe",
+   "members": "F5",
+   "literature": [
+    "safe-6"
+   ],
+   "support": [
+    "serrador-pinto-2015"
+   ],
+   "best_grade": "P",
+   "c1": 1,
+   "c2": 2,
+   "c2_spread": 0,
+   "c3": 1,
+   "c3_spread": 0,
+   "c4": 2,
+   "c4_spread": 0,
+   "c5": 2,
+   "c5_spread": 0,
+   "total": 8,
+   "band": "middle",
+   "family_id": "F5",
+   "method": "SAFe"
+  },
+  {
+   "id": "dora",
+   "members": "F8",
+   "literature": [
+    "forsgren-2018"
+   ],
+   "support": [],
+   "best_grade": "C",
+   "c1": 2,
+   "c2": 1,
+   "c2_spread": 0,
+   "c3": 3,
+   "c3_spread": 0,
+   "c4": 0,
+   "c4_spread": 0,
+   "c5": 2,
+   "c5_spread": 1,
+   "total": 8,
+   "band": "middle",
+   "family_id": "F8",
+   "method": "DORA measures"
+  },
+  {
+   "id": "M",
+   "members": "models propose, build and check; every step leaves a record on GitHub; MAGI proposes, ACHIRAL attacks, a human decides; intuition weighted by its track record (the method under study, ACHERON and EDZIO)",
+   "literature": [
+    "acheron-v17"
+   ],
+   "support": [
+    "lee-see-2004",
+    "parasuraman-sheridan-wickens-2000",
+    "kahneman-klein-2009",
+    "dietvorst-2015"
+   ],
+   "best_grade": "M",
+   "c1": 0,
+   "c2": 3,
+   "c2_spread": 0,
+   "c3": 2,
+   "c3_spread": 0,
+   "c4": 2,
+   "c4_spread": 0,
+   "c4_uncapped": 3,
+   "status": "designed, not demonstrated: capped until the BRO-301 work ledger shows real records",
+   "c5": 1,
+   "c5_spread": 0,
+   "total": 8,
+   "band": "middle",
+   "family_id": "M",
+   "method": "Proposed method: agent-operated work with an evidence register"
+  },
+  {
+   "id": "opportunity-trees",
+   "members": "F1",
+   "literature": [
+    "torres-2021"
+   ],
+   "support": [],
+   "best_grade": "P",
+   "c1": 1,
+   "c2": 2,
+   "c2_spread": 0,
+   "c3": 2,
+   "c3_spread": 0,
+   "c4": 1,
+   "c4_spread": 1,
+   "c5": 1,
+   "c5_spread": 0,
+   "total": 7,
+   "band": "low",
+   "family_id": "F1",
+   "method": "Opportunity solution trees"
+  },
+  {
+   "id": "shape-up",
+   "members": "F2",
+   "literature": [
+    "singer-2019"
+   ],
+   "support": [],
+   "best_grade": "P",
+   "c1": 1,
+   "c2": 2,
+   "c2_spread": 0,
+   "c3": 1,
+   "c3_spread": 0,
+   "c4": 2,
+   "c4_spread": 1,
+   "c5": 1,
+   "c5_spread": 0,
+   "total": 7,
+   "band": "low",
+   "family_id": "F2",
+   "method": "Shape Up"
+  },
+  {
+   "id": "product-flow",
+   "members": "F4",
+   "literature": [
+    "reinertsen-2009"
+   ],
+   "support": [],
+   "best_grade": "P",
+   "c1": 1,
+   "c2": 1,
+   "c2_spread": 0,
+   "c3": 2,
+   "c3_spread": 0,
+   "c4": 1,
+   "c4_spread": 0,
+   "c5": 2,
+   "c5_spread": 0,
+   "total": 7,
+   "band": "low",
+   "family_id": "F4",
+   "method": "Product development flow"
+  },
+  {
+   "id": "wsjf",
+   "members": "F4",
+   "literature": [
+    "reinertsen-2009",
+    "safe-6"
+   ],
+   "support": [],
+   "best_grade": "P",
+   "c1": 1,
+   "c2": 1,
+   "c2_spread": 0,
+   "c3": 2,
+   "c3_spread": 0,
+   "c4": 1,
+   "c4_spread": 0,
+   "c5": 2,
+   "c5_spread": 0,
+   "total": 7,
+   "band": "low",
+   "family_id": "F4",
+   "method": "WSJF (cost of delay over job size)"
+  },
+  {
+   "id": "toc",
+   "members": "F4",
+   "literature": [
+    "goldratt-1986",
+    "mabin-balderstone-2003"
+   ],
+   "support": [],
+   "best_grade": "C",
+   "c1": 2,
+   "c2": 1,
+   "c2_spread": 1,
+   "c3": 1,
+   "c3_spread": 0,
+   "c4": 1,
+   "c4_spread": 0,
+   "c5": 2,
+   "c5_spread": 0,
+   "total": 7,
+   "band": "low",
+   "family_id": "F4",
+   "method": "Theory of Constraints"
+  },
+  {
+   "id": "space",
+   "members": "F8",
+   "literature": [
+    "forsgren-2021-space"
+   ],
+   "support": [],
+   "best_grade": "P",
+   "c1": 1,
+   "c2": 1,
+   "c2_spread": 0,
+   "c3": 2,
+   "c3_spread": 1,
+   "c4": 1,
+   "c4_spread": 0,
+   "c5": 2,
+   "c5_spread": 0,
+   "total": 7,
+   "band": "low",
+   "family_id": "F8",
+   "method": "SPACE"
+  },
+  {
+   "id": "product-discovery",
+   "members": "F1",
+   "literature": [
+    "cagan-2017"
+   ],
+   "support": [],
+   "best_grade": "P",
+   "c1": 1,
+   "c2": 1,
+   "c2_spread": 0,
+   "c3": 1,
+   "c3_spread": 0,
+   "c4": 1,
+   "c4_spread": 1,
+   "c5": 2,
+   "c5_spread": 1,
+   "total": 6,
+   "band": "low",
+   "family_id": "F1",
+   "method": "Product discovery"
+  },
+  {
+   "id": "xp",
+   "members": "F2",
+   "literature": [
+    "beck-1999-xp"
+   ],
+   "support": [
+    "dingsoyr-2012"
+   ],
+   "best_grade": "P",
+   "c1": 1,
+   "c2": 1,
+   "c2_spread": 0,
+   "c3": 2,
+   "c3_spread": 0,
+   "c4": 1,
+   "c4_spread": 0,
+   "c5": 1,
+   "c5_spread": 0,
+   "total": 6,
+   "band": "low",
+   "family_id": "F2",
+   "method": "Extreme Programming"
+  },
+  {
+   "id": "lean-startup",
+   "members": "F3",
+   "literature": [
+    "ries-2011"
+   ],
+   "support": [
+    "koning-2022"
+   ],
+   "best_grade": "P",
+   "c1": 1,
+   "c2": 1,
+   "c2_spread": 0,
+   "c3": 1,
+   "c3_spread": 0,
+   "c4": 2,
+   "c4_spread": 1,
+   "c5": 1,
+   "c5_spread": 0,
+   "total": 6,
+   "band": "low",
+   "family_id": "F3",
+   "method": "Lean Startup"
+  },
+  {
+   "id": "pmbok",
+   "members": "F6",
+   "literature": [
+    "pmbok-7"
+   ],
+   "support": [],
+   "best_grade": "N",
+   "c1": 0,
+   "c2": 2,
+   "c2_spread": 1,
+   "c3": 0,
+   "c3_spread": 1,
+   "c4": 2,
+   "c4_spread": 1,
+   "c5": 2,
+   "c5_spread": 1,
+   "total": 6,
+   "band": "low",
+   "family_id": "F6",
+   "method": "PMBOK 7"
+  },
+  {
+   "id": "congruence",
+   "members": "F7",
+   "literature": [
+    "cataldo-2008"
+   ],
+   "support": [],
+   "best_grade": "C",
+   "c1": 2,
+   "c2": 0,
+   "c2_spread": 0,
+   "c3": 2,
+   "c3_spread": 0,
+   "c4": 0,
+   "c4_spread": 0,
+   "c5": 2,
+   "c5_spread": 0,
+   "total": 6,
+   "band": "low",
+   "family_id": "F7",
+   "method": "Socio-technical congruence"
+  },
+  {
+   "id": "double-diamond",
+   "members": "F1",
+   "literature": [
+    "design-council-2005"
+   ],
+   "support": [],
+   "best_grade": "P",
+   "c1": 1,
+   "c2": 1,
+   "c2_spread": 0,
+   "c3": 0,
+   "c3_spread": 1,
+   "c4": 1,
+   "c4_spread": 0,
+   "c5": 2,
+   "c5_spread": 0,
+   "total": 5,
+   "band": "low",
+   "family_id": "F1",
+   "method": "Double Diamond"
+  },
+  {
+   "id": "design-sprint",
+   "members": "F1",
+   "literature": [
+    "knapp-2016"
+   ],
+   "support": [],
+   "best_grade": "P",
+   "c1": 1,
+   "c2": 1,
+   "c2_spread": 0,
+   "c3": 0,
+   "c3_spread": 1,
+   "c4": 2,
+   "c4_spread": 1,
+   "c5": 1,
+   "c5_spread": 0,
+   "total": 5,
+   "band": "low",
+   "family_id": "F1",
+   "method": "Design Sprint"
+  },
+  {
+   "id": "lean-software",
+   "members": "F2",
+   "literature": [
+    "poppendieck-2003"
+   ],
+   "support": [],
+   "best_grade": "P",
+   "c1": 1,
+   "c2": 0,
+   "c2_spread": 1,
+   "c3": 1,
+   "c3_spread": 0,
+   "c4": 1,
+   "c4_spread": 0,
+   "c5": 2,
+   "c5_spread": 1,
+   "total": 5,
+   "band": "low",
+   "family_id": "F2",
+   "method": "Lean software development"
+  },
+  {
+   "id": "team-topologies",
+   "members": "F7",
+   "literature": [
+    "skelton-pais-2019"
+   ],
+   "support": [],
+   "best_grade": "P",
+   "c1": 1,
+   "c2": 0,
+   "c2_spread": 0,
+   "c3": 1,
+   "c3_spread": 1,
+   "c4": 1,
+   "c4_spread": 1,
+   "c5": 2,
+   "c5_spread": 0,
+   "total": 5,
+   "band": "low",
+   "family_id": "F7",
+   "method": "Team Topologies"
+  },
+  {
+   "id": "cynefin",
+   "members": "F7",
+   "literature": [
+    "kurtz-snowden-2003"
+   ],
+   "support": [],
+   "best_grade": "P",
+   "c1": 1,
+   "c2": 0,
+   "c2_spread": 0,
+   "c3": 0,
+   "c3_spread": 0,
+   "c4": 1,
+   "c4_spread": 1,
+   "c5": 2,
+   "c5_spread": 0,
+   "total": 4,
+   "band": "low",
+   "family_id": "F7",
+   "method": "Cynefin"
+  },
+  {
+   "id": "conway",
+   "members": "F7",
+   "literature": [
+    "conway-1968"
+   ],
+   "support": [
+    "cataldo-2008"
+   ],
+   "best_grade": "P",
+   "c1": 1,
+   "c2": 0,
+   "c2_spread": 0,
+   "c3": 1,
+   "c3_spread": 0,
+   "c4": 0,
+   "c4_spread": 0,
+   "c5": 2,
+   "c5_spread": 0,
+   "total": 4,
+   "band": "low",
+   "family_id": "F7",
+   "method": "Conway's law as a design rule"
+  },
+  {
+   "id": "design-thinking",
+   "members": "F1",
+   "literature": [
+    "brown-2009"
+   ],
+   "support": [],
+   "best_grade": "P",
+   "c1": 1,
+   "c2": 0,
+   "c2_spread": 0,
+   "c3": 0,
+   "c3_spread": 0,
+   "c4": 1,
+   "c4_spread": 0,
+   "c5": 1,
+   "c5_spread": 1,
+   "total": 3,
+   "band": "low",
+   "family_id": "F1",
+   "method": "Design thinking"
+  }
+ ],
+ "magi": [
+  {
+   "lens": "casper",
+   "Pi": [
+    0.05,
+    0.98,
+    0.02,
+    0.1,
+    0.05,
+    0.0
+   ],
+   "scores": [
+    {
+     "id": "double-diamond",
+     "c2": 1,
+     "c3": 0,
+     "c4": 1,
+     "c5": 2,
+     "reason": "Four phases, no decision record or role for deciders; workshop-based; phases fit any size."
+    },
+    {
+     "id": "design-sprint",
+     "c2": 1,
+     "c3": 0,
+     "c4": 1,
+     "c5": 1,
+     "reason": "Five-day, in-person, one team and one question; outputs are prototypes, not decision logs."
+    },
+    {
+     "id": "opportunity-trees",
+     "c2": 2,
+     "c3": 2,
+     "c4": 1,
+     "c5": 1,
+     "reason": "The tree is a text-like artefact linking outcome, opportunity and test; the trio decides, but no limits are named; built for one product trio."
+    },
+    {
+     "id": "product-discovery",
+     "c2": 1,
+     "c3": 1,
+     "c4": 1,
+     "c5": 1,
+     "reason": "Four risk tests give checkable questions, but there is no record format or decision rule; team-level."
+    },
+    {
+     "id": "design-thinking",
+     "c2": 0,
+     "c3": 0,
+     "c4": 1,
+     "c5": 1,
+     "reason": "Described as a general innovation mindset; no records, steps or decision rights."
+    },
+    {
+     "id": "scrum",
+     "c2": 1,
+     "c3": 1,
+     "c4": 2,
+     "c5": 1,
+     "reason": "Backlog, increment and definition of done leave artefacts; the product owner is accountable for the product. Rules cover one team."
+    },
+    {
+     "id": "kanban",
+     "c2": 1,
+     "c3": 2,
+     "c4": 1,
+     "c5": 2,
+     "reason": "Board state and WIP limits are mechanically checkable; no decision records or decision rights; scales by linking boards."
+    },
+    {
+     "id": "shape-up",
+     "c2": 2,
+     "c3": 1,
+     "c4": 2,
+     "c5": 1,
+     "reason": "Written pitch and betting table give a record of the bet; senior people decide. Needs judgement-heavy shaping; sized for small teams."
+    },
+    {
+     "id": "xp",
+     "c2": 1,
+     "c3": 2,
+     "c4": 1,
+     "c5": 1,
+     "reason": "Automated tests and small steps are machine-checkable; no decision record; small co-located teams."
+    },
+    {
+     "id": "lean-software",
+     "c2": 0,
+     "c3": 1,
+     "c4": 1,
+     "c5": 1,
+     "reason": "Principles only, as the source states them; no records or role rules."
+    },
+    {
+     "id": "lean-startup",
+     "c2": 1,
+     "c3": 1,
+     "c4": 1,
+     "c5": 1,
+     "reason": "Assumption and experiment pairs can be written down; no decision-rights rule; start-up framing."
+    },
+    {
+     "id": "experiments",
+     "c2": 2,
+     "c3": 3,
+     "c4": 1,
+     "c5": 2,
+     "reason": "Pre-set metrics and results can be run and read by a model; people decide what to ship but the method does not say so; needs traffic."
+    },
+    {
+     "id": "heart",
+     "c2": 1,
+     "c3": 2,
+     "c4": 1,
+     "c5": 2,
+     "reason": "Goal-signal-metric triples are text and machine-readable; no decision record; user-facing products only."
+    },
+    {
+     "id": "product-flow",
+     "c2": 1,
+     "c3": 2,
+     "c4": 1,
+     "c5": 2,
+     "reason": "Cost of delay over duration is a formula a model can compute; inputs are estimates; no decision record."
+    },
+    {
+     "id": "wsjf",
+     "c2": 1,
+     "c3": 2,
+     "c4": 1,
+     "c5": 2,
+     "reason": "Computable score from estimated inputs; the ranking leaves a number, not a reason or an owner; used in SAFe at scale."
+    },
+    {
+     "id": "toc",
+     "c2": 0,
+     "c3": 1,
+     "c4": 1,
+     "c5": 2,
+     "reason": "Five focusing steps; needs throughput data; no record or decision-rights rule."
+    },
+    {
+     "id": "okr",
+     "c2": 1,
+     "c3": 2,
+     "c4": 1,
+     "c5": 3,
+     "reason": "Written objectives with measurable key results on a cadence; scoring is checkable; no decision trail; used from team to company."
+    },
+    {
+     "id": "safe",
+     "c2": 2,
+     "c3": 1,
+     "c4": 2,
+     "c5": 2,
+     "reason": "Increment planning and portfolio governance produce records and named roles; process-heavy and heavy for 1 to 3 people."
+    },
+    {
+     "id": "pmbok",
+     "c2": 1,
+     "c3": 0,
+     "c4": 1,
+     "c5": 2,
+     "reason": "Principles and domains, not steps; no specific record or decision rule; covers many sizes."
+    },
+    {
+     "id": "stage-gate",
+     "c2": 3,
+     "c3": 1,
+     "c4": 3,
+     "c5": 2,
+     "reason": "Gates have set deliverables, criteria and named gatekeepers, so who decided what is on record; criteria are partly judged; heavy for small teams."
+    },
+    {
+     "id": "cynefin",
+     "c2": 0,
+     "c3": 0,
+     "c4": 1,
+     "c5": 2,
+     "reason": "Sense-making frame; classification is a human judgement with no record; applies at any size."
+    },
+    {
+     "id": "team-topologies",
+     "c2": 0,
+     "c3": 0,
+     "c4": 1,
+     "c5": 2,
+     "reason": "Team types and interaction modes describe structure, not decisions; applies across sizes but is meaningful only above a few teams."
+    },
+    {
+     "id": "conway",
+     "c2": 0,
+     "c3": 1,
+     "c4": 0,
+     "c5": 2,
+     "reason": "An observation used as a design rule; no decision, record or role content."
+    },
+    {
+     "id": "congruence",
+     "c2": 0,
+     "c3": 2,
+     "c4": 0,
+     "c5": 2,
+     "reason": "Coordination and dependency can be mined from repository data; a measure, not a decision method."
+    },
+    {
+     "id": "dora",
+     "c2": 1,
+     "c3": 3,
+     "c4": 0,
+     "c5": 2,
+     "reason": "Four measures are machine-computable from pipeline data; they name no decider and say nothing about who may decide."
+    },
+    {
+     "id": "space",
+     "c2": 1,
+     "c3": 2,
+     "c4": 1,
+     "c5": 2,
+     "reason": "Several dimensions, partly from system data and partly from surveys; warns against activity alone; no decision record."
+    },
+    {
+     "id": "adr",
+     "c2": 3,
+     "c3": 3,
+     "c4": 2,
+     "c5": 3,
+     "reason": "Numbered text records with context, decision, status and consequences; superseded records stay; it records a decision but does not set who may decide; fits any size."
+    },
+    {
+     "id": "docs-as-code",
+     "c2": 3,
+     "c3": 3,
+     "c4": 1,
+     "c5": 3,
+     "reason": "Git history and pull request review give an auditable text trail that models can read and check; review is human but not required by the method as stated."
+    },
+    {
+     "id": "continuous-delivery",
+     "c2": 2,
+     "c3": 3,
+     "c4": 1,
+     "c5": 3,
+     "reason": "Pipeline and tests run without a person, and the history of changes is kept; the method has no decision rights; scales by practice."
+    },
+    {
+     "id": "M",
+     "c2": 3,
+     "c3": 2,
+     "c4": 3,
+     "c5": 1,
+     "reason": "By its definition every step leaves a GitHub record and a human decides, with typed checks and UNKNOWN for missing input. It is untested: grade M is no evidence, c3 is partly design intent, and there is no sign it works outside the owner's own setting."
+    }
+   ]
+  },
+  {
+   "lens": "melchior",
+   "Pi": [
+    0.15,
+    0.85,
+    0.2,
+    0.4,
+    0.25,
+    -0.3
+   ],
+   "scores": [
+    {
+     "id": "double-diamond",
+     "c2": 1,
+     "c3": 1,
+     "c4": 1,
+     "c5": 2,
+     "reason": "Four phases only; no decision record, no named decider, phase outputs are free-form."
+    },
+    {
+     "id": "design-sprint",
+     "c2": 1,
+     "c3": 1,
+     "c4": 2,
+     "c5": 1,
+     "reason": "Five-day workshop with a named decider and artefacts, but run in a room, and sized for one question and one small team."
+    },
+    {
+     "id": "opportunity-trees",
+     "c2": 2,
+     "c3": 2,
+     "c4": 2,
+     "c5": 1,
+     "reason": "The tree is a text-like, checkable artefact of outcome, opportunities and tests; the product trio decides; it is built for one team's outcome."
+    },
+    {
+     "id": "product-discovery",
+     "c2": 1,
+     "c3": 1,
+     "c4": 2,
+     "c5": 2,
+     "reason": "Tests four risks before commitment, so a person decides on evidence; no record format is defined."
+    },
+    {
+     "id": "design-thinking",
+     "c2": 0,
+     "c3": 0,
+     "c4": 1,
+     "c5": 1,
+     "reason": "A mindset and process with no records, no steps a model can check, and no named decision rights."
+    },
+    {
+     "id": "scrum",
+     "c2": 2,
+     "c3": 2,
+     "c4": 2,
+     "c5": 1,
+     "reason": "Backlog, definition of done and sprint review leave artefacts and the Product Owner decides; why-records are not required; the guide is for a single team."
+    },
+    {
+     "id": "kanban",
+     "c2": 1,
+     "c3": 2,
+     "c4": 1,
+     "c5": 2,
+     "reason": "Board state and WIP limits can be checked from text; no decision record and no named decision rights; scales by connecting boards."
+    },
+    {
+     "id": "shape-up",
+     "c2": 2,
+     "c3": 1,
+     "c4": 3,
+     "c5": 1,
+     "reason": "Written pitch and a betting table with named senior deciders; relies on human shaping; fits small product firms."
+    },
+    {
+     "id": "xp",
+     "c2": 1,
+     "c3": 2,
+     "c4": 1,
+     "c5": 1,
+     "reason": "Tests and continuous integration are machine-checkable; decisions are not recorded; practices assume small co-located teams."
+    },
+    {
+     "id": "lean-software",
+     "c2": 0,
+     "c3": 1,
+     "c4": 1,
+     "c5": 2,
+     "reason": "Principles only; no records, no defined steps, no explicit decision rights."
+    },
+    {
+     "id": "lean-startup",
+     "c2": 1,
+     "c3": 1,
+     "c4": 2,
+     "c5": 1,
+     "reason": "Falsifiable hypothesis and pivot-or-persevere call stay with people; no record format; aimed at start-ups."
+    },
+    {
+     "id": "experiments",
+     "c2": 2,
+     "c3": 3,
+     "c4": 2,
+     "c5": 3,
+     "reason": "Experiment configs and results are logged and automatable; people choose metrics and ship decisions; works from small to very large firms."
+    },
+    {
+     "id": "heart",
+     "c2": 1,
+     "c3": 2,
+     "c4": 1,
+     "c5": 2,
+     "reason": "Goal, signal and metric triples are checkable text; says nothing about who decides."
+    },
+    {
+     "id": "product-flow",
+     "c2": 1,
+     "c3": 2,
+     "c4": 1,
+     "c5": 2,
+     "reason": "Cost-of-delay ordering is computable; estimates are human and decisions are not recorded."
+    },
+    {
+     "id": "wsjf",
+     "c2": 1,
+     "c3": 2,
+     "c4": 1,
+     "c5": 2,
+     "reason": "A formula a model can compute from inputs; input estimates are judgement and no decision log is defined; portfolio governance via SAFe only."
+    },
+    {
+     "id": "toc",
+     "c2": 1,
+     "c3": 1,
+     "c4": 1,
+     "c5": 2,
+     "reason": "Five focusing steps are clear but need human diagnosis; no records; applies at many sizes, mostly shown in manufacturing."
+    },
+    {
+     "id": "okr",
+     "c2": 2,
+     "c3": 2,
+     "c4": 1,
+     "c5": 3,
+     "reason": "Written objectives and scored key results give a trail; decision rights are not named; used from teams to companies."
+    },
+    {
+     "id": "safe",
+     "c2": 2,
+     "c3": 1,
+     "c4": 2,
+     "c5": 2,
+     "reason": "Increment planning and portfolio governance leave records and name roles; heavy and role-bound, so poor for 1 to 3 people."
+    },
+    {
+     "id": "pmbok",
+     "c2": 2,
+     "c3": 1,
+     "c4": 2,
+     "c5": 3,
+     "reason": "Principles and domains give governance and roles, but little is checkable step by step; tailoring covers wide scale."
+    },
+    {
+     "id": "stage-gate",
+     "c2": 3,
+     "c3": 2,
+     "c4": 3,
+     "c5": 2,
+     "reason": "Each gate has set deliverables, criteria and named gatekeepers, so it is checkable and human-owned; heavy for tiny teams."
+    },
+    {
+     "id": "cynefin",
+     "c2": 0,
+     "c3": 0,
+     "c4": 1,
+     "c5": 2,
+     "reason": "A sense-making frame with no records or steps to check; it leaves the choice of response to people."
+    },
+    {
+     "id": "team-topologies",
+     "c2": 0,
+     "c3": 1,
+     "c4": 0,
+     "c5": 2,
+     "reason": "Team types and interaction modes can be written down, but no decision record and no decision rights."
+    },
+    {
+     "id": "conway",
+     "c2": 0,
+     "c3": 1,
+     "c4": 0,
+     "c5": 2,
+     "reason": "An observation about structure turned into a design rule; no process, records or decision rights."
+    },
+    {
+     "id": "congruence",
+     "c2": 0,
+     "c3": 2,
+     "c4": 0,
+     "c5": 2,
+     "reason": "Coordination against dependency can be computed from repository data; it is a measure, not a method with decisions."
+    },
+    {
+     "id": "dora",
+     "c2": 1,
+     "c3": 3,
+     "c4": 0,
+     "c5": 3,
+     "reason": "Four measures are computable from pipeline data at any size; they do not say who decides what."
+    },
+    {
+     "id": "space",
+     "c2": 1,
+     "c3": 2,
+     "c4": 1,
+     "c5": 2,
+     "reason": "Multi-dimension measures partly automatable; satisfaction needs surveys; warns against activity alone, but names no decision rights."
+    },
+    {
+     "id": "adr",
+     "c2": 3,
+     "c3": 3,
+     "c4": 1,
+     "c5": 3,
+     "reason": "Numbered text records of context, decision, status and consequences; superseded ones stay; they do not say who may decide."
+    },
+    {
+     "id": "docs-as-code",
+     "c2": 2,
+     "c3": 3,
+     "c4": 1,
+     "c5": 3,
+     "reason": "Git history and pull request review give a checkable trail in text; review implies a human but is not defined as a decision right."
+    },
+    {
+     "id": "continuous-delivery",
+     "c2": 2,
+     "c3": 3,
+     "c4": 1,
+     "c5": 3,
+     "reason": "Pipeline runs and version history are machine-readable and reversible; it covers release, not who decides what to build."
+    },
+    {
+     "id": "M",
+     "c2": 3,
+     "c3": 2,
+     "c4": 3,
+     "c5": 1,
+     "reason": "By definition every step leaves a GitHub record and a human decides; only checks with input are run. Scored on the definition, not on evidence: no graded source and no tested use. The scale claim is unsupported."
+    }
+   ]
+  },
+  {
+   "lens": "balthasar",
+   "Pi": [
+    0.1,
+    0.9,
+    0.1,
+    0.0,
+    0.1,
+    0.0
+   ],
+   "scores": [
+    {
+     "id": "double-diamond",
+     "c2": 1,
+     "c3": 0,
+     "c4": 1,
+     "c5": 2,
+     "reason": "Four phases, no decision record or owner named; a generic frame that is not text-checkable; it applies at any size."
+    },
+    {
+     "id": "design-sprint",
+     "c2": 1,
+     "c3": 0,
+     "c4": 2,
+     "c5": 1,
+     "reason": "Five days end in a prototype and a test; a decider is named in the source; it is workshop-bound and sized for one small team."
+    },
+    {
+     "id": "opportunity-trees",
+     "c2": 2,
+     "c3": 2,
+     "c4": 1,
+     "c5": 1,
+     "reason": "The tree is a written artefact that links outcome, opportunity, solution and test; it gives no rule on who decides; it is built for one product trio."
+    },
+    {
+     "id": "product-discovery",
+     "c2": 1,
+     "c3": 1,
+     "c4": 1,
+     "c5": 2,
+     "reason": "Four risks are tested before commitment, but no record format or decision owner is defined."
+    },
+    {
+     "id": "design-thinking",
+     "c2": 0,
+     "c3": 0,
+     "c4": 1,
+     "c5": 2,
+     "reason": "A way to innovate, with no artefacts, steps or decision rights to check."
+    },
+    {
+     "id": "scrum",
+     "c2": 2,
+     "c3": 1,
+     "c4": 2,
+     "c5": 1,
+     "reason": "Backlog, definition of done and sprint review leave records; the Product Owner has named accountability; the guide defines one team, so scaling needs another method."
+    },
+    {
+     "id": "kanban",
+     "c2": 1,
+     "c3": 2,
+     "c4": 1,
+     "c5": 2,
+     "reason": "Board state and WIP limits can be read mechanically; the method records no who/why of decisions; it works from small teams to larger flows."
+    },
+    {
+     "id": "shape-up",
+     "c2": 2,
+     "c3": 1,
+     "c4": 2,
+     "c5": 1,
+     "reason": "Written pitches and a betting decision leave a trace; seniors shape and bet, so human decisions are explicit; it is built for small teams in fixed cycles."
+    },
+    {
+     "id": "xp",
+     "c2": 1,
+     "c3": 2,
+     "c4": 1,
+     "c5": 1,
+     "reason": "Tests and continuous integration are machine-checkable; there is no decision record or decision rights; it targets small co-located teams."
+    },
+    {
+     "id": "lean-software",
+     "c2": 1,
+     "c3": 1,
+     "c4": 1,
+     "c5": 2,
+     "reason": "Principles only; no defined artefacts, so traceability, operability and decision rights are weak."
+    },
+    {
+     "id": "lean-startup",
+     "c2": 1,
+     "c3": 1,
+     "c4": 2,
+     "c5": 1,
+     "reason": "The riskiest assumption and the experiment can be written down; the pivot-or-persevere decision is human; it targets start-ups."
+    },
+    {
+     "id": "experiments",
+     "c2": 2,
+     "c3": 3,
+     "c4": 1,
+     "c5": 2,
+     "reason": "Hypothesis, metric and result are logged and run by machine; the decision on what to ship is left open; it needs enough traffic, which small teams may lack."
+    },
+    {
+     "id": "heart",
+     "c2": 1,
+     "c3": 2,
+     "c4": 1,
+     "c5": 2,
+     "reason": "Goal-signal-metric triples are text and computable; it says nothing on who decides."
+    },
+    {
+     "id": "product-flow",
+     "c2": 1,
+     "c3": 2,
+     "c4": 1,
+     "c5": 2,
+     "reason": "Cost of delay over duration can be computed from inputs; the inputs are estimates; no decision record is defined."
+    },
+    {
+     "id": "wsjf",
+     "c2": 1,
+     "c3": 2,
+     "c4": 1,
+     "c5": 2,
+     "reason": "The score is computable from text inputs; the inputs are judged by people without a record of why; it is built for release trains and is heavy for 1 to 3 people."
+    },
+    {
+     "id": "toc",
+     "c2": 1,
+     "c3": 1,
+     "c4": 1,
+     "c5": 2,
+     "reason": "Five focusing steps are clear, but there is no artefact or decision rule; the evidence is mostly from manufacturing."
+    },
+    {
+     "id": "okr",
+     "c2": 2,
+     "c3": 2,
+     "c4": 1,
+     "c5": 3,
+     "reason": "Objectives, key results and scores are written on a cadence and can be read by a model; no decision rights are defined; it is used from teams to whole companies."
+    },
+    {
+     "id": "safe",
+     "c2": 2,
+     "c3": 1,
+     "c4": 2,
+     "c5": 2,
+     "reason": "Increment planning and portfolio governance leave records; roles and governance name human owners; it is heavy and does not fit a 1 to 3 person team."
+    },
+    {
+     "id": "pmbok",
+     "c2": 2,
+     "c3": 0,
+     "c4": 2,
+     "c5": 2,
+     "reason": "Principles and domains with no step-level artefacts a model could check; it names the project manager and sponsor roles; it spans sizes in principle."
+    },
+    {
+     "id": "stage-gate",
+     "c2": 3,
+     "c3": 1,
+     "c4": 3,
+     "c5": 2,
+     "reason": "Each gate has set deliverables, criteria and a named gatekeeper, so it is traceable with explicit human decisions; the gates are meeting-based and heavy for small teams."
+    },
+    {
+     "id": "cynefin",
+     "c2": 0,
+     "c3": 0,
+     "c4": 2,
+     "c5": 2,
+     "reason": "A sense-making frame with no record; it asks for human judgement on the domain; it is not a procedure a model can run."
+    },
+    {
+     "id": "team-topologies",
+     "c2": 0,
+     "c3": 1,
+     "c4": 1,
+     "c5": 2,
+     "reason": "Team types and interaction modes can be written down; no decision trace; no decision rights for work."
+    },
+    {
+     "id": "conway",
+     "c2": 0,
+     "c3": 1,
+     "c4": 0,
+     "c5": 2,
+     "reason": "An observation used as a rule; it has no steps, records or decision rights."
+    },
+    {
+     "id": "congruence",
+     "c2": 0,
+     "c3": 2,
+     "c4": 0,
+     "c5": 2,
+     "reason": "Congruence can be computed from repository and dependency data; it is a measure, not a decision method."
+    },
+    {
+     "id": "dora",
+     "c2": 1,
+     "c3": 3,
+     "c4": 0,
+     "c5": 2,
+     "reason": "Four measures come mechanically from pipeline data; they are not a decision method and say nothing on decision rights."
+    },
+    {
+     "id": "space",
+     "c2": 1,
+     "c3": 1,
+     "c4": 1,
+     "c5": 2,
+     "reason": "Several dimensions, some from surveys that need people; it warns against activity alone; no decision record."
+    },
+    {
+     "id": "adr",
+     "c2": 3,
+     "c3": 3,
+     "c4": 2,
+     "c5": 3,
+     "reason": "A numbered record of context, decision, status and consequences, with superseded records kept; it is plain text; the source does not say what a model may not decide; it fits any size."
+    },
+    {
+     "id": "docs-as-code",
+     "c2": 2,
+     "c3": 3,
+     "c4": 1,
+     "c5": 3,
+     "reason": "Git history and pull-request review give a trace and are checkable by model; review is the only human gate and it is not defined."
+    },
+    {
+     "id": "continuous-delivery",
+     "c2": 2,
+     "c3": 3,
+     "c4": 1,
+     "c5": 3,
+     "reason": "The pipeline leaves a log and automated checks run without a person; the human decision to release is not specified; it works at any size."
+    },
+    {
+     "id": "M",
+     "c2": 3,
+     "c3": 2,
+     "c4": 3,
+     "c5": 1,
+     "reason": "As defined, every step leaves a GitHub record and a human decides, with typed checks that report UNKNOWN on missing input; c3 stops at 2 because no source shows a run without human steps; c5 is 1 because nothing shows it beyond the owner's own use. Grade M is no evidence."
+    }
+   ]
+  }
+ ],
+ "achiral": [
+  {
+   "lens": "samael",
+   "Pi": [
+    0.85,
+    0.3,
+    0.9,
+    0.95,
+    0.8,
+    0.85
+   ],
+   "attacks": [
+    {
+     "id": "S1",
+     "criterion": "c2 and c4 on adr (rank 1, total 12)",
+     "attack": "The ADR entry in methods lists context, decision, status and consequences (nygard-2011). It names no decider, no date and no person who decides. c2 asks for who decided, when and why, so 3 reads in Git metadata that the source does not state. c4 asks that the method name where a person decides and what a model may not decide, and ADR names neither. Stage-Gate gets 3 on c2 and c4 because the entry names gatekeepers. ADR's 2 on c4 is lenient by comparison. Artefact explanation: the lens scored ADR as it is used in a Git repo, not as the source defines it. A check that would rule this out: an ADR template with mandatory decider and date fields, cited from a source.",
+     "verdict": "refuted",
+     "fix": "c2 3 to 2 and c4 2 to 1 unless a cited template makes decider and date mandatory. ADR total falls to 10 and drops to a tie with Stage-Gate, docs-as-code and CD, so it is no longer clearly first."
+    },
+    {
+     "id": "S2",
+     "criterion": "criteria c2, c3, c4 (criterion rigged in favour of M)",
+     "attack": "Three of the five criteria are worded as properties of M. c2 is a record of who decided what. c3 is steps a model can run from text artefacts. c4 is naming what a model may not decide, which is the Parasuraman automation-level framing listed as M's own support. The methods that score highest (ADR, docs-as-code, CD, experiments) are the ones that already live in text and Git. M therefore scores 3, 2 and 2 on these, while c1 is the only criterion not defined by M's design. The criteria were written to fit the proposal, and the sum treats them as equal. The ranking cannot separate 'fits the question' from 'fits M'. Median-of-three lenses does not help, because the lenses share one model.",
+     "verdict": "refuted",
+     "fix": "Treat c1 as a gate and report c2 to c4 as a separate 'fit' sub-score. Run a sensitivity table (drop each criterion, double c1) and show the ranking only where it survives. Have the owner confirm the criteria were frozen before M was scored."
+    },
+    {
+     "id": "S3",
+     "criterion": "c2 on M (proposed method)",
+     "attack": "M c2 = 3 is scored on what the design promises ('every step leaves a record on GitHub'). Other methods are scored on literature and practice. The only source for M's checks is acheron-v17, graded M (author's own). The other support sources are ungraded and are about trust in automation, not about records that can be checked later. No audited run is cited. Artefact: a design intent is scored like observed practice. This is asymmetric because M's c1 is 0 for the same reason (no evidence), yet c2 gets full credit.",
+     "verdict": "refuted",
+     "fix": "Cap c2 at 2 until one run has records that a third party has checked. M total 8 becomes 7, below Scrum, Kanban, HEART, SAFe and DORA. Mark the 3 as 'design intent'."
+    },
+    {
+     "id": "S4",
+     "criterion": "c1 and c5 on experiments (rank 2, total 11)",
+     "attack": "c1 = 3 comes only from koning-2022 [B]. That study covers start-ups that adopted A/B testing and is not about managing IT work with models. The mechanical rule gives 3, but the grade does not carry over to this question. c5 = 2 assumes traffic for controlled experiments. A 1 to 3 person team often has too little traffic, and the source itself says few firms adopt it. That is my assumption and the ledger has no source on it. kohavi-2020 [P] adds that most ideas fail, which supports testing but not the scale range. Artefact: the grade measures source quality, and the c5 score ignores sample-size limits.",
+     "verdict": "refuted",
+     "fix": "Keep c1 = 3 by rule, but add a note that the evidence is for A/B adoption, not for model-run management. Lower c5 from 2 to 1 unless a source shows experiments working for small teams. Total 11 becomes 10."
+    },
+    {
+     "id": "S5",
+     "criterion": "c1 on continuous-delivery and the ungraded-support rule",
+     "attack": "c1 counts only a family's own sources. The same source gets a grade in one row and none in another. forsgren-2018 is C under DORA but 'support, no grade' under CD, so CD gets 1. That study measures lead time from commit to production, which is the outcome of the CD practice (humble-farley-2010). The same rule gives Conway 1 although cataldo-2008 is C, and Lean Startup 1 although koning-2022 is B. For Lean Startup the link is indirect, since the study is about A/B testing. For CD it is direct. The rule produces ranking differences that come from bookkeeping and not from the evidence.",
+     "verdict": "refuted",
+     "fix": "Add a 'directness' flag to support rows. Count a graded support source at its grade only when it is direct. That moves CD c1 from 1 to 2 (total 11, tied with experiments). Leave Lean Startup and Conway at 1 and say why."
+    },
+    {
+     "id": "S6",
+     "criterion": "total and rank of M among ties (total 8)",
+     "attack": "Six methods have total 8: Scrum, Kanban, HEART, SAFe, DORA and M. Scores are integers 0 to 3 and are medians of three lenses on one model. One point of difference is inside the scoring noise, so the ordering around M carries no information. M's 8 comes from c2 3 plus c3 2 plus c4 2 plus c5 1 with c1 0. M's c5 = 1 and c4 = 2 are consistent with the entries (no scale evidence; a human decides is named, what a model may not decide is not). The c3 = 2 matches typed checks that are text-only, with no untested claim. I could not find an artefact that moves these.",
+     "verdict": "upheld",
+     "fix": "Keep c3 = 2, c4 = 2 and c5 = 1 for M. Report totals in bands (10 to 12, 8 to 9, 5 to 7, 3 to 4) and not as a strict rank. Re-score with a second, different model before the owner reads the ranking."
+    }
+   ]
+  },
+  {
+   "lens": "asmodeus",
+   "Pi": [
+    0.95,
+    0.2,
+    0.95,
+    0.9,
+    0.95,
+    -0.9
+   ],
+   "attacks": [
+    {
+     "id": "A1",
+     "criterion": "c4 on adr (top-ranked, total 12)",
+     "attack": "Status quo case: an ADR has a status field and a superseded record stays, so a person visibly accepts a decision. That is a real human decision point. Hardest question from the shop's team: where in Nygard's format (nygard-2011 [P]) is the decider named, and where does it say what a model may not decide? The definition of c4 needs both. The source gives context, decision, status and consequences. It names no decider and sets no limit on models. A score of 2 reads in the model-limits half that the source doesn't give. ADR's c2=3 and c3=3 are well supported.",
+     "verdict": "refuted",
+     "fix": "Set adr c4 to 1. Total becomes 11, tied with experiments. The ranking is then less dependent on a record format."
+    },
+    {
+     "id": "A2",
+     "criterion": "c2 on M (criterion rigged in favour of M?)",
+     "attack": "Rigging check. c2, c3 and c4 describe properties that M was designed around (text records, model-run steps, named human decisions). But M totals only 8, mid-table. c1=0 (grade M, self-referential) costs it 3 points that the mechanical rule gives it no way to recover. The case for the status quo: c2=3 follows the c2 definition, 'leaves a record of who, what, when, why'. M's own rule is that every step leaves a GitHub record, and that is the same kind of design-level credit ADR gets. Weak spot: M has not yet shown that its records can be checked later, and the question 'can the records be checked later?' goes to ACHERON, which is the method under study. The c2 score therefore rests on a design claim, not on observed use.",
+     "verdict": "upheld",
+     "fix": "Keep M c2=3 for parity with adr and stage-gate. Add a note that the score is design-level and unrun, and test it by replaying one past decision from the GitHub record alone."
+    },
+    {
+     "id": "A3",
+     "criterion": "c4 on M",
+     "attack": "M says 'a human decides' and cites parasuraman-sheridan-wickens-2000 (ungraded). That names the human role but not, per function (information acquisition, analysis, decision, action), what a model may not do. Stage-Gate gets 3 for named gatekeepers with set criteria (cooper-1990). The hardest question from the team: 'You say humans keep the decisions, so why is M not a 3?' Answer from the text: the sources show a role split, not a list of forbidden model actions. A 2 is consistent with how others were scored.",
+     "verdict": "upheld",
+     "fix": "Keep c4=2. M reaches 3 once the method lists decision types the model may never take, mapped to the four automation functions."
+    },
+    {
+     "id": "A4",
+     "criterion": "c3 on stage-gate",
+     "attack": "Scored below what its own definition gives. cooper-1990 says each gate has set deliverables and criteria. Those are text artefacts, and a model can check a deliverable against a written criterion without a human in the step. The defence of c3=1: real gate criteria often need judgement (business case quality) and the final call is human by design. But that is c4, not c3. Counting it twice lowers c3 unfairly. Compare adr c3=3 and okr c3=2.",
+     "verdict": "refuted",
+     "fix": "Set stage-gate c3 to 2 (checking of deliverables against criteria is operable; the gate decision stays human). Total becomes 11, level with experiments and above adr after A1 fix only if adr stays at 11, so ranking changes to a three-way tie."
+    },
+    {
+     "id": "A5",
+     "criterion": "c1 and c5 on experiments (rank 2, total 11)",
+     "attack": "c1=3 follows the mechanical rule: koning-2022 is grade B. The attack is that the B source studies start-ups that adopted A/B testing, with a note that few firms adopt it. That is selection into adoption, and it covers a measurement practice, not the management of people. Defence of the score: the c1 rule is mechanical and applies to every row alike. Changing it for one method would break the ledger. c5=2 already reflects that small teams lack the traffic for tests. c4=1 is fair, because kohavi-2020 [P] says most ideas fail, which says nothing on who decides.",
+     "verdict": "upheld",
+     "fix": "No change to the score. Add a caveat in the report that c1=3 is evidence for testing product changes, and doesn't cover the question of managing people or models."
+    },
+    {
+     "id": "A6",
+     "criterion": "c2 on docs-as-code and continuous-delivery",
+     "attack": "Inconsistency. adr gets c2=3 because it records who decided what, why and when, in Git. docs-as-code (gentle-2017) keeps documents in Git and reviews them through pull requests, so each change carries an author, a timestamp, a reviewer approval and a PR discussion with the reason. That is the same record, and a named approver is also a human decision point. Defence: docs-as-code records changes to text, not decisions, unless the PR text states the decision. The ADR format forces a statement of the decision and the docs-as-code definition does not. The distinction is real but small.",
+     "verdict": "upheld",
+     "fix": "Keep docs-as-code c2=2 and continuous-delivery c2=2. State in the ledger the rule that separates 3 (a decision field is required) from 2 (the record exists only as change history)."
+    }
+   ]
+  },
+  {
+   "lens": "lilith",
+   "Pi": [
+    0.7,
+    0.1,
+    0.8,
+    1.0,
+    0.9,
+    1.0
+   ],
+   "attacks": [
+    {
+     "id": "L1",
+     "criterion": "c4 (adr, top rank 12)",
+     "attack": "ADR is the top method at 12. Its only source (nygard-2011 [P]) describes a record of context, decision, status and consequences. It does not say where a person decides or what a model may not decide. c4 asks for exactly that, so c4 2 is not supported by the source text. ADR also scores 2 on c4, the same as M, whose definition names the human decision. The two scores do not discriminate.",
+     "verdict": "refuted",
+     "fix": "Set adr c4 to 1. Total becomes 11, tied with experiments. Keep c2 3 and c3 3, since the record fields, the status and the superseded record are in the source."
+    },
+    {
+     "id": "L2",
+     "criterion": "c1..c5 (wsjf vs product-flow)",
+     "attack": "wsjf and product-flow cite the same source (reinertsen-2009 [P]) with the same text. They are the same method counted twice, once as F4 'flow' and once as F4 'WSJF'. Both get c1 1 and a total of 7, so two rows are ranked on one source. wsjf also lists safe-6, which is evidence for SAFe, not for cost-of-delay sequencing. That is a second duplicate source.",
+     "verdict": "refuted",
+     "fix": "Merge wsjf into product-flow, or score it as one row. Remove safe-6 from wsjf. The ledger then has 29 distinct methods, not 30."
+    },
+    {
+     "id": "L3",
+     "criterion": "c2 (M)",
+     "attack": "M gets c2 3. Its only graded source, acheron-v17 [M], is the method's own documentation. The record-on-GitHub feature is a design intent. The ledger shows no observed use. The same feature (decisions and steps kept as text in Git) is already credited to adr, docs-as-code and continuous-delivery, so M's c2 and c3 largely repeat what those rows earned. c2 also reads as written around M's design: who, what, when and why, checkable later. M's c1 0 shows that the evidence is empty, but c2 3 does not show it.",
+     "verdict": "refuted",
+     "fix": "Set M c2 to 2 and label it 'design claim, not yet observed'. M then totals 7, below scrum and kanban. Re-score c2 once there is a track record of checked records."
+    },
+    {
+     "id": "L4",
+     "criterion": "c2/c3/c5 (adr, docs-as-code, continuous-delivery)",
+     "attack": "These three rows score the same on c3 (3) and c5 (3). Their c2 is 3, 2 and 2. They share one discriminating feature: text artefacts in Git that a model can read. Three rows at 10 to 12 fill the top ranks on one feature. c3 and c5 do not separate them. This is a decoy priority. continuous-delivery also shares forsgren-2018 with dora as ungraded support, so one survey backs two rows.",
+     "verdict": "refuted",
+     "fix": "Report the three as one 'Git-recorded artefacts' cluster in the ranking, with adr as its representative. Do not read three top-ten rows as three independent confirmations. Add a criterion that separates them, for example 'records who may decide'."
+    },
+    {
+     "id": "L5",
+     "criterion": "c2/c4 (pmbok)",
+     "attack": "PMBOK 7 gets c2 2 and c4 2. Its only source (pmbok-7 [N]) says the edition replaces process groups with twelve principles and eight performance domains. Nothing there shows a decision record or a named human decision. The scores look inherited from the generic reputation of the stage-gate and process family, and stage-gate already holds that credit with named gatekeepers. c3 is 0 and c1 is 0, so the 6 is carried by c2, c4 and c5 alone.",
+     "verdict": "refuted",
+     "fix": "Set pmbok c2 to 1 and c4 to 1. Total 4. Or cite the passage of PMBOK 7 that supports 2."
+    },
+    {
+     "id": "L6",
+     "criterion": "c1 (experiments, lean-startup, toc)",
+     "attack": "Checked for double counting. koning-2022 [B] gives experiments c1 3. The same finding appears as ungraded support under lean-startup, which stays at c1 1. The mechanical rule is applied the same way in both places, so the evidence is not counted twice. The remaining issue is scope: koning-2022 covers start-ups using A/B tests, not model-run IT management. toc's mabin-balderstone-2003 [C] found 'no reports of failures', which points to publication bias. The c1 rule ignores that.",
+     "verdict": "upheld",
+     "fix": "Keep the c1 grades. Add a note that experiments c1 3 is indirect evidence for the question, and flag toc c1 2 as likely biased in the sample. Do not change the scores."
+    }
+   ]
+  }
+ ]
+}

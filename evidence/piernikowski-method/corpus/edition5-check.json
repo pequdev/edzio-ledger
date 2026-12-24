@@ -1,0 +1,172 @@
+{
+ "id": "R-023",
+ "label": "mechanical",
+ "ticket": "BRO-310 (#455)",
+ "date": "2026-12-24",
+ "decision": "D-046",
+ "scope": "the edition 5 text in draft.md and draft-pl.md against its corpus files",
+ "checks": [
+  {
+   "check": "the top and middle bands are the named methods",
+   "pass": true,
+   "detail": "{'top': ['adr', 'experiments', 'okr', 'stage-gate', 'docs-as-code', 'continuous-delivery'], 'middle': ['scrum', 'kanban', 'heart', 'safe', 'dora', 'M'], 'low': ['opportunity-trees', 'shape-up', 'product-flow', 'wsjf', 'toc', 'space', 'product-discovery', 'xp', 'lean-startup', 'pmbok', 'congruence', "
+  },
+  {
+   "check": "method totals",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "low band",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "evidence counts: 1 at grade 3, 7 with a study, 22 without",
+   "pass": true,
+   "detail": "[1, 3, 2, 1, 1, 1, 2, 2, 2, 1, 2, 0, 1, 1, 1, 1, 2, 1, 1, 1, 1, 0, 2, 1, 1, 1, 1, 1, 1, 1]"
+  },
+  {
+   "check": "30 methods, 22 without a study",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "PMBOK 7 alone",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "all three attackers contest decision records",
+   "pass": true,
+   "detail": "['asmodeus', 'lilith', 'samael']"
+  },
+  {
+   "check": "undecided at every scale",
+   "pass": true,
+   "detail": "{'S': {'adverse_wins': 0, 'favourable_wins': 3, 'thesis': 'undecided: depends on unknowns'}, 'M': {'adverse_wins': 0, 'favourable_wins': 3, 'thesis': 'undecided: depends on unknowns'}, 'L': {'adverse_wins': 0, 'favourable_wins': 3, 'thesis': 'undecided: depends on unknowns'}}"
+  },
+  {
+   "check": "GitHub never first at its worst; every cell decided by a bound",
+   "pass": true,
+   "detail": "['S W1_equal', 'S W2_startup', 'S W3_enterprise', 'M W1_equal', 'M W2_startup', 'M W3_enterprise', 'L W1_equal', 'L W2_startup', 'L W3_enterprise']"
+  },
+  {
+   "check": "team graph: even routing worse on every seed as declared, on none otherwise",
+   "pass": true,
+   "detail": "{'seeds': 20, 'sprints_per_seed': 2000, 'cases': {'declared': {'min': 0.044, 'mean': 0.058, 'max': 0.073, 'even_worse': 20}, 'capacity 3.0': {'min': -0.106, 'mean': -0.097, 'max': -0.091, 'even_worse': 0}, 'one kind (plan)': {'min': -0.021, 'mean': -0.013, 'max': -0.001, 'even_worse': 0}, 'capacity "
+  },
+  {
+   "check": "team graph: the spread over seeds",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "with five tools GitHub kept the start-up weights up to 50 people",
+   "pass": true,
+   "detail": "[('S', 'W2_startup'), ('M', 'W2_startup')]"
+  },
+  {
+   "check": "the export fact wins only equal weights at 10 to 50",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "task seconds",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "Azure DevOps alone has no open fact; Linear has four",
+   "pass": true,
+   "detail": "{'github': 2, 'gitlab': 2, 'jira-confluence': 1, 'notion': 5, 'google-workspace': 7, 'azure-devops': 0, 'linear': 4}"
+  },
+  {
+   "check": "team graph: declared",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "team graph: capacity 3.0",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "team graph: one kind (plan)",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "team graph: capacity 3.0, one kind (plan)",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "ticket lens: 6 shown, 2 mixed, 2 without a record, 4 rejected",
+   "pass": true,
+   "detail": "({'PD1': 'PASS', 'PD2': 'PASS', 'PD3': 'PASS', 'PD4': 'UNKNOWN', 'PD5': 'MIXED', 'PD6': 'PASS', 'PD7': 'PASS', 'PD8': 'MIXED', 'PD9': 'PASS', 'PD10': 'UNKNOWN'}, 4)"
+  },
+  {
+   "check": "second read: 38 facts, 2 corrected, every objection settled",
+   "pass": true,
+   "detail": "(38, 2)"
+  },
+  {
+   "check": "history row 1992",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "history row 2005",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "history row 2008",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "history row 2011",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "history row 2014",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "history row 2021",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "history row 2022",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "added references listed in both editions",
+   "pass": true,
+   "detail": "8"
+  },
+  {
+   "check": "F17: the same edges in both languages",
+   "pass": true,
+   "detail": "[[('idea', 'where'), ('where', 'canvas'), ('canvas', 'version'), ('version', 'export'), ('export', 'eye'), ('where', 'text'), ('text', 'commit'), ('commit', 'check'), ('check', 'diff'), ('eye', 'decide'), ('diff', 'decide'), ('decide', 'record'), ('decide', 'idea')], [('idea', 'where'), ('where', 'c"
+  },
+  {
+   "check": "no published data file changed",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "no banned word",
+   "pass": true,
+   "detail": ""
+  }
+ ],
+ "passed": 32,
+ "total": 32
+}
