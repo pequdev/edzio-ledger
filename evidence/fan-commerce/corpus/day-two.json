@@ -1,0 +1,444 @@
+{
+ "study": "fan-commerce",
+ "note": "Second read, by software. Raw pages stay local; hashes are kept.",
+ "stores": {
+  "cityslang": {
+   "music, desktop": {
+    "compared": true,
+    "first_screen": [
+     {
+      "price": "seen",
+      "format": "seen",
+      "buy": "seen"
+     },
+     {
+      "price": "seen",
+      "format": "seen",
+      "buy": "seen"
+     }
+    ],
+    "rules": [
+     [
+      "frame-title",
+      "link-name"
+     ],
+     [
+      "frame-title",
+      "link-name"
+     ]
+    ],
+    "sold_out": [
+     false,
+     false
+    ],
+    "read_at": [
+     "2026-12-25T07:27:57+00:00",
+     "2026-12-26T09:31:56+00:00"
+    ],
+    "sha256": [
+     "sha256:342713dd206ca3b875c9bd60da9dbe1a179c0569e286f58b55ecbe1e8a9ef3ec",
+     "sha256:dc97e8259544156c56226a7a342933aeba71ea993d8d282fc5101126195f7576"
+    ],
+    "quotes": {
+     "first": {
+      "R1": true,
+      "R3": true,
+      "R4": true,
+      "R5": true,
+      "R7": true,
+      "R8": true
+     },
+     "second": {
+      "R1": true,
+      "R3": true,
+      "R4": true,
+      "R5": true,
+      "R7": true,
+      "R8": true
+     }
+    }
+   },
+   "sold_out, desktop": {
+    "compared": true,
+    "first_screen": [
+     {
+      "price": "seen",
+      "format": "seen",
+      "buy": "seen"
+     },
+     {
+      "price": "seen",
+      "format": "seen",
+      "buy": "seen"
+     }
+    ],
+    "rules": [
+     [
+      "link-name"
+     ],
+     [
+      "link-name"
+     ]
+    ],
+    "sold_out": [
+     true,
+     true
+    ],
+    "read_at": [
+     "2026-12-25T07:28:26+00:00",
+     "2026-12-26T09:32:14+00:00"
+    ],
+    "sha256": [
+     "sha256:f5f0d40516d727dbec75597187f7b958aaa755dd29eaf7a7cb86369a5ac07c25",
+     "sha256:1455a51b7f8c18b6bcb8681a09ec8152dbb40884d2c9b53b1358c6282b0e0beb"
+    ]
+   },
+   "music, mobile": {
+    "compared": true,
+    "first_screen": [
+     {
+      "price": "seen",
+      "format": "seen",
+      "buy": "below the first screen"
+     },
+     {
+      "price": "covered",
+      "format": "covered",
+      "buy": "below the first screen"
+     }
+    ],
+    "rules": [
+     [
+      "color-contrast",
+      "frame-title",
+      "link-name"
+     ],
+     [
+      "color-contrast",
+      "frame-title",
+      "link-name"
+     ]
+    ],
+    "sold_out": [
+     false,
+     false
+    ],
+    "read_at": [
+     "2026-12-25T07:29:26+00:00",
+     "2026-12-26T09:33:12+00:00"
+    ],
+    "sha256": [
+     "sha256:ecd2d1de93304272d43300ccc0a481369e0fe1c2d18ac7048e85d4585a2194f9",
+     "sha256:912b4a3295a8b8c28507ad0ebb478463407cab7b198ac3a0f2b3e34232acc3bc"
+    ],
+    "quotes": {
+     "first": {
+      "R1": true,
+      "R3": true,
+      "R4": true,
+      "R5": true,
+      "R7": true,
+      "R8": true
+     },
+     "second": {
+      "R1": true,
+      "R3": true,
+      "R4": true,
+      "R5": true,
+      "R7": true,
+      "R8": true
+     }
+    }
+   },
+   "sold_out, mobile": {
+    "compared": true,
+    "first_screen": [
+     {
+      "price": "seen",
+      "format": "seen",
+      "buy": "not found by the script's words"
+     },
+     {
+      "price": "seen",
+      "format": "seen",
+      "buy": "not found by the script's words"
+     }
+    ],
+    "rules": [
+     [
+      "color-contrast",
+      "link-name"
+     ],
+     [
+      "color-contrast",
+      "link-name"
+     ]
+    ],
+    "sold_out": [
+     true,
+     true
+    ],
+    "read_at": [
+     "2026-12-25T07:29:45+00:00",
+     "2026-12-26T09:33:51+00:00"
+    ],
+    "sha256": [
+     "sha256:2a91a9e43ce47e24884b124cba0b4c7e6d8c176f6dc891c98f439ec23513bd51",
+     "sha256:dd4eff9f52a9eeec9b9d2505d879f3398b98cd7af2b2a3fd7a6c032344be1526"
+    ]
+   },
+   "lists": [
+    {
+     "url": "https://shop.cityslang.com/collections/vinyl",
+     "cards": [
+      50,
+      50
+     ],
+     "same_order": true,
+     "sold_out": [
+      16,
+      16
+     ]
+    },
+    {
+     "url": "https://shop.cityslang.com/collections/merchandise",
+     "cards": [
+      17,
+      17
+     ],
+     "same_order": true,
+     "sold_out": [
+      7,
+      7
+     ]
+    }
+   ],
+   "phone_visits": [
+    {
+     "read": "day2-mobile",
+     "at": "2026-12-26T09:33:12+00:00",
+     "price_covered": true
+    },
+    {
+     "read": "first-mobile",
+     "at": "2026-12-25T07:29:26+00:00",
+     "price_covered": false
+    },
+    {
+     "read": "page-mobile",
+     "at": "2026-12-25T04:34:02+00:00",
+     "price_covered": true
+    },
+    {
+     "read": "pilot2-mobile",
+     "at": "2026-12-25T07:12:09+00:00",
+     "price_covered": true
+    }
+   ]
+  },
+  "rammstein": {
+   "music, desktop": {
+    "compared": true,
+    "first_screen": [
+     {
+      "price": "covered",
+      "format": "covered",
+      "buy": "covered"
+     },
+     {
+      "price": "covered",
+      "format": "covered",
+      "buy": "covered"
+     }
+    ],
+    "rules": [
+     null,
+     null
+    ],
+    "sold_out": [
+     false,
+     false
+    ],
+    "read_at": [
+     "2026-12-25T07:30:12+00:00",
+     "2026-12-26T09:34:32+00:00"
+    ],
+    "sha256": [
+     "sha256:c9d05f3f1d6e8a171f27348a5fc2dbfb76084ffd32a21069c1a7d48301f06f2d",
+     "sha256:561c8b78013be424aab5073802e08f1404ca925d2a2cec46a8a8633455a70086"
+    ],
+    "quotes": {
+     "first": {
+      "R1": true,
+      "R3": true,
+      "R4": true,
+      "R5": true,
+      "R7": true,
+      "R9": true,
+      "R10": true
+     },
+     "second": {
+      "R1": true,
+      "R3": true,
+      "R4": true,
+      "R5": true,
+      "R7": true,
+      "R9": true,
+      "R10": true
+     }
+    }
+   },
+   "sold_out, desktop": {
+    "compared": true,
+    "first_screen": [
+     {
+      "price": "below the first screen",
+      "format": "covered",
+      "buy": "not found by the script's words"
+     },
+     {
+      "price": "below the first screen",
+      "format": "covered",
+      "buy": "not found by the script's words"
+     }
+    ],
+    "rules": [
+     null,
+     null
+    ],
+    "sold_out": [
+     true,
+     true
+    ],
+    "read_at": [
+     "2026-12-25T07:30:41+00:00",
+     "2026-12-26T09:34:57+00:00"
+    ],
+    "sha256": [
+     "sha256:11f1a33c6ae472415dbe2c7f578ad6e668ede9da1b1f63c526a6bca1a3bd383b",
+     "sha256:487915e44bf8785921fe0c6e716047a4d0cc98941c32f4795805e11454b7ba58"
+    ]
+   },
+   "music, mobile": {
+    "compared": true,
+    "first_screen": [
+     {
+      "price": "covered",
+      "format": "covered",
+      "buy": "below the first screen"
+     },
+     {
+      "price": "covered",
+      "format": "covered",
+      "buy": "below the first screen"
+     }
+    ],
+    "rules": [
+     null,
+     null
+    ],
+    "sold_out": [
+     false,
+     false
+    ],
+    "read_at": [
+     "2026-12-25T07:30:57+00:00",
+     "2026-12-26T09:35:39+00:00"
+    ],
+    "sha256": [
+     "sha256:8fb3e47b1b50019f1b3c672bcef930742b9de83c28758cc887117046addfc4b8",
+     "sha256:957f54b56db3c575d5002378b3c2270f07fbd134ba7c9c9dbc5d538d49ef960b"
+    ],
+    "quotes": {
+     "first": {
+      "R1": true,
+      "R3": true,
+      "R4": true,
+      "R5": true,
+      "R7": true,
+      "R9": true,
+      "R10": true
+     },
+     "second": {
+      "R1": true,
+      "R3": true,
+      "R4": true,
+      "R5": true,
+      "R7": true,
+      "R9": true,
+      "R10": true
+     }
+    }
+   },
+   "sold_out, mobile": {
+    "compared": true,
+    "first_screen": [
+     {
+      "price": "below the first screen",
+      "format": "covered",
+      "buy": "not found by the script's words"
+     },
+     {
+      "price": "below the first screen",
+      "format": "covered",
+      "buy": "not found by the script's words"
+     }
+    ],
+    "rules": [
+     null,
+     null
+    ],
+    "sold_out": [
+     true,
+     true
+    ],
+    "read_at": [
+     "2026-12-25T07:31:17+00:00",
+     "2026-12-26T09:36:02+00:00"
+    ],
+    "sha256": [
+     "sha256:dc8f3aa7417464a4eaf6a9dfcaf604d0a4ee153b61a192af28390f6e02fa8760",
+     "sha256:acb4b6542575d7080c28379b9a3894f9b9f13157b4a2839f972a7aeeeee728e5"
+    ]
+   },
+   "lists": [
+    {
+     "url": "https://shop.rammstein.de/de/catalog/media/vinyl.html",
+     "cards": [
+      19,
+      19
+     ],
+     "same_order": true,
+     "sold_out": [
+      0,
+      0
+     ]
+    },
+    {
+     "url": "https://shop.rammstein.de/de/catalog/apparel/textiles/men/t-shirts.html",
+     "cards": [
+      58,
+      58
+     ],
+     "same_order": true,
+     "sold_out": [
+      2,
+      3
+     ]
+    }
+   ],
+   "phone_visits": [
+    {
+     "read": "day2-mobile",
+     "at": "2026-12-26T09:35:39+00:00",
+     "price_covered": true
+    },
+    {
+     "read": "first-mobile",
+     "at": "2026-12-25T07:30:57+00:00",
+     "price_covered": true
+    }
+   ]
+  }
+ }
+}

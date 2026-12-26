@@ -33,6 +33,7 @@ export const strings = {
       federation: 'Federated frontends',
       '1global': 'Enterprise mobile portals',
       'piernikowski-method': 'The Piernikowski Method',
+      'fan-commerce': 'A reason to own',
     } satisfies Record<Study, string>,
     evidence: {
       heading: 'Evidence log',
@@ -94,6 +95,7 @@ export const strings = {
       federation: 'Frontendy federacyjne',
       '1global': 'Portale mobilne dla firm',
       'piernikowski-method': 'Metoda Piernikowskiego',
+      'fan-commerce': 'Powód, żeby mieć',
     } satisfies Record<Study, string>,
     evidence: {
       heading: 'Rejestr dowodów',

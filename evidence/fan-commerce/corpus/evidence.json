@@ -1,0 +1,706 @@
+{
+ "study": "fan-commerce",
+ "seen_from": "PL",
+ "note": "Script lane, first read. Model work, not checked by a person.",
+ "stores": {
+  "dg": {
+   "accessibility": {
+    "minor": [
+     "aria-allowed-role"
+    ],
+    "serious": [
+     "aria-hidden-focus",
+     "aria-prohibited-attr",
+     "color-contrast",
+     "link-name",
+     "list",
+     "nested-interactive",
+     "scrollable-region-focusable",
+     "target-size"
+    ],
+    "critical": [
+     "button-name",
+     "image-alt"
+    ],
+    "moderate": [
+     "heading-order",
+     "landmark-unique",
+     "region"
+    ]
+   },
+   "pages": [
+    {
+     "url": "https://store.deutschegrammophon.com/",
+     "width": "desktop",
+     "status": 200,
+     "measured_at": "2026-12-25T07:22:47+00:00",
+     "sha256": "sha256:d2a25a6b610a9f8a57a79715c61c9f4d417e4004460a876fd9b9434662c10e04",
+     "structured_product": false
+    },
+    {
+     "url": "https://store.deutschegrammophon.com/de-en/collections/musik/products/leonard-bernstein-wiener-philharmoniker-beethoven-9-sinfonien-127205",
+     "width": "desktop",
+     "status": 200,
+     "measured_at": "2026-12-25T07:23:13+00:00",
+     "sha256": "sha256:01df5e17f07dfca00bf1992d08cd144b03ee8656bbeca67312a8bb403d3efc04",
+     "structured_product": false
+    },
+    {
+     "url": "https://store.deutschegrammophon.com/en-en/collections/merch/products/max-richter-while-the-flood-rages-121982",
+     "width": "desktop",
+     "status": 200,
+     "measured_at": "2026-12-25T07:23:20+00:00",
+     "sha256": "sha256:7eda67f6c77710988e1960206f8e0591e694b982b902b473cc5a53f2d77e8602",
+     "structured_product": false
+    },
+    {
+     "url": "https://store.deutschegrammophon.com/en-en/collections/merch/products/deutsche-grammophon-dg-cap-119019",
+     "width": "desktop",
+     "status": 200,
+     "measured_at": "2026-12-25T07:23:27+00:00",
+     "sha256": "sha256:ffe0cf3ac6d7e7a0265ebc402c4cec046d5d0865ff3ab159e7efbf0f0c33fa48",
+     "structured_product": false
+    },
+    {
+     "url": "https://store.deutschegrammophon.com/",
+     "width": "mobile",
+     "status": 200,
+     "measured_at": "2026-12-25T07:23:36+00:00",
+     "sha256": "sha256:bb4f7da9e951763d13df45ac47a4124c6e3c5ce6e4a0cbb1eb536b32620c1b83",
+     "first_screen": {
+      "price": "below the first screen",
+      "format": "seen",
+      "buy": "seen"
+     },
+     "structured_product": false
+    },
+    {
+     "url": "https://store.deutschegrammophon.com/de-en/collections/musik/products/leonard-bernstein-wiener-philharmoniker-beethoven-9-sinfonien-127205",
+     "width": "mobile",
+     "status": 200,
+     "measured_at": "2026-12-25T07:23:57+00:00",
+     "sha256": "sha256:45f6ba105b32f6ae2f2d703845e3641cfaace6a2030fddfadb401a943a17a8c1",
+     "first_screen": {
+      "price": "below the first screen",
+      "format": "below the first screen",
+      "buy": "below the first screen"
+     },
+     "structured_product": false
+    },
+    {
+     "url": "https://store.deutschegrammophon.com/en-en/collections/merch/products/max-richter-while-the-flood-rages-121982",
+     "width": "mobile",
+     "status": 200,
+     "measured_at": "2026-12-25T07:24:05+00:00",
+     "sha256": "sha256:e8cc8cf6889ba4707895c9545d4f74fb204454a76753c94faa57a24afd969baf",
+     "first_screen": {
+      "price": "below the first screen",
+      "format": "below the first screen",
+      "buy": "below the first screen"
+     },
+     "structured_product": false
+    },
+    {
+     "url": "https://store.deutschegrammophon.com/en-en/collections/merch/products/deutsche-grammophon-dg-cap-119019",
+     "width": "mobile",
+     "status": 200,
+     "measured_at": "2026-12-25T07:24:11+00:00",
+     "sha256": "sha256:87c11371b33ebe9c92897c18cd9ed07c33d21061b53c16e8e87edb7c4ac77c62",
+     "first_screen": {
+      "price": "below the first screen",
+      "format": "not found by the script's words",
+      "buy": "not found by the script's words"
+     },
+     "structured_product": false
+    },
+    {
+     "url": "https://store.deutschegrammophon.com/collections/musik",
+     "width": "mobile",
+     "status": 200,
+     "measured_at": "2026-12-25T07:24:17+00:00",
+     "sha256": "sha256:dd7fb35878e9ac6c111d4ab7f63db884d7d4697f2abf2dfa7a41ea2ce88e6812",
+     "first_screen": {
+      "price": "below the first screen",
+      "format": "below the first screen",
+      "buy": "not found by the script's words"
+     },
+     "structured_product": false
+    }
+   ]
+  },
+  "bravado": {
+   "accessibility": {
+    "serious": [
+     "aria-prohibited-attr",
+     "link-name",
+     "target-size"
+    ],
+    "critical": [
+     "image-alt"
+    ],
+    "moderate": [
+     "landmark-unique",
+     "page-has-heading-one",
+     "region"
+    ],
+    "minor": [
+     "aria-allowed-role",
+     "empty-heading"
+    ]
+   },
+   "pages": [
+    {
+     "url": "https://www.bravado.de/",
+     "width": "desktop",
+     "status": 200,
+     "measured_at": "2026-12-25T07:24:27+00:00",
+     "sha256": "sha256:d5e988743dea5d79cf74e43db3bf1630437a2ec3680d7cfb1feaaa3c83064deb",
+     "structured_product": false
+    },
+    {
+     "url": "https://www.bravado.de/collections/vinyls-cds/products/celo-abdi-idealista-127358",
+     "width": "desktop",
+     "status": 200,
+     "measured_at": "2026-12-25T07:24:47+00:00",
+     "sha256": "sha256:02c7b2255569586e60697d46cce67edaebac583f65be75b6603f64eb0010cb52",
+     "structured_product": false
+    },
+    {
+     "url": "https://www.bravado.de/collections/bekleidung/products/feuerschwanz-metfest-2026-127558",
+     "width": "desktop",
+     "status": 200,
+     "measured_at": "2026-12-25T07:24:54+00:00",
+     "sha256": "sha256:534245076ca713710f807f07273eac15ddee1dbeca48176775cc67052f707145",
+     "structured_product": false
+    },
+    {
+     "url": "https://www.bravado.de/",
+     "width": "mobile",
+     "status": 200,
+     "measured_at": "2026-12-25T07:25:15+00:00",
+     "sha256": "sha256:c980278d056d2f316df13593bfe0d252cd4c575c4a01461e6f9813ffbea4d27a",
+     "first_screen": {
+      "price": "below the first screen",
+      "format": "below the first screen",
+      "buy": "not found by the script's words"
+     },
+     "structured_product": false
+    },
+    {
+     "url": "https://www.bravado.de/collections/vinyls-cds/products/celo-abdi-idealista-127358",
+     "width": "mobile",
+     "status": 200,
+     "measured_at": "2026-12-25T07:25:34+00:00",
+     "sha256": "sha256:349b047c9356b00a8008b86484081d3af57f289c59f1e484e9fbac27fa07b2ad",
+     "first_screen": {
+      "price": "seen",
+      "format": "seen",
+      "buy": "below the first screen"
+     },
+     "structured_product": false
+    },
+    {
+     "url": "https://www.bravado.de/collections/bekleidung/products/feuerschwanz-metfest-2026-127558",
+     "width": "mobile",
+     "status": 200,
+     "measured_at": "2026-12-25T07:25:41+00:00",
+     "sha256": "sha256:044bd7e2cad7d1be57e756b138787b62ce0f6463f4767c693426b0fb4675d553",
+     "first_screen": {
+      "price": "below the first screen",
+      "format": "below the first screen",
+      "buy": "below the first screen"
+     },
+     "structured_product": false
+    },
+    {
+     "url": "https://www.bravado.de/collections/vinyls-cds",
+     "width": "mobile",
+     "status": 200,
+     "measured_at": "2026-12-25T07:25:49+00:00",
+     "sha256": "sha256:52a109d7304ee283414e46b34bb6c8a074f8aedff57c8024224216d8e425f362",
+     "first_screen": {
+      "price": "seen",
+      "format": "seen",
+      "buy": "not found by the script's words"
+     },
+     "structured_product": false
+    }
+   ]
+  },
+  "monkeytown": {
+   "accessibility": {
+    "serious": [
+     "color-contrast",
+     "link-name",
+     "target-size"
+    ],
+    "moderate": [
+     "landmark-unique",
+     "region"
+    ]
+   },
+   "pages": [
+    {
+     "url": "https://monkeytownrecords.com/",
+     "width": "desktop",
+     "status": 200,
+     "measured_at": "2026-12-25T07:26:00+00:00",
+     "sha256": "sha256:5c59204f339623c48907d8eeab2ef0e4c5f7395e7ceccc6964bfae5b85021beb",
+     "structured_product": false
+    },
+    {
+     "url": "https://monkeytownrecords.com/shop/modeselektor-classics-vol01-lp/",
+     "width": "desktop",
+     "status": 200,
+     "measured_at": "2026-12-25T07:26:09+00:00",
+     "sha256": "sha256:ad838cbc7e5decfdd07bd607594bb7f54ba5a60ae263eb19c65c2920734e8eee",
+     "structured_product": true
+    },
+    {
+     "url": "https://monkeytownrecords.com/shop/mdslktr-t-shirt-black/",
+     "width": "desktop",
+     "status": 200,
+     "measured_at": "2026-12-25T07:26:17+00:00",
+     "sha256": "sha256:0576b81ab8b3eda25c8be8dc336c3dbb333a007e5372d19171a161926cdde721",
+     "structured_product": true
+    },
+    {
+     "url": "https://monkeytownrecords.com/",
+     "width": "mobile",
+     "status": 200,
+     "measured_at": "2026-12-25T07:26:47+00:00",
+     "sha256": "sha256:fb45423c3b08a8d83e62debe013a9483af2963e7278adc17548853b5f6b56e23",
+     "first_screen": {
+      "price": "below the first screen",
+      "format": "below the first screen",
+      "buy": "below the first screen"
+     },
+     "structured_product": false
+    },
+    {
+     "url": "https://monkeytownrecords.com/shop/modeselektor-classics-vol01-lp/",
+     "width": "mobile",
+     "status": 200,
+     "measured_at": "2026-12-25T07:26:56+00:00",
+     "sha256": "sha256:7906601ed9c464f20d0f500079f1ae6e9ca291ca28bb9952082258a689975c05",
+     "first_screen": {
+      "price": "seen",
+      "format": "seen",
+      "buy": "below the first screen"
+     },
+     "structured_product": true
+    },
+    {
+     "url": "https://monkeytownrecords.com/shop/mdslktr-t-shirt-black/",
+     "width": "mobile",
+     "status": 200,
+     "measured_at": "2026-12-25T07:27:02+00:00",
+     "sha256": "sha256:a43ff26dfb6b4c299234537039d29e2d2c86c2eab93d6441e2bd7b2e3b3b41eb",
+     "first_screen": {
+      "price": "seen",
+      "format": "seen",
+      "buy": "below the first screen"
+     },
+     "structured_product": true
+    },
+    {
+     "url": "https://monkeytownrecords.com/product-category/media/",
+     "width": "mobile",
+     "status": 200,
+     "measured_at": "2026-12-25T07:27:08+00:00",
+     "sha256": "sha256:c9bce3f925c3e6c592791d9fe40f4e6020f990c7cef0b73fabc96f5febd73920",
+     "first_screen": {
+      "price": "seen",
+      "format": "below the first screen",
+      "buy": "below the first screen"
+     },
+     "structured_product": false
+    }
+   ]
+  },
+  "cityslang": {
+   "accessibility": {
+    "minor": [
+     "aria-allowed-role",
+     "image-redundant-alt"
+    ],
+    "moderate": [
+     "heading-order",
+     "region"
+    ],
+    "serious": [
+     "color-contrast",
+     "frame-title",
+     "link-name",
+     "scrollable-region-focusable",
+     "target-size"
+    ]
+   },
+   "pages": [
+    {
+     "url": "https://shop.cityslang.com/",
+     "width": "desktop",
+     "status": 200,
+     "measured_at": "2026-12-25T07:27:35+00:00",
+     "sha256": "sha256:7ebb2d8894705dd658c238c5bc05f8ead98f04af607c14f30f08a56533a2e4cf",
+     "structured_product": false
+    },
+    {
+     "url": "https://shop.cityslang.com/collections/vinyl/products/showtunes-ltd-orange-yolk-lp",
+     "width": "desktop",
+     "status": 200,
+     "measured_at": "2026-12-25T07:27:57+00:00",
+     "sha256": "sha256:342713dd206ca3b875c9bd60da9dbe1a179c0569e286f58b55ecbe1e8a9ef3ec",
+     "structured_product": true
+    },
+    {
+     "url": "https://shop.cityslang.com/collections/merchandise/products/city-slang-kaput-t-shirt",
+     "width": "desktop",
+     "status": 200,
+     "measured_at": "2026-12-25T07:28:18+00:00",
+     "sha256": "sha256:f7d1c73513d7f2445e85d5159a5eb00ad1d5195b825f67ca0b82adc2e6c6adc3",
+     "structured_product": true
+    },
+    {
+     "url": "https://shop.cityslang.com/collections/vinyl/products/dog-roses-ltd-signed-lp",
+     "width": "desktop",
+     "status": 200,
+     "measured_at": "2026-12-25T07:28:26+00:00",
+     "sha256": "sha256:f5f0d40516d727dbec75597187f7b958aaa755dd29eaf7a7cb86369a5ac07c25",
+     "structured_product": true
+    },
+    {
+     "url": "https://shop.cityslang.com/",
+     "width": "mobile",
+     "status": 200,
+     "measured_at": "2026-12-25T07:28:35+00:00",
+     "sha256": "sha256:74e4bb8afd44557e428166639664f029abe273179dadd4295511c2d3f04d6a87",
+     "first_screen": {
+      "price": "below the first screen",
+      "format": "below the first screen",
+      "buy": "not found by the script's words"
+     },
+     "structured_product": false
+    },
+    {
+     "url": "https://shop.cityslang.com/collections/vinyl/products/showtunes-ltd-orange-yolk-lp",
+     "width": "mobile",
+     "status": 200,
+     "measured_at": "2026-12-25T07:29:26+00:00",
+     "sha256": "sha256:ecd2d1de93304272d43300ccc0a481369e0fe1c2d18ac7048e85d4585a2194f9",
+     "first_screen": {
+      "price": "seen",
+      "format": "seen",
+      "buy": "below the first screen"
+     },
+     "structured_product": true
+    },
+    {
+     "url": "https://shop.cityslang.com/collections/merchandise/products/city-slang-kaput-t-shirt",
+     "width": "mobile",
+     "status": 200,
+     "measured_at": "2026-12-25T07:29:37+00:00",
+     "sha256": "sha256:0e1fe716b98269ad1417aff4a46189eed5f6a67d250baefa693d9af91d7b2880",
+     "first_screen": {
+      "price": "seen",
+      "format": "seen",
+      "buy": "below the first screen"
+     },
+     "structured_product": true
+    },
+    {
+     "url": "https://shop.cityslang.com/collections/vinyl/products/dog-roses-ltd-signed-lp",
+     "width": "mobile",
+     "status": 200,
+     "measured_at": "2026-12-25T07:29:45+00:00",
+     "sha256": "sha256:2a91a9e43ce47e24884b124cba0b4c7e6d8c176f6dc891c98f439ec23513bd51",
+     "first_screen": {
+      "price": "seen",
+      "format": "seen",
+      "buy": "not found by the script's words"
+     },
+     "structured_product": true
+    },
+    {
+     "url": "https://shop.cityslang.com/collections/vinyl",
+     "width": "mobile",
+     "status": 200,
+     "measured_at": "2026-12-25T07:29:53+00:00",
+     "sha256": "sha256:f74e426405f71a71ada05089b908980d9f72f627c9cd8046673c7cc73f5a9aa9",
+     "first_screen": {
+      "price": "seen",
+      "format": "seen",
+      "buy": "not found by the script's words"
+     },
+     "structured_product": false
+    }
+   ]
+  },
+  "rammstein": {
+   "accessibility": "not measured: the consent dialog hides the page",
+   "pages": [
+    {
+     "url": "https://shop.rammstein.de/de",
+     "width": "desktop",
+     "status": 200,
+     "measured_at": "2026-12-25T07:30:02+00:00",
+     "sha256": "sha256:18d44591b98c7805d4f0c09fcc1296d833e217cc7433bda6de23a9c94577cf30",
+     "structured_product": false
+    },
+    {
+     "url": "https://shop.rammstein.de/de/catalog/rammstein-live-in-mexico-city-4-lp-coloured-edition.html",
+     "width": "desktop",
+     "status": 200,
+     "measured_at": "2026-12-25T07:30:12+00:00",
+     "sha256": "sha256:c9d05f3f1d6e8a171f27348a5fc2dbfb76084ffd32a21069c1a7d48301f06f2d",
+     "structured_product": true
+    },
+    {
+     "url": "https://shop.rammstein.de/de/catalog/t-shirt-vamos-mi-amor.html",
+     "width": "desktop",
+     "status": 200,
+     "measured_at": "2026-12-25T07:30:32+00:00",
+     "sha256": "sha256:5b87e6d0e1a7f634db1ef9063a83aa6b5c3d4a5458d31fcc1eaed4a9703f6418",
+     "structured_product": true
+    },
+    {
+     "url": "https://shop.rammstein.de/de/catalog/t-shirt-limc.html",
+     "width": "desktop",
+     "status": 200,
+     "measured_at": "2026-12-25T07:30:41+00:00",
+     "sha256": "sha256:11f1a33c6ae472415dbe2c7f578ad6e668ede9da1b1f63c526a6bca1a3bd383b",
+     "structured_product": true
+    },
+    {
+     "url": "https://shop.rammstein.de/de",
+     "width": "mobile",
+     "status": 200,
+     "measured_at": "2026-12-25T07:30:49+00:00",
+     "sha256": "sha256:0647b4f1974ebfd4c4b88e67964752585fa7a7c2b63fb4a69f0da50a3f6d5563",
+     "first_screen": {
+      "price": "below the first screen",
+      "format": "below the first screen",
+      "buy": "covered"
+     },
+     "structured_product": false
+    },
+    {
+     "url": "https://shop.rammstein.de/de/catalog/rammstein-live-in-mexico-city-4-lp-coloured-edition.html",
+     "width": "mobile",
+     "status": 200,
+     "measured_at": "2026-12-25T07:30:57+00:00",
+     "sha256": "sha256:8fb3e47b1b50019f1b3c672bcef930742b9de83c28758cc887117046addfc4b8",
+     "first_screen": {
+      "price": "covered",
+      "format": "covered",
+      "buy": "below the first screen"
+     },
+     "structured_product": true
+    },
+    {
+     "url": "https://shop.rammstein.de/de/catalog/t-shirt-vamos-mi-amor.html",
+     "width": "mobile",
+     "status": 200,
+     "measured_at": "2026-12-25T07:31:10+00:00",
+     "sha256": "sha256:32a2853f2e371b42bdb031083ce61a5dfcb75988d63180aee69bcf92cc60a2c9",
+     "first_screen": {
+      "price": "covered",
+      "format": "covered",
+      "buy": "below the first screen"
+     },
+     "structured_product": true
+    },
+    {
+     "url": "https://shop.rammstein.de/de/catalog/t-shirt-limc.html",
+     "width": "mobile",
+     "status": 200,
+     "measured_at": "2026-12-25T07:31:17+00:00",
+     "sha256": "sha256:dc8f3aa7417464a4eaf6a9dfcaf604d0a4ee153b61a192af28390f6e02fa8760",
+     "first_screen": {
+      "price": "below the first screen",
+      "format": "covered",
+      "buy": "not found by the script's words"
+     },
+     "structured_product": true
+    },
+    {
+     "url": "https://shop.rammstein.de/de/catalog/media/vinyl.html",
+     "width": "mobile",
+     "status": 200,
+     "measured_at": "2026-12-25T07:31:23+00:00",
+     "sha256": "sha256:bca0fed21e7bdb635f4883b89eb000a7ac2277b9d523e69eaeca77e8f883ba7e",
+     "first_screen": {
+      "price": "covered",
+      "format": "covered",
+      "buy": "not found by the script's words"
+     },
+     "structured_product": false
+    }
+   ]
+  },
+  "aerzte": {
+   "accessibility": {
+    "serious": [
+     "color-contrast",
+     "link-name"
+    ],
+    "moderate": [
+     "heading-order",
+     "page-has-heading-one",
+     "region"
+    ],
+    "minor": [
+     "image-redundant-alt"
+    ]
+   },
+   "pages": [
+    {
+     "url": "https://dieaerzte.shop/",
+     "width": "desktop",
+     "status": 200,
+     "measured_at": "2026-12-25T07:31:37+00:00",
+     "sha256": "sha256:67b24762bf997c30f25fa0e5136809e2c68695ad7c8a3d79abfef89076b71994",
+     "structured_product": false
+    },
+    {
+     "url": "https://dieaerzte.shop/products/ganseblumchen-hoodie",
+     "width": "desktop",
+     "status": 200,
+     "measured_at": "2026-12-25T07:31:54+00:00",
+     "sha256": "sha256:875d6c70b86cefdf2772ec85af847d422dd59740c473ab1bb744fcca4615b1f1",
+     "structured_product": true
+    },
+    {
+     "url": "https://dieaerzte.shop/",
+     "width": "mobile",
+     "status": 200,
+     "measured_at": "2026-12-25T07:32:24+00:00",
+     "sha256": "sha256:43f10fd43c89b21cb17d3ddc800f7a724debec662ee4cf99a848ddf7ca834934",
+     "first_screen": {
+      "price": "not found by the script's words",
+      "format": "not found by the script's words",
+      "buy": "not found by the script's words"
+     },
+     "structured_product": false
+    },
+    {
+     "url": "https://dieaerzte.shop/products/ganseblumchen-hoodie",
+     "width": "mobile",
+     "status": 200,
+     "measured_at": "2026-12-25T07:32:45+00:00",
+     "sha256": "sha256:710b6ffb82c800d8ee45669f260aa769a26f2ea8c716c7122e7c774534e9d89f",
+     "first_screen": {
+      "price": "seen",
+      "format": "seen",
+      "buy": "below the first screen"
+     },
+     "structured_product": true
+    },
+    {
+     "url": "https://dieaerzte.shop/collections/media",
+     "width": "mobile",
+     "status": 200,
+     "measured_at": "2026-12-25T07:32:52+00:00",
+     "sha256": "sha256:9dd8a2ee5f0b11f6750ccd2feab843cf53bd6b7f3951397cf9bda5587694f55a",
+     "first_screen": {
+      "price": "not found by the script's words",
+      "format": "not found by the script's words",
+      "buy": "not found by the script's words"
+     },
+     "structured_product": false
+    }
+   ]
+  },
+  "weverse": {
+   "accessibility": {
+    "critical": [
+     "aria-required-parent",
+     "button-name",
+     "image-alt",
+     "label",
+     "select-name"
+    ],
+    "serious": [
+     "color-contrast",
+     "definition-list",
+     "dlitem",
+     "list",
+     "listitem"
+    ],
+    "moderate": [
+     "heading-order",
+     "landmark-unique",
+     "meta-viewport"
+    ],
+    "minor": [
+     "image-redundant-alt"
+    ]
+   },
+   "pages": [
+    {
+     "url": "https://shop.weverse.io/en/home",
+     "width": "desktop",
+     "status": 200,
+     "measured_at": "2026-12-25T07:33:09+00:00",
+     "sha256": "sha256:f24f89f69df69a6b3f113766b648bff22a4f47ea3b95de2dca3bed3275af9cde",
+     "structured_product": false
+    },
+    {
+     "url": "https://shop.weverse.io/en/shop/USD/artists/2/sales/75122",
+     "width": "desktop",
+     "status": 200,
+     "measured_at": "2026-12-25T07:33:19+00:00",
+     "sha256": "sha256:e4d0c3b5f50c2ea2e1d72bd91a98f21160c64954405219c816f16491fe47fa57",
+     "structured_product": true
+    },
+    {
+     "url": "https://shop.weverse.io/en/shop/USD/artists/2/sales/66006",
+     "width": "desktop",
+     "status": 200,
+     "measured_at": "2026-12-25T07:33:28+00:00",
+     "sha256": "sha256:85512319bf9dcf3809e0d1be0e966d75bc71526868392abdebed9a401cd7dcaf",
+     "structured_product": true
+    },
+    {
+     "url": "https://shop.weverse.io/en/home",
+     "width": "mobile",
+     "status": 200,
+     "measured_at": "2026-12-25T07:33:55+00:00",
+     "sha256": "sha256:bd4969aed883a7f013802d9e1c76ab950e10731d1e7a0bb353c1a7b86ff85be8",
+     "first_screen": {
+      "price": "below the first screen",
+      "format": "below the first screen",
+      "buy": "not found by the script's words"
+     },
+     "structured_product": false
+    },
+    {
+     "url": "https://shop.weverse.io/en/shop/USD/artists/2/sales/75122",
+     "width": "mobile",
+     "status": 200,
+     "measured_at": "2026-12-25T07:34:05+00:00",
+     "sha256": "sha256:23ecaed77f9bf67266d6f69424df94b4547727e91da3f0adecd9dbd30eb6952b",
+     "first_screen": {
+      "price": "seen",
+      "format": "seen",
+      "buy": "not found by the script's words"
+     },
+     "structured_product": true
+    },
+    {
+     "url": "https://shop.weverse.io/en/shop/USD/artists/2/sales/66006",
+     "width": "mobile",
+     "status": 200,
+     "measured_at": "2026-12-25T07:34:14+00:00",
+     "sha256": "sha256:9b45bb1a4fa0d2f3574dc44b2d0bebe1b5cb61ac9df0e1a09126d213efa36fb7",
+     "first_screen": {
+      "price": "seen",
+      "format": "below the first screen",
+      "buy": "not found by the script's words"
+     },
+     "structured_product": true
+    }
+   ]
+  }
+ }
+}

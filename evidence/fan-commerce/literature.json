@@ -1,0 +1,444 @@
+{
+ "study": "fan-commerce",
+ "generated_at": "2026-12-25T12:00:00Z",
+ "note": "Read 2026-12-25 at the pages in checked_via. Not read, so not cited: Luminate's 2026 midyear report (the site refused an automated read) and MIDiA's survey (paid).",
+ "grades": {
+  "A": "Meta-analysis or systematic review, peer-reviewed",
+  "B": "Peer-reviewed study with an experiment, or several studies that agree",
+  "C": "Peer-reviewed study without an experiment, or one small or exploratory study",
+  "WP": "Working paper or thesis, not peer-reviewed",
+  "P": "Industry figure or survey from the body that collected it, with its method at least partly stated",
+  "N": "Rule or standard; says what is required, not what works"
+ },
+ "statuses": {
+  "record": "The source's record and at least its abstract were read",
+  "secondary": "Seen through another source",
+  "catalogue": "Seen in a catalogue only",
+  "to-verify": "Not read; never cited"
+ },
+ "items": [
+  {
+   "id": "atasoy-morewedge-2018",
+   "practice": "Say what the buyer will physically hold and keep",
+   "source": {
+    "authors": "Atasoy Ö, Morewedge CK",
+    "year": 2018,
+    "title": "Digital Goods Are Valued Less Than Physical Goods",
+    "venue": "Journal of Consumer Research 44(6), 1343–1357",
+    "doi": "10.1093/jcr/ucx102",
+    "url": "https://doi.org/10.1093/jcr/ucx102"
+   },
+   "kind": "empirical",
+   "grade": "B",
+   "grade_reason": "Five experiments, peer-reviewed.",
+   "finding": "People paid more for physical than for digital versions of the same good; psychological ownership, the feeling that a thing is mine, mediated the difference.",
+   "use": [
+    "Reason 1"
+   ],
+   "status": "record",
+   "checked_at": "2026-12-25",
+   "checked_via": [
+    "https://api.openalex.org/works/doi:10.1093/jcr/ucx102"
+   ],
+   "caveats": [
+    "Abstract read.",
+    "Tested photographs, books and films, not music."
+   ]
+  },
+  {
+   "id": "barton-2022",
+   "practice": "State a real limit, of the kind that fits the product",
+   "source": {
+    "authors": "Barton B, Zlatevska N, Oppewal H",
+    "year": 2022,
+    "title": "Scarcity tactics in marketing: A meta-analysis of product scarcity effects on consumer purchase intentions",
+    "venue": "Journal of Retailing 98(4), 741–758",
+    "doi": "10.1016/j.jretai.2022.06.003",
+    "url": "https://doi.org/10.1016/j.jretai.2022.06.003"
+   },
+   "kind": "review",
+   "grade": "A",
+   "grade_reason": "Meta-analysis of 416 effect sizes from 131 studies.",
+   "finding": "Scarcity cues generally raise purchase intention; which kind works best depends on the product.",
+   "use": [
+    "Reason 8"
+   ],
+   "status": "record",
+   "checked_at": "2026-12-25",
+   "checked_via": [
+    "https://api.openalex.org/works/doi:10.1016/j.jretai.2022.06.003"
+   ],
+   "caveats": [
+    "Abstract read.",
+    "Measures intention, not purchases.",
+    "Not specific to music."
+   ]
+  },
+  {
+   "id": "steiner-2025",
+   "practice": "Plan what a fan is offered when an edition is gone",
+   "source": {
+    "authors": "Steiner M, Hoyer WD, Krafft M, Kamp L, Feddersen-Arden C",
+    "year": 2025,
+    "title": "From rarity to desire: How introducing new limited editions, the immediacy of sellouts, and distribution strategies drive brand repurchase intentions",
+    "venue": "Journal of Retailing 101(3), 409–430",
+    "doi": "10.1016/j.jretai.2025.04.009",
+    "url": "https://doi.org/10.1016/j.jretai.2025.04.009"
+   },
+   "kind": "empirical",
+   "grade": "B",
+   "grade_reason": "Several studies, peer-reviewed.",
+   "finding": "For hedonic limited editions, an immediate sellout harmed repurchase intention and a slower one did not; selling through an app and a raffle reduced the harm.",
+   "use": [
+    "Reason 8, its limit",
+    "Sold-out pages"
+   ],
+   "status": "record",
+   "checked_at": "2026-12-25",
+   "checked_via": [
+    "https://api.openalex.org/works/doi:10.1016/j.jretai.2025.04.009"
+   ],
+   "caveats": [
+    "Abstract read.",
+    "Not specific to music."
+   ]
+  },
+  {
+   "id": "bartmanski-woodward-2015",
+   "practice": "Treat the record as an object with a ritual, not only as a carrier of sound",
+   "source": {
+    "authors": "Bartmański D, Woodward I",
+    "year": 2015,
+    "title": "The vinyl: The analogue medium in the age of digital reproduction",
+    "venue": "Journal of Consumer Culture 15(1), 3–27",
+    "doi": "10.1177/1469540513488403",
+    "url": "https://doi.org/10.1177/1469540513488403"
+   },
+   "kind": "empirical",
+   "grade": "C",
+   "grade_reason": "Interpretive cultural sociology, no comparison group.",
+   "finding": "Explains the return of vinyl through iconicity, ritual, aura and coolness rather than nostalgia or fetish alone.",
+   "use": [
+    "Reasons 2, 3 and 9"
+   ],
+   "status": "record",
+   "checked_at": "2026-12-25",
+   "checked_via": [
+    "https://api.openalex.org/works/doi:10.1177/1469540513488403"
+   ],
+   "caveats": [
+    "Abstract read."
+   ]
+  },
+  {
+   "id": "magaudda-2011",
+   "practice": "Expect digital listeners to still want material things",
+   "source": {
+    "authors": "Magaudda P",
+    "year": 2011,
+    "title": "When materiality 'bites back': Digital music consumption practices in the age of dematerialization",
+    "venue": "Journal of Consumer Culture 11(1), 15–36",
+    "doi": "10.1177/1469540510390499",
+    "url": "https://doi.org/10.1177/1469540510390499"
+   },
+   "kind": "empirical",
+   "grade": "C",
+   "grade_reason": "25 in-depth interviews with young Italian digital listeners.",
+   "finding": "Digital listening did not mean less materiality; objects, vinyl among them, kept a relevant place in listeners' practices.",
+   "use": [
+    "The idea of the study",
+    "Reason 3"
+   ],
+   "status": "record",
+   "checked_at": "2026-12-25",
+   "checked_via": [
+    "https://api.openalex.org/works/doi:10.1177/1469540510390499"
+   ],
+   "caveats": [
+    "Abstract read.",
+    "Written before streaming became the main way to listen."
+   ]
+  },
+  {
+   "id": "sinclair-tinson-2017",
+   "practice": "Don't assume a stream can't feel owned",
+   "source": {
+    "authors": "Sinclair G, Tinson J",
+    "year": 2017,
+    "title": "Psychological ownership and music streaming consumption",
+    "venue": "Journal of Business Research 71, 1–9",
+    "doi": "10.1016/j.jbusres.2016.10.002",
+    "url": "https://doi.org/10.1016/j.jbusres.2016.10.002"
+   },
+   "kind": "empirical",
+   "grade": "C",
+   "grade_reason": "Interviews and one online discussion group in Ireland and Scotland.",
+   "finding": "Listeners can feel ownership of streamed music. Some still described physical records as more personal, praised the artwork, or bought a favourite band's record to support it without expecting to play it.",
+   "use": [
+    "The idea of the study",
+    "Reasons 1, 2 and 6"
+   ],
+   "status": "record",
+   "checked_at": "2026-12-25",
+   "checked_via": [
+    "https://doras.dcu.ie/24936/"
+   ],
+   "caveats": [
+    "Author manuscript read in part: abstract, method, and the findings on physical formats and loyalty."
+   ]
+  },
+  {
+   "id": "danckwerts-kenning-2019",
+   "practice": "Don't assume a stream can't feel owned",
+   "source": {
+    "authors": "Danckwerts S, Kenning P",
+    "year": 2019,
+    "title": "\"It's MY Service, it's MY Music\": The role of psychological ownership in music streaming consumption",
+    "venue": "Psychology & Marketing 36(9), 803–816",
+    "doi": "10.1002/mar.21213",
+    "url": "https://doi.org/10.1002/mar.21213"
+   },
+   "kind": "empirical",
+   "grade": "C",
+   "grade_reason": "Structural equation model; no experiment.",
+   "finding": "Feeling that streamed music is mine was positively related to the intention to move from a free to a paid plan.",
+   "use": [
+    "The idea of the study, as a counterweight"
+   ],
+   "status": "record",
+   "checked_at": "2026-12-25",
+   "checked_via": [
+    "https://api.openalex.org/works/doi:10.1002/mar.21213"
+   ],
+   "caveats": [
+    "Abstract read.",
+    "Measures intention, not purchases."
+   ]
+  },
+  {
+   "id": "bates-2020",
+   "practice": "Tie the object to an event",
+   "source": {
+    "authors": "Bates E",
+    "year": 2020,
+    "title": "Vinyl as event: Record Store Day and the value-vibrant matter nexus",
+    "venue": "Journal of Cultural Economy 13(6), 690–708",
+    "doi": "10.1080/17530350.2019.1668822",
+    "url": "https://doi.org/10.1080/17530350.2019.1668822"
+   },
+   "kind": "empirical",
+   "grade": "C",
+   "grade_reason": "Interpretive study of one event and its online traces.",
+   "finding": "Argues that a record gains value when its materiality becomes an event and lets people perform who they are among others.",
+   "use": [
+    "Reason 10"
+   ],
+   "status": "record",
+   "checked_at": "2026-12-25",
+   "checked_via": [
+    "https://academicworks.cuny.edu/gc_pubs/802/"
+   ],
+   "caveats": [
+    "Abstract read."
+   ]
+  },
+  {
+   "id": "tsitsos-breckenridge-2023",
+   "practice": "Say what can't be copied at home",
+   "source": {
+    "authors": "Tsitsos W, Breckenridge RS",
+    "year": 2023,
+    "title": "The Work of Reproduction in the Age of Digital Art: The Role of 'Aura' in the Revitalisation of Vinyl Records and Cassettes",
+    "venue": "International Journal of Music Business Research 12(1), 13–23",
+    "doi": "10.2478/ijmbr-2023-0002",
+    "url": "https://doi.org/10.2478/ijmbr-2023-0002"
+   },
+   "kind": "review",
+   "grade": "C",
+   "grade_reason": "Theoretical argument, no new test.",
+   "finding": "Argues that the harder a medium is for consumers to reproduce, the more aura it has.",
+   "use": [
+    "Reason 9"
+   ],
+   "status": "record",
+   "checked_at": "2026-12-25",
+   "checked_via": [
+    "https://api.openalex.org/works/doi:10.2478/ijmbr-2023-0002"
+   ],
+   "caveats": [
+    "Abstract read."
+   ]
+  },
+  {
+   "id": "fuchs-2015",
+   "practice": "Say how it was made and by whom",
+   "source": {
+    "authors": "Fuchs C, Schreier M, van Osselaer SMJ",
+    "year": 2015,
+    "title": "The Handmade Effect: What's Love Got to Do with It?",
+    "venue": "Journal of Marketing 79(2), 98–110",
+    "doi": "10.1509/jm.14.0018",
+    "url": "https://doi.org/10.1509/jm.14.0018"
+   },
+   "kind": "empirical",
+   "grade": "B",
+   "grade_reason": "Four studies that agree, peer-reviewed.",
+   "finding": "Stating that a product is handmade made it more attractive, largely because it seemed to contain love; the effect was stronger for gifts to loved ones.",
+   "use": [
+    "Reason 9"
+   ],
+   "status": "record",
+   "checked_at": "2026-12-25",
+   "checked_via": [
+    "https://api.openalex.org/works/doi:10.1509/jm.14.0018"
+   ],
+   "caveats": [
+    "Abstract read.",
+    "Not about music; a pressed record is not handmade, so this supports naming the making, nothing more."
+   ]
+  },
+  {
+   "id": "hakkanen-nyholm-2020",
+   "practice": "Expect long and deep ties between a fan and an artist",
+   "source": {
+    "authors": "Häkkänen-Nyholm H",
+    "year": 2020,
+    "title": "Bruce Springsteen fan behavior and identification",
+    "venue": "Psychology of Music 49(4), 691–703",
+    "doi": "10.1177/0305735619891774",
+    "url": "https://doi.org/10.1177/0305735619891774"
+   },
+   "kind": "empirical",
+   "grade": "C",
+   "grade_reason": "Online survey of 600 self-selected fans of one artist.",
+   "finding": "Respondents had been fans for three decades on average and were heavily involved in popular forms of fan consumption.",
+   "use": [
+    "The survey table",
+    "Reason 10"
+   ],
+   "status": "record",
+   "checked_at": "2026-12-25",
+   "checked_via": [
+    "https://api.openalex.org/works/doi:10.1177/0305735619891774"
+   ],
+   "caveats": [
+    "Abstract read.",
+    "Recruited in fan forums, so it describes devoted fans only."
+   ]
+  },
+  {
+   "id": "ifpi-engaging-2022",
+   "practice": "Answer the reasons buyers name",
+   "source": {
+    "authors": "IFPI",
+    "year": 2022,
+    "title": "Engaging with Music 2022",
+    "venue": "IFPI, London",
+    "url": "https://www.ifpi.org/wp-content/uploads/2022/11/Engaging-with-Music-2022_full-report-1.pdf"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "Industry survey with its sample, dates and error stated.",
+   "finding": "Among reasons to buy vinyl: physically owning the music 49%, having the records to look at 41%, the ritual of playing 36%, a full album 28%, supporting favourite artists 26%, liner notes 26%.",
+   "use": [
+    "Reasons 1 to 6",
+    "The survey table"
+   ],
+   "status": "record",
+   "checked_at": "2026-12-25",
+   "checked_via": [
+    "https://www.ifpi.org/wp-content/uploads/2022/11/Engaging-with-Music-2022_full-report-1.pdf"
+   ],
+   "caveats": [
+    "Pages 2, 3 and 11 of the PDF read.",
+    "IFPI represents the recording industry.",
+    "The shares add up to more than 100%, so several answers were possible; the number of vinyl buyers asked is not given."
+   ]
+  },
+  {
+   "id": "ifpi-engaging-2023",
+   "practice": "Answer the reasons buyers name",
+   "source": {
+    "authors": "IFPI",
+    "year": 2023,
+    "title": "Engaging with Music 2023",
+    "venue": "IFPI, London",
+    "url": "https://www.ifpi.org/wp-content/uploads/2023/12/IFPI-Engaging-With-Music-2023_full-report.pdf"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "Industry survey with its sample and dates stated.",
+   "finding": "The most common reasons to buy vinyl: collecting 24%, physically owning the music 22%, the ritual of playing 19%, having the records to look at 19%.",
+   "use": [
+    "Reason 7",
+    "The survey table"
+   ],
+   "status": "record",
+   "checked_at": "2026-12-25",
+   "checked_via": [
+    "https://www.ifpi.org/wp-content/uploads/2023/12/IFPI-Engaging-With-Music-2023_full-report.pdf"
+   ],
+   "caveats": [
+    "Pages 3 and 11 of the PDF read.",
+    "IFPI represents the recording industry.",
+    "Levels differ too much from 2022 to be the same question, so the two years are never compared."
+   ]
+  },
+  {
+   "id": "ifpi-gmr-2026",
+   "practice": "Know how much of recorded music is still sold as an object",
+   "source": {
+    "authors": "IFPI",
+    "year": 2026,
+    "title": "Global Music Report 2026: State of the Industry",
+    "venue": "IFPI, London",
+    "url": "https://www.ifpi.org/wp-content/uploads/2026/03/GMR2026_SOTI.pdf"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "Industry revenue figures from the body that collects them.",
+   "finding": "In 2025 physical formats grew 8.0% to US$5.3 billion, 16.6% of recorded music revenue; vinyl grew 13.7%, its 19th year of growth in a row.",
+   "use": [
+    "The opening"
+   ],
+   "status": "record",
+   "checked_at": "2026-12-25",
+   "checked_via": [
+    "https://www.ifpi.org/wp-content/uploads/2026/03/GMR2026_SOTI.pdf"
+   ],
+   "caveats": [
+    "Market overview section read.",
+    "IFPI represents the recording industry."
+   ]
+  },
+  {
+   "id": "bvmi-yearbook-2025",
+   "practice": "Know how small and how devoted the vinyl audience is in Germany",
+   "source": {
+    "authors": "Bundesverband Musikindustrie",
+    "year": 2026,
+    "title": "Musikindustrie in Zahlen 2025",
+    "venue": "BVMI, Berlin",
+    "url": "https://www.musikindustrie.de/fileadmin/bvmi/upload/06_Publikationen/MiZ_Jahrbuch/2025/Musikindustrie_in_Zahlen_2025_final_geschuetzt.pdf"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "Industry figures and a consumer panel (YouGov); the panel's size is not stated on the pages read.",
+   "finding": "In Germany in 2025 vinyl buyers were 1.1% of the population and brought about 6% of industry revenue; 87% of them called themselves big music fans and 43% were interested in special editions.",
+   "use": [
+    "The opening",
+    "Reason 7",
+    "The survey table"
+   ],
+   "status": "record",
+   "checked_at": "2026-12-25",
+   "checked_via": [
+    "https://www.musikindustrie.de/fileadmin/bvmi/upload/06_Publikationen/MiZ_Jahrbuch/2025/Musikindustrie_in_Zahlen_2025_final_geschuetzt.pdf"
+   ],
+   "caveats": [
+    "Chapter on music buyers read, revenue chapter in part.",
+    "BVMI represents the recording industry."
+   ]
+  }
+ ]
+}
