@@ -6,7 +6,7 @@
   "open_data": "CC-BY-4.0",
   "code": "MIT"
  },
- "note": "Open entries are public editions: a scrub of wording or an allow-list of fields, numbers unchanged. source_sha256 is the private file it was made from. Held entries list a file without its content or path; the hash lets a later reader check that the file cited is the file that existed. The fan-commerce entries were added on 2026-12-26 from commit 7167625.",
+ "note": "Open entries are public editions: a scrub of wording or an allow-list of fields, numbers unchanged. source_sha256 is the private file it was made from. Held entries list a file without its content or path; the hash lets a later reader check that the file cited is the file that existed. The fan-commerce entries were added on 2026-12-26 from commit c1c63f2.",
  "entries": [
   {
    "id": "piernikowski-method/literature.json",
@@ -3317,9 +3317,9 @@
    "tier": "open",
    "kind": "corpus",
    "path": "evidence/fan-commerce/corpus/coding.json",
-   "sha256": "a6e3b303abb145e14806844e64cead801aa147cbf6f7fae1d0bcdac4f42f8d8e",
-   "source_sha256": "a6e3b303abb145e14806844e64cead801aa147cbf6f7fae1d0bcdac4f42f8d8e",
-   "bytes": 22433,
+   "sha256": "a2cf9a192d3c7ede0c65b36db8bbaf3b28c131527161076dce756e9396beee45",
+   "source_sha256": "a2cf9a192d3c7ede0c65b36db8bbaf3b28c131527161076dce756e9396beee45",
+   "bytes": 22599,
    "rows": 60,
    "date": "2026-12-26",
    "licence": "CC-BY-4.0"

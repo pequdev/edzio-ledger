@@ -1,6 +1,6 @@
 {
  "study": "fan-commerce",
- "note": "One record page per shop, read on 25 December 2026. The codes are a model's reading; checked_by_owner marks those the owner looked at, after seeing the model's code. The shops' own words are kept with the study, not here.",
+ "note": "One record page per shop, read on 25 December 2026. The codes are a model's reading; checked_by_owner marks those the owner looked at, after seeing the model's code. doubt marks an answer with a written doubt. The shops' own words and the wording of the doubts are kept with the study, not here. Deutsche Grammophon and Bravado belong to Universal Music.",
  "totals": {
   "answers": 60,
   "checked_by_owner": 10,
@@ -500,6 +500,7 @@
    "first_model_code": "not_shown",
    "checked_by_owner": false,
    "corrected": true,
+   "corrected_on": "2026-12-26",
    "doubt": false,
    "url": "https://shop.cityslang.com/collections/vinyl/products/showtunes-ltd-orange-yolk-lp",
    "read_on": "2026-12-25"
