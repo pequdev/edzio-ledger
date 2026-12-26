@@ -4,13 +4,21 @@
 // optional `quote` and `status`, and `check` and `shown` on the `filtered` event; 1.2.0 the optional `record`;
 // 1.3.0 the `federation` study; 1.4.0 the `1global` study; 1.5.0 the `piernikowski-method` study and the evidence
 // log (BRO-311): the manifest types, the optional `evidence` prop of ./mount and the `evidence-filtered` event; 1.6.0
-// an evidence `file` may sit one folder below the study folder (D-038).
+// an evidence `file` may sit one folder below the study folder (D-038); 1.7.0 the `fan-commerce` study.
 import type { PublicClaimRecord } from './generated/public-claims';
 
 export type Verdict = PublicClaimRecord['verdict'];
 // The studies the remote has words for. The schema allows any study id; a claim from another study is not part of
 // contract 1.x.
-export type Study = 'euro' | 's3' | 'zalando' | 'tickmill' | 'federation' | '1global' | 'piernikowski-method';
+export type Study =
+  | 'euro'
+  | 's3'
+  | 'zalando'
+  | 'tickmill'
+  | 'federation'
+  | '1global'
+  | 'piernikowski-method'
+  | 'fan-commerce';
 export type Locale = 'en' | 'pl';
 
 export type PublicClaim = Omit<PublicClaimRecord, 'study' | 'quote'> & {

@@ -1,0 +1,581 @@
+{
+  "study": "fan-commerce",
+  "generated_at": "2026-12-26T11:18:53+00:00",
+  "publication": {
+    "url": "https://pequ.dev/publications/a-reason-to-own/",
+    "pdf": "a-reason-to-own.pdf"
+  },
+  "reviewed": {
+    "by": "owner",
+    "at": "2026-12-26"
+  },
+  "items": [
+    {
+      "id": "fan-commerce:reason-r1",
+      "study": "fan-commerce",
+      "check": "reasons",
+      "claim": "5 of 6 record pages state the format and what is in the package. A model's reading.",
+      "quote": "The format and what is in the package Only 5 of 6",
+      "value": 5,
+      "unit": "of 6 pages",
+      "source": {
+        "url": "https://pequ.dev/publications/a-reason-to-own/",
+        "captured": "2026-12-25T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "corpus/coding.json",
+          "path": "reasons[id=R1].facts",
+          "sha256": "a2cf9a192d3c7ede0c65b36db8bbaf3b28c131527161076dce756e9396beee45",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "id": "fan-commerce:reason-r2",
+      "study": "fan-commerce",
+      "check": "reasons",
+      "claim": "4 of 6 record pages show the real object, not only cover art or a mock-up. A model's reading.",
+      "quote": "A picture of the sleeve open, Cover art 4 of 6",
+      "value": 4,
+      "unit": "of 6 pages",
+      "source": {
+        "url": "https://pequ.dev/publications/a-reason-to-own/",
+        "captured": "2026-12-25T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "corpus/coding.json",
+          "path": "reasons[id=R2].facts",
+          "sha256": "a2cf9a192d3c7ede0c65b36db8bbaf3b28c131527161076dce756e9396beee45",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "fan-commerce:reason-r3",
+      "study": "fan-commerce",
+      "check": "reasons",
+      "claim": "4 of 6 record pages state the speed, the sides or the weight of the disc. A model's reading.",
+      "quote": "Speed, sides or the weight of the disc Words about atmosphere 4 of 6",
+      "value": 4,
+      "unit": "of 6 pages",
+      "source": {
+        "url": "https://pequ.dev/publications/a-reason-to-own/",
+        "captured": "2026-12-25T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "corpus/coding.json",
+          "path": "reasons[id=R3].facts",
+          "sha256": "a2cf9a192d3c7ede0c65b36db8bbaf3b28c131527161076dce756e9396beee45",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "fan-commerce:reason-r4",
+      "study": "fan-commerce",
+      "check": "reasons",
+      "claim": "4 of 6 record pages give the full tracklist. A model's reading.",
+      "quote": "The full tracklist \"The full album\" 4 of 6",
+      "value": 4,
+      "unit": "of 6 pages",
+      "source": {
+        "url": "https://pequ.dev/publications/a-reason-to-own/",
+        "captured": "2026-12-25T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "corpus/coding.json",
+          "path": "reasons[id=R4].facts",
+          "sha256": "a2cf9a192d3c7ede0c65b36db8bbaf3b28c131527161076dce756e9396beee45",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "fan-commerce:reason-r5",
+      "study": "fan-commerce",
+      "check": "reasons",
+      "claim": "5 of 6 record pages name a booklet, lyrics, notes or credits. A model's reading.",
+      "quote": "A named booklet, lyrics, notes or credits \"Comes with extras\" 5 of 6",
+      "value": 5,
+      "unit": "of 6 pages",
+      "source": {
+        "url": "https://pequ.dev/publications/a-reason-to-own/",
+        "captured": "2026-12-25T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "corpus/coding.json",
+          "path": "reasons[id=R5].facts",
+          "sha256": "a2cf9a192d3c7ede0c65b36db8bbaf3b28c131527161076dce756e9396beee45",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "id": "fan-commerce:reason-r6",
+      "study": "fan-commerce",
+      "check": "reasons",
+      "claim": "0 of 6 record pages say how the money reaches the artist. A model's reading.",
+      "quote": "Who receives it, or that the artist's own \"Official\" 0 of 6",
+      "value": 0,
+      "unit": "of 6 pages",
+      "source": {
+        "url": "https://pequ.dev/publications/a-reason-to-own/",
+        "captured": "2026-12-25T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "corpus/coding.json",
+          "path": "reasons[id=R6].facts",
+          "sha256": "a2cf9a192d3c7ede0c65b36db8bbaf3b28c131527161076dce756e9396beee45",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "fan-commerce:reason-r7",
+      "study": "fan-commerce",
+      "check": "reasons",
+      "claim": "6 of 6 record pages name the edition and what sets it apart. A model's reading.",
+      "quote": "Its name, and what sets it \"For collectors\" 6 of 6",
+      "value": 6,
+      "unit": "of 6 pages",
+      "source": {
+        "url": "https://pequ.dev/publications/a-reason-to-own/",
+        "captured": "2026-12-25T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "corpus/coding.json",
+          "path": "reasons[id=R7].facts",
+          "sha256": "a2cf9a192d3c7ede0c65b36db8bbaf3b28c131527161076dce756e9396beee45",
+          "value": 6
+        }
+      ]
+    },
+    {
+      "id": "fan-commerce:reason-r8",
+      "study": "fan-commerce",
+      "check": "reasons",
+      "claim": "1 of 6 record pages gives a number of copies or a closing date. A model's reading.",
+      "quote": "A number of copies or a closing date \"Limited\" 1 of 6",
+      "value": 1,
+      "unit": "of 6 pages",
+      "source": {
+        "url": "https://pequ.dev/publications/a-reason-to-own/",
+        "captured": "2026-12-25T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "corpus/coding.json",
+          "path": "reasons[id=R8].facts",
+          "sha256": "a2cf9a192d3c7ede0c65b36db8bbaf3b28c131527161076dce756e9396beee45",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "fan-commerce:reason-r9",
+      "study": "fan-commerce",
+      "check": "reasons",
+      "claim": "4 of 6 record pages name a person, a place, a material or a process behind the record. A model's reading.",
+      "quote": "A person, a place, a material or a process \"High quality\" 4 of 6",
+      "value": 4,
+      "unit": "of 6 pages",
+      "source": {
+        "url": "https://pequ.dev/publications/a-reason-to-own/",
+        "captured": "2026-12-25T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "corpus/coding.json",
+          "path": "reasons[id=R9].facts",
+          "sha256": "a2cf9a192d3c7ede0c65b36db8bbaf3b28c131527161076dce756e9396beee45",
+          "value": 4
+        }
+      ]
+    },
+    {
+      "id": "fan-commerce:reason-r10",
+      "study": "fan-commerce",
+      "check": "reasons",
+      "claim": "3 of 6 record pages name the event, date or community it belongs to. A model's reading.",
+      "quote": "A named event, date or community \"For true fans\" 3 of 6",
+      "value": 3,
+      "unit": "of 6 pages",
+      "source": {
+        "url": "https://pequ.dev/publications/a-reason-to-own/",
+        "captured": "2026-12-25T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "corpus/coding.json",
+          "path": "reasons[id=R10].facts",
+          "sha256": "a2cf9a192d3c7ede0c65b36db8bbaf3b28c131527161076dce756e9396beee45",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "fan-commerce:copies",
+      "study": "fan-commerce",
+      "check": "reasons",
+      "claim": "City Slang's page states a limit of 1000 copies.",
+      "quote": "City Slang writes \"Limited to 1000 copies worldwide\".",
+      "value": 1000,
+      "unit": "copies",
+      "source": {
+        "url": "https://pequ.dev/publications/a-reason-to-own/",
+        "captured": "2026-12-25T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "corpus/coding.json",
+          "path": "copies_stated[id=cityslang].copies",
+          "sha256": "a2cf9a192d3c7ede0c65b36db8bbaf3b28c131527161076dce756e9396beee45",
+          "value": 1000
+        }
+      ]
+    },
+    {
+      "id": "fan-commerce:rules-dg",
+      "study": "fan-commerce",
+      "check": "accessibility",
+      "claim": "Deutsche Grammophon: an automatic check found 2 critical and 8 serious accessibility rules failed. The pages read differ per shop.",
+      "quote": "Deutsche Grammophon 2 8 below below below",
+      "value": "2 critical, 8 serious",
+      "unit": "failed rules",
+      "source": {
+        "url": "https://pequ.dev/publications/a-reason-to-own/",
+        "captured": "2026-12-25T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "corpus/evidence.json",
+          "path": "stores.dg.accessibility",
+          "sha256": "287864651e00fafdff7a4ca9eaf705fd86bb8b62773fd29d7b1910480152d0a2",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "fan-commerce:rules-bravado",
+      "study": "fan-commerce",
+      "check": "accessibility",
+      "claim": "Bravado: an automatic check found 1 critical and 3 serious accessibility rules failed. The pages read differ per shop.",
+      "quote": "Bravado 1 3 seen seen below",
+      "value": "1 critical, 3 serious",
+      "unit": "failed rules",
+      "source": {
+        "url": "https://pequ.dev/publications/a-reason-to-own/",
+        "captured": "2026-12-25T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "corpus/evidence.json",
+          "path": "stores.bravado.accessibility",
+          "sha256": "287864651e00fafdff7a4ca9eaf705fd86bb8b62773fd29d7b1910480152d0a2",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "fan-commerce:rules-monkeytown",
+      "study": "fan-commerce",
+      "check": "accessibility",
+      "claim": "Monkeytown: an automatic check found 0 critical and 3 serious accessibility rules failed. The pages read differ per shop.",
+      "quote": "Monkeytown 0 3 seen seen below",
+      "value": "0 critical, 3 serious",
+      "unit": "failed rules",
+      "source": {
+        "url": "https://pequ.dev/publications/a-reason-to-own/",
+        "captured": "2026-12-25T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "corpus/evidence.json",
+          "path": "stores.monkeytown.accessibility",
+          "sha256": "287864651e00fafdff7a4ca9eaf705fd86bb8b62773fd29d7b1910480152d0a2",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "fan-commerce:rules-cityslang",
+      "study": "fan-commerce",
+      "check": "accessibility",
+      "claim": "City Slang: an automatic check found 0 critical and 5 serious accessibility rules failed. The pages read differ per shop.",
+      "quote": "City Slang 0 5 seen seen below",
+      "value": "0 critical, 5 serious",
+      "unit": "failed rules",
+      "source": {
+        "url": "https://pequ.dev/publications/a-reason-to-own/",
+        "captured": "2026-12-25T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "corpus/evidence.json",
+          "path": "stores.cityslang.accessibility",
+          "sha256": "287864651e00fafdff7a4ca9eaf705fd86bb8b62773fd29d7b1910480152d0a2",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "id": "fan-commerce:rules-weverse",
+      "study": "fan-commerce",
+      "check": "accessibility",
+      "claim": "Weverse (BTS): an automatic check found 5 critical and 5 serious accessibility rules failed. The pages read differ per shop.",
+      "quote": "Weverse (BTS) 5 5 seen seen not measured",
+      "value": "5 critical, 5 serious",
+      "unit": "failed rules",
+      "source": {
+        "url": "https://pequ.dev/publications/a-reason-to-own/",
+        "captured": "2026-12-25T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "corpus/evidence.json",
+          "path": "stores.weverse.accessibility",
+          "sha256": "287864651e00fafdff7a4ca9eaf705fd86bb8b62773fd29d7b1910480152d0a2",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "fan-commerce:rules-aerzte",
+      "study": "fan-commerce",
+      "check": "accessibility",
+      "claim": "Die Ärzte: an automatic check found 0 critical and 2 serious accessibility rules failed. The pages read differ per shop.",
+      "quote": "Die Ärzte 0 2 no record on sale",
+      "value": "0 critical, 2 serious",
+      "unit": "failed rules",
+      "source": {
+        "url": "https://pequ.dev/publications/a-reason-to-own/",
+        "captured": "2026-12-25T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "corpus/evidence.json",
+          "path": "stores.aerzte.accessibility",
+          "sha256": "287864651e00fafdff7a4ca9eaf705fd86bb8b62773fd29d7b1910480152d0a2",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "id": "fan-commerce:answers",
+      "study": "fan-commerce",
+      "check": "coding",
+      "claim": "A model coded the 60 answers behind the table of reasons.",
+      "quote": "A model coded the 60 answers.",
+      "value": 60,
+      "unit": "answers",
+      "source": {
+        "url": "https://pequ.dev/publications/a-reason-to-own/",
+        "captured": "2026-12-25T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "corpus/coding.json",
+          "path": "totals.answers",
+          "sha256": "a2cf9a192d3c7ede0c65b36db8bbaf3b28c131527161076dce756e9396beee45",
+          "value": 60
+        }
+      ]
+    },
+    {
+      "id": "fan-commerce:checked",
+      "study": "fan-commerce",
+      "check": "coding",
+      "claim": "The author checked 10 of the 60 answers, after seeing the model's code.",
+      "quote": "I checked 10 of them after seeing the model's code, and kept all 10.",
+      "value": 10,
+      "unit": "answers",
+      "source": {
+        "url": "https://pequ.dev/publications/a-reason-to-own/",
+        "captured": "2026-12-25T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "corpus/coding.json",
+          "path": "totals.checked_by_owner",
+          "sha256": "a2cf9a192d3c7ede0c65b36db8bbaf3b28c131527161076dce756e9396beee45",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "id": "fan-commerce:model-only",
+      "study": "fan-commerce",
+      "check": "coding",
+      "claim": "50 of the 60 answers are the model's reading only.",
+      "quote": "The other 50 are the model's reading only.",
+      "value": 50,
+      "unit": "answers",
+      "source": {
+        "url": "https://pequ.dev/publications/a-reason-to-own/",
+        "captured": "2026-12-25T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "corpus/coding.json",
+          "path": "totals.model_only",
+          "sha256": "a2cf9a192d3c7ede0c65b36db8bbaf3b28c131527161076dce756e9396beee45",
+          "value": 50
+        }
+      ]
+    },
+    {
+      "id": "fan-commerce:not-shown",
+      "study": "fan-commerce",
+      "check": "coding",
+      "claim": "17 of the 60 answers are \"not shown\", after one correction.",
+      "quote": "The other 17 \"not shown\" answers were read again and stand.",
+      "value": 17,
+      "unit": "answers",
+      "source": {
+        "url": "https://pequ.dev/publications/a-reason-to-own/",
+        "captured": "2026-12-26T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "corpus/coding.json",
+          "path": "totals.not_shown",
+          "sha256": "a2cf9a192d3c7ede0c65b36db8bbaf3b28c131527161076dce756e9396beee45",
+          "value": 17
+        }
+      ]
+    },
+    {
+      "id": "fan-commerce:physical-growth",
+      "study": "fan-commerce",
+      "check": "market",
+      "claim": "Physical formats grew 8.0% worldwide in 2025 (IFPI).",
+      "quote": "In 2025 physical formats grew 8.0% to US$5.3 billion worldwide, and vinyl grew for the 19th year in a row (1).",
+      "value": 8.0,
+      "unit": "%",
+      "source": {
+        "url": "https://pequ.dev/publications/a-reason-to-own/",
+        "captured": "2026-12-25T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "literature.json",
+          "path": "items[id=ifpi-gmr-2026].finding",
+          "sha256": "911e5240f955e17a6e529525947b7aed5eed87796dfc217dfe4cc9cb74104e7d"
+        }
+      ]
+    },
+    {
+      "id": "fan-commerce:physical-revenue",
+      "study": "fan-commerce",
+      "check": "market",
+      "claim": "Physical formats brought US$5.3 billion worldwide in 2025 (IFPI).",
+      "quote": "In 2025 physical formats grew 8.0% to US$5.3 billion worldwide, and vinyl grew for the 19th year in a row (1).",
+      "value": 5.3,
+      "unit": "US$ bn",
+      "source": {
+        "url": "https://pequ.dev/publications/a-reason-to-own/",
+        "captured": "2026-12-25T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "literature.json",
+          "path": "items[id=ifpi-gmr-2026].finding",
+          "sha256": "911e5240f955e17a6e529525947b7aed5eed87796dfc217dfe4cc9cb74104e7d"
+        }
+      ]
+    },
+    {
+      "id": "fan-commerce:vinyl-buyers-de",
+      "study": "fan-commerce",
+      "check": "market",
+      "claim": "Vinyl buyers were 1.1% of Germany's population in 2025 (BVMI).",
+      "quote": "In Germany vinyl buyers were 1.1% of the population and brought about 6% of the industry's revenue (2).",
+      "value": 1.1,
+      "unit": "% of the population",
+      "source": {
+        "url": "https://pequ.dev/publications/a-reason-to-own/",
+        "captured": "2026-12-25T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "literature.json",
+          "path": "items[id=bvmi-yearbook-2025].finding",
+          "sha256": "911e5240f955e17a6e529525947b7aed5eed87796dfc217dfe4cc9cb74104e7d"
+        }
+      ]
+    },
+    {
+      "id": "fan-commerce:vinyl-revenue-de",
+      "study": "fan-commerce",
+      "check": "market",
+      "claim": "Vinyl buyers brought about 6% of the German industry's revenue in 2025 (BVMI).",
+      "quote": "In Germany vinyl buyers were 1.1% of the population and brought about 6% of the industry's revenue (2).",
+      "value": 6,
+      "unit": "% of revenue",
+      "source": {
+        "url": "https://pequ.dev/publications/a-reason-to-own/",
+        "captured": "2026-12-25T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "literature.json",
+          "path": "items[id=bvmi-yearbook-2025].finding",
+          "sha256": "911e5240f955e17a6e529525947b7aed5eed87796dfc217dfe4cc9cb74104e7d"
+        }
+      ]
+    },
+    {
+      "id": "fan-commerce:support-reason",
+      "study": "fan-commerce",
+      "check": "market",
+      "claim": "26% of vinyl buyers named supporting the artist as a reason (IFPI, 2022).",
+      "quote": "In an industry survey 26% of vinyl buyers gave this as a reason (3).",
+      "value": 26,
+      "unit": "% of vinyl buyers",
+      "source": {
+        "url": "https://pequ.dev/publications/a-reason-to-own/",
+        "captured": "2026-12-25T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "literature.json",
+          "path": "items[id=ifpi-engaging-2022].finding",
+          "sha256": "911e5240f955e17a6e529525947b7aed5eed87796dfc217dfe4cc9cb74104e7d"
+        }
+      ]
+    }
+  ]
+}

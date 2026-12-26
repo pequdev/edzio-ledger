@@ -31,6 +31,7 @@ describe('public claims contract', () => {
     expect(fixtures.map((f) => f.file).sort()).toEqual([
       '1global.json',
       'euro.json',
+      'fan-commerce.json',
       'federation.json',
       'piernikowski-method.json',
       's3.json',
@@ -40,6 +41,7 @@ describe('public claims contract', () => {
     expect(Object.keys(typed).sort()).toEqual([
       '_1global',
       'euro',
+      'fanCommerce',
       'federation',
       'piernikowskiMethod',
       's3',
@@ -72,6 +74,7 @@ describe('public claims contract', () => {
       'federation',
       '1global',
       'piernikowski-method',
+      'fan-commerce',
     ] satisfies PublicClaim['study'][];
     for (const set of Object.values(typed)) {
       for (const item of set.items) {

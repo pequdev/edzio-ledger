@@ -1,0 +1,353 @@
+{
+ "study": "fan-commerce",
+ "read_on": "2026-12-25",
+ "figures": [
+  {
+   "id": "F1",
+   "title": "The way to one record in six shops",
+   "alt": {
+    "en": "Strips of pages from each shop's start page to one record, one or two steps long",
+    "pl": "Paski stron od wejścia do sklepu do jednej płyty, po jednym lub dwa kroki"
+   },
+   "description": "Six strips. From the shop's start page the record is one step away in Deutsche Grammophon and Monkeytown, and two steps in Bravado, City Slang, Rammstein and Weverse. No break was found in the five the script could compare. The first reason to own the sampled record appears on the home page in Deutsche Grammophon. In Monkeytown it is on the record's page, and in the other four on the page between. Two more strips start on the label's or band's own site. Both cross to another domain with a different header. Die Ärzte's shop listed no record on that day. The streaming page in front of every strip is hatched: not looked at.",
+   "table": {
+    "columns": [
+     "Shop",
+     "Start",
+     "Steps",
+     "Breaks",
+     "First reason, sampled record",
+     "First reason, any item"
+    ],
+    "rows": [
+     [
+      "Deutsche Grammophon",
+      "shop's start page",
+      1,
+      "none",
+      "step 0 (R7)",
+      "step 0 (R7)"
+     ],
+     [
+      "Bravado",
+      "shop's start page",
+      2,
+      "none",
+      "step 1 (R1)",
+      "step 0 (R7)"
+     ],
+     [
+      "Monkeytown",
+      "shop's start page",
+      1,
+      "none",
+      "step 1 (R4)",
+      "step 0 (R7)"
+     ],
+     [
+      "City Slang",
+      "shop's start page",
+      2,
+      "none",
+      "step 1 (R7)",
+      "step 0 (R7)"
+     ],
+     [
+      "Rammstein",
+      "shop's start page",
+      2,
+      "none",
+      "step 1 (R7)",
+      "step 0 (R7)"
+     ],
+     [
+      "Weverse (BTS)",
+      "shop's start page",
+      2,
+      "not compared",
+      "step 1 (R7)",
+      "step 0 (R7)"
+     ],
+     [
+      "Deutsche Grammophon",
+      "own site",
+      2,
+      "domain, identity, language",
+      "not coded",
+      "not coded"
+     ],
+     [
+      "Die Ärzte",
+      "own site",
+      2,
+      "domain, identity",
+      "no record on sale",
+      "not coded"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "F2",
+   "title": "Which reasons to own does a record's page give?",
+   "alt": {
+    "en": "Grid of ten reasons to own by six record pages, marked fact, claim or not shown",
+    "pl": "Siatka dziesięciu powodów posiadania i sześciu stron płyt z oznaczeniem fakt, deklaracja lub brak"
+   },
+   "description": "All six pages name the edition (6 of 6). One claims that buying there supports the artists, and none says how (0 of 6). A real limit, such as a number of copies, appears on 1 of 6. By the model's reading the pages give between 4 and 8 of the ten reasons as facts. 10 of 60 codes were checked by the owner.",
+   "table": {
+    "columns": [
+     "Reason",
+     "Deutsche Grammophon",
+     "Bravado",
+     "Monkeytown",
+     "City Slang",
+     "Rammstein",
+     "Weverse (BTS)"
+    ],
+    "rows": [
+     [
+      "It is mine to keep",
+      "a fact to check",
+      "a fact to check",
+      "only a claim",
+      "a fact to check",
+      "a fact to check",
+      "a fact to check"
+     ],
+     [
+      "It is worth looking at",
+      "a fact to check (checked)",
+      "only a claim",
+      "a fact to check",
+      "only a claim",
+      "a fact to check",
+      "a fact to check"
+     ],
+     [
+      "Playing it is a ritual",
+      "a fact to check",
+      "a fact to check",
+      "not shown",
+      "a fact to check",
+      "a fact to check",
+      "only a claim"
+     ],
+     [
+      "It is the whole work",
+      "a fact to check",
+      "not shown",
+      "a fact to check (checked)",
+      "a fact to check",
+      "a fact to check",
+      "not shown"
+     ],
+     [
+      "There is something to read",
+      "a fact to check",
+      "not shown",
+      "a fact to check (checked)",
+      "a fact to check",
+      "a fact to check",
+      "a fact to check"
+     ],
+     [
+      "It supports the artist",
+      "not shown (checked)",
+      "not shown (checked)",
+      "not shown (checked)",
+      "only a claim",
+      "not shown",
+      "not shown"
+     ],
+     [
+      "It completes my collection",
+      "a fact to check",
+      "a fact to check",
+      "a fact to check",
+      "a fact to check",
+      "a fact to check",
+      "a fact to check"
+     ],
+     [
+      "There are only so many",
+      "only a claim (checked)",
+      "not shown",
+      "not shown",
+      "a fact to check",
+      "not shown",
+      "not shown"
+     ],
+     [
+      "Someone made it with care",
+      "a fact to check",
+      "a fact to check (checked)",
+      "a fact to check (checked)",
+      "not shown",
+      "only a claim",
+      "a fact to check"
+     ],
+     [
+      "I was part of this",
+      "a fact to check",
+      "not shown (checked)",
+      "not shown",
+      "not shown",
+      "a fact to check",
+      "a fact to check"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "F3",
+   "title": "What gets in the way",
+   "alt": {
+    "en": "Bars of failed accessibility rules per shop beside what a phone's first screen shows",
+    "pl": "Słupki niespełnionych reguł dostępności obok tego, co pokazuje pierwszy ekran telefonu"
+   },
+   "description": "Serious or critical accessibility rules failed: Deutsche Grammophon 10; Bravado 4; Monkeytown 3; City Slang 5; Rammstein not measured; Weverse (BTS) 10; Die Ärzte 2. In all five shops where the script found it on a record's page, a phone-sized first screen doesn't show the whole buy button; Weverse's wasn't measured.",
+   "table": {
+    "columns": [
+     "Shop",
+     "Critical rules",
+     "Serious rules",
+     "Price",
+     "Edition",
+     "Buy button"
+    ],
+    "rows": [
+     [
+      "Deutsche Grammophon",
+      2,
+      8,
+      "below",
+      "below",
+      "below"
+     ],
+     [
+      "Bravado",
+      1,
+      3,
+      "seen",
+      "seen",
+      "below"
+     ],
+     [
+      "Monkeytown",
+      0,
+      3,
+      "seen",
+      "seen",
+      "below"
+     ],
+     [
+      "City Slang",
+      0,
+      5,
+      "seen",
+      "seen",
+      "below"
+     ],
+     [
+      "Rammstein",
+      "not measured",
+      "not measured",
+      "covered",
+      "covered",
+      "below"
+     ],
+     [
+      "Weverse (BTS)",
+      5,
+      5,
+      "seen",
+      "seen",
+      "not measured"
+     ],
+     [
+      "Die Ärzte",
+      0,
+      2,
+      "no record on sale",
+      "no record on sale",
+      "no record on sale"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "F4",
+   "title": "One page that answers all ten: a concept",
+   "alt": {
+    "en": "Phone wireframe of an invented record page with nine numbered parts and their findings",
+    "pl": "Szkic strony wymyślonej płyty na telefonie z dziewięcioma ponumerowanymi częściami"
+   },
+   "description": "An untested concept. On the first screen: a picture of the object, a short listen, the edition with its number of copies, the price and the button. Below: contents, tracklist, makers and who earns, the moment, and one next step when it is sold out.",
+   "table": {
+    "columns": [
+     "Part",
+     "What it is",
+     "Reasons",
+     "Finding behind it"
+    ],
+    "rows": [
+     [
+      1,
+      "The real object, not a mock-up",
+      "R2",
+      "Four of six show the object; two show only a mock-up"
+     ],
+     [
+      2,
+      "A short listen beside the object",
+      "none of the ten",
+      "Only one of six pages has a player"
+     ],
+     [
+      3,
+      "Edition and number of copies, together",
+      "R7 R8",
+      "All six name the edition, one gives a number"
+     ],
+     [
+      4,
+      "Price and button on the first screen",
+      "none of the ten",
+      "In five of five shops it doesn't show the whole button"
+     ],
+     [
+      5,
+      "What's in the box, as text",
+      "R1 R5",
+      "One shop lists the parts only in a picture"
+     ],
+     [
+      6,
+      "Tracklist by side, as text",
+      "R4 R3",
+      "One shop shows it only on the sleeve photo"
+     ],
+     [
+      7,
+      "Who made it and who earns",
+      "R9 R6",
+      "One page claims support for artists, none says how"
+     ],
+     [
+      8,
+      "The moment it belongs to",
+      "R10",
+      "Three of six name an event, a date or a community"
+     ],
+     [
+      9,
+      "One next step when it's sold out",
+      "none of the ten",
+      "One of five sold-out items offers one"
+     ]
+    ]
+   }
+  }
+ ]
+}
