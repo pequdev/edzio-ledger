@@ -1,0 +1,891 @@
+{
+ "study": "s3",
+ "generated_at": "2026-12-04",
+ "note": "Every number the BRO-212 report states, read from the frozen snapshot by a pointer (support.for). A pointer that does not resolve leaves the claim 'neither', and the report may not use it.",
+ "items": [
+  {
+   "id": "ni-last-ios",
+   "subject": "nightbalance",
+   "predicate": "apple.last_update",
+   "value": "2021-10-19",
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/apps.json:items[id=nightbalance].apple.last_update"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "me-last-ios",
+   "subject": "medisafe",
+   "predicate": "apple.last_update",
+   "value": "2026-11-29",
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/apps.json:items[id=medisafe].apple.last_update"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "my-last-ios",
+   "subject": "mysugr",
+   "predicate": "apple.last_update",
+   "value": "2026-11-29",
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/apps.json:items[id=mysugr].apple.last_update"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "hu-last-ios",
+   "subject": "huma-care",
+   "predicate": "apple.last_update",
+   "value": "2026-11-23",
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/apps.json:items[id=huma-care].apple.last_update"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "nb-median-days",
+   "subject": "nightbalance",
+   "predicate": "apple.cadence.median_days",
+   "value": 286,
+   "unit": "days",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/apps.json:items[id=nightbalance].apple.cadence.median_days"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "nb-play-rating",
+   "subject": "nightbalance",
+   "predicate": "play.rating",
+   "value": 3.0,
+   "unit": "stars",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/apps.json:items[id=nightbalance].play.rating"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "nb-play-reviews",
+   "subject": "nightbalance",
+   "predicate": "play.reviews",
+   "value": 5,
+   "unit": "reviews",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/apps.json:items[id=nightbalance].play.reviews"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "ms-ios-rating",
+   "subject": "medisafe",
+   "predicate": "apple.rating",
+   "value": 4.64,
+   "unit": "stars",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/apps.json:items[id=medisafe].apple.rating"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "ms-ios-count",
+   "subject": "medisafe",
+   "predicate": "apple.rating_count",
+   "value": 13483,
+   "unit": "ratings",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/apps.json:items[id=medisafe].apple.rating_count"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "ms-play-rating",
+   "subject": "medisafe",
+   "predicate": "play.rating",
+   "value": 2.5,
+   "unit": "stars",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/apps.json:items[id=medisafe].play.rating"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "ms-median-days",
+   "subject": "medisafe",
+   "predicate": "apple.cadence.median_days",
+   "value": 19.5,
+   "unit": "days",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/apps.json:items[id=medisafe].apple.cadence.median_days"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "my-median-days",
+   "subject": "mysugr",
+   "predicate": "apple.cadence.median_days",
+   "value": 12.5,
+   "unit": "days",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/apps.json:items[id=mysugr].apple.cadence.median_days"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "hu-median-days",
+   "subject": "huma-care",
+   "predicate": "apple.cadence.median_days",
+   "value": 22,
+   "unit": "days",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/apps.json:items[id=huma-care].apple.cadence.median_days"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "nb-mars",
+   "subject": "nightbalance",
+   "predicate": "mars.quality",
+   "value": 3.0,
+   "unit": "1–5",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/rubric-scores.json:items[target:rubric=nightbalance:mars].result.aggregate.quality"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "ms-mars",
+   "subject": "medisafe",
+   "predicate": "mars.quality",
+   "value": 3.7,
+   "unit": "1–5",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/rubric-scores.json:items[target:rubric=medisafe:mars].result.aggregate.quality"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "my-mars",
+   "subject": "mysugr",
+   "predicate": "mars.quality",
+   "value": 3.9,
+   "unit": "1–5",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/rubric-scores.json:items[target:rubric=mysugr:mars].result.aggregate.quality"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "hu-mars",
+   "subject": "huma-care",
+   "predicate": "mars.quality",
+   "value": 3.7,
+   "unit": "1–5",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/rubric-scores.json:items[target:rubric=huma-care:mars].result.aggregate.quality"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "findings-n",
+   "subject": "s3",
+   "predicate": "findings.count",
+   "value": 10,
+   "unit": "findings",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/findings.json:items"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "readmore-n",
+   "subject": "s3",
+   "predicate": "link_text.read_more",
+   "value": 71,
+   "unit": "links",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/findings.json:items[id=S3-A11Y-1].evidence[0].note"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "pages-n",
+   "subject": "s3",
+   "predicate": "pages.captured",
+   "value": 18,
+   "unit": "pages",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/findings.json:items[id=S3-A11Y-2].evidence[0].note"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "vendors-n",
+   "subject": "market",
+   "predicate": "vendors.read",
+   "value": 12,
+   "unit": "vendors",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/competitors.json:items"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "s3-ai-rate",
+   "subject": "s3",
+   "predicate": "offer.ai",
+   "value": 0.72,
+   "unit": "per 1,000 words",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/competitors.json:items[site=s3].attributes.offer․ai.value"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "s3-regimes",
+   "subject": "s3",
+   "predicate": "regulatory.stated",
+   "value": 9,
+   "unit": "regimes",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/competitors.json:items[site=s3].attributes.regulatory․stated.value"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "decalogue-unknown",
+   "subject": "benchmark",
+   "predicate": "design-decalogue.unknown_share",
+   "value": 0.93,
+   "unit": "share",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/rubric-scores.json:items"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "positioning-since",
+   "subject": "s3",
+   "predicate": "home.h1.since",
+   "value": 2022,
+   "unit": "year",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/history.json:items[page=home].snapshots"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "ai-median-others",
+   "subject": "market",
+   "predicate": "offer.ai.median_others",
+   "value": 4.4,
+   "unit": "per 1,000 words",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/competitors.json:items[*].attributes.offer.ai.value"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  }
+ ]
+}

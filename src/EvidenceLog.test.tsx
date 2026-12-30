@@ -1,11 +1,15 @@
+// The Evidence ledger (contract 1.8.0): claims and files in one table, over the real manifest and public claims.
 import { afterEach, describe, expect, rs, test } from '@rstest/core';
 import { cleanup, fireEvent, render, screen, within } from '@testing-library/react';
 
 import real from '../evidence/manifest.json';
+import s3 from '../fixtures/public-claims/s3.json';
 import { violations } from './axe';
-import { defaultBaseUrl, EvidenceLog } from './EvidenceLog';
+import { EvidenceLog } from './EvidenceLog';
+import { defaultBaseUrl, entriesOf } from './evidence';
+import { LedgerTable } from './LedgerTable';
 import { strings } from './strings';
-import type { EvidenceManifest } from './types';
+import type { EvidenceManifest, PublicClaim } from './types';
 
 afterEach(() => {
   cleanup();
@@ -13,33 +17,38 @@ afterEach(() => {
 });
 
 const manifest = real as EvidenceManifest;
-const open = manifest.entries.filter((e) => e.tier === 'open');
-const held = manifest.entries.filter((e) => e.tier === 'held');
+const claims = s3.items as PublicClaim[];
+const files = entriesOf(manifest, 's3');
+const open = files.filter((e) => e.tier === 'open');
+const held = files.filter((e) => e.tier === 'held');
+const total = claims.length + files.length;
 const bodyRows = () => within(screen.getByRole('table')).getAllByRole('row').slice(1);
+const ofType = (type: string) => bodyRows().filter((r) => r.getAttribute('data-type') === type);
 const BASE = 'https://example.test/tree/v1/';
 
-describe('EvidenceLog', () => {
-  test('every file of the real manifest, open and held, with a summary in words', () => {
-    render(<EvidenceLog manifest={manifest} locale="en" baseUrl={BASE} />);
-    expect(bodyRows()).toHaveLength(manifest.entries.length);
-    expect(screen.getByRole('heading', { level: 2, name: 'Evidence log' })).toBeTruthy();
-    expect(
-      screen.getByText(new RegExp(`${manifest.entries.length} files: ${open.length} open, ${held.length} held`)),
-    ).toBeTruthy();
-    expect(screen.getByRole('link', { name: 'Manifest (JSON)' }).getAttribute('href')).toBe(
+describe('the Evidence ledger', () => {
+  test('one table holds the claims and the files of a study, with one count and one filter bar', () => {
+    render(<LedgerTable claims={claims} evidence={manifest} locale="en" study="s3" evidenceBaseUrl={BASE} />);
+    expect(screen.getAllByRole('table')).toHaveLength(1);
+    expect(screen.getAllByRole('group')).toHaveLength(1);
+    expect(ofType('file')).toHaveLength(files.length);
+    expect(ofType('claim').length).toBeGreaterThan(0);
+    expect(screen.getByText(`Showing ${total} of ${total} entries`)).toBeTruthy();
+    expect(screen.getByText(new RegExp(`Claims: ${claims.length}. Open files: ${open.length}. Held`))).toBeTruthy();
+    expect(screen.getByRole('link', { name: 'File list (JSON)' }).getAttribute('href')).toBe(
       `${BASE}evidence/manifest.json`,
     );
+    expect(screen.queryByRole('columnheader', { name: /Study/ })).toBeNull();
   });
 
-  test('open files link to their public edition; held files show no link and no path', () => {
-    render(<EvidenceLog manifest={manifest} locale="en" baseUrl={BASE} />);
-    const rows = bodyRows();
-    const openRows = rows.filter((r) => r.getAttribute('data-tier') === 'open');
-    const heldRows = rows.filter((r) => r.getAttribute('data-tier') === 'held');
+  test('open files link to their public edition; held files give a reason, no link and no path', () => {
+    render(<LedgerTable claims={claims} evidence={manifest} locale="en" study="s3" evidenceBaseUrl={BASE} />);
+    const openRows = ofType('file').filter((r) => within(r).queryByText('Open'));
+    const heldRows = ofType('file').filter((r) => within(r).queryByText('Held'));
     expect(openRows).toHaveLength(open.length);
+    expect(heldRows).toHaveLength(held.length);
     for (const r of openRows) {
-      expect(within(r).getByRole('link').getAttribute('href')?.startsWith(`${BASE}evidence/`)).toBe(true);
-      expect(within(r).getByText(/Open data, CC BY 4\.0/)).toBeTruthy();
+      expect(within(r).getByRole('link').getAttribute('href')?.startsWith(`${BASE}evidence/s3/`)).toBe(true);
     }
     for (const r of heldRows) {
       expect(within(r).queryByRole('link')).toBeNull();
@@ -47,38 +56,79 @@ describe('EvidenceLog', () => {
     }
   });
 
-  test('filters by tier and study, with a live count and an event', () => {
+  test('filters by type and status, with a live count and an event', () => {
     const onEvent = rs.fn();
-    render(<EvidenceLog manifest={manifest} locale="en" baseUrl={BASE} onEvent={onEvent} />);
-    fireEvent.change(screen.getByLabelText('Tier'), { target: { value: 'open' } });
-    expect(bodyRows()).toHaveLength(open.length);
-    expect(screen.getByText(`Showing ${open.length} of ${manifest.entries.length} files`)).toBeTruthy();
-    expect(onEvent).toHaveBeenLastCalledWith({ type: 'evidence-filtered', tier: 'open', shown: open.length });
-    fireEvent.change(screen.getByLabelText('Study'), { target: { value: 'euro' } });
-    expect(screen.getByText('No files match these filters.')).toBeTruthy();
+    render(<LedgerTable claims={claims} evidence={manifest} locale="en" study="s3" onEvent={onEvent} />);
+    fireEvent.change(screen.getByLabelText('Type'), { target: { value: 'file' } });
+    expect(bodyRows()).toHaveLength(files.length);
+    expect(onEvent).toHaveBeenLastCalledWith({ type: 'filtered', study: 's3', item: 'file', shown: files.length });
+    fireEvent.change(screen.getByLabelText('Status'), { target: { value: 'open' } });
+    expect(screen.getByText(`Showing ${open.length} of ${total} entries`)).toBeTruthy();
+    expect(onEvent).toHaveBeenLastCalledWith({
+      type: 'filtered',
+      study: 's3',
+      item: 'file',
+      tier: 'open',
+      shown: open.length,
+    });
   });
 
-  test('a study fixed by the host hides the study filter', () => {
-    render(<EvidenceLog manifest={manifest} locale="en" study="piernikowski-method" baseUrl={BASE} />);
-    expect(screen.queryByLabelText('Study')).toBeNull();
-    const n = manifest.entries.filter((e) => e.study === 'piernikowski-method').length;
-    expect(bodyRows()).toHaveLength(n);
+  test('a study whose claims and files carry different ids is one study', () => {
+    render(<LedgerTable claims={[]} evidence={manifest} locale="en" study="1global" />);
+    expect(bodyRows()).toHaveLength(manifest.entries.filter((e) => e.study === 'enterprise-mobile-portals').length);
   });
 
-  test('Polish interface text, and no axe violations', async () => {
-    const { container } = render(<EvidenceLog manifest={manifest} locale="pl" study="euro" baseUrl={BASE} />);
-    expect(screen.getByRole('heading', { name: 'Rejestr dowodów' })).toBeTruthy();
-    expect(screen.getByLabelText('Dostęp')).toBeTruthy();
-    expect(await violations(container)).toEqual([]);
+  test('a private study shows the notice and none of the data that came with it', () => {
+    const { container } = render(
+      <LedgerTable claims={claims} evidence={manifest} locale="en" study="s3" visibility="private" />,
+    );
+    expect(screen.getByText('Private')).toBeTruthy();
+    expect(screen.queryByRole('table')).toBeNull();
+    expect(screen.queryByRole('link')).toBeNull();
+    expect(container.textContent).not.toContain(claims[0]?.claim ?? '');
+    expect(container.textContent).not.toContain(open[0]?.sha256.slice(0, 12) ?? '');
   });
 
-  test('Polish kinds and held reasons, every one the manifest uses (BRO-311)', () => {
-    render(<EvidenceLog manifest={manifest} locale="pl" baseUrl={BASE} />);
-    const pl = strings.pl.evidence;
+  test('an English claim is marked as English on a Polish page (WCAG 3.1.2)', () => {
+    const { container } = render(<LedgerTable claims={claims} evidence={manifest} locale="pl" study="s3" />);
+    const cells = container.querySelectorAll('tr[data-type="claim"] th');
+    expect(cells.length).toBeGreaterThan(0);
+    for (const c of cells) expect(c.querySelector('[lang="en"]')?.textContent).toBe(c.textContent);
+  });
+
+  test('Polish words for every kind and held reason the manifest uses (BRO-311)', () => {
+    const pl = strings.pl.ledger;
     for (const k of new Set(manifest.entries.map((e) => e.kind))) expect(pl.kinds[k]).toBeTruthy();
-    for (const r of new Set(held.map((e) => e.reason ?? ''))) expect(pl.reasons[r]).toBeTruthy();
-    expect(screen.getAllByText('rysunek').length).toBe(manifest.entries.filter((e) => e.kind === 'figure').length);
-    expect(screen.queryByText('working file in a private repository')).toBeNull();
+    for (const e of manifest.entries) if (e.reason) expect(pl.reasons[e.reason]).toBeTruthy();
+    render(<LedgerTable claims={claims} evidence={manifest} locale="pl" study="s3" />);
+    expect(screen.getAllByText('Zastrzeżony')).toHaveLength(held.length);
+  });
+
+  test('no axe violations: English, Polish, private', async () => {
+    const cases = [
+      <LedgerTable key="en" claims={claims} evidence={manifest} locale="en" study="s3" />,
+      <LedgerTable key="pl" claims={claims} evidence={manifest} locale="pl" study="s3" />,
+      <LedgerTable key="private" claims={[]} locale="pl" study="s3" visibility="private" />,
+    ];
+    for (const ui of cases) {
+      const { container, unmount } = render(ui);
+      expect(await violations(container)).toEqual([]);
+      unmount();
+    }
+  });
+
+  test('EvidenceLog still renders the files alone for hosts on contract 1.5 to 1.7', () => {
+    const onEvent = rs.fn();
+    render(<EvidenceLog manifest={manifest} locale="en" study="s3" baseUrl={BASE} onEvent={onEvent} />);
+    expect(screen.getByRole('heading', { level: 2, name: 'Evidence ledger' })).toBeTruthy();
+    expect(bodyRows()).toHaveLength(files.length);
+    fireEvent.change(screen.getByLabelText('Status'), { target: { value: 'held' } });
+    expect(onEvent).toHaveBeenLastCalledWith({
+      type: 'evidence-filtered',
+      study: 's3',
+      tier: 'held',
+      shown: held.length,
+    });
   });
 
   test('links point at the release tag, or main in development', () => {

@@ -1,0 +1,423 @@
+{
+ "study": "1global",
+ "wave": "2026-12-18",
+ "routes": [
+  "/",
+  "/contact",
+  "/data-roaming-enterprise",
+  "/enterprise",
+  "/enterprise/coverage",
+  "/partnerships/jamf-trial",
+  "/plans-enterprise",
+  "/product-releases/b2b-portal/enterprise-launch",
+  "/product-releases/b2b-portal/enterprise-portal-preview",
+  "/support",
+  "/telco-as-a-service/docs/platform/authentication",
+  "/webinars/quickconnect-webinar-mdm-and-esims"
+ ],
+ "answered_routes": 12,
+ "loads": [
+  {
+   "route": "/",
+   "viewport": "desktop",
+   "status": 200,
+   "serious": [
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "nodes": 28
+    }
+   ]
+  },
+  {
+   "route": "/contact",
+   "viewport": "desktop",
+   "status": 200,
+   "serious": [
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "nodes": 28
+    }
+   ]
+  },
+  {
+   "route": "/data-roaming-enterprise",
+   "viewport": "desktop",
+   "status": 200,
+   "serious": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "nodes": 10
+    },
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "nodes": 28
+    }
+   ]
+  },
+  {
+   "route": "/enterprise",
+   "viewport": "desktop",
+   "status": 200,
+   "serious": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "nodes": 3
+    },
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "nodes": 28
+    }
+   ]
+  },
+  {
+   "route": "/enterprise/coverage",
+   "viewport": "desktop",
+   "status": 200,
+   "serious": [
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "nodes": 27
+    }
+   ]
+  },
+  {
+   "route": "/partnerships/jamf-trial",
+   "viewport": "desktop",
+   "status": 200,
+   "serious": [
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "nodes": 28
+    }
+   ]
+  },
+  {
+   "route": "/plans-enterprise",
+   "viewport": "desktop",
+   "status": 200,
+   "serious": [
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "nodes": 28
+    }
+   ]
+  },
+  {
+   "route": "/product-releases/b2b-portal/enterprise-launch",
+   "viewport": "desktop",
+   "status": 200,
+   "serious": [
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "nodes": 27
+    }
+   ]
+  },
+  {
+   "route": "/product-releases/b2b-portal/enterprise-portal-preview",
+   "viewport": "desktop",
+   "status": 200,
+   "serious": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "nodes": 1
+    },
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "nodes": 27
+    }
+   ]
+  },
+  {
+   "route": "/support",
+   "viewport": "desktop",
+   "status": 200,
+   "serious": [
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "nodes": 27
+    }
+   ]
+  },
+  {
+   "route": "/telco-as-a-service/docs/platform/authentication",
+   "viewport": "desktop",
+   "status": 200,
+   "serious": [
+    {
+     "id": "scrollable-region-focusable",
+     "impact": "serious",
+     "nodes": 1
+    },
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "nodes": 27
+    }
+   ]
+  },
+  {
+   "route": "/webinars/quickconnect-webinar-mdm-and-esims",
+   "viewport": "desktop",
+   "status": 200,
+   "serious": [
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "nodes": 27
+    }
+   ]
+  },
+  {
+   "route": "/",
+   "viewport": "mobile",
+   "status": 200,
+   "serious": [
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "nodes": 3
+    }
+   ]
+  },
+  {
+   "route": "/contact",
+   "viewport": "mobile",
+   "status": 200,
+   "serious": [
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "nodes": 1
+    }
+   ]
+  },
+  {
+   "route": "/data-roaming-enterprise",
+   "viewport": "mobile",
+   "status": 200,
+   "serious": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "nodes": 10
+    },
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "nodes": 1
+    }
+   ]
+  },
+  {
+   "route": "/enterprise",
+   "viewport": "mobile",
+   "status": 200,
+   "serious": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "nodes": 3
+    },
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "nodes": 1
+    }
+   ]
+  },
+  {
+   "route": "/enterprise/coverage",
+   "viewport": "mobile",
+   "status": 200,
+   "serious": []
+  },
+  {
+   "route": "/partnerships/jamf-trial",
+   "viewport": "mobile",
+   "status": 200,
+   "serious": [
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "nodes": 1
+    }
+   ]
+  },
+  {
+   "route": "/plans-enterprise",
+   "viewport": "mobile",
+   "status": 200,
+   "serious": [
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "nodes": 1
+    }
+   ]
+  },
+  {
+   "route": "/product-releases/b2b-portal/enterprise-launch",
+   "viewport": "mobile",
+   "status": 200,
+   "serious": []
+  },
+  {
+   "route": "/product-releases/b2b-portal/enterprise-portal-preview",
+   "viewport": "mobile",
+   "status": 200,
+   "serious": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "nodes": 1
+    }
+   ]
+  },
+  {
+   "route": "/support",
+   "viewport": "mobile",
+   "status": 200,
+   "serious": []
+  },
+  {
+   "route": "/telco-as-a-service/docs/platform/authentication",
+   "viewport": "mobile",
+   "status": 200,
+   "serious": [
+    {
+     "id": "scrollable-region-focusable",
+     "impact": "serious",
+     "nodes": 2
+    }
+   ]
+  },
+  {
+   "route": "/webinars/quickconnect-webinar-mdm-and-esims",
+   "viewport": "mobile",
+   "status": 200,
+   "serious": []
+  }
+ ],
+ "serious_rules_pages": {
+  "target-size": 12,
+  "color-contrast": 3,
+  "scrollable-region-focusable": 1
+ },
+ "components": [
+  {
+   "rule": "target-size",
+   "component": ".text-blue",
+   "pages": 12
+  },
+  {
+   "rule": "target-size",
+   "component": "a",
+   "pages": 12
+  },
+  {
+   "rule": "target-size",
+   "component": ".mt",
+   "pages": 12
+  },
+  {
+   "rule": "target-size",
+   "component": "li",
+   "pages": 11
+  },
+  {
+   "rule": "target-size",
+   "component": "#autocomplete-button-Country",
+   "pages": 6
+  },
+  {
+   "rule": "color-contrast",
+   "component": "i",
+   "pages": 2
+  },
+  {
+   "rule": "color-contrast",
+   "component": ".basis",
+   "pages": 1
+  },
+  {
+   "rule": "color-contrast",
+   "component": ".gap-y",
+   "pages": 1
+  },
+  {
+   "rule": "color-contrast",
+   "component": "span",
+   "pages": 1
+  },
+  {
+   "rule": "scrollable-region-focusable",
+   "component": "pre",
+   "pages": 1
+  },
+  {
+   "rule": "target-size",
+   "component": "button",
+   "pages": 1
+  },
+  {
+   "rule": "target-size",
+   "component": ".container",
+   "pages": 1
+  }
+ ],
+ "statements": {
+  "1GLOBAL": {
+   "linked_from": "https://www.1global.com/enterprise",
+   "url": "https://www.1global.com/legal/accessibility-statement",
+   "status": 200,
+   "standards": [
+    "WCAG 2.1 Level AA"
+   ],
+   "opening": "ships Contact sales Accessibility Statement for 1GLOBAL At 1GLOBAL, we are committed to ensuring that our website and services are accessible to all users, including […] [58 words]",
+   "dated": "last updated on 28.05.2026"
+  },
+  "BetterRoaming": {
+   "linked_from": "https://betterroaming.com/enterprise",
+   "url": null
+  },
+  "emnify": {
+   "linked_from": "https://www.emnify.com",
+   "url": null
+  },
+  "Airalo Partners": {
+   "linked_from": "https://partners.airalo.com",
+   "url": null
+  },
+  "Holafly Business": {
+   "linked_from": "https://esim.holafly.com/business/",
+   "url": null
+  },
+  "Ubigi Business": {
+   "linked_from": "https://www.ubigi.com/business",
+   "url": "https://business.ubigi.com/accessibility/",
+   "status": 200,
+   "standards": [],
+   "opening": "nçais Português 日本語 Accessibility Statement Commitment Ubigi is committed to making its websites, intranet, extranet, and digital services accessible, in accordance with Article 47 of […] [61 words]",
+   "dated": "last updated on July 21, 2025 "
+  },
+  "Vodafone Business": {
+   "linked_from": "https://www.vodafone.com/business",
+   "url": null
+  }
+ },
+ "note": "axe-core finds about a third of WCAG problems; 12 pages are a sample, not a conformance audit. A component is the first stable class or id in a node's selector: a lead for where one fix lands."
+}

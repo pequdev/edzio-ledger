@@ -1,0 +1,20 @@
+# Pilot, 25 Dec 2026: City Slang walked in the owner's Chrome by Claude at his request (D-011), against the script.
+walked_by: claude
+signed_in: false                # the shop shows no signed-in account
+seen_from: PL
+product: https://shop.cityslang.com/collections/vinyl/products/showtunes-ltd-orange-yolk-lp
+route:
+  - {step: 0, page: home, url: "https://shop.cityslang.com/"}
+  - {step: 1, click: "Shop formats (opens a menu), Vinyl", url: "https://shop.cityslang.com/collections/vinyl", new_tab: true}
+  - {step: 2, click: "first product", url: "https://shop.cityslang.com/collections/vinyl/products/showtunes-ltd-orange-yolk-lp"}
+compare:
+  - {what: steps, walk: 2, script: 2, same: true}
+  - {what: price, walk: "104,00 zł", script: "104,00 zł", same: true}
+  - {what: format, walk: LP, script: LP, same: true}
+  - {what: buy control, walk: "Add to cart", script: "Add to cart", same: true}
+  - {what: shop notice, walk: "closed 18 Dec to 5 Jan, no shipping until after", script: "missed at first, caught after the fix", same: false}
+  - {what: new tab from the menu, walk: "yes", script: "missed at first, now recorded", same: false}
+phone:                          # script only; nobody has looked at a real phone
+  covered: "A newsletter pop-up lies over title and price; the buy button is below the first screen."
+  desktop_popup: none seen in either reading
+limit: "Two software readings, not a person's view."

@@ -1,0 +1,2102 @@
+{
+ "study": "euro",
+ "generated_at": "2026-12-01",
+ "manifest": "tmp/out/research/euro/manifests/",
+ "note": "Business figures from filings and press (source families counted once); app data from store listings; service flags from home pages only. Stores and revenue periods differ per company.",
+ "items": [
+  {
+   "site": "euro",
+   "segment": "euro+oleole+mediaexpert",
+   "attributes": {
+    "revenue_pln_bn": {
+     "value": 10.91,
+     "origin": "extracted",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.bizraport.pl/krs/0000117710/euro-net-spolka-z-ograniczona-odpowiedzialnoscia",
+     "note": "2025 (calendar)",
+     "source_family": "krs-euro-net-2025"
+    },
+    "revenue_growth": {
+     "value": -0.026,
+     "origin": "inferred",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "lineage": [
+      "revenue_pln_bn",
+      "revenue_prev_pln_bn"
+     ]
+    },
+    "stores": {
+     "value": 350,
+     "origin": "extracted",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.dlahandlu.pl/nonfood/gdzie-polacy-kupuja-elektronike-te-sieci-rzadza-rynkiem-w-2026,165803.html",
+     "note": "end 2025",
+     "source_family": "applia-2025"
+    },
+    "app_ios_rating": {
+     "value": 4.66,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://itunes.apple.com/lookup"
+    },
+    "app_ios_ratings": {
+     "value": 61,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://itunes.apple.com/lookup"
+    },
+    "app_ios_released": {
+     "value": "2026-10-27",
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://itunes.apple.com/lookup"
+    },
+    "app_android_rating": {
+     "value": 4.34,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://play.google.com/store/apps/details"
+    },
+    "app_android_ratings": {
+     "value": 79,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://play.google.com/store/apps/details"
+    },
+    "app_android_released": {
+     "value": "2026-10-22",
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://play.google.com/store/apps/details"
+    },
+    "home_inst0": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.euro.com.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_bnpl": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.euro.com.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_tradein": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.euro.com.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_install": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.euro.com.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_recycle": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.euro.com.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_cnc": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.euro.com.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_sameday": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.euro.com.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_nextday": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.euro.com.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_freedel": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.euro.com.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_lockers": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.euro.com.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_protect": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.euro.com.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_market": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.euro.com.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_outlet": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.euro.com.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_chat": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.euro.com.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_app": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.euro.com.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_loyalty": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.euro.com.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_business": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.euro.com.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_stores": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.euro.com.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_ai": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.euro.com.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    }
+   },
+   "independent_sources": 2
+  },
+  {
+   "site": "oleole",
+   "segment": "euro+oleole+mediaexpert",
+   "attributes": {
+    "revenue_pln_bn": {
+     "value": null,
+     "missing": "not_captured",
+     "origin": "inferred",
+     "captured_at": "2026-12-01T07:09:09+00:00"
+    },
+    "revenue_growth": {
+     "value": null,
+     "missing": "not_captured",
+     "origin": "inferred",
+     "captured_at": "2026-12-01T07:09:09+00:00"
+    },
+    "stores": {
+     "value": null,
+     "missing": "not_captured",
+     "origin": "inferred",
+     "captured_at": "2026-12-01T07:09:09+00:00"
+    },
+    "app_ios_rating": {
+     "value": null,
+     "missing": "not_captured",
+     "origin": "inferred",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "note": "no app found in the store lookup"
+    },
+    "app_android_rating": {
+     "value": null,
+     "missing": "not_captured",
+     "origin": "inferred",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "note": "no app found in the store lookup"
+    },
+    "home_inst0": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.oleole.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_bnpl": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.oleole.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_tradein": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.oleole.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_install": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.oleole.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_recycle": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.oleole.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_cnc": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.oleole.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_sameday": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.oleole.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_nextday": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.oleole.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_freedel": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.oleole.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_lockers": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.oleole.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_protect": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.oleole.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_market": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.oleole.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_outlet": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.oleole.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_chat": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.oleole.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_app": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.oleole.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_loyalty": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.oleole.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_business": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.oleole.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_stores": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.oleole.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_ai": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.oleole.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    }
+   },
+   "independent_sources": 0
+  },
+  {
+   "site": "mediaexpert",
+   "segment": "euro+oleole+mediaexpert",
+   "attributes": {
+    "revenue_pln_bn": {
+     "value": 21.54,
+     "origin": "extracted",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.wirtualnemedia.pl/media-expert-sklepy-ile-zarabia-wlasciciel-spolka-terg,7213372118395840a",
+     "note": "FY 2024/25 (Apr–Mar)",
+     "source_family": "krs-terg-2025"
+    },
+    "revenue_growth": {
+     "value": 0.172,
+     "origin": "inferred",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "lineage": [
+      "revenue_pln_bn",
+      "revenue_prev_pln_bn"
+     ]
+    },
+    "stores": {
+     "value": 598,
+     "origin": "extracted",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.money.pl/gospodarka/media-markt-w-chinskich-rekach-a-do-kogo-naleza-konkurenci-7351576373880864a.html",
+     "note": "March 2025",
+     "source_family": "applia-2025"
+    },
+    "app_ios_rating": {
+     "value": 4.91,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://itunes.apple.com/lookup"
+    },
+    "app_ios_ratings": {
+     "value": 37851,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://itunes.apple.com/lookup"
+    },
+    "app_ios_released": {
+     "value": "2022-12-13",
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://itunes.apple.com/lookup"
+    },
+    "app_android_rating": {
+     "value": 4.84,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://play.google.com/store/apps/details"
+    },
+    "app_android_ratings": {
+     "value": 85141,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://play.google.com/store/apps/details"
+    },
+    "app_android_released": {
+     "value": "2022-12-13",
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://play.google.com/store/apps/details"
+    },
+    "home_inst0": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.mediaexpert.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_bnpl": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.mediaexpert.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_tradein": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.mediaexpert.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_install": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.mediaexpert.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_recycle": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.mediaexpert.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_cnc": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.mediaexpert.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_sameday": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.mediaexpert.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_nextday": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.mediaexpert.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_freedel": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.mediaexpert.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_lockers": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.mediaexpert.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_protect": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.mediaexpert.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_market": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.mediaexpert.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_outlet": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.mediaexpert.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_chat": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.mediaexpert.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_app": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.mediaexpert.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_loyalty": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.mediaexpert.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_business": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.mediaexpert.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_stores": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.mediaexpert.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_ai": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.mediaexpert.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    }
+   },
+   "independent_sources": 2
+  },
+  {
+   "site": "mediamarkt",
+   "segment": "mediamarkt+morele",
+   "attributes": {
+    "revenue_pln_bn": {
+     "value": 3.34,
+     "origin": "extracted",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://crn.pl/aktualnosci/media-markt-sprzedaz-w-polsce-spadla-do-334-mld-zlotych/",
+     "note": "FY 2024/25 (Oct–Sep)",
+     "source_family": "ceconomy-fy2425"
+    },
+    "revenue_growth": {
+     "value": -0.114,
+     "origin": "inferred",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "lineage": [
+      "revenue_pln_bn",
+      "revenue_prev_pln_bn"
+     ]
+    },
+    "stores": {
+     "value": 81,
+     "origin": "extracted",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://crn.pl/aktualnosci/media-markt-sprzedaz-w-polsce-spadla-do-334-mld-zlotych/",
+     "note": "Sep 2025",
+     "source_family": "ceconomy-fy2425"
+    },
+    "app_ios_rating": {
+     "value": 4.74,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://itunes.apple.com/lookup"
+    },
+    "app_ios_ratings": {
+     "value": 4578,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://itunes.apple.com/lookup"
+    },
+    "app_ios_released": {
+     "value": "2024-02-15",
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://itunes.apple.com/lookup"
+    },
+    "app_android_rating": {
+     "value": null,
+     "missing": "not_captured",
+     "origin": "inferred",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "note": "no app found in the store lookup"
+    },
+    "home_inst0": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://mediamarkt.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_bnpl": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://mediamarkt.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_tradein": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://mediamarkt.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_install": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://mediamarkt.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_recycle": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://mediamarkt.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_cnc": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://mediamarkt.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_sameday": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://mediamarkt.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_nextday": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://mediamarkt.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_freedel": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://mediamarkt.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_lockers": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://mediamarkt.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_protect": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://mediamarkt.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_market": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://mediamarkt.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_outlet": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://mediamarkt.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_chat": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://mediamarkt.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_app": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://mediamarkt.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_loyalty": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://mediamarkt.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_business": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://mediamarkt.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_stores": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://mediamarkt.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_ai": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://mediamarkt.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    }
+   },
+   "independent_sources": 1
+  },
+  {
+   "site": "neonet",
+   "segment": "neonet+komputronik+xkom",
+   "attributes": {
+    "revenue_pln_bn": {
+     "value": 0.55,
+     "origin": "extracted",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.bizraport.pl/krs/0000218498/neonet-spolka-akcyjna",
+     "note": "2025",
+     "source_family": "krs-neonet-2025"
+    },
+    "revenue_growth": {
+     "value": -0.257,
+     "origin": "inferred",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "lineage": [
+      "revenue_pln_bn",
+      "revenue_prev_pln_bn"
+     ]
+    },
+    "stores": {
+     "value": null,
+     "missing": "unknown",
+     "origin": "observed",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "source": "https://www.portalspozywczy.pl/handel/wiadomosci/neonet-probuje-dzwignac-sie-z-problemow-do-polowy-2025-r-siec-sklepow-powinna-wiedziec-co-dalej,270061.html",
+     "note": "sources range 157–300; not used"
+    },
+    "app_ios_rating": {
+     "value": null,
+     "missing": "not_captured",
+     "origin": "inferred",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "note": "no app found in the store lookup"
+    },
+    "app_android_rating": {
+     "value": null,
+     "missing": "not_captured",
+     "origin": "inferred",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "note": "no app found in the store lookup"
+    },
+    "home_inst0": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.neonet.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_bnpl": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.neonet.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_tradein": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.neonet.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_install": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.neonet.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_recycle": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.neonet.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_cnc": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.neonet.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_sameday": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.neonet.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_nextday": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.neonet.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_freedel": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.neonet.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_lockers": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.neonet.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_protect": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.neonet.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_market": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.neonet.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_outlet": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.neonet.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_chat": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.neonet.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_app": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.neonet.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_loyalty": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.neonet.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_business": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.neonet.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_stores": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.neonet.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_ai": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.neonet.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    }
+   },
+   "independent_sources": 1
+  },
+  {
+   "site": "xkom",
+   "segment": "neonet+komputronik+xkom",
+   "attributes": {
+    "revenue_pln_bn": {
+     "value": 3.77,
+     "origin": "extracted",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.bizraport.pl/krs/0000429838/x-kom-spolka-z-ograniczona-odpowiedzialnoscia",
+     "note": "2025",
+     "source_family": "krs-xkom-2025"
+    },
+    "revenue_growth": {
+     "value": 0.156,
+     "origin": "inferred",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "lineage": [
+      "revenue_pln_bn",
+      "revenue_prev_pln_bn"
+     ]
+    },
+    "stores": {
+     "value": null,
+     "missing": "not_captured",
+     "origin": "inferred",
+     "captured_at": "2026-12-01T07:09:09+00:00"
+    },
+    "app_ios_rating": {
+     "value": 4.49,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://itunes.apple.com/lookup"
+    },
+    "app_ios_ratings": {
+     "value": 4420,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://itunes.apple.com/lookup"
+    },
+    "app_ios_released": {
+     "value": "2017-01-23",
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://itunes.apple.com/lookup"
+    },
+    "app_android_rating": {
+     "value": 4.43,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://play.google.com/store/apps/details"
+    },
+    "app_android_ratings": {
+     "value": 57129,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://play.google.com/store/apps/details"
+    },
+    "app_android_released": {
+     "value": "2017-01-23",
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://play.google.com/store/apps/details"
+    },
+    "home_inst0": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.x-kom.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_bnpl": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.x-kom.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_tradein": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.x-kom.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_install": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.x-kom.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_recycle": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.x-kom.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_cnc": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.x-kom.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_sameday": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.x-kom.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_nextday": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.x-kom.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_freedel": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.x-kom.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_lockers": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.x-kom.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_protect": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.x-kom.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_market": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.x-kom.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_outlet": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.x-kom.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_chat": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.x-kom.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_app": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.x-kom.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_loyalty": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.x-kom.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_business": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.x-kom.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_stores": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.x-kom.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_ai": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.x-kom.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    }
+   },
+   "independent_sources": 1
+  },
+  {
+   "site": "komputronik",
+   "segment": "neonet+komputronik+xkom",
+   "attributes": {
+    "revenue_pln_bn": {
+     "value": 1.7,
+     "origin": "extracted",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.stockwatch.pl/wiadomosci/komputronik-mial-159-mln-zl-straty-netto-w-r-obr-2024-2025,akcje,352496",
+     "note": "FY 2024/25 (Apr–Mar)",
+     "source_family": "komputronik-report-2425"
+    },
+    "revenue_growth": {
+     "value": 0.037,
+     "origin": "inferred",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "lineage": [
+      "revenue_pln_bn",
+      "revenue_prev_pln_bn"
+     ]
+    },
+    "stores": {
+     "value": null,
+     "missing": "not_captured",
+     "origin": "inferred",
+     "captured_at": "2026-12-01T07:09:09+00:00"
+    },
+    "app_ios_rating": {
+     "value": 4.88,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://itunes.apple.com/lookup"
+    },
+    "app_ios_ratings": {
+     "value": 552,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://itunes.apple.com/lookup"
+    },
+    "app_ios_released": {
+     "value": "2024-11-12",
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://itunes.apple.com/lookup"
+    },
+    "app_android_rating": {
+     "value": 4.61,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://play.google.com/store/apps/details"
+    },
+    "app_android_ratings": {
+     "value": 1546,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://play.google.com/store/apps/details"
+    },
+    "app_android_released": {
+     "value": "2024-11-07",
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://play.google.com/store/apps/details"
+    },
+    "home_inst0": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.komputronik.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_bnpl": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.komputronik.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_tradein": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.komputronik.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_install": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.komputronik.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_recycle": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.komputronik.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_cnc": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.komputronik.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_sameday": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.komputronik.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_nextday": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.komputronik.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_freedel": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.komputronik.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_lockers": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.komputronik.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_protect": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.komputronik.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_market": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.komputronik.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_outlet": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.komputronik.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_chat": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.komputronik.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_app": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.komputronik.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_loyalty": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.komputronik.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_business": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.komputronik.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_stores": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.komputronik.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_ai": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.komputronik.pl/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    }
+   },
+   "independent_sources": 1
+  },
+  {
+   "site": "morele",
+   "segment": "mediamarkt+morele",
+   "attributes": {
+    "revenue_pln_bn": {
+     "value": 1.44,
+     "origin": "extracted",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://crn.pl/aktualnosci/decyzja-o-wyjsciu-mci-z-morele-w-2026-roku-morele/",
+     "note": "FY 2024/25 (Apr–Mar)",
+     "source_family": "crn-morele-2025"
+    },
+    "revenue_growth": {
+     "value": null,
+     "missing": "not_captured",
+     "origin": "inferred",
+     "captured_at": "2026-12-01T07:09:09+00:00"
+    },
+    "stores": {
+     "value": 0,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.morele.net/",
+     "note": "online only"
+    },
+    "app_ios_rating": {
+     "value": null,
+     "missing": "not_captured",
+     "origin": "inferred",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "note": "no app found in the store lookup"
+    },
+    "app_android_rating": {
+     "value": null,
+     "missing": "not_captured",
+     "origin": "inferred",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "note": "no app found in the store lookup"
+    },
+    "home_inst0": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.morele.net/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_bnpl": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.morele.net/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_tradein": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.morele.net/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_install": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.morele.net/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_recycle": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.morele.net/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_cnc": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.morele.net/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_sameday": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.morele.net/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_nextday": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.morele.net/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_freedel": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.morele.net/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_lockers": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.morele.net/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_protect": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.morele.net/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_market": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.morele.net/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_outlet": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.morele.net/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_chat": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.morele.net/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_app": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.morele.net/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_loyalty": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.morele.net/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_business": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.morele.net/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_stores": {
+     "value": false,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.morele.net/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    },
+    "home_ai": {
+     "value": true,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://www.morele.net/",
+     "tool": "research/chrome_services.js",
+     "note": "home page mention; absence is not proof of no offer"
+    }
+   },
+   "independent_sources": 1
+  },
+  {
+   "site": "allegro",
+   "segment": "marketplace (not segmented)",
+   "attributes": {
+    "revenue_pln_bn": {
+     "value": null,
+     "missing": "not_captured",
+     "origin": "inferred",
+     "captured_at": "2026-12-01T07:09:09+00:00"
+    },
+    "revenue_growth": {
+     "value": null,
+     "missing": "not_captured",
+     "origin": "inferred",
+     "captured_at": "2026-12-01T07:09:09+00:00"
+    },
+    "stores": {
+     "value": null,
+     "missing": "not_captured",
+     "origin": "inferred",
+     "captured_at": "2026-12-01T07:09:09+00:00"
+    },
+    "app_ios_rating": {
+     "value": 4.87,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://itunes.apple.com/lookup"
+    },
+    "app_ios_ratings": {
+     "value": 827437,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://itunes.apple.com/lookup"
+    },
+    "app_ios_released": {
+     "value": "2009-03-07",
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://itunes.apple.com/lookup"
+    },
+    "app_android_rating": {
+     "value": 4.84,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://play.google.com/store/apps/details"
+    },
+    "app_android_ratings": {
+     "value": 965673,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://play.google.com/store/apps/details"
+    },
+    "app_android_released": {
+     "value": "2010-06-30",
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://play.google.com/store/apps/details"
+    },
+    "home_inst0": {
+     "value": null,
+     "missing": "not_applicable",
+     "origin": "observed",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "source": "https://allegro.pl/",
+     "note": "marketplace home page lists offers, not the shop's own services"
+    },
+    "home_bnpl": {
+     "value": null,
+     "missing": "not_applicable",
+     "origin": "observed",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "source": "https://allegro.pl/",
+     "note": "marketplace home page lists offers, not the shop's own services"
+    },
+    "home_tradein": {
+     "value": null,
+     "missing": "not_applicable",
+     "origin": "observed",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "source": "https://allegro.pl/",
+     "note": "marketplace home page lists offers, not the shop's own services"
+    },
+    "home_install": {
+     "value": null,
+     "missing": "not_applicable",
+     "origin": "observed",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "source": "https://allegro.pl/",
+     "note": "marketplace home page lists offers, not the shop's own services"
+    },
+    "home_recycle": {
+     "value": null,
+     "missing": "not_applicable",
+     "origin": "observed",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "source": "https://allegro.pl/",
+     "note": "marketplace home page lists offers, not the shop's own services"
+    },
+    "home_cnc": {
+     "value": null,
+     "missing": "not_applicable",
+     "origin": "observed",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "source": "https://allegro.pl/",
+     "note": "marketplace home page lists offers, not the shop's own services"
+    },
+    "home_sameday": {
+     "value": null,
+     "missing": "not_applicable",
+     "origin": "observed",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "source": "https://allegro.pl/",
+     "note": "marketplace home page lists offers, not the shop's own services"
+    },
+    "home_nextday": {
+     "value": null,
+     "missing": "not_applicable",
+     "origin": "observed",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "source": "https://allegro.pl/",
+     "note": "marketplace home page lists offers, not the shop's own services"
+    },
+    "home_freedel": {
+     "value": null,
+     "missing": "not_applicable",
+     "origin": "observed",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "source": "https://allegro.pl/",
+     "note": "marketplace home page lists offers, not the shop's own services"
+    },
+    "home_lockers": {
+     "value": null,
+     "missing": "not_applicable",
+     "origin": "observed",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "source": "https://allegro.pl/",
+     "note": "marketplace home page lists offers, not the shop's own services"
+    },
+    "home_protect": {
+     "value": null,
+     "missing": "not_applicable",
+     "origin": "observed",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "source": "https://allegro.pl/",
+     "note": "marketplace home page lists offers, not the shop's own services"
+    },
+    "home_market": {
+     "value": null,
+     "missing": "not_applicable",
+     "origin": "observed",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "source": "https://allegro.pl/",
+     "note": "marketplace home page lists offers, not the shop's own services"
+    },
+    "home_outlet": {
+     "value": null,
+     "missing": "not_applicable",
+     "origin": "observed",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "source": "https://allegro.pl/",
+     "note": "marketplace home page lists offers, not the shop's own services"
+    },
+    "home_chat": {
+     "value": null,
+     "missing": "not_applicable",
+     "origin": "observed",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "source": "https://allegro.pl/",
+     "note": "marketplace home page lists offers, not the shop's own services"
+    },
+    "home_app": {
+     "value": null,
+     "missing": "not_applicable",
+     "origin": "observed",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "source": "https://allegro.pl/",
+     "note": "marketplace home page lists offers, not the shop's own services"
+    },
+    "home_loyalty": {
+     "value": null,
+     "missing": "not_applicable",
+     "origin": "observed",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "source": "https://allegro.pl/",
+     "note": "marketplace home page lists offers, not the shop's own services"
+    },
+    "home_business": {
+     "value": null,
+     "missing": "not_applicable",
+     "origin": "observed",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "source": "https://allegro.pl/",
+     "note": "marketplace home page lists offers, not the shop's own services"
+    },
+    "home_stores": {
+     "value": null,
+     "missing": "not_applicable",
+     "origin": "observed",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "source": "https://allegro.pl/",
+     "note": "marketplace home page lists offers, not the shop's own services"
+    },
+    "home_ai": {
+     "value": null,
+     "missing": "not_applicable",
+     "origin": "observed",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "source": "https://allegro.pl/",
+     "note": "marketplace home page lists offers, not the shop's own services"
+    }
+   },
+   "independent_sources": 0
+  },
+  {
+   "site": "amazon",
+   "segment": "marketplace (not segmented)",
+   "attributes": {
+    "revenue_pln_bn": {
+     "value": null,
+     "missing": "not_captured",
+     "origin": "inferred",
+     "captured_at": "2026-12-01T07:09:09+00:00"
+    },
+    "revenue_growth": {
+     "value": null,
+     "missing": "not_captured",
+     "origin": "inferred",
+     "captured_at": "2026-12-01T07:09:09+00:00"
+    },
+    "stores": {
+     "value": null,
+     "missing": "not_captured",
+     "origin": "inferred",
+     "captured_at": "2026-12-01T07:09:09+00:00"
+    },
+    "app_ios_rating": {
+     "value": 4.58,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://itunes.apple.com/lookup"
+    },
+    "app_ios_ratings": {
+     "value": 7212,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://itunes.apple.com/lookup"
+    },
+    "app_ios_released": {
+     "value": "2011-01-03",
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://itunes.apple.com/lookup"
+    },
+    "app_android_rating": {
+     "value": 4.51,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://play.google.com/store/apps/details"
+    },
+    "app_android_ratings": {
+     "value": 4789135,
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://play.google.com/store/apps/details"
+    },
+    "app_android_released": {
+     "value": "2014-12-10",
+     "origin": "observed",
+     "captured_at": "2026-12-01T00:00:00+00:00",
+     "source": "https://play.google.com/store/apps/details"
+    },
+    "home_inst0": {
+     "value": null,
+     "missing": "not_applicable",
+     "origin": "observed",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "source": "https://www.amazon.pl/",
+     "note": "marketplace home page lists offers, not the shop's own services"
+    },
+    "home_bnpl": {
+     "value": null,
+     "missing": "not_applicable",
+     "origin": "observed",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "source": "https://www.amazon.pl/",
+     "note": "marketplace home page lists offers, not the shop's own services"
+    },
+    "home_tradein": {
+     "value": null,
+     "missing": "not_applicable",
+     "origin": "observed",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "source": "https://www.amazon.pl/",
+     "note": "marketplace home page lists offers, not the shop's own services"
+    },
+    "home_install": {
+     "value": null,
+     "missing": "not_applicable",
+     "origin": "observed",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "source": "https://www.amazon.pl/",
+     "note": "marketplace home page lists offers, not the shop's own services"
+    },
+    "home_recycle": {
+     "value": null,
+     "missing": "not_applicable",
+     "origin": "observed",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "source": "https://www.amazon.pl/",
+     "note": "marketplace home page lists offers, not the shop's own services"
+    },
+    "home_cnc": {
+     "value": null,
+     "missing": "not_applicable",
+     "origin": "observed",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "source": "https://www.amazon.pl/",
+     "note": "marketplace home page lists offers, not the shop's own services"
+    },
+    "home_sameday": {
+     "value": null,
+     "missing": "not_applicable",
+     "origin": "observed",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "source": "https://www.amazon.pl/",
+     "note": "marketplace home page lists offers, not the shop's own services"
+    },
+    "home_nextday": {
+     "value": null,
+     "missing": "not_applicable",
+     "origin": "observed",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "source": "https://www.amazon.pl/",
+     "note": "marketplace home page lists offers, not the shop's own services"
+    },
+    "home_freedel": {
+     "value": null,
+     "missing": "not_applicable",
+     "origin": "observed",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "source": "https://www.amazon.pl/",
+     "note": "marketplace home page lists offers, not the shop's own services"
+    },
+    "home_lockers": {
+     "value": null,
+     "missing": "not_applicable",
+     "origin": "observed",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "source": "https://www.amazon.pl/",
+     "note": "marketplace home page lists offers, not the shop's own services"
+    },
+    "home_protect": {
+     "value": null,
+     "missing": "not_applicable",
+     "origin": "observed",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "source": "https://www.amazon.pl/",
+     "note": "marketplace home page lists offers, not the shop's own services"
+    },
+    "home_market": {
+     "value": null,
+     "missing": "not_applicable",
+     "origin": "observed",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "source": "https://www.amazon.pl/",
+     "note": "marketplace home page lists offers, not the shop's own services"
+    },
+    "home_outlet": {
+     "value": null,
+     "missing": "not_applicable",
+     "origin": "observed",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "source": "https://www.amazon.pl/",
+     "note": "marketplace home page lists offers, not the shop's own services"
+    },
+    "home_chat": {
+     "value": null,
+     "missing": "not_applicable",
+     "origin": "observed",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "source": "https://www.amazon.pl/",
+     "note": "marketplace home page lists offers, not the shop's own services"
+    },
+    "home_app": {
+     "value": null,
+     "missing": "not_applicable",
+     "origin": "observed",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "source": "https://www.amazon.pl/",
+     "note": "marketplace home page lists offers, not the shop's own services"
+    },
+    "home_loyalty": {
+     "value": null,
+     "missing": "not_applicable",
+     "origin": "observed",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "source": "https://www.amazon.pl/",
+     "note": "marketplace home page lists offers, not the shop's own services"
+    },
+    "home_business": {
+     "value": null,
+     "missing": "not_applicable",
+     "origin": "observed",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "source": "https://www.amazon.pl/",
+     "note": "marketplace home page lists offers, not the shop's own services"
+    },
+    "home_stores": {
+     "value": null,
+     "missing": "not_applicable",
+     "origin": "observed",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "source": "https://www.amazon.pl/",
+     "note": "marketplace home page lists offers, not the shop's own services"
+    },
+    "home_ai": {
+     "value": null,
+     "missing": "not_applicable",
+     "origin": "observed",
+     "captured_at": "2026-12-01T07:09:09+00:00",
+     "source": "https://www.amazon.pl/",
+     "note": "marketplace home page lists offers, not the shop's own services"
+    }
+   },
+   "independent_sources": 0
+  }
+ ]
+}

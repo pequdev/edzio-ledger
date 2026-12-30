@@ -1,0 +1,173 @@
+{
+ "study": "1global",
+ "generated_at": "2026-12-18",
+ "note": "Product-practice literature (BRO-296). Grades as in the study's literature.json; WP marks practitioner books and posts. Kept apart from the published study's literature.json.",
+ "items": [
+  {
+   "id": "munch-2019",
+   "practice": "Outcome-based product roadmaps",
+   "source": {
+    "authors": "Münch J, Trieflinger S, Lang D",
+    "year": 2019,
+    "title": "Product roadmap – from vision to reality: a systematic literature review",
+    "venue": "IEEE ICE/ITMC 2019",
+    "doi": "10.1109/ICE.2019.8792654",
+    "url": "https://doi.org/10.1109/ICE.2019.8792654"
+   },
+   "kind": "review",
+   "grade": "B",
+   "grade_reason": "Systematic review; 23 papers.",
+   "finding": "Roadmapping research says little about dynamic markets; goals, vision alignment and discovery are rarely part of a roadmap."
+  },
+  {
+   "id": "rodden-2010",
+   "practice": "HEART user-centred metrics",
+   "source": {
+    "authors": "Rodden K, Hutchinson H, Fu X",
+    "year": 2010,
+    "title": "Measuring the user experience on a large scale: user-centered metrics for web applications",
+    "venue": "CHI 2010, ACM, 2395–2398",
+    "doi": "10.1145/1753326.1753687",
+    "url": "https://doi.org/10.1145/1753326.1753687"
+   },
+   "kind": "framework",
+   "grade": "C",
+   "grade_reason": "A practice note from Google with worked cases, not a controlled study.",
+   "finding": "Happiness, Engagement, Adoption, Retention, Task success, each mapped goal → signal → metric."
+  },
+  {
+   "id": "achimugu-2014",
+   "practice": "Requirements prioritisation",
+   "source": {
+    "authors": "Achimugu P, Selamat A, Ibrahim R, Mahrin MN",
+    "year": 2014,
+    "title": "A systematic literature review of software requirements prioritization research",
+    "venue": "Information and Software Technology 56(6), 568–585",
+    "doi": "10.1016/j.infsof.2014.02.001",
+    "url": "https://doi.org/10.1016/j.infsof.2014.02.001"
+   },
+   "kind": "review",
+   "grade": "B",
+   "grade_reason": "Systematic review of prioritisation techniques and their evaluation.",
+   "finding": "Many techniques exist; few scale well or are evaluated in industry, and stakeholder input and uncertainty are common weak points."
+  },
+  {
+   "id": "kano-1984",
+   "practice": "Must-be against attractive quality",
+   "source": {
+    "authors": "Kano N, Seraku N, Takahashi F, Tsuji S",
+    "year": 1984,
+    "title": "Attractive quality and must-be quality",
+    "venue": "Journal of the Japanese Society for Quality Control 14(2), 147–156"
+   },
+   "kind": "empirical",
+   "grade": "C",
+   "grade_reason": "The original survey study; widely replicated in method, not in numbers.",
+   "finding": "Missing must-be features cause dissatisfaction that excellent extras cannot offset."
+  },
+  {
+   "id": "reinertsen-2009",
+   "practice": "Cost of delay and WSJF",
+   "source": {
+    "authors": "Reinertsen DG",
+    "year": 2009,
+    "title": "The Principles of Product Development Flow",
+    "venue": "Celeritas Publishing"
+   },
+   "kind": "book",
+   "grade": "WP",
+   "grade_reason": "Practitioner book; economic reasoning, not empirical tests.",
+   "finding": "Sequence by cost of delay divided by duration; small batches cut queue cost."
+  },
+  {
+   "id": "torres-2021",
+   "practice": "Continuous discovery and the opportunity solution tree",
+   "source": {
+    "authors": "Torres T",
+    "year": 2021,
+    "title": "Continuous Discovery Habits",
+    "venue": "Product Talk LLC"
+   },
+   "kind": "book",
+   "grade": "WP",
+   "grade_reason": "Practitioner book.",
+   "finding": "Weekly customer touchpoints; an outcome at the root, opportunities, then solutions and assumption tests."
+  },
+  {
+   "id": "cagan-2017",
+   "practice": "Empowered product teams; four risks",
+   "source": {
+    "authors": "Cagan M",
+    "year": 2017,
+    "title": "Inspired: How to Create Tech Products Customers Love, 2nd ed.",
+    "venue": "Wiley"
+   },
+   "kind": "book",
+   "grade": "WP",
+   "grade_reason": "Practitioner book.",
+   "finding": "Discovery tests value, usability, feasibility and viability before delivery."
+  },
+  {
+   "id": "pruitt-2003",
+   "practice": "Personas in practice",
+   "source": {
+    "authors": "Pruitt J, Grudin J",
+    "year": 2003,
+    "title": "Personas: practice and theory",
+    "venue": "DUX 2003, ACM",
+    "doi": "10.1145/997078.997089",
+    "url": "https://doi.org/10.1145/997078.997089"
+   },
+   "kind": "case",
+   "grade": "C",
+   "grade_reason": "Case report from Microsoft.",
+   "finding": "Personas help when grounded in data and kept alive in the process; ungrounded ones mislead."
+  },
+  {
+   "id": "argyle-2023",
+   "practice": "Language models as simulated respondents",
+   "source": {
+    "authors": "Argyle LP, Busby EC, Fulda N, Gubler JR, Rytting C, Wingate D",
+    "year": 2023,
+    "title": "Out of one, many: using language models to simulate human samples",
+    "venue": "Political Analysis 31(3), 337–351",
+    "doi": "10.1017/pan.2023.2",
+    "url": "https://doi.org/10.1017/pan.2023.2"
+   },
+   "kind": "empirical",
+   "grade": "B",
+   "grade_reason": "Peer-reviewed; conditioned model outputs matched some survey distributions.",
+   "finding": "Simulated samples can mirror group patterns but are no substitute for asking people."
+  },
+  {
+   "id": "kohavi-2020",
+   "practice": "Controlled experiments",
+   "source": {
+    "authors": "Kohavi R, Tang D, Xu Y",
+    "year": 2020,
+    "title": "Trustworthy Online Controlled Experiments",
+    "venue": "Cambridge University Press",
+    "doi": "10.1017/9781108653985",
+    "url": "https://doi.org/10.1017/9781108653985"
+   },
+   "kind": "book",
+   "grade": "B",
+   "grade_reason": "Textbook from large-scale practice.",
+   "finding": "Define an overall evaluation criterion and guardrails before shipping; most ideas don't move the metric."
+  },
+  {
+   "id": "mcbride-2016",
+   "practice": "RICE scoring",
+   "source": {
+    "authors": "McBride S",
+    "year": 2016,
+    "title": "RICE: Simple prioritization for product managers",
+    "venue": "Intercom blog"
+   },
+   "kind": "practice",
+   "grade": "WP",
+   "grade_reason": "Practitioner blog post.",
+   "finding": "Reach × Impact × Confidence ÷ Effort."
+  }
+ ]
+}

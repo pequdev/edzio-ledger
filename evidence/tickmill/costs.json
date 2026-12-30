@@ -1,0 +1,117 @@
+{
+ "study": "tickmill",
+ "read_at": "2026-12-04",
+ "entity": "eu",
+ "trade": {
+  "instrument": "EURUSD",
+  "lots": 1,
+  "pip_value": 10,
+  "nights": 1
+ },
+ "accounts": [
+  {
+   "id": "raw",
+   "parts": [
+    {
+     "name": "spread",
+     "value": 0.1,
+     "unit": "pip",
+     "source": "https://www.tickmill.com/eu/conditions/spreads-swaps",
+     "note": "Typical spread in the live table; the table does not name the account type it applies to",
+     "state": "STATED",
+     "usd": 1.0
+    },
+    {
+     "name": "commission",
+     "value": 3,
+     "unit": "usd-per-lot",
+     "source": "https://www.tickmill.com/eu/trading/accounts-overview",
+     "note": "$3 per lot per side",
+     "state": "STATED",
+     "usd": 6
+    },
+    {
+     "name": "swap",
+     "value": -6.5,
+     "unit": null,
+     "source": "https://www.tickmill.com/eu/conditions/spreads-swaps",
+     "note": "Long position column; no unit on the page. The costs page says swaps are measured on a standard lot and points to MT4 for rates",
+     "state": "UNKNOWN",
+     "usd": null
+    }
+   ],
+   "total_usd": null,
+   "unknown": [
+    "swap"
+   ],
+   "state": "UNKNOWN"
+  },
+  {
+   "id": "classic",
+   "parts": [
+    {
+     "name": "spread",
+     "value": null,
+     "unit": "pip",
+     "source": "https://www.tickmill.com/eu/trading/accounts-overview",
+     "note": "Only 'from 1.6 pips', a minimum; no typical Classic spread is published, and the live table names no account type",
+     "state": "UNKNOWN",
+     "usd": null
+    },
+    {
+     "name": "commission",
+     "value": 0,
+     "unit": "usd-per-lot",
+     "source": "https://www.tickmill.com/eu/trading/accounts-overview",
+     "note": "Zero commissions",
+     "state": "STATED",
+     "usd": 0
+    },
+    {
+     "name": "swap",
+     "value": -6.5,
+     "unit": null,
+     "source": "https://www.tickmill.com/eu/conditions/spreads-swaps",
+     "note": "As for Raw",
+     "state": "UNKNOWN",
+     "usd": null
+    }
+   ],
+   "total_usd": null,
+   "unknown": [
+    "spread",
+    "swap"
+   ],
+   "state": "UNKNOWN"
+  }
+ ],
+ "path": [
+  {
+   "do": "load",
+   "what": "www.tickmill.com/eu"
+  },
+  {
+   "do": "open",
+   "what": "the main menu"
+  },
+  {
+   "do": "choose",
+   "what": "Spreads and swaps"
+  },
+  {
+   "do": "scroll",
+   "what": "to the Forex table"
+  },
+  {
+   "do": "page",
+   "what": "EURUSD is not on the first page of an alphabetical list of ten rows; page on or type into Search"
+  }
+ ],
+ "steps": 5,
+ "observations": [
+  "The live table's spreads match the Raw account (typical 0.1 pip) but the table does not say so; a Classic visitor reads spreads that are not theirs.",
+  "The spreads page says MT4/MT5 charts show raw spreads whatever the account type, so a Classic trader's chart understates the spread they pay.",
+  "The costs page's worked example uses 1.2 pips on a mini lot, a figure not tied to any instrument in the table.",
+  "The spreads page promises 'clear visibility into every trading cost before you place a trade', but swap rates carry no unit."
+ ]
+}

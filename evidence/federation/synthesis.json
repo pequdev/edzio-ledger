@@ -1,0 +1,355 @@
+{
+ "study": "federation",
+ "generated_at": "2026-12-12",
+ "snapshot": {
+  "digest": "sha256:14511094f0f15ea63a396d66a4de9c382c60d19cbf4f826f68ed57e5c14ee7eb",
+  "files": {
+   "agreement.json": "sha256:c13e5a86b03bfac368ed5de78762a6acf5637ded955077b21f0a7dcf2a601714",
+   "corpus.json": "sha256:e79bbaa384affa8edccc0ab13026b11d530f5eff4693c6d6a4fac607ee3ac732",
+   "decalogue.json": "sha256:1ae4f766f91270f11718b74e92394b23a6abdfec372ef091e20262512abf709c",
+   "faults.json": "sha256:081ba9efb8d7bc183122bc86fb1c0b8849e4eafbcd41281b65737fb0b138774f",
+   "literature.json": "sha256:a72ea7f4904eac21197b1deeecd25cec8d5efd7ab129444fc96468d7520d64b5",
+   "runs.json": "sha256:d125e1a221fb1a55946a830d090de22a7ff068c36a98f1093755eb227d312d12",
+   "taxonomy.json": "sha256:959fb151af81dd050e4dbbc761f525f8ac16e198314849d29263c00c110eb283"
+  }
+ },
+ "decalogue": [
+  {
+   "id": "FD1",
+   "label": "Isolation",
+   "check": "a failing or throwing remote never takes the host down: the host shell stays up and the other remotes stay usable",
+   "states": {
+    "P0": "FAIL",
+    "P1": "PASS",
+    "P2": "PASS",
+    "P3": "PASS"
+   },
+   "evidence": {
+    "classes": [
+     "C1",
+     "C2",
+     "C3",
+     "C6"
+    ],
+    "reports": 1099,
+    "share": 0.2659,
+    "variants": [
+     "F1a",
+     "F1b",
+     "F3",
+     "F5",
+     "F7"
+    ],
+    "note": "Without a guard a failing remote takes the host down; a boundary alone keeps the host up."
+   },
+   "stages": [
+    "ci",
+    "pre_production",
+    "production"
+   ]
+  },
+  {
+   "id": "FD2",
+   "label": "Bounded wait",
+   "check": "a remote slower than the budget is replaced by a fallback within the budget, never an endless spinner",
+   "states": {
+    "P0": "FAIL",
+    "P1": "FAIL",
+    "P2": "PASS",
+    "P3": "PASS"
+   },
+   "evidence": {
+    "classes": [
+     "C1",
+     "C9"
+    ],
+    "reports": 416,
+    "share": 0.1007,
+    "variants": [
+     "F2b"
+    ],
+    "note": "Without a timeout a slow remote leaves the slot waiting past the budget; it still renders later."
+   },
+   "stages": [
+    "ci",
+    "pre_production",
+    "production"
+   ]
+  },
+  {
+   "id": "FD3",
+   "label": "Never blank",
+   "check": "every failed slot shows something a person can use (a saved view), not nothing and not a generic error",
+   "states": {
+    "P0": "FAIL",
+    "P1": "FAIL",
+    "P2": "PASS",
+    "P3": "PASS"
+   },
+   "evidence": {
+    "classes": [
+     "C1",
+     "C2",
+     "C3",
+     "C6",
+     "C9"
+    ],
+    "reports": 1227,
+    "share": 0.2969,
+    "variants": [
+     "F1a",
+     "F1b",
+     "F2b",
+     "F3",
+     "F5",
+     "F7"
+    ],
+    "note": "A boundary alone shows a generic error; a saved view is what keeps the slot usable."
+   },
+   "stages": [
+    "ci",
+    "pre_production",
+    "production"
+   ]
+  },
+  {
+   "id": "FD4",
+   "label": "Announced",
+   "check": "the change from remote to fallback is announced in a polite live region",
+   "states": {
+    "P0": "FAIL",
+    "P1": "FAIL",
+    "P2": "PASS",
+    "P3": "PASS"
+   },
+   "evidence": {
+    "classes": [
+     "C1",
+     "C2",
+     "C3",
+     "C6"
+    ],
+    "reports": 1099,
+    "share": 0.2659,
+    "variants": [
+     "F1a",
+     "F1b",
+     "F3",
+     "F5",
+     "F7"
+    ],
+    "note": "Holds once the pattern has the guard this check names."
+   },
+   "stages": [
+    "ci",
+    "pre_production",
+    "production"
+   ]
+  },
+  {
+   "id": "FD5",
+   "label": "Focus kept",
+   "check": "focus is not thrown to the page body when a slot fails or recovers",
+   "states": {
+    "P0": "FAIL",
+    "P1": "FAIL",
+    "P2": "FAIL",
+    "P3": "FAIL"
+   },
+   "evidence": {
+    "classes": [
+     "C1",
+     "C6"
+    ],
+    "reports": 340,
+    "share": 0.0823,
+    "variants": [
+     "F8"
+    ],
+    "note": "Breached under every pattern: on recovery the remote returns but focus falls to the page body."
+   },
+   "stages": [
+    "pre_production",
+    "production"
+   ]
+  },
+  {
+   "id": "FD6",
+   "label": "Accessible fallback",
+   "check": "the page in its fallback state has no axe violations at 1440 and 375",
+   "states": {
+    "P0": "FAIL",
+    "P1": "PASS",
+    "P2": "PASS",
+    "P3": "PASS"
+   },
+   "evidence": {
+    "classes": [
+     "C1",
+     "C2",
+     "C6"
+    ],
+    "reports": 421,
+    "share": 0.1019,
+    "variants": [
+     "F1a",
+     "F1b",
+     "F3",
+     "F7"
+    ],
+    "note": "Holds once the pattern has the guard this check names."
+   },
+   "stages": [
+    "ci",
+    "pre_production",
+    "production"
+   ]
+  },
+  {
+   "id": "FD7",
+   "label": "Contract before code",
+   "check": "a contract major the host does not speak is refused before any remote code loads",
+   "states": {
+    "P0": "FAIL",
+    "P1": "FAIL",
+    "P2": "FAIL",
+    "P3": "PASS"
+   },
+   "evidence": {
+    "classes": [
+     "C4"
+    ],
+    "reports": 35,
+    "share": 0.0085,
+    "variants": [
+     "F4a"
+    ],
+    "note": "Without the check a contract mismatch renders the remote silently: usable, but the wrong code ran."
+   },
+   "stages": [
+    "ci",
+    "pre_production",
+    "production"
+   ]
+  },
+  {
+   "id": "FD8",
+   "label": "Integrity before code",
+   "check": "a manifest that does not match its pointer is refused before any remote code loads",
+   "states": {
+    "P0": "FAIL",
+    "P1": "FAIL",
+    "P2": "FAIL",
+    "P3": "PASS"
+   },
+   "evidence": {
+    "classes": [
+     "C2",
+     "C4"
+    ],
+    "reports": 116,
+    "share": 0.0281,
+    "variants": [
+     "F4b"
+    ],
+    "note": "Without the check a swapped manifest renders silently: usable, but unverified code ran."
+   },
+   "stages": [
+    "ci",
+    "pre_production",
+    "production"
+   ]
+  },
+  {
+   "id": "FD9",
+   "label": "Recovery without reload",
+   "check": "when the remote returns, a retry restores it in the page",
+   "states": {
+    "P0": "FAIL",
+    "P1": "FAIL",
+    "P2": "PASS",
+    "P3": "PASS"
+   },
+   "evidence": {
+    "classes": [
+     "C1",
+     "C6"
+    ],
+    "reports": 340,
+    "share": 0.0823,
+    "variants": [
+     "F8"
+    ],
+    "note": "Holds once the pattern has the guard this check names."
+   },
+   "stages": [
+    "pre_production",
+    "production"
+   ]
+  },
+  {
+   "id": "FD10",
+   "label": "One copy, no silent skew",
+   "check": "a shared-library or design-system mismatch is reported or contained, and no dependency is loaded twice",
+   "states": {
+    "P0": "FAIL",
+    "P1": "FAIL",
+    "P2": "PASS",
+    "P3": "PASS"
+   },
+   "evidence": {
+    "classes": [
+     "C3",
+     "C5"
+    ],
+    "reports": 754,
+    "share": 0.1824,
+    "variants": [
+     "F5",
+     "F6"
+    ],
+    "note": "Without a boundary skew takes the host down, and a boundary alone shows a generic error; with a fallback it is contained, and no run loaded a dependency twice."
+   },
+   "stages": [
+    "ci",
+    "pre_production",
+    "production"
+   ]
+  }
+ ],
+ "decisions": [
+  {
+   "id": "DF1",
+   "decision": "Report shares are read as what people discuss, never as incidence",
+   "why": "Lilith L2"
+  },
+  {
+   "id": "DF2",
+   "decision": "A cell's PASS (usable page) and a Decalogue check (right behaviour) are reported apart",
+   "why": "Asmodeus A1: the contract and integrity faults pass as cells under P0 to P2"
+  },
+  {
+   "id": "DF3",
+   "decision": "C7, C10 and C8 go to the CI column, not the fault matrix",
+   "why": "they fail before a release exists or need a router the testbed does not have"
+  },
+  {
+   "id": "DF4",
+   "decision": "No label is presented as the owner's check; his blind check was not done",
+   "why": "closed without it on 27 December 2026 (BRO-263); the kappa is model against model"
+  },
+  {
+   "id": "DF5",
+   "decision": "English only; Polish after 17 December 2026",
+   "why": "owner, 12 December 2026"
+  }
+ ],
+ "caveats": [
+  "Labels are model-coded (claude-sonnet-5-5); agreement is model against model in one family.",
+  "The owner's blind check of the pilot sample was not done; no human check backs the labels.",
+  "Reported issues are not incidence: they rank what people file in nine chosen repos.",
+  "C6 (runtime error inside a remote) has a kappa of 0.327 on 15 units, below the floor.",
+  "C7, C10 and C8 are not injected; F7b and F2c were not run.",
+  "One testbed, synthetic data, built by the same author as the faults and the patterns."
+ ]
+}

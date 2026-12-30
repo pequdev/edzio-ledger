@@ -1,0 +1,133 @@
+{
+ "study": "tickmill",
+ "visitor": "first visit, pl-PL, Europe/Warsaw, fresh browser per page",
+ "items": [
+  {
+   "url": "https://www.tickmill.com/eu",
+   "viewport": "desktop",
+   "measured_at": "2026-12-05T05:53:54+00:00",
+   "error": null,
+   "box": {
+    "shown": false,
+    "label": "We value your privacy"
+   },
+   "record": {
+    "consent": "no",
+    "action": "",
+    "necessary": "yes",
+    "functional": "yes",
+    "analytics": "no",
+    "performance": "yes",
+    "advertisement": "no"
+   },
+   "trackers": []
+  },
+  {
+   "url": "https://www.tickmill.com/eu",
+   "viewport": "mobile",
+   "measured_at": "2026-12-05T05:54:40+00:00",
+   "error": null,
+   "box": {
+    "shown": false,
+    "label": "We value your privacy"
+   },
+   "record": {
+    "consent": "no",
+    "action": "",
+    "necessary": "yes",
+    "functional": "yes",
+    "analytics": "no",
+    "performance": "yes",
+    "advertisement": "no"
+   },
+   "trackers": []
+  },
+  {
+   "url": "https://www.tickmill.com/eu/pl",
+   "viewport": "desktop",
+   "measured_at": "2026-12-05T05:54:58+00:00",
+   "error": null,
+   "box": {
+    "shown": false,
+    "label": "Cenimy prywatność użytkowników"
+   },
+   "record": {
+    "consent": "no",
+    "action": "",
+    "necessary": "yes",
+    "functional": "yes",
+    "analytics": "no",
+    "performance": "yes",
+    "advertisement": "no"
+   },
+   "trackers": []
+  },
+  {
+   "url": "https://www.tickmill.com/eu/pl",
+   "viewport": "mobile",
+   "measured_at": "2026-12-05T05:55:14+00:00",
+   "error": null,
+   "box": {
+    "shown": false,
+    "label": "Cenimy prywatność użytkowników"
+   },
+   "record": {
+    "consent": "no",
+    "action": "",
+    "necessary": "yes",
+    "functional": "yes",
+    "analytics": "no",
+    "performance": "yes",
+    "advertisement": "no"
+   },
+   "trackers": []
+  },
+  {
+   "url": "https://www.tickmill.com/uk",
+   "viewport": "desktop",
+   "measured_at": "2026-12-05T05:56:21+00:00",
+   "error": null,
+   "box": {
+    "shown": false,
+    "label": "We value your privacy"
+   },
+   "record": {
+    "consent": "no",
+    "action": "",
+    "necessary": "yes",
+    "functional": "yes",
+    "analytics": "yes",
+    "performance": "yes",
+    "advertisement": "yes"
+   },
+   "trackers": [
+    "_gcl_au",
+    "_ga_1KQF7MN5TZ",
+    "_ga",
+    "_ga_Q003PPV42B",
+    "_ga_X3HLTDF6DK",
+    "_ga_V5QSJ1FRBW"
+   ]
+  },
+  {
+   "url": "https://www.tickmill.com/uk",
+   "viewport": "mobile",
+   "measured_at": "2026-12-05T05:57:08+00:00",
+   "error": null,
+   "box": {
+    "shown": false,
+    "label": "We value your privacy"
+   },
+   "record": {
+    "consent": "no",
+    "action": "",
+    "necessary": "yes",
+    "functional": "yes",
+    "analytics": "yes",
+    "performance": "yes",
+    "advertisement": "yes"
+   },
+   "trackers": []
+  }
+ ]
+}

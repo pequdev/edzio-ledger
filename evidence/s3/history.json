@@ -1,0 +1,1833 @@
+{
+ "study": "s3",
+ "generated_at": "2026-12-02T10:47:55+00:00",
+ "source": "Internet Archive CDX API",
+ "note": "One snapshot per year with distinct content; claims are true of their snapshot date only.",
+ "items": [
+  {
+   "page": "home",
+   "url": "s3connectedhealth.com/",
+   "snapshots": [
+    {
+     "timestamp": "20170126183423",
+     "original": "http://s3connectedhealth.com:80/",
+     "status": "200",
+     "digest": "KYOV5MGGWJQHVHEC4MDUNF7KMMDSTEXJ",
+     "instant": "2017-01-26T18:34:23Z",
+     "read": true,
+     "title": "S3 Connected Health - Cloud Based Therapy Management",
+     "description": "Enabling patients to effectively manage their treatment. Improving adherence, evidence and insight for pharma brand managers.",
+     "h1": [
+      "S3 Connected Health"
+     ],
+     "h2": [
+      "Connected Health Services",
+      "Affinial PlatformCloud-based Therapy Management",
+      "About Us",
+      "We have delivered programs over..."
+     ],
+     "claims": []
+    },
+    {
+     "timestamp": "20180105130014",
+     "original": "https://www.s3connectedhealth.com/",
+     "status": "200",
+     "digest": "YA2A44GGVWZHWJ63ZWB75SH7EOZHMJ4D",
+     "instant": "2018-01-05T13:00:14Z",
+     "read": true,
+     "title": "Digital Patient Engagement Strategies | S3 Connected Health",
+     "description": "Digital Patient Engagement and Support Programs that generate real-time, real-world evidence, actionable insight on patient's management of their therapy.",
+     "h1": [
+      "S3 Connected Health"
+     ],
+     "h2": [
+      "Engage and support patients through digitally-enabled behavior change",
+      "What We Do",
+      "How We Do It",
+      "Hyper-Personalization",
+      "Who We Are",
+      "Latest News + Events"
+     ],
+     "claims": []
+    },
+    {
+     "timestamp": "20190109230833",
+     "original": "https://www.s3connectedhealth.com/",
+     "status": "200",
+     "digest": "TNZD43BLXAJ4M2RJUYM74UUWXC7MSEV6",
+     "instant": "2019-01-09T23:08:33Z",
+     "read": true,
+     "title": "Digital Patient Engagement Strategies | S3 Connected Health",
+     "description": "Digital Patient Engagement and Support Programs that generate real-time, real-world evidence, actionable insight on patient's management of their therapy.",
+     "h1": [
+      "Your partner for delivering Value and Improved Patient Outcomes"
+     ],
+     "h2": [
+      "WHAT WE DO",
+      "Digital Health Consultancy",
+      "Solutions for Pharma",
+      "Solutions for Medtech",
+      "Managed Services",
+      "Personalization Driven By Behavioral Science"
+     ],
+     "claims": [
+      {
+       "type": "scale",
+       "text": "47 countries",
+       "value": 47.0,
+       "unit": "countries",
+       "comparator": "="
+      }
+     ]
+    },
+    {
+     "timestamp": "20200426172638",
+     "original": "https://www.s3connectedhealth.com/",
+     "status": "200",
+     "digest": "T6HXHFRM3OLKI5Y4HJVD26UXCRWS6SM4",
+     "instant": "2020-04-26T17:26:38Z",
+     "read": true,
+     "title": "Digital Therapy Management | Medical Devices | S3 Connected Health",
+     "description": "Digital therapy management solutions and connected medical devices that improve the lives of patients with chronic conditions and help transform healthcare.",
+     "h1": [
+      "Pioneers in Digital Therapy Management & Connected Medical Devices"
+     ],
+     "h2": [
+      "Digital Therapy Management and Patient Engagement Solutions",
+      "Connected Medical Devices, Systems and Solutions",
+      "Discover our Affinial platform",
+      "Some of our customers",
+      "Rare Diseases - Digital Patient Support Program across multiple territories",
+      "Enabling Wireless Digital Audio Streaming to an Implantable Hearing Aid"
+     ],
+     "claims": []
+    },
+    {
+     "timestamp": "20210123052758",
+     "original": "https://www.s3connectedhealth.com/",
+     "status": "200",
+     "digest": "MZAVH6ODQQUVKS5LHLBG65NVBFISQGI2",
+     "instant": "2021-01-23T05:27:58Z",
+     "read": true,
+     "title": "Digital Health | Digital Health Solutions | S3 Connected Health",
+     "description": "Digital health solutions and connected medical devices that improve the lives of patients with acute and chronic conditions and help transform healthcare.",
+     "h1": [
+      "Digital Health Solutions and Connected Medical Devices"
+     ],
+     "h2": [
+      "Digital therapeutics and digital therapy management solutions",
+      "Connected medical devices and device-based services",
+      "Discover our Affinial platform",
+      "Some of our customers",
+      "Rare Diseases - Digital Patient Support Program across multiple territories",
+      "Diabetes Remote Telemonitoring Northern Ireland (RTNI) - UK"
+     ],
+     "claims": [
+      {
+       "type": "scale",
+       "text": "19 patients",
+       "value": 19.0,
+       "unit": "patients",
+       "comparator": "="
+      }
+     ]
+    },
+    {
+     "timestamp": "20220121181131",
+     "original": "https://www.s3connectedhealth.com/",
+     "status": "200",
+     "digest": "MZIPWCKVIHVECZYZAPWNKMA5ROHJ43SJ",
+     "instant": "2022-01-21T18:11:31Z",
+     "read": true,
+     "title": "Digital Health | Digital Health Solutions | S3 Connected Health",
+     "description": "Digital health solutions and connected medical devices that improve the lives of patients with acute and chronic conditions and help transform healthcare.",
+     "h1": [
+      "The specialist digital health partner for life sciences companies"
+     ],
+     "h2": [
+      "Discover our Affinial platform",
+      "Some of our customers",
+      "CONTACT",
+      "SOCIAL",
+      "NEWSLETTER"
+     ],
+     "claims": [
+      {
+       "type": "scale",
+       "text": "19 patients",
+       "value": 19.0,
+       "unit": "patients",
+       "comparator": "="
+      },
+      {
+       "type": "scale",
+       "text": "19 patients",
+       "value": 19.0,
+       "unit": "patients",
+       "comparator": "="
+      }
+     ]
+    },
+    {
+     "timestamp": "20230123085320",
+     "original": "https://www.s3connectedhealth.com/",
+     "status": "200",
+     "digest": "COOKU63WULQIKCQJRSKJSWENKKF2OGWY",
+     "instant": "2023-01-23T08:53:20Z",
+     "read": true,
+     "title": "Digital Health | Digital Health Solutions | S3 Connected Health",
+     "description": "S3 Connected Health are the specialist digital health partners for pharma and medtech companies. We create digital health solutions, DTx, and connected medical devices.",
+     "h1": [
+      "The specialist digital health partner for life sciences companies"
+     ],
+     "h2": [
+      "Discover our Affinial platform",
+      "Some of our customers",
+      "CONTACT",
+      "SOCIAL",
+      "NEWSLETTER"
+     ],
+     "claims": [
+      {
+       "type": "scale",
+       "text": "19 patients",
+       "value": 19.0,
+       "unit": "patients",
+       "comparator": "="
+      },
+      {
+       "type": "scale",
+       "text": "19 patients",
+       "value": 19.0,
+       "unit": "patients",
+       "comparator": "="
+      }
+     ]
+    },
+    {
+     "timestamp": "20240327150221",
+     "original": "https://www.s3connectedhealth.com/",
+     "status": "200",
+     "digest": "AYO3KWVVO5O6RT4AF7JSAHXROC4KK7RM",
+     "instant": "2024-03-27T15:02:21Z",
+     "read": true,
+     "title": "Digital Health | Digital Health Solutions | S3 Connected Health",
+     "description": "S3 Connected Health are the specialist digital health partners for pharma and medtech companies. We create digital health solutions, DTx, and connected medical devices.",
+     "h1": [
+      "The specialist digital health partner for life sciences companies"
+     ],
+     "h2": [
+      "Discover our Affinial platform",
+      "Some of our customers",
+      "CONTACT",
+      "SOCIAL",
+      "NEWSLETTER"
+     ],
+     "claims": [
+      {
+       "type": "scale",
+       "text": "19 patients",
+       "value": 19.0,
+       "unit": "patients",
+       "comparator": "="
+      },
+      {
+       "type": "scale",
+       "text": "19 patients",
+       "value": 19.0,
+       "unit": "patients",
+       "comparator": "="
+      }
+     ]
+    },
+    {
+     "timestamp": "20250105133123",
+     "original": "https://www.s3connectedhealth.com/",
+     "status": "200",
+     "digest": "GHQ46I3F2JJ4FFD6VKOUUZHGPML6BK6W",
+     "instant": "2025-01-05T13:31:23Z",
+     "read": true,
+     "title": "Digital Health | Digital Health Solutions | S3 Connected Health",
+     "description": "S3 Connected Health are the specialist digital health partners for pharma and medtech companies. We create digital health solutions, DTx, and connected medical devices.",
+     "h1": [
+      "The specialist digital health partner for life sciences companies"
+     ],
+     "h2": [
+      "Discover our Affinial platform",
+      "Some of our customers",
+      "CONTACT",
+      "SOCIAL",
+      "NEWSLETTER"
+     ],
+     "claims": [
+      {
+       "type": "scale",
+       "text": "19 patients",
+       "value": 19.0,
+       "unit": "patients",
+       "comparator": "="
+      },
+      {
+       "type": "scale",
+       "text": "19 patients",
+       "value": 19.0,
+       "unit": "patients",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "FDA",
+       "value": "FDA",
+       "unit": "regime",
+       "comparator": "="
+      }
+     ]
+    },
+    {
+     "timestamp": "20260116005519",
+     "original": "https://www.s3connectedhealth.com/",
+     "status": "200",
+     "digest": "ECLHGRM4F7YV6KMLKD5IERMOY3KKTXG6",
+     "instant": "2026-01-16T00:55:19Z",
+     "read": true,
+     "title": "Digital Health | Digital Health Solutions | S3 Connected Health",
+     "description": "S3 Connected Health are the specialist digital health partners for pharma and medtech companies. We create digital health solutions, DTx, and connected medical devices.",
+     "h1": [
+      "The specialist digital health partner for life sciences companies"
+     ],
+     "h2": [
+      "Discover our Affinial platform",
+      "Some of our customers",
+      "CONTACT",
+      "SOCIAL",
+      "NEWSLETTER"
+     ],
+     "claims": [
+      {
+       "type": "scale",
+       "text": "19 patients",
+       "value": 19.0,
+       "unit": "patients",
+       "comparator": "="
+      },
+      {
+       "type": "scale",
+       "text": "19 patients",
+       "value": 19.0,
+       "unit": "patients",
+       "comparator": "="
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "platform",
+   "url": "s3connectedhealth.com/digital-health-platform",
+   "snapshots": [
+    {
+     "timestamp": "20220906060554",
+     "original": "https://www.s3connectedhealth.com/digital-health-platform",
+     "status": "200",
+     "digest": "6VOI46XECQEBI4EE6KPOTNIFEYKPIE4J",
+     "instant": "2022-09-06T06:05:54Z",
+     "read": true,
+     "title": "Affinial | Digital Health Platform | S3 Connected Health",
+     "description": "Connected medical devices and medical device software for device-based services that improve the lives of people with acute and chronic conditions",
+     "h1": [
+      "A platform for the creation of custom digital health solutions"
+     ],
+     "h2": [
+      "Affinial brings benefits based on 20 years’ experience",
+      "How The Platform Works",
+      "Contact Us",
+      "CONTACT",
+      "SOCIAL",
+      "NEWSLETTER"
+     ],
+     "claims": [
+      {
+       "type": "scale",
+       "text": "20 years",
+       "value": 20.0,
+       "unit": "years",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "GDPR",
+       "value": "GDPR",
+       "unit": "regime",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "HIPAA",
+       "value": "HIPAA",
+       "unit": "regime",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "CPRA",
+       "value": "CPRA",
+       "unit": "regime",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "ISO 13485",
+       "value": "13485",
+       "unit": "iso",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "ISO 14971",
+       "value": "14971",
+       "unit": "iso",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "ISO 27001",
+       "value": "27001",
+       "unit": "iso",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "IEC 62304",
+       "value": "62304",
+       "unit": "iec",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "ISO 13485",
+       "value": "13485",
+       "unit": "iso",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "ISO 27001",
+       "value": "27001",
+       "unit": "iso",
+       "comparator": "="
+      }
+     ]
+    },
+    {
+     "timestamp": "20230310163256",
+     "original": "https://www.s3connectedhealth.com/digital-health-platform",
+     "status": "200",
+     "digest": "37OP6G3OSYRZ2MZ33BGHZNAOFEGU6PD7",
+     "instant": "2023-03-10T16:32:56Z",
+     "read": true,
+     "title": "Affinial | Digital Health Platform | S3 Connected Health",
+     "description": "Our digital health platform, Affinial, enables us to create and operate regulated digital health solutions and connected medical devices for our life science partners",
+     "h1": [
+      "A platform for the creation of custom digital health solutions"
+     ],
+     "h2": [
+      "Affinial brings benefits based on 20 years’ experience",
+      "How The Platform Works",
+      "Contact Us",
+      "CONTACT",
+      "SOCIAL",
+      "NEWSLETTER"
+     ],
+     "claims": [
+      {
+       "type": "scale",
+       "text": "20 years",
+       "value": 20.0,
+       "unit": "years",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "GDPR",
+       "value": "GDPR",
+       "unit": "regime",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "HIPAA",
+       "value": "HIPAA",
+       "unit": "regime",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "CPRA",
+       "value": "CPRA",
+       "unit": "regime",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "ISO 13485",
+       "value": "13485",
+       "unit": "iso",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "ISO 14971",
+       "value": "14971",
+       "unit": "iso",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "ISO 27001",
+       "value": "27001",
+       "unit": "iso",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "IEC 62304",
+       "value": "62304",
+       "unit": "iec",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "ISO 13485",
+       "value": "13485",
+       "unit": "iso",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "ISO 27001",
+       "value": "27001",
+       "unit": "iso",
+       "comparator": "="
+      }
+     ]
+    },
+    {
+     "timestamp": "20240303220210",
+     "original": "https://www.s3connectedhealth.com/digital-health-platform",
+     "status": "200",
+     "digest": "PRGBI3ZLC5HOBSE7QSM5PO4BXD4EPLPN",
+     "instant": "2024-03-03T22:02:10Z",
+     "read": true,
+     "title": "Affinial | Digital Health Platform | S3 Connected Health",
+     "description": "Our digital health platform, Affinial, enables us to create and operate regulated digital health solutions and connected medical devices for our life science partners",
+     "h1": [
+      "A platform for the creation of custom digital health solutions"
+     ],
+     "h2": [
+      "Affinial brings benefits based on 20 years’ experience",
+      "How The Platform Works",
+      "Contact Us",
+      "CONTACT",
+      "SOCIAL",
+      "NEWSLETTER"
+     ],
+     "claims": [
+      {
+       "type": "scale",
+       "text": "20 years",
+       "value": 20.0,
+       "unit": "years",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "GDPR",
+       "value": "GDPR",
+       "unit": "regime",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "HIPAA",
+       "value": "HIPAA",
+       "unit": "regime",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "CPRA",
+       "value": "CPRA",
+       "unit": "regime",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "ISO 13485",
+       "value": "13485",
+       "unit": "iso",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "ISO 14971",
+       "value": "14971",
+       "unit": "iso",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "IEC 62304",
+       "value": "62304",
+       "unit": "iec",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "ISO 13485",
+       "value": "13485",
+       "unit": "iso",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "ISO 27001",
+       "value": "27001",
+       "unit": "iso",
+       "comparator": "="
+      }
+     ]
+    },
+    {
+     "timestamp": "20250209172520",
+     "original": "https://www.s3connectedhealth.com/digital-health-platform",
+     "status": "200",
+     "digest": "XSWGTGNJYOCLHAIVXOL65JZXUEXKSWSS",
+     "instant": "2025-02-09T17:25:20Z",
+     "read": true,
+     "title": "Affinial | Digital Health Platform | S3 Connected Health",
+     "description": "Our digital health platform, Affinial, enables us to create and operate regulated digital health solutions and connected medical devices for our life science partners",
+     "h1": [
+      "A platform for the creation of custom digital health solutions"
+     ],
+     "h2": [
+      "Affinial brings benefits based on 20 years’ experience",
+      "How The Platform Works",
+      "Contact Us",
+      "CONTACT",
+      "SOCIAL",
+      "NEWSLETTER"
+     ],
+     "claims": [
+      {
+       "type": "scale",
+       "text": "20 years",
+       "value": 20.0,
+       "unit": "years",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "GDPR",
+       "value": "GDPR",
+       "unit": "regime",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "HIPAA",
+       "value": "HIPAA",
+       "unit": "regime",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "CPRA",
+       "value": "CPRA",
+       "unit": "regime",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "ISO 13485",
+       "value": "13485",
+       "unit": "iso",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "ISO 14971",
+       "value": "14971",
+       "unit": "iso",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "IEC 62304",
+       "value": "62304",
+       "unit": "iec",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "ISO 13485",
+       "value": "13485",
+       "unit": "iso",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "ISO 27001",
+       "value": "27001",
+       "unit": "iso",
+       "comparator": "="
+      }
+     ]
+    },
+    {
+     "timestamp": "20260121062311",
+     "original": "https://www.s3connectedhealth.com/digital-health-platform",
+     "status": "200",
+     "digest": "5KIVXTEDOWAOJCUTM7PBKU2W3XLGRLZ4",
+     "instant": "2026-01-21T06:23:11Z",
+     "read": true,
+     "title": "Affinial | Digital Health Platform | S3 Connected Health",
+     "description": "Our digital health platform, Affinial, enables us to create and operate regulated digital health solutions and connected medical devices for our life science partners",
+     "h1": [
+      "A platform for the creation of custom digital health solutions"
+     ],
+     "h2": [
+      "Affinial brings benefits based on 20 years’ experience",
+      "How The Platform Works",
+      "Contact Us",
+      "CONTACT",
+      "SOCIAL",
+      "NEWSLETTER"
+     ],
+     "claims": [
+      {
+       "type": "scale",
+       "text": "20 years",
+       "value": 20.0,
+       "unit": "years",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "GDPR",
+       "value": "GDPR",
+       "unit": "regime",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "HIPAA",
+       "value": "HIPAA",
+       "unit": "regime",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "CPRA",
+       "value": "CPRA",
+       "unit": "regime",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "ISO 13485",
+       "value": "13485",
+       "unit": "iso",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "ISO 14971",
+       "value": "14971",
+       "unit": "iso",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "IEC 62304",
+       "value": "62304",
+       "unit": "iec",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "ISO 13485",
+       "value": "13485",
+       "unit": "iso",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "ISO 27001",
+       "value": "27001",
+       "unit": "iso",
+       "comparator": "="
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "page": "about",
+   "url": "s3connectedhealth.com/about-us-digital-health-connected-health",
+   "snapshots": [
+    {
+     "timestamp": "20191113220915",
+     "original": "https://www.s3connectedhealth.com/about-us-digital-health-connected-health/",
+     "status": "200",
+     "digest": "M6S2L2W2FCVTXSSQLBOXBUIGKJVO3VAM",
+     "instant": "2019-11-13T22:09:15Z",
+     "read": true,
+     "title": "Digital Health | Connected Health | S3 Connected Health",
+     "description": "Design and development of digital health solutions and devices that help manage chronic conditions and enable patients to take control of their health.",
+     "h1": [
+      "We provide digital health solutions that improve patients' lives & deliver meaningful value in healthcare"
+     ],
+     "h2": [
+      "Our Story",
+      "Just some of our 200-strong team"
+     ],
+     "claims": [
+      {
+       "type": "scale",
+       "text": "17 years",
+       "value": 17.0,
+       "unit": "years",
+       "comparator": "="
+      },
+      {
+       "type": "scale",
+       "text": "27 years",
+       "value": 27.0,
+       "unit": "years",
+       "comparator": "="
+      },
+      {
+       "type": "scale",
+       "text": "10 years",
+       "value": 10.0,
+       "unit": "years",
+       "comparator": "="
+      },
+      {
+       "type": "scale",
+       "text": "over 20 years",
+       "value": 20.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "scale",
+       "text": "over 20 years",
+       "value": 20.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "date",
+       "text": "20 years experience",
+       "value": 20,
+       "unit": "years",
+       "comparator": "="
+      },
+      {
+       "type": "scale",
+       "text": "over 15 years",
+       "value": 15.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "scale",
+       "text": "17 years",
+       "value": 17.0,
+       "unit": "years",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "ISO 13485",
+       "value": "13485",
+       "unit": "iso",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "ISO 9001",
+       "value": "9001",
+       "unit": "iso",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "FDA",
+       "value": "FDA",
+       "unit": "regime",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "ISO 27001",
+       "value": "27001",
+       "unit": "iso",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "ISO 63204",
+       "value": "63204",
+       "unit": "iso",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "FDA",
+       "value": "FDA",
+       "unit": "regime",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "IEC 62304",
+       "value": "62304",
+       "unit": "iec",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "FDA",
+       "value": "FDA",
+       "unit": "regime",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "ISO 14971",
+       "value": "14971",
+       "unit": "iso",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "ISO 62366",
+       "value": "62366",
+       "unit": "iso",
+       "comparator": "="
+      }
+     ]
+    },
+    {
+     "timestamp": "20200426182926",
+     "original": "https://www.s3connectedhealth.com/about-us-digital-health-connected-health",
+     "status": "200",
+     "digest": "R4GSRNJ7WJO5U5RWKJCZXKCLK3V6OZ4M",
+     "instant": "2020-04-26T18:29:26Z",
+     "read": true,
+     "title": "Digital Health | Connected Health | S3 Connected Health",
+     "description": "Design and development of digital health solutions and devices that help manage chronic conditions and enable patients to take control of their health.",
+     "h1": [
+      "We provide digital health solutions that improve patients' lives & deliver meaningful value in healthcare"
+     ],
+     "h2": [
+      "Our Story",
+      "Just some of our 200-strong team"
+     ],
+     "claims": [
+      {
+       "type": "scale",
+       "text": "17 years",
+       "value": 17.0,
+       "unit": "years",
+       "comparator": "="
+      },
+      {
+       "type": "scale",
+       "text": "27 years",
+       "value": 27.0,
+       "unit": "years",
+       "comparator": "="
+      },
+      {
+       "type": "scale",
+       "text": "10 years",
+       "value": 10.0,
+       "unit": "years",
+       "comparator": "="
+      },
+      {
+       "type": "scale",
+       "text": "over 20 years",
+       "value": 20.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "scale",
+       "text": "over 20 years",
+       "value": 20.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "date",
+       "text": "20 years experience",
+       "value": 20,
+       "unit": "years",
+       "comparator": "="
+      },
+      {
+       "type": "scale",
+       "text": "over 15 years",
+       "value": 15.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "scale",
+       "text": "17 years",
+       "value": 17.0,
+       "unit": "years",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "ISO 13485",
+       "value": "13485",
+       "unit": "iso",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "ISO 27001",
+       "value": "27001",
+       "unit": "iso",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "ISO 14971",
+       "value": "14971",
+       "unit": "iso",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "ISO 63204",
+       "value": "63204",
+       "unit": "iso",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "IEC 62366",
+       "value": "62366",
+       "unit": "iec",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "MDR",
+       "value": "MDR",
+       "unit": "regime",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "MDD",
+       "value": "MDD",
+       "unit": "regime",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "UL 2900",
+       "value": "2900",
+       "unit": "ul",
+       "comparator": "="
+      }
+     ]
+    },
+    {
+     "timestamp": "20210123045712",
+     "original": "https://www.s3connectedhealth.com/about-us-digital-health-connected-health",
+     "status": "200",
+     "digest": "VNAIAMGZKO7HPWJYITJCDUXUQYWNFFES",
+     "instant": "2021-01-23T04:57:12Z",
+     "read": true,
+     "title": "Connected Health | Digital Health Companies | S3 Connected Health",
+     "description": "S3 Connected Health create digital health solutions and connected medical devices to improve the lives of patients with acute and chronic conditions",
+     "h1": [
+      "At S3 Connected Health, improving lives is at the heart of everything we do"
+     ],
+     "h2": [
+      "As a pioneer among digital health companies, we’ve been driving healthcare innovation for over 18 Years",
+      "Just some of our over 200-strong team of digital health professionals",
+      "[a person], PhD"
+     ],
+     "claims": [
+      {
+       "type": "scale",
+       "text": "over 18 Years",
+       "value": 18.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "scale",
+       "text": "over 18 years",
+       "value": 18.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "scale",
+       "text": "27 years",
+       "value": 27.0,
+       "unit": "years",
+       "comparator": "="
+      },
+      {
+       "type": "scale",
+       "text": "10 years",
+       "value": 10.0,
+       "unit": "years",
+       "comparator": "="
+      },
+      {
+       "type": "scale",
+       "text": "over 20 years",
+       "value": 20.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "scale",
+       "text": "over 20 years",
+       "value": 20.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "date",
+       "text": "20 years experience",
+       "value": 20,
+       "unit": "years",
+       "comparator": "="
+      },
+      {
+       "type": "scale",
+       "text": "over 15 years",
+       "value": 15.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "scale",
+       "text": "17 years",
+       "value": 17.0,
+       "unit": "years",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "ISO 13485",
+       "value": "13485",
+       "unit": "iso",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "ISO 27001",
+       "value": "27001",
+       "unit": "iso",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "ISO 14971",
+       "value": "14971",
+       "unit": "iso",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "ISO 62304",
+       "value": "62304",
+       "unit": "iso",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "IEC 62366",
+       "value": "62366",
+       "unit": "iec",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "MDR",
+       "value": "MDR",
+       "unit": "regime",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "MDD",
+       "value": "MDD",
+       "unit": "regime",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "UL 2900",
+       "value": "2900",
+       "unit": "ul",
+       "comparator": "="
+      }
+     ]
+    },
+    {
+     "timestamp": "20220121174706",
+     "original": "https://www.s3connectedhealth.com/about-us-digital-health-connected-health",
+     "status": "200",
+     "digest": "FFGZAPRPCEP45STTMQQS2GH7NJOMNBQW",
+     "instant": "2022-01-21T17:47:06Z",
+     "read": true,
+     "title": "Connected Health | Digital Health Companies | S3 Connected Health",
+     "description": "S3 Connected Health create digital health solutions and connected medical devices to improve the lives of patients with acute and chronic conditions",
+     "h1": [
+      "Improving lives is at the heart of everything we do"
+     ],
+     "h2": [
+      "Just some of our 200-strong team",
+      "Contact",
+      "SOCIAL",
+      "Newsletter"
+     ],
+     "claims": [
+      {
+       "type": "scale",
+       "text": "over 18 years",
+       "value": 18.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "scale",
+       "text": "20 years",
+       "value": 20.0,
+       "unit": "years",
+       "comparator": "="
+      },
+      {
+       "type": "date",
+       "text": "since 1989",
+       "value": 1989,
+       "unit": "year",
+       "comparator": "="
+      },
+      {
+       "type": "scale",
+       "text": "almost 20 years",
+       "value": 20.0,
+       "unit": "years",
+       "comparator": "<="
+      },
+      {
+       "type": "scale",
+       "text": "more than 15 years",
+       "value": 15.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "scale",
+       "text": "25 years",
+       "value": 25.0,
+       "unit": "years",
+       "comparator": "="
+      },
+      {
+       "type": "scale",
+       "text": "over 15 years",
+       "value": 15.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "scale",
+       "text": "over 20 years",
+       "value": 20.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "scale",
+       "text": "over 12 years",
+       "value": 12.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "scale",
+       "text": "20 years",
+       "value": 20.0,
+       "unit": "years",
+       "comparator": "="
+      },
+      {
+       "type": "scale",
+       "text": "over 20 years",
+       "value": 20.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "regulatory",
+       "text": "MDR",
+       "value": "MDR",
+       "unit": "regime",
+       "comparator": "="
+      }
+     ]
+    },
+    {
+     "timestamp": "20230208235423",
+     "original": "https://www.s3connectedhealth.com/about-us-digital-health-connected-health",
+     "status": "200",
+     "digest": "RR6GYVHAC4DDOMUNCDCLIRCTIZQTV5KE",
+     "instant": "2023-02-08T23:54:23Z",
+     "read": true,
+     "title": "Connected Health | Digital Health Companies | S3 Connected Health",
+     "description": "S3 Connected Health create digital health solutions and connected medical devices to improve the lives of patients with acute and chronic conditions",
+     "h1": [
+      "Improving lives is at the heart of everything we do"
+     ],
+     "h2": [
+      "Just some of our 200-strong team",
+      "Contact",
+      "SOCIAL",
+      "Newsletter"
+     ],
+     "claims": [
+      {
+       "type": "scale",
+       "text": "over 20 years",
+       "value": 20.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "scale",
+       "text": "20 years",
+       "value": 20.0,
+       "unit": "years",
+       "comparator": "="
+      },
+      {
+       "type": "date",
+       "text": "since 1989",
+       "value": 1989,
+       "unit": "year",
+       "comparator": "="
+      },
+      {
+       "type": "scale",
+       "text": "almost 20 years",
+       "value": 20.0,
+       "unit": "years",
+       "comparator": "<="
+      },
+      {
+       "type": "scale",
+       "text": "more than 15 years",
+       "value": 15.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "scale",
+       "text": "25 years",
+       "value": 25.0,
+       "unit": "years",
+       "comparator": "="
+      },
+      {
+       "type": "scale",
+       "text": "over 15 years",
+       "value": 15.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "scale",
+       "text": "over 20 years",
+       "value": 20.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "scale",
+       "text": "over 12 years",
+       "value": 12.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "scale",
+       "text": "20 years",
+       "value": 20.0,
+       "unit": "years",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "ISO 27001",
+       "value": "27001",
+       "unit": "iso",
+       "comparator": "="
+      },
+      {
+       "type": "scale",
+       "text": "over 20 years",
+       "value": 20.0,
+       "unit": "years",
+       "comparator": ">="
+      }
+     ]
+    },
+    {
+     "timestamp": "20240303224900",
+     "original": "https://www.s3connectedhealth.com/about-us-digital-health-connected-health",
+     "status": "200",
+     "digest": "QJDMEL4JG552WLJBTFKCWVSPQL3DHPI3",
+     "instant": "2024-03-03T22:49:00Z",
+     "read": true,
+     "title": "Connected Health | Digital Health Companies | S3 Connected Health",
+     "description": "S3 Connected Health create digital health solutions and connected medical devices to improve the lives of patients with acute and chronic conditions",
+     "h1": [
+      "Improving lives is at the heart of everything we do"
+     ],
+     "h2": [
+      "Just some of our 200-strong team",
+      "Contact",
+      "SOCIAL",
+      "Newsletter"
+     ],
+     "claims": [
+      {
+       "type": "scale",
+       "text": "over 20 years",
+       "value": 20.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "scale",
+       "text": "20 years",
+       "value": 20.0,
+       "unit": "years",
+       "comparator": "="
+      },
+      {
+       "type": "date",
+       "text": "since 1989",
+       "value": 1989,
+       "unit": "year",
+       "comparator": "="
+      },
+      {
+       "type": "scale",
+       "text": "almost 20 years",
+       "value": 20.0,
+       "unit": "years",
+       "comparator": "<="
+      },
+      {
+       "type": "scale",
+       "text": "more than 15 years",
+       "value": 15.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "scale",
+       "text": "25 years",
+       "value": 25.0,
+       "unit": "years",
+       "comparator": "="
+      },
+      {
+       "type": "scale",
+       "text": "over 15 years",
+       "value": 15.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "scale",
+       "text": "over 20 years",
+       "value": 20.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "scale",
+       "text": "more than 12 years",
+       "value": 12.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "scale",
+       "text": "over 10 years",
+       "value": 10.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "scale",
+       "text": "over 12 years",
+       "value": 12.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "scale",
+       "text": "20 years",
+       "value": 20.0,
+       "unit": "years",
+       "comparator": "="
+      },
+      {
+       "type": "regulatory",
+       "text": "ISO 27001",
+       "value": "27001",
+       "unit": "iso",
+       "comparator": "="
+      },
+      {
+       "type": "scale",
+       "text": "over 20 years",
+       "value": 20.0,
+       "unit": "years",
+       "comparator": ">="
+      }
+     ]
+    },
+    {
+     "timestamp": "20250209180221",
+     "original": "https://www.s3connectedhealth.com/about-us-digital-health-connected-health",
+     "status": "200",
+     "digest": "KM3T3OL7O4JLHTYKOZNRVIUZZ46JFK64",
+     "instant": "2025-02-09T18:02:21Z",
+     "read": true,
+     "title": "Connected Health | Digital Health Companies | S3 Connected Health",
+     "description": "S3 Connected Health create digital health solutions and connected medical devices to improve the lives of patients with acute and chronic conditions",
+     "h1": [
+      "Improving lives is at the heart of everything we do"
+     ],
+     "h2": [
+      "Just some of our team of over 300 professionals",
+      "Contact",
+      "SOCIAL",
+      "Newsletter"
+     ],
+     "claims": [
+      {
+       "type": "scale",
+       "text": "over 300 professionals",
+       "value": 300.0,
+       "unit": "professionals",
+       "comparator": ">="
+      },
+      {
+       "type": "scale",
+       "text": "over 20 years",
+       "value": 20.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "scale",
+       "text": "over 300 professionals",
+       "value": 300.0,
+       "unit": "professionals",
+       "comparator": ">="
+      },
+      {
+       "type": "scale",
+       "text": "20 years",
+       "value": 20.0,
+       "unit": "years",
+       "comparator": "="
+      },
+      {
+       "type": "date",
+       "text": "since 1989",
+       "value": 1989,
+       "unit": "year",
+       "comparator": "="
+      },
+      {
+       "type": "scale",
+       "text": "almost 20 years",
+       "value": 20.0,
+       "unit": "years",
+       "comparator": "<="
+      },
+      {
+       "type": "scale",
+       "text": "more than 15 years",
+       "value": 15.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "regulatory",
+       "text": "FDA",
+       "value": "FDA",
+       "unit": "regime",
+       "comparator": "="
+      },
+      {
+       "type": "scale",
+       "text": "25 years",
+       "value": 25.0,
+       "unit": "years",
+       "comparator": "="
+      },
+      {
+       "type": "scale",
+       "text": "over 30 years",
+       "value": 30.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "date",
+       "text": "30 years of experience",
+       "value": 30,
+       "unit": "years",
+       "comparator": "="
+      },
+      {
+       "type": "date",
+       "text": "since 2013",
+       "value": 2013,
+       "unit": "year",
+       "comparator": "="
+      },
+      {
+       "type": "scale",
+       "text": "over 15 years",
+       "value": 15.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "scale",
+       "text": "over 20 years",
+       "value": 20.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "scale",
+       "text": "more than 12 years",
+       "value": 12.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "scale",
+       "text": "over 10 years",
+       "value": 10.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "scale",
+       "text": "over 12 years",
+       "value": 12.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "regulatory",
+       "text": "ISO 27001",
+       "value": "27001",
+       "unit": "iso",
+       "comparator": "="
+      },
+      {
+       "type": "scale",
+       "text": "over 20 years",
+       "value": 20.0,
+       "unit": "years",
+       "comparator": ">="
+      }
+     ]
+    },
+    {
+     "timestamp": "20260314201026",
+     "original": "https://www.s3connectedhealth.com/about-us-digital-health-connected-health",
+     "status": "200",
+     "digest": "B6WJ6GJUYOEVN7UROJEVFWP7BMHBB25G",
+     "instant": "2026-03-14T20:10:26Z",
+     "read": true,
+     "title": "Connected Health | Digital Health Companies | S3 Connected Health",
+     "description": "S3 Connected Health create digital health solutions and connected medical devices to improve the lives of patients with acute and chronic conditions",
+     "h1": [
+      "Improving lives is at the heart of everything we do"
+     ],
+     "h2": [
+      "Just some of our team of over 300 professionals",
+      "Contact",
+      "SOCIAL",
+      "Newsletter"
+     ],
+     "claims": [
+      {
+       "type": "scale",
+       "text": "over 300 professionals",
+       "value": 300.0,
+       "unit": "professionals",
+       "comparator": ">="
+      },
+      {
+       "type": "scale",
+       "text": "over 20 years",
+       "value": 20.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "scale",
+       "text": "over 300 professionals",
+       "value": 300.0,
+       "unit": "professionals",
+       "comparator": ">="
+      },
+      {
+       "type": "scale",
+       "text": "20 years",
+       "value": 20.0,
+       "unit": "years",
+       "comparator": "="
+      },
+      {
+       "type": "date",
+       "text": "since 1989",
+       "value": 1989,
+       "unit": "year",
+       "comparator": "="
+      },
+      {
+       "type": "scale",
+       "text": "almost 25 years",
+       "value": 25.0,
+       "unit": "years",
+       "comparator": "<="
+      },
+      {
+       "type": "scale",
+       "text": "more than 20 years",
+       "value": 20.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "regulatory",
+       "text": "FDA",
+       "value": "FDA",
+       "unit": "regime",
+       "comparator": "="
+      },
+      {
+       "type": "scale",
+       "text": "25 years",
+       "value": 25.0,
+       "unit": "years",
+       "comparator": "="
+      },
+      {
+       "type": "scale",
+       "text": "over 30 years",
+       "value": 30.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "date",
+       "text": "30 years of experience",
+       "value": 30,
+       "unit": "years",
+       "comparator": "="
+      },
+      {
+       "type": "date",
+       "text": "since 2013",
+       "value": 2013,
+       "unit": "year",
+       "comparator": "="
+      },
+      {
+       "type": "scale",
+       "text": "over 15 years",
+       "value": 15.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "scale",
+       "text": "over 20 years",
+       "value": 20.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "scale",
+       "text": "more than 12 years",
+       "value": 12.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "scale",
+       "text": "over 10 years",
+       "value": 10.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "scale",
+       "text": "over 12 years",
+       "value": 12.0,
+       "unit": "years",
+       "comparator": ">="
+      },
+      {
+       "type": "regulatory",
+       "text": "ISO 27001",
+       "value": "27001",
+       "unit": "iso",
+       "comparator": "="
+      },
+      {
+       "type": "scale",
+       "text": "over 20 years",
+       "value": 20.0,
+       "unit": "years",
+       "comparator": ">="
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

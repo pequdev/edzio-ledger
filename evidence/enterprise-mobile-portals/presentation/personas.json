@@ -1,0 +1,842 @@
+{
+ "study": "1global",
+ "generated_at": "2026-12-18",
+ "origin": "synthetic",
+ "note": "Synthetic personas: H ranges and stimuli are judgments with their basis, run through the reaction tensor (edzio.lenses.simulate, 2000 seeded runs, stimulus noise 0.75). completion_2x_time reruns with doubled time budgets, since the time budget drives most stops today. Hypotheses, not measurements.",
+ "states": {
+  "A": "attention",
+  "T": "trust",
+  "C": "desire",
+  "D": "anxiety",
+  "K": "intent",
+  "F": "comprehension",
+  "R": "retellability"
+ },
+ "personas": [
+  {
+   "id": "it-admin",
+   "name": {
+    "en": "Ines, IT and MDM administrator"
+   },
+   "role": "Admin or IT",
+   "job": "Runs the company's phones across countries: SIMs, eSIMs, users and the link to Jamf or Intune.",
+   "H": {
+    "category_knowledge": [
+     7,
+     9
+    ],
+    "digital_literacy": [
+     8,
+     10
+    ],
+    "price_sensitivity": [
+     2,
+     4
+    ],
+    "jargon_tolerance": [
+     7,
+     9
+    ],
+    "social_proof": [
+     3,
+     5
+    ],
+    "risk_aversion": [
+     5,
+     7
+    ],
+    "time_budget_min": [
+     15,
+     30
+    ]
+   },
+   "basis": "Panel persona it-admin; knows MDM and telecom terms, little patience for tickets.",
+   "sources": [
+    "an IT administrator who will run a fleet of company phones across countries",
+    "Enterprise Portal - Preview release note, 8 Jun 2026: roles Admin, IT, Reporting; SSO; geographic insights"
+   ],
+   "panel_quotes": [
+    {
+     "question": "Can I manage SIMs and eSIMs for many users myself, without contacting the provider?",
+     "answer": "yes",
+     "quote": "Oversee eSIMs, users, administrators, and alerts worldwide with ease."
+    },
+    {
+     "question": "Does it work with our device management (MDM such as Jamf or Intune)?",
+     "answer": "yes",
+     "quote": "Advanced upload of Embedded Identity Document (EID), with full subscriber information preloaded, then pushed to each device (eSIM) using MDM solutions (We support all major […] [33 words]"
+    },
+    {
+     "question": "Can I control who in my team can do what (roles, single sign-on)?",
+     "answer": "unclear",
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "finance",
+   "name": {
+    "en": "Frank, finance controller"
+   },
+   "role": "Reporting or Admin",
+   "job": "Pays for the mobile estate; wants warnings before spend runs over and one bill across countries.",
+   "H": {
+    "category_knowledge": [
+     3,
+     5
+    ],
+    "digital_literacy": [
+     5,
+     7
+    ],
+    "price_sensitivity": [
+     8,
+     10
+    ],
+    "jargon_tolerance": [
+     2,
+     4
+    ],
+    "social_proof": [
+     4,
+     6
+    ],
+    "risk_aversion": [
+     7,
+     9
+    ],
+    "time_budget_min": [
+     10,
+     25
+    ]
+   },
+   "basis": "Panel persona finance; the panel found no answer on alerts or invoices in 1GLOBAL's pages.",
+   "sources": [
+    "a finance controller who pays for the company's mobile connectivity",
+    "Enterprise Portal - Preview release note, 8 Jun 2026: roles Admin, IT, Reporting; SSO; geographic insights"
+   ],
+   "panel_quotes": [
+    {
+     "question": "Will I be warned before usage or spend goes over a limit?",
+     "answer": "unclear",
+     "quote": ""
+    },
+    {
+     "question": "Do I get one clear invoice or billing view across countries?",
+     "answer": "unclear",
+     "quote": ""
+    },
+    {
+     "question": "Can I see prices before talking to sales?",
+     "answer": "no",
+     "quote": "Request plan"
+    }
+   ]
+  },
+  {
+   "id": "travel-manager",
+   "name": {
+    "en": "Tara, travel manager"
+   },
+   "role": "Reporting",
+   "job": "Keeps travelling staff connected; asks who used how much, per trip, without waiting for IT.",
+   "H": {
+    "category_knowledge": [
+     3,
+     5
+    ],
+    "digital_literacy": [
+     6,
+     8
+    ],
+    "price_sensitivity": [
+     5,
+     7
+    ],
+    "jargon_tolerance": [
+     2,
+     4
+    ],
+    "social_proof": [
+     5,
+     7
+    ],
+    "risk_aversion": [
+     4,
+     6
+    ],
+    "time_budget_min": [
+     8,
+     20
+    ]
+   },
+   "basis": "Panel persona travel-manager; works through IT for anything technical.",
+   "sources": [
+    "a travel manager who keeps travelling employees connected",
+    "Enterprise Portal - Preview release note, 8 Jun 2026: roles Admin, IT, Reporting; SSO; geographic insights"
+   ],
+   "panel_quotes": [
+    {
+     "question": "Can a traveller get connected abroad without IT doing it by hand?",
+     "answer": "yes",
+     "quote": "Connect and administer users on corporate or BYOD devices, globally and on demand, with one-touch remote onboarding."
+    },
+    {
+     "question": "Is coverage in the countries we travel to stated clearly?",
+     "answer": "yes",
+     "quote": "Your employees can roam seamlessly throughout 160+ countries on a single plan."
+    },
+    {
+     "question": "Can I see who used how much data, per trip or per person?",
+     "answer": "yes",
+     "quote": "Our connectivity dashboards gives you a perfect overview of your employee usage so you can manage your contract with ease."
+    }
+   ]
+  },
+  {
+   "id": "reporting-viewer",
+   "name": {
+    "en": "Rui, read-only reporting user"
+   },
+   "role": "Reporting",
+   "job": "Reads usage and spend for a region or cost centre; can't change anything and shouldn't need to.",
+   "H": {
+    "category_knowledge": [
+     2,
+     4
+    ],
+    "digital_literacy": [
+     5,
+     8
+    ],
+    "price_sensitivity": [
+     4,
+     6
+    ],
+    "jargon_tolerance": [
+     1,
+     3
+    ],
+    "social_proof": [
+     4,
+     6
+    ],
+    "risk_aversion": [
+     3,
+     5
+    ],
+    "time_budget_min": [
+     5,
+     15
+    ]
+   },
+   "basis": "The Reporting role in the release note; an occasional user with a short time budget.",
+   "sources": [
+    "Enterprise Portal - Preview release note, 8 Jun 2026: roles Admin, IT, Reporting; SSO; geographic insights"
+   ],
+   "panel_quotes": []
+  }
+ ],
+ "journeys": [
+  {
+   "id": "alert",
+   "title": "Change a usage or spend alert threshold",
+   "personas": [
+    "it-admin",
+    "finance",
+    "travel-manager"
+   ],
+   "today": {
+    "basis": "Alerts run as a service and are changed by calling Customer Service (High Usage Alert Overview); the launch note: high usage alert management is not in the new portal yet.",
+    "steps": [
+     {
+      "name": "Look for alerts in the portal",
+      "stimulus": {
+       "complexity": 4,
+       "effort": 3,
+       "appeal": 3,
+       "trust_cues": 5,
+       "time_min": 3
+      }
+     },
+     {
+      "name": "Find the help article",
+      "stimulus": {
+       "complexity": 3,
+       "jargon": 4,
+       "effort": 4,
+       "trust_cues": 4,
+       "time_min": 4
+      }
+     },
+     {
+      "name": "Call Customer Service",
+      "stimulus": {
+       "complexity": 3,
+       "effort": 7,
+       "reassurance": 2,
+       "time_min": 15
+      }
+     },
+     {
+      "name": "Wait for the change, no log",
+      "stimulus": {
+       "effort": 3,
+       "price_shock": 3,
+       "trust_cues": 2,
+       "reassurance": 1,
+       "time_min": 5
+      }
+     }
+    ]
+   },
+   "proposed": {
+    "basis": "Self-service alert profiles (BRO-286 concept and mock-up), on the API's USAGE_THRESHOLD event.",
+    "steps": [
+     {
+      "name": "Open Alerts in the portal",
+      "stimulus": {
+       "complexity": 3,
+       "appeal": 6,
+       "trust_cues": 6,
+       "time_min": 1
+      }
+     },
+     {
+      "name": "Edit the threshold, live preview",
+      "stimulus": {
+       "complexity": 4,
+       "jargon": 2,
+       "effort": 2,
+       "reassurance": 6,
+       "time_min": 2
+      }
+     },
+     {
+      "name": "Save; the change log records it",
+      "stimulus": {
+       "trust_cues": 7,
+       "reassurance": 7,
+       "appeal": 5,
+       "time_min": 1
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "spend",
+   "title": "Find out-of-bundle spend by country",
+   "personas": [
+    "finance",
+    "travel-manager",
+    "reporting-viewer"
+   ],
+   "today": {
+    "basis": "Geographic and out-of-bundle insights exist per the release note; no public cost view, no prices.",
+    "steps": [
+     {
+      "name": "Open the insights",
+      "stimulus": {
+       "complexity": 5,
+       "jargon": 4,
+       "appeal": 4,
+       "trust_cues": 4,
+       "time_min": 3
+      }
+     },
+     {
+      "name": "Export and match to the invoice",
+      "stimulus": {
+       "complexity": 6,
+       "jargon": 4,
+       "effort": 7,
+       "time_min": 20
+      }
+     },
+     {
+      "name": "Work out cost per country",
+      "stimulus": {
+       "complexity": 6,
+       "effort": 6,
+       "price_shock": 4,
+       "time_min": 15
+      }
+     }
+    ]
+   },
+   "proposed": {
+    "basis": "A finance view: spend by country with an out-of-bundle estimate (roadmap Apr–May).",
+    "steps": [
+     {
+      "name": "Open the finance view",
+      "stimulus": {
+       "complexity": 3,
+       "appeal": 6,
+       "trust_cues": 5,
+       "time_min": 1
+      }
+     },
+     {
+      "name": "Filter by country",
+      "stimulus": {
+       "complexity": 3,
+       "jargon": 2,
+       "effort": 2,
+       "time_min": 2
+      }
+     },
+     {
+      "name": "Read the estimate",
+      "stimulus": {
+       "complexity": 3,
+       "price_shock": 3,
+       "reassurance": 5,
+       "trust_cues": 5,
+       "time_min": 2
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "device",
+   "title": "Enrol a device with its eSIM through MDM",
+   "personas": [
+    "it-admin"
+   ],
+   "today": {
+    "basis": "EID upload in the portal, pushed by Jamf or Intune; the line and the device live in two tools.",
+    "steps": [
+     {
+      "name": "Upload the EID",
+      "stimulus": {
+       "complexity": 6,
+       "jargon": 6,
+       "effort": 4,
+       "trust_cues": 5,
+       "time_min": 5
+      }
+     },
+     {
+      "name": "Push the eSIM from the MDM",
+      "stimulus": {
+       "complexity": 6,
+       "jargon": 5,
+       "effort": 5,
+       "time_min": 10
+      }
+     },
+     {
+      "name": "Check the line in the portal",
+      "stimulus": {
+       "complexity": 5,
+       "effort": 5,
+       "reassurance": 2,
+       "time_min": 5
+      }
+     }
+    ]
+   },
+   "proposed": {
+    "basis": "Device and line in one view with Jamf and Intune (roadmap June, discovery then beta).",
+    "steps": [
+     {
+      "name": "Upload the EID",
+      "stimulus": {
+       "complexity": 5,
+       "jargon": 6,
+       "effort": 4,
+       "trust_cues": 5,
+       "time_min": 5
+      }
+     },
+     {
+      "name": "Push the eSIM from the MDM",
+      "stimulus": {
+       "complexity": 5,
+       "jargon": 5,
+       "effort": 4,
+       "time_min": 8
+      }
+     },
+     {
+      "name": "See device and line together",
+      "stimulus": {
+       "complexity": 3,
+       "reassurance": 6,
+       "trust_cues": 6,
+       "appeal": 5,
+       "time_min": 1
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "results": [
+  {
+   "persona": "it-admin",
+   "journey": "alert",
+   "today": {
+    "completion_2x_time": 0.155,
+    "drop_reasons_2x_time": {
+     "attention": 0.845
+    },
+    "completion": 0.039,
+    "survival": [
+     1.0,
+     1.0,
+     0.5475,
+     0.039
+    ],
+    "drop_reasons": {
+     "attention": 0.4645,
+     "time": 0.4965
+    },
+    "minutes": 27,
+    "end_states": {
+     "A": 1.78,
+     "T": 2.88,
+     "C": 1.48,
+     "D": 0.1,
+     "K": 4.85,
+     "F": 10.0,
+     "R": 5.0
+    }
+   },
+   "proposed": {
+    "completion_2x_time": 1.0,
+    "drop_reasons_2x_time": {},
+    "completion": 1.0,
+    "survival": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "drop_reasons": {},
+    "minutes": 4,
+    "end_states": {
+     "A": 5.76,
+     "T": 7.56,
+     "C": 4.44,
+     "D": 0.0,
+     "K": 6.75,
+     "F": 10.0,
+     "R": 7.49
+    }
+   }
+  },
+  {
+   "persona": "finance",
+   "journey": "alert",
+   "today": {
+    "completion_2x_time": 0.0,
+    "drop_reasons_2x_time": {
+     "attention": 0.9875,
+     "time": 0.0125
+    },
+    "completion": 0.0,
+    "survival": [
+     1.0,
+     1.0,
+     0.0515,
+     0.0
+    ],
+    "drop_reasons": {
+     "attention": 0.8275,
+     "time": 0.1725
+    },
+    "minutes": 27,
+    "end_states": {
+     "A": 1.19,
+     "T": 2.81,
+     "C": 1.45,
+     "D": 0.87,
+     "K": 4.69,
+     "F": 10.0,
+     "R": 5.0
+    }
+   },
+   "proposed": {
+    "completion_2x_time": 1.0,
+    "drop_reasons_2x_time": {},
+    "completion": 1.0,
+    "survival": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "drop_reasons": {},
+    "minutes": 4,
+    "end_states": {
+     "A": 5.65,
+     "T": 7.82,
+     "C": 4.44,
+     "D": 0.0,
+     "K": 6.83,
+     "F": 10.0,
+     "R": 7.49
+    }
+   }
+  },
+  {
+   "persona": "travel-manager",
+   "journey": "alert",
+   "today": {
+    "completion_2x_time": 0.0,
+    "drop_reasons_2x_time": {
+     "attention": 0.8325,
+     "time": 0.1675
+    },
+    "completion": 0.0,
+    "survival": [
+     1.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "drop_reasons": {
+     "attention": 0.343,
+     "time": 0.657
+    },
+    "minutes": 27,
+    "end_states": {
+     "A": null,
+     "T": null,
+     "C": null,
+     "D": null,
+     "K": null,
+     "F": null,
+     "R": null
+    }
+   },
+   "proposed": {
+    "completion_2x_time": 1.0,
+    "drop_reasons_2x_time": {},
+    "completion": 1.0,
+    "survival": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "drop_reasons": {},
+    "minutes": 4,
+    "end_states": {
+     "A": 5.69,
+     "T": 8.12,
+     "C": 4.47,
+     "D": 0.0,
+     "K": 6.97,
+     "F": 10.0,
+     "R": 7.49
+    }
+   }
+  },
+  {
+   "persona": "finance",
+   "journey": "spend",
+   "today": {
+    "completion_2x_time": 0.226,
+    "drop_reasons_2x_time": {
+     "attention": 0.378,
+     "time": 0.396
+    },
+    "completion": 0.0,
+    "survival": [
+     1.0,
+     0.1285,
+     0.0
+    ],
+    "drop_reasons": {
+     "attention": 0.053,
+     "time": 0.947
+    },
+    "minutes": 38,
+    "end_states": {
+     "A": 2.06,
+     "T": 0.09,
+     "C": 1.68,
+     "D": 4.73,
+     "K": 2.89,
+     "F": 8.21,
+     "R": 4.1
+    }
+   },
+   "proposed": {
+    "completion_2x_time": 1.0,
+    "drop_reasons_2x_time": {},
+    "completion": 1.0,
+    "survival": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "drop_reasons": {},
+    "minutes": 5,
+    "end_states": {
+     "A": 3.91,
+     "T": 5.02,
+     "C": 2.6,
+     "D": 0.13,
+     "K": 5.4,
+     "F": 9.1,
+     "R": 4.55
+    }
+   }
+  },
+  {
+   "persona": "travel-manager",
+   "journey": "spend",
+   "today": {
+    "completion_2x_time": 0.073,
+    "drop_reasons_2x_time": {
+     "attention": 0.058,
+     "time": 0.869
+    },
+    "completion": 0.0,
+    "survival": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "drop_reasons": {
+     "time": 1.0
+    },
+    "minutes": 38,
+    "end_states": {
+     "A": null,
+     "T": null,
+     "C": null,
+     "D": null,
+     "K": null,
+     "F": null,
+     "R": null
+    }
+   },
+   "proposed": {
+    "completion_2x_time": 1.0,
+    "drop_reasons_2x_time": {},
+    "completion": 1.0,
+    "survival": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "drop_reasons": {},
+    "minutes": 5,
+    "end_states": {
+     "A": 3.95,
+     "T": 5.35,
+     "C": 2.67,
+     "D": 0.0,
+     "K": 5.65,
+     "F": 9.33,
+     "R": 4.66
+    }
+   }
+  },
+  {
+   "persona": "reporting-viewer",
+   "journey": "spend",
+   "today": {
+    "completion_2x_time": 0.0,
+    "drop_reasons_2x_time": {
+     "attention": 0.088,
+     "time": 0.912
+    },
+    "completion": 0.0,
+    "survival": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "drop_reasons": {
+     "time": 1.0
+    },
+    "minutes": 38,
+    "end_states": {
+     "A": null,
+     "T": null,
+     "C": null,
+     "D": null,
+     "K": null,
+     "F": null,
+     "R": null
+    }
+   },
+   "proposed": {
+    "completion_2x_time": 1.0,
+    "drop_reasons_2x_time": {},
+    "completion": 1.0,
+    "survival": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "drop_reasons": {},
+    "minutes": 5,
+    "end_states": {
+     "A": 3.93,
+     "T": 5.17,
+     "C": 2.67,
+     "D": 0.0,
+     "K": 5.6,
+     "F": 9.22,
+     "R": 4.61
+    }
+   }
+  },
+  {
+   "persona": "it-admin",
+   "journey": "device",
+   "today": {
+    "completion_2x_time": 0.7465,
+    "drop_reasons_2x_time": {
+     "attention": 0.2535
+    },
+    "completion": 0.4895,
+    "survival": [
+     1.0,
+     1.0,
+     0.4895
+    ],
+    "drop_reasons": {
+     "attention": 0.2535,
+     "time": 0.257
+    },
+    "minutes": 20,
+    "end_states": {
+     "A": 2.13,
+     "T": 1.73,
+     "C": 1.43,
+     "D": 0.83,
+     "K": 3.86,
+     "F": 9.63,
+     "R": 4.81
+    }
+   },
+   "proposed": {
+    "completion_2x_time": 1.0,
+    "drop_reasons_2x_time": {},
+    "completion": 1.0,
+    "survival": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "drop_reasons": {},
+    "minutes": 14,
+    "end_states": {
+     "A": 4.32,
+     "T": 5.46,
+     "C": 3.29,
+     "D": 0.0,
+     "K": 5.21,
+     "F": 9.78,
+     "R": 7.4
+    }
+   }
+  }
+ ]
+}

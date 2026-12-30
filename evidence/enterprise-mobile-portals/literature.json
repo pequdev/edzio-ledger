@@ -1,0 +1,227 @@
+{
+ "study": "1global",
+ "generated_at": "2026-12-18",
+ "note": "Graded register of the literature the enterprise mobile portals study relies on (BRO-287), taken from the registers of the earlier studies (s3, federation, zalando) where each entry was checked; only the use is this study's. Findings are paraphrased.",
+ "grades": {
+  "A": "meta-analysis, or a large randomised field experiment",
+  "B": "preregistered or replicated experiments, or a large observational study with a strong design",
+  "C": "a single experiment, a correlational or development study, or a review without new data",
+  "WP": "working paper, not yet peer-reviewed",
+  "N": "normative: a standard, law or regulator's guidance; states a requirement, not evidence of effect",
+  "P": "practice: an expert method, book or industry survey without a published method",
+  "M": "the owner's own method (ACHERON); never cited as evidence"
+ },
+ "statuses": {
+  "record": "the bibliographic record and abstract (or the official page) were read and match",
+  "catalogue": "a paywalled standard checked at its catalogue page (scope, edition), not the full text",
+  "secondary": "part of the entry rests on a secondary source; the caveat says which part",
+  "to-verify": "not yet checked; cannot be cited in the report"
+ },
+ "items": [
+  {
+   "id": "acheron-v17",
+   "practice": "The ACHERON Decalogue: invariants over records that cannot all be true, UNKNOWN never PASS",
+   "source": {
+    "authors": "pequ.dev",
+    "year": 2026,
+    "title": "ACHERON whitepaper v17, § 11.3 and § 13.1",
+    "venue": "unpublished whitepaper",
+    "doi": null,
+    "url": "https://pequ.dev/"
+   },
+   "kind": "method",
+   "grade": "M",
+   "grade_reason": "The owner's own method; not external evidence, and never presented as such.",
+   "finding": "Typed consistency checks that report observations, not conclusions; a check without its input is UNKNOWN.",
+   "rubrics": [
+    "enterprise-portal-decalogue"
+   ],
+   "status": "record",
+   "checked_at": "2026-12-02",
+   "checked_via": [
+    "https://pequ.dev/"
+   ],
+   "caveats": [
+    "Private whitepaper; Edzio credits it as the source of the method."
+   ]
+  },
+  {
+   "id": "nielsen-1994",
+   "practice": "Heuristic inspection with a small set of broad usability principles",
+   "source": {
+    "authors": "Nielsen J",
+    "year": 1994,
+    "title": "Enhancing the explanatory power of usability heuristics",
+    "venue": "CHI '94 Proceedings, ACM, 152–158",
+    "doi": "10.1145/191666.191729",
+    "url": "https://doi.org/10.1145/191666.191729"
+   },
+   "kind": "empirical",
+   "grade": "C",
+   "grade_reason": "One study: a factor analysis of 249 usability problems from 11 projects against seven published heuristic sets.",
+   "finding": "Derived a compact heuristic set that explains most of the problems in the database; the paper reports nine factors, later published as the ten heuristics.",
+   "rubrics": [
+    "enterprise-portal-decalogue"
+   ],
+   "status": "record",
+   "checked_at": "2026-12-02",
+   "checked_via": [
+    "https://dblp.uni-trier.de/rec/conf/chi/Nielsen94b.html"
+   ],
+   "caveats": [
+    "The paper reports nine heuristics; the familiar list of ten is NN/g's later framing."
+   ]
+  },
+  {
+   "id": "wcag-22",
+   "practice": "WCAG 2.2 AA: contrast, names and labels, zoom",
+   "source": {
+    "authors": "W3C",
+    "year": 2023,
+    "title": "Web Content Accessibility Guidelines (WCAG) 2.2",
+    "venue": "W3C Recommendation",
+    "url": "https://www.w3.org/TR/WCAG22/"
+   },
+   "kind": "normative",
+   "grade": "N",
+   "grade_reason": "The standard the EAA's harmonised standard (EN 301 549) points to.",
+   "finding": "1.4.3 contrast, 1.4.4 resize text, 1.3.1 and 4.1.2 names and roles.",
+   "status": "record",
+   "checked_at": "2026-12-05",
+   "checked_via": [
+    "https://www.w3.org/TR/WCAG22/"
+   ],
+   "rubrics": [
+    "enterprise-portal-decalogue"
+   ]
+  },
+  {
+   "id": "en-301-549-v321",
+   "practice": "Meet the harmonised European accessibility requirements for ICT products and services",
+   "source": {
+    "authors": "ETSI, CEN, CENELEC",
+    "year": 2021,
+    "title": "EN 301 549 V3.2.1 Accessibility requirements for ICT products and services",
+    "venue": "Harmonised European Standard",
+    "url": "https://www.etsi.org/deliver/etsi_en/301500_301599/301549/03.02.01_60/en_301549v030201p.pdf"
+   },
+   "kind": "normative",
+   "grade": "N",
+   "grade_reason": "A harmonised standard; its web clauses reference WCAG 2.1 AA.",
+   "finding": "The European standard for ICT accessibility; conformity with it gives a presumption of conformity under the Web Accessibility Directive.",
+   "status": "record",
+   "checked_at": "2026-12-04",
+   "checked_via": [
+    "https://www.etsi.org/deliver/etsi_en/301500_301599/301549/03.02.01_60/en_301549v030201p.pdf"
+   ],
+   "caveats": [
+    "The PDF was reached (HTTP 200); the summary is the standard's stated scope."
+   ],
+   "rubrics": []
+  },
+  {
+   "id": "eaa-2019",
+   "practice": "The European Accessibility Act: accessibility duties for listed products and services",
+   "source": {
+    "authors": "European Parliament and Council",
+    "year": 2019,
+    "title": "Directive (EU) 2019/882 on the accessibility requirements for products and services",
+    "venue": "Official Journal of the European Union L 151",
+    "doi": null,
+    "url": "https://eur-lex.europa.eu/eli/dir/2019/882/oj"
+   },
+   "kind": "normative",
+   "grade": "N",
+   "grade_reason": "EU law, applicable since 28 June 2025.",
+   "finding": "Listed products and services must be accessible; the harmonised standard EN 301 549 gives presumption of conformity.",
+   "rubrics": [],
+   "status": "secondary",
+   "checked_at": "2026-12-02",
+   "checked_via": [
+    "https://www.dwt.com/insights/2026/09/european-accessibility-act-ict-standards-update"
+   ],
+   "caveats": [
+    "Checked through secondary sources; read the Official Journal text before the offer cites it.",
+    "Whether patient apps of a medical device are in scope is debated; the report states it as a question, not a duty.",
+    "EN 301 549 V3.2.1 maps to WCAG 2.1 AA; V4.1.1 moves to WCAG 2.2 AA, and its citation in the Official Journal is unconfirmed."
+   ]
+  },
+  {
+   "id": "gartner-b2b-2018",
+   "practice": "B2B buying is committee-led and mostly done without suppliers",
+   "source": {
+    "authors": "Gartner",
+    "year": 2018,
+    "title": "The B2B buying journey",
+    "venue": "Gartner for Sales",
+    "doi": null,
+    "url": "https://www.gartner.com/en/sales/insights/b2b-buying-journey"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "An industry survey (750 buyers) without a published method.",
+   "finding": "Buyers of complex purchases spend about 17% of their buying time meeting suppliers; with three on a shortlist, each gets about 5%.",
+   "rubrics": [],
+   "status": "record",
+   "checked_at": "2026-12-02",
+   "checked_via": [
+    "https://www.gartner.com/en/sales/insights/b2b-buying-journey",
+    "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-sales-survey-finds-61-percent-of-b2b-buyers-prefer-a-rep-free-buying-experience"
+   ],
+   "caveats": [
+    "Dated 2018; a 2025 Gartner release (632 buyers) found 61% prefer a rep-free experience. Cite both with their years."
+   ]
+  },
+  {
+   "id": "hayes-krippendorff-2007",
+   "practice": "Agreement between coders reported as Krippendorff's α",
+   "source": {
+    "authors": "Hayes AF, Krippendorff K",
+    "year": 2007,
+    "title": "Answering the call for a standard reliability measure for coding data",
+    "venue": "Commun Methods Meas 1(1):77–89",
+    "doi": "10.1080/19312450709336664",
+    "url": "https://doi.org/10.1080/19312450709336664"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "A methods paper; the thresholds are conventions, not findings.",
+   "finding": "α handles any number of coders, missing ratings and any level of measurement; Krippendorff's convention is α ≥ .800 to rely on data and ≥ .667 for tentative conclusions.",
+   "rubrics": [],
+   "status": "secondary",
+   "checked_at": "2026-12-02",
+   "checked_via": [
+    "https://www.tandfonline.com/doi/10.1080/19312450709336664",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10173677/table/TAB1"
+   ],
+   "caveats": [
+    "Paper confirmed; the .800 and .667 thresholds were read in a secondary source, not in Krippendorff's text."
+   ]
+  },
+  {
+   "id": "gilardi-2023-llm-annotation",
+   "practice": "A language model can label text at scale, but its labels need a measured check against people",
+   "source": {
+    "authors": "Gilardi, F., Alizadeh, M., Kubli, M.",
+    "year": 2023,
+    "title": "ChatGPT outperforms crowd workers for text-annotation tasks",
+    "venue": "Proceedings of the National Academy of Sciences 120(30)",
+    "doi": "10.1073/pnas.2305016120",
+    "url": "https://doi.org/10.1073/pnas.2305016120"
+   },
+   "kind": "empirical",
+   "grade": "C",
+   "grade_reason": "A single comparison on four samples of tweets and news articles; another domain and an older model.",
+   "finding": "On 6,183 tweets and news articles, ChatGPT outperformed crowd workers on several annotation tasks, including relevance, stance, topics and frame detection.",
+   "status": "record",
+   "checked_at": "2026-12-11",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1073/pnas.2305016120"
+   ],
+   "caveats": [
+    "Different domain and model; used only to justify checking, not to assume accuracy."
+   ],
+   "rubrics": []
+  }
+ ]
+}

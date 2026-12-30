@@ -1,0 +1,457 @@
+{
+ "study": "euro",
+ "generated_at": "2026-12-01",
+ "note": "Detected on captured pages only; absence is not proof.",
+ "items": [
+  {
+   "id": "megamenu",
+   "name": {
+    "pl": "Menu wszystkich kategorii",
+    "en": "All-categories menu"
+   },
+   "presence": {
+    "euro": "present",
+    "mediaexpert": "present",
+    "xkom": "present",
+    "komputronik": "present",
+    "mediamarkt": "present",
+    "morele": "present"
+   },
+   "note": {
+    "pl": "Obecność na przechwyconych szablonach (strona główna, kategoria, produkt); brak = nie widziano."
+   }
+  },
+  {
+   "id": "search_suggest",
+   "name": {
+    "pl": "Podpowiedzi w wyszukiwarce",
+    "en": "Search suggestions"
+   },
+   "presence": {
+    "euro": "present",
+    "mediaexpert": "present",
+    "xkom": "present",
+    "komputronik": "absent",
+    "mediamarkt": "present",
+    "morele": "present"
+   },
+   "note": {
+    "pl": "Obecność na przechwyconych szablonach (strona główna, kategoria, produkt); brak = nie widziano."
+   }
+  },
+  {
+   "id": "filter_chips",
+   "name": {
+    "pl": "Wybrane filtry jako etykiety",
+    "en": "Applied-filter chips"
+   },
+   "presence": {
+    "euro": "present",
+    "mediaexpert": "present",
+    "xkom": "present",
+    "komputronik": "absent",
+    "mediamarkt": "absent",
+    "morele": "absent"
+   },
+   "note": {
+    "pl": "Obecność na przechwyconych szablonach (strona główna, kategoria, produkt); brak = nie widziano."
+   }
+  },
+  {
+   "id": "sort",
+   "name": {
+    "pl": "Sortowanie",
+    "en": "Sorting"
+   },
+   "presence": {
+    "euro": "present",
+    "mediaexpert": "present",
+    "xkom": "present",
+    "komputronik": "present",
+    "mediamarkt": "present",
+    "morele": "present"
+   },
+   "note": {
+    "pl": "Obecność na przechwyconych szablonach (strona główna, kategoria, produkt); brak = nie widziano."
+   }
+  },
+  {
+   "id": "compare",
+   "name": {
+    "pl": "Porównywarka",
+    "en": "Product comparison"
+   },
+   "presence": {
+    "euro": "present",
+    "mediaexpert": "present",
+    "xkom": "present",
+    "komputronik": "present",
+    "mediamarkt": "present",
+    "morele": "present"
+   },
+   "note": {
+    "pl": "Obecność na przechwyconych szablonach (strona główna, kategoria, produkt); brak = nie widziano."
+   }
+  },
+  {
+   "id": "load_more",
+   "name": {
+    "pl": "Pokaż więcej produktów",
+    "en": "Load more"
+   },
+   "presence": {
+    "euro": "present",
+    "mediaexpert": "absent",
+    "xkom": "absent",
+    "komputronik": "absent",
+    "mediamarkt": "absent",
+    "morele": "absent"
+   },
+   "note": {
+    "pl": "Obecność na przechwyconych szablonach (strona główna, kategoria, produkt); brak = nie widziano."
+   }
+  },
+  {
+   "id": "pagination",
+   "name": {
+    "pl": "Stronicowanie",
+    "en": "Pagination"
+   },
+   "presence": {
+    "euro": "absent",
+    "mediaexpert": "present",
+    "xkom": "present",
+    "komputronik": "present",
+    "mediamarkt": "absent",
+    "morele": "present"
+   },
+   "note": {
+    "pl": "Obecność na przechwyconych szablonach (strona główna, kategoria, produkt); brak = nie widziano."
+   }
+  },
+  {
+   "id": "tile_cart",
+   "name": {
+    "pl": "Do koszyka z listy",
+    "en": "Add to cart from the list"
+   },
+   "presence": {
+    "euro": "present",
+    "mediaexpert": "present",
+    "xkom": "present",
+    "komputronik": "present",
+    "mediamarkt": "present",
+    "morele": "present"
+   },
+   "note": {
+    "pl": "Obecność na przechwyconych szablonach (strona główna, kategoria, produkt); brak = nie widziano."
+   }
+  },
+  {
+   "id": "energy_label",
+   "name": {
+    "pl": "Etykieta energetyczna",
+    "en": "Energy label"
+   },
+   "presence": {
+    "euro": "present",
+    "mediaexpert": "present",
+    "xkom": "absent",
+    "komputronik": "absent",
+    "mediamarkt": "present",
+    "morele": "present"
+   },
+   "note": {
+    "pl": "Obecność na przechwyconych szablonach (strona główna, kategoria, produkt); brak = nie widziano."
+   }
+  },
+  {
+   "id": "installments",
+   "name": {
+    "pl": "Raty przy cenie",
+    "en": "Installments at the price"
+   },
+   "presence": {
+    "euro": "present",
+    "mediaexpert": "present",
+    "xkom": "present",
+    "komputronik": "present",
+    "mediamarkt": "present",
+    "morele": "absent"
+   },
+   "note": {
+    "pl": "Obecność na przechwyconych szablonach (strona główna, kategoria, produkt); brak = nie widziano."
+   }
+  },
+  {
+   "id": "omnibus",
+   "name": {
+    "pl": "Najniższa cena z 30 dni",
+    "en": "Lowest price in 30 days"
+   },
+   "presence": {
+    "euro": "present",
+    "mediaexpert": "present",
+    "xkom": "present",
+    "komputronik": "present",
+    "mediamarkt": "absent",
+    "morele": "present"
+   },
+   "note": {
+    "pl": "Obecność na przechwyconych szablonach (strona główna, kategoria, produkt); brak = nie widziano."
+   }
+  },
+  {
+   "id": "delivery_date",
+   "name": {
+    "pl": "Termin dostawy",
+    "en": "Delivery date promise"
+   },
+   "presence": {
+    "euro": "present",
+    "mediaexpert": "absent",
+    "xkom": "absent",
+    "komputronik": "absent",
+    "mediamarkt": "absent",
+    "morele": "absent"
+   },
+   "note": {
+    "pl": "Obecność na przechwyconych szablonach (strona główna, kategoria, produkt); brak = nie widziano."
+   }
+  },
+  {
+   "id": "store_stock",
+   "name": {
+    "pl": "Dostępność w sklepach",
+    "en": "In-store availability"
+   },
+   "presence": {
+    "euro": "present",
+    "mediaexpert": "absent",
+    "xkom": "absent",
+    "komputronik": "present",
+    "mediamarkt": "present",
+    "morele": "absent"
+   },
+   "note": {
+    "pl": "Obecność na przechwyconych szablonach (strona główna, kategoria, produkt); brak = nie widziano."
+   }
+  },
+  {
+   "id": "services_addon",
+   "name": {
+    "pl": "Usługi do produktu",
+    "en": "Service add-ons"
+   },
+   "presence": {
+    "euro": "present",
+    "mediaexpert": "present",
+    "xkom": "present",
+    "komputronik": "present",
+    "mediamarkt": "present",
+    "morele": "present"
+   },
+   "note": {
+    "pl": "Obecność na przechwyconych szablonach (strona główna, kategoria, produkt); brak = nie widziano."
+   }
+  },
+  {
+   "id": "qa",
+   "name": {
+    "pl": "Pytania i odpowiedzi",
+    "en": "Questions and answers"
+   },
+   "presence": {
+    "euro": "present",
+    "mediaexpert": "absent",
+    "xkom": "absent",
+    "komputronik": "absent",
+    "mediamarkt": "absent",
+    "morele": "present"
+   },
+   "note": {
+    "pl": "Obecność na przechwyconych szablonach (strona główna, kategoria, produkt); brak = nie widziano."
+   }
+  },
+  {
+   "id": "reviews",
+   "name": {
+    "pl": "Opinie klientów",
+    "en": "Customer reviews"
+   },
+   "presence": {
+    "euro": "present",
+    "mediaexpert": "present",
+    "xkom": "absent",
+    "komputronik": "present",
+    "mediamarkt": "present",
+    "morele": "absent"
+   },
+   "note": {
+    "pl": "Obecność na przechwyconych szablonach (strona główna, kategoria, produkt); brak = nie widziano."
+   }
+  },
+  {
+   "id": "spec_table",
+   "name": {
+    "pl": "Tabela parametrów",
+    "en": "Specification table"
+   },
+   "presence": {
+    "euro": "present",
+    "mediaexpert": "present",
+    "xkom": "absent",
+    "komputronik": "present",
+    "mediamarkt": "present",
+    "morele": "present"
+   },
+   "note": {
+    "pl": "Obecność na przechwyconych szablonach (strona główna, kategoria, produkt); brak = nie widziano."
+   }
+  },
+  {
+   "id": "product_sheet",
+   "name": {
+    "pl": "Karta informacyjna produktu",
+    "en": "Product information sheet"
+   },
+   "presence": {
+    "euro": "present",
+    "mediaexpert": "present",
+    "xkom": "absent",
+    "komputronik": "absent",
+    "mediamarkt": "absent",
+    "morele": "present"
+   },
+   "note": {
+    "pl": "Obecność na przechwyconych szablonach (strona główna, kategoria, produkt); brak = nie widziano."
+   }
+  },
+  {
+   "id": "tradein",
+   "name": {
+    "pl": "Odkup starego sprzętu",
+    "en": "Trade-in"
+   },
+   "presence": {
+    "euro": "present",
+    "mediaexpert": "present",
+    "xkom": "present",
+    "komputronik": "absent",
+    "mediamarkt": "absent",
+    "morele": "absent"
+   },
+   "note": {
+    "pl": "Obecność na przechwyconych szablonach (strona główna, kategoria, produkt); brak = nie widziano."
+   }
+  },
+  {
+   "id": "recycle",
+   "name": {
+    "pl": "Odbiór zużytego sprzętu",
+    "en": "Old-appliance pickup"
+   },
+   "presence": {
+    "euro": "present",
+    "mediaexpert": "present",
+    "xkom": "absent",
+    "komputronik": "absent",
+    "mediamarkt": "absent",
+    "morele": "present"
+   },
+   "note": {
+    "pl": "Obecność na przechwyconych szablonach (strona główna, kategoria, produkt); brak = nie widziano."
+   }
+  },
+  {
+   "id": "bnpl",
+   "name": {
+    "pl": "Płatność odroczona",
+    "en": "Buy now, pay later"
+   },
+   "presence": {
+    "euro": "present",
+    "mediaexpert": "present",
+    "xkom": "absent",
+    "komputronik": "absent",
+    "mediamarkt": "absent",
+    "morele": "present"
+   },
+   "note": {
+    "pl": "Obecność na przechwyconych szablonach (strona główna, kategoria, produkt); brak = nie widziano."
+   }
+  },
+  {
+   "id": "chat",
+   "name": {
+    "pl": "Czat lub asystent",
+    "en": "Chat or assistant"
+   },
+   "presence": {
+    "euro": "absent",
+    "mediaexpert": "absent",
+    "xkom": "absent",
+    "komputronik": "present",
+    "mediamarkt": "present",
+    "morele": "present"
+   },
+   "note": {
+    "pl": "Obecność na przechwyconych szablonach (strona główna, kategoria, produkt); brak = nie widziano."
+   }
+  },
+  {
+   "id": "app_banner",
+   "name": {
+    "pl": "Zachęta do aplikacji",
+    "en": "App prompt"
+   },
+   "presence": {
+    "euro": "absent",
+    "mediaexpert": "present",
+    "xkom": "present",
+    "komputronik": "present",
+    "mediamarkt": "present",
+    "morele": "present"
+   },
+   "note": {
+    "pl": "Obecność na przechwyconych szablonach (strona główna, kategoria, produkt); brak = nie widziano."
+   }
+  },
+  {
+   "id": "breadcrumb",
+   "name": {
+    "pl": "Ścieżka okruszków",
+    "en": "Breadcrumb"
+   },
+   "presence": {
+    "euro": "present",
+    "mediaexpert": "present",
+    "xkom": "present",
+    "komputronik": "absent",
+    "mediamarkt": "absent",
+    "morele": "present"
+   },
+   "note": {
+    "pl": "Obecność na przechwyconych szablonach (strona główna, kategoria, produkt); brak = nie widziano."
+   }
+  },
+  {
+   "id": "skip_link",
+   "name": {
+    "pl": "Link do treści",
+    "en": "Skip link"
+   },
+   "presence": {
+    "euro": "present",
+    "mediaexpert": "absent",
+    "xkom": "absent",
+    "komputronik": "absent",
+    "mediamarkt": "present",
+    "morele": "absent"
+   },
+   "note": {
+    "pl": "Obecność na przechwyconych szablonach (strona główna, kategoria, produkt); brak = nie widziano."
+   }
+  }
+ ]
+}

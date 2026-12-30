@@ -1,0 +1,204 @@
+{
+ "study": "zalando",
+ "generated_at": "2026-12-04T12:00:00Z",
+ "synthetic": true,
+ "label": "Synthetic journeys: one per merchant role, walked over the module map. Not observed behaviour.",
+ "journeys": [
+  {
+   "id": "small-brand",
+   "role": "A small Shopify brand",
+   "steps": [
+    {
+     "stage": "Join",
+     "module": "partner-portal",
+     "does": "applies to sell on Zalando",
+     "surface": "https://partner.zalando.com/",
+     "register": "B2B ZEOS",
+     "system": "partly ZDS (observed)",
+     "system_state": "observed"
+    },
+    {
+     "stage": "List",
+     "module": "zeos-one",
+     "does": "imports the catalogue",
+     "surface": "https://zeos.eu/zeos-one",
+     "register": "B2B ZEOS",
+     "system": "product UI: to verify",
+     "system_state": "to verify"
+    },
+    {
+     "stage": "Content",
+     "module": "content",
+     "does": "gets product images made",
+     "surface": "https://zeos.eu/",
+     "register": "B2B ZEOS",
+     "system": "product UI: to verify",
+     "system_state": "to verify"
+    },
+    {
+     "stage": "Sell",
+     "module": "multichannel",
+     "does": "goes live on the Fashion Store",
+     "surface": "https://zeos.eu/",
+     "register": "B2B ZEOS",
+     "system": "product UI: to verify",
+     "system_state": "to verify"
+    },
+    {
+     "stage": "Ship",
+     "module": "fulfilment",
+     "does": "sends stock to a ZEOS warehouse",
+     "surface": "https://zeos.eu/",
+     "register": "B2B ZEOS",
+     "system": "product UI: to verify",
+     "system_state": "to verify"
+    },
+    {
+     "stage": "Return",
+     "module": "returns",
+     "does": "has returns handled",
+     "surface": "https://zeos.eu/",
+     "register": "B2B ZEOS",
+     "system": "product UI: to verify",
+     "system_state": "to verify"
+    }
+   ]
+  },
+  {
+   "id": "mid-size-brand",
+   "role": "A mid-size brand already on Zalando",
+   "steps": [
+    {
+     "stage": "Plan",
+     "module": "replenishment",
+     "does": "reads demand forecasts",
+     "surface": "https://zeos.eu/",
+     "register": "B2B ZEOS",
+     "system": "product UI: to verify",
+     "system_state": "to verify"
+    },
+    {
+     "stage": "Stock",
+     "module": "fulfilment-for-zalando",
+     "does": "consolidates outbound",
+     "surface": "https://zeos.eu/",
+     "register": "B2B ZEOS",
+     "system": "product UI: to verify",
+     "system_state": "to verify"
+    },
+    {
+     "stage": "Expand",
+     "module": "multichannel",
+     "does": "adds Lounge and other channels",
+     "surface": "https://zeos.eu/",
+     "register": "B2B ZEOS",
+     "system": "product UI: to verify",
+     "system_state": "to verify"
+    },
+    {
+     "stage": "Run",
+     "module": "zeos-one",
+     "does": "manages orders and stock",
+     "surface": "https://zeos.eu/zeos-one",
+     "register": "B2B ZEOS",
+     "system": "product UI: to verify",
+     "system_state": "to verify"
+    },
+    {
+     "stage": "Return",
+     "module": "returns",
+     "does": "tracks reimbursements",
+     "surface": "https://zeos.eu/",
+     "register": "B2B ZEOS",
+     "system": "product UI: to verify",
+     "system_state": "to verify"
+    }
+   ]
+  },
+  {
+   "id": "enterprise-retailer",
+   "role": "An enterprise retailer (M&S, NEXT type)",
+   "steps": [
+    {
+     "stage": "Integrate",
+     "module": "zeos-one",
+     "does": "connects its systems through the Developer Portal",
+     "surface": "https://zeos.eu/zeos-one",
+     "register": "B2B ZEOS",
+     "system": "product UI: to verify",
+     "system_state": "to verify"
+    },
+    {
+     "stage": "Ship",
+     "module": "fulfilment",
+     "does": "uses ZEOS across markets",
+     "surface": "https://zeos.eu/",
+     "register": "B2B ZEOS",
+     "system": "product UI: to verify",
+     "system_state": "to verify"
+    },
+    {
+     "stage": "Sell",
+     "module": "multichannel",
+     "does": "sells on several marketplaces",
+     "surface": "https://zeos.eu/",
+     "register": "B2B ZEOS",
+     "system": "product UI: to verify",
+     "system_state": "to verify"
+    },
+    {
+     "stage": "Reach",
+     "module": "tradebyte",
+     "does": "syndicates to marketplaces beyond Zalando",
+     "surface": "tradebyte.com (not captured)",
+     "register": "ABOUT YOU / SCAYLE",
+     "system": "not known",
+     "system_state": "to verify"
+    },
+    {
+     "stage": "Return",
+     "module": "returns",
+     "does": "outsources returns",
+     "surface": "https://zeos.eu/",
+     "register": "B2B ZEOS",
+     "system": "product UI: to verify",
+     "system_state": "to verify"
+    }
+   ]
+  },
+  {
+   "id": "marketplace",
+   "role": "A marketplace (TikTok Shop type)",
+   "steps": [
+    {
+     "stage": "Connect",
+     "module": "multichannel",
+     "does": "becomes a channel for ZEOS merchants",
+     "surface": "https://zeos.eu/",
+     "register": "B2B ZEOS",
+     "system": "product UI: to verify",
+     "system_state": "to verify"
+    },
+    {
+     "stage": "Fulfil",
+     "module": "fulfilment",
+     "does": "relies on ZEOS to ship its sellers' orders",
+     "surface": "https://zeos.eu/",
+     "register": "B2B ZEOS",
+     "system": "product UI: to verify",
+     "system_state": "to verify"
+    },
+    {
+     "stage": "Return",
+     "module": "returns",
+     "does": "relies on ZEOS for returns",
+     "surface": "https://zeos.eu/",
+     "register": "B2B ZEOS",
+     "system": "product UI: to verify",
+     "system_state": "to verify"
+    }
+   ]
+  }
+ ],
+ "mermaid": "flowchart TB\n  subgraph small_brand[\"A small Shopify brand\"]\n    direction LR\n    small_brand_0[\"Join: Partner portal\"] --> small_brand_1[\"List: ZEOS One (merchant portal)\"] --> small_brand_2[\"Content: ZEOS Content Services (generative AI)\"] --> small_brand_3[\"Sell: Multichannel sales\"] --> small_brand_4[\"Ship: ZEOS Fulfilment\"] --> small_brand_5[\"Return: ZEOS Returns\"]\n  end\n  subgraph mid_size_brand[\"A mid-size brand already on Zalando\"]\n    direction LR\n    mid_size_brand_0[\"Plan: Replenishment Engine\"] --> mid_size_brand_1[\"Stock: Fulfilment for Zalando\"] --> mid_size_brand_2[\"Expand: Multichannel sales\"] --> mid_size_brand_3[\"Run: ZEOS One (merchant portal)\"] --> mid_size_brand_4[\"Return: ZEOS Returns\"]\n  end\n  subgraph enterprise_retailer[\"An enterprise retailer (M&S, NEXT type)\"]\n    direction LR\n    enterprise_retailer_0[\"Integrate: ZEOS One (merchant portal)\"] --> enterprise_retailer_1[\"Ship: ZEOS Fulfilment\"] --> enterprise_retailer_2[\"Sell: Multichannel sales\"] --> enterprise_retailer_3[\"Reach: Tradebyte (TB.360)\"] --> enterprise_retailer_4[\"Return: ZEOS Returns\"]\n  end\n  subgraph marketplace[\"A marketplace (TikTok Shop type)\"]\n    direction LR\n    marketplace_0[\"Connect: Multichannel sales\"] --> marketplace_1[\"Fulfil: ZEOS Fulfilment\"] --> marketplace_2[\"Return: ZEOS Returns\"]\n  end\n  small_brand ~~~ mid_size_brand ~~~ enterprise_retailer ~~~ marketplace"
+}

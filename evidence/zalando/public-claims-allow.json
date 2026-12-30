@@ -1,0 +1,23 @@
+{
+ "study": "zalando",
+ "note": "Approved by the owner on 6 December 2026 (BRO-239, pequdev/edzio#1). Each quote is verbatim from the public PDF and states the value; 'text' is a plain label where the quote is a table row or doesn't stand alone. The export re-checks every quote. The owner approved 1 more claim on 30 December 2026 (BRO-351): kiveda.",
+ "publication": {
+  "url": "https://pequ.dev/publications/zalando-design-systems/",
+  "pdf": "design-systems-at-scale-benchmark.pdf"
+ },
+ "reviewed": {
+  "by": "owner",
+  "at": "2026-12-30"
+ },
+ "items": [
+  {
+   "id": "lit-n",
+   "quote": "Next to them sits a register of 23 sources from research, standards and practice, each graded."
+  },
+  {
+   "id": "kiveda",
+   "quote": "1.2 million configurations from a handful of master models.",
+   "text": "Kiveda ran a 3D kitchen configurator in the browser on WebGL in 2013, with 1.2 million configurations from a handful of master models."
+  }
+ ]
+}

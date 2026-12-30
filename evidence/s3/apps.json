@@ -1,0 +1,264 @@
+{
+ "study": "s3",
+ "generated_at": "2026-12-02",
+ "captured_at": "2026-12-02T13:09:37+00:00",
+ "country": "gb",
+ "note": "Public store listings only: no account, no install, no review feed (robots.txt). Ratings are the stores' own.",
+ "items": [
+  {
+   "id": "nightbalance",
+   "name": "Philips NightBalance",
+   "group": "s3-built",
+   "built_by": "S3 Connected Health for Philips (case study: /case-study-nightbalance-lunoa)",
+   "condition": "positional obstructive sleep apnoea",
+   "origin": "extracted",
+   "apple": {
+    "id": 1475489612,
+    "seller": "Philips Electronics North America Corporation",
+    "rating": null,
+    "rating_count": 0,
+    "version": "1.324.441",
+    "last_update": "2021-10-19",
+    "first_release": "2019-09-06",
+    "min_os": "10.0",
+    "size_mb": 32.1,
+    "languages": 11,
+    "genre": "Medical",
+    "content_rating": "17+",
+    "price": 0.0,
+    "cadence": {
+     "releases": 4,
+     "median_days": 286,
+     "first": "2019-09-06",
+     "last": "2021-10-19",
+     "window": "the version history the listing page shows (up to 25 releases)"
+    },
+    "privacy_labels": [
+     "Data Linked to You"
+    ],
+    "screenshots": 4,
+    "url": "https://apps.apple.com/gb/app/philips-nightbalance/id1475489612"
+   },
+   "play": {
+    "package": "com.philips.src.nightbalance",
+    "downloads": "10k+",
+    "rating": 3.0,
+    "reviews": "5",
+    "updated": "2 Dec 2024",
+    "data_safety": [
+     "No data shared with third parties",
+     "This app may collect these data types",
+     "Data is encrypted in transit",
+     "You can request that data be deleted"
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.philips.src.nightbalance"
+   },
+   "reviews": {
+    "seen": 0,
+    "source": "reviews shown on the Play listing page, masked; App Store pages showed none",
+    "topics": {
+     "missing": "0 reviews visible, fewer than 30: no topic distribution"
+    }
+   },
+   "flags": [
+    "no App Store rating in GB",
+    "iOS app last updated 2021-10-19"
+   ]
+  },
+  {
+   "id": "medisafe",
+   "name": "Medisafe Pill Reminder",
+   "group": "competitor",
+   "built_by": "Medisafe",
+   "condition": "medication adherence, many conditions",
+   "origin": "extracted",
+   "apple": {
+    "id": 573916946,
+    "seller": "MediSafe Inc.",
+    "rating": 4.64,
+    "rating_count": 13483,
+    "version": "9.53.0",
+    "last_update": "2026-11-29",
+    "first_release": "2012-11-08",
+    "min_os": "17.0",
+    "size_mb": 190.8,
+    "languages": 16,
+    "genre": "Medical",
+    "content_rating": "17+",
+    "price": 0.0,
+    "cadence": {
+     "releases": 25,
+     "median_days": 19.5,
+     "first": "2025-05-04",
+     "last": "2026-11-29",
+     "window": "the version history the listing page shows (up to 25 releases)"
+    },
+    "privacy_labels": [
+     "Data Not Linked to You"
+    ],
+    "screenshots": 7,
+    "url": "https://apps.apple.com/gb/app/medisafe-pill-reminder/id573916946"
+   },
+   "play": {
+    "package": "com.medisafe.android.client",
+    "downloads": "5m+",
+    "rating": 2.5,
+    "reviews": "250k",
+    "updated": "26 Nov 2026",
+    "data_safety": [
+     "No data shared with third parties",
+     "This app may collect these data types",
+     "Data is encrypted in transit",
+     "You can request that data be deleted"
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.medisafe.android.client"
+   },
+   "reviews": {
+    "seen": 3,
+    "source": "reviews shown on the Play listing page, masked; App Store pages showed none",
+    "topics": {
+     "missing": "3 reviews visible, fewer than 30: no topic distribution"
+    },
+    "anecdotes": {
+     "pricing": 2,
+     "reminders": 1,
+     "support": 1
+    }
+   },
+   "flags": []
+  },
+  {
+   "id": "mysugr",
+   "name": "mySugr - Diabetes Tracker Log",
+   "group": "benchmark",
+   "built_by": "mySugr GmbH (Roche)",
+   "condition": "diabetes",
+   "origin": "extracted",
+   "apple": {
+    "id": 516509211,
+    "seller": "mySugr GmbH",
+    "rating": 4.67,
+    "rating_count": 4712,
+    "version": "3.152.0",
+    "last_update": "2026-11-29",
+    "first_release": "2012-08-07",
+    "min_os": "26.2",
+    "size_mb": 395.2,
+    "languages": 32,
+    "genre": "Medical",
+    "content_rating": "17+",
+    "price": 0.0,
+    "cadence": {
+     "releases": 25,
+     "median_days": 12.5,
+     "first": "2025-11-27",
+     "last": "2026-11-29",
+     "window": "the version history the listing page shows (up to 25 releases)"
+    },
+    "privacy_labels": [
+     "Data Linked to You"
+    ],
+    "screenshots": 6,
+    "url": "https://apps.apple.com/gb/app/mysugr-diabetes-tracker-log/id516509211"
+   },
+   "play": {
+    "package": "com.mysugr.android.companion",
+    "downloads": "5m+",
+    "rating": 4.3,
+    "reviews": "145k",
+    "updated": "20 Nov 2026",
+    "data_safety": [
+     "This app may share these data types with third parties",
+     "This app may collect these data types",
+     "Data is encrypted in transit",
+     "You can request that data be deleted"
+    ],
+    "url": "https://play.google.com/store/apps/details?id=com.mysugr.android.companion"
+   },
+   "reviews": {
+    "seen": 3,
+    "source": "reviews shown on the Play listing page, masked; App Store pages showed none",
+    "topics": {
+     "missing": "3 reviews visible, fewer than 30: no topic distribution"
+    },
+    "anecdotes": {
+     "connectivity": 2,
+     "reminders": 1,
+     "missing features": 1,
+     "reliability": 1,
+     "support": 2
+    }
+   },
+   "flags": []
+  },
+  {
+   "id": "huma-care",
+   "name": "Huma Care",
+   "group": "competitor",
+   "built_by": "Huma Therapeutics",
+   "condition": "remote monitoring between appointments",
+   "origin": "extracted",
+   "apple": {
+    "id": 6504637169,
+    "seller": "Huma Therapeutics Ltd",
+    "rating": null,
+    "rating_count": 0,
+    "version": "1.7.3",
+    "last_update": "2026-11-23",
+    "first_release": "2024-07-12",
+    "min_os": "16.0",
+    "size_mb": 358.0,
+    "languages": 11,
+    "genre": "Health & Fitness",
+    "content_rating": "17+",
+    "price": 0.0,
+    "cadence": {
+     "releases": 24,
+     "median_days": 22,
+     "first": "2024-07-12",
+     "last": "2026-11-23",
+     "window": "the version history the listing page shows (up to 25 releases)"
+    },
+    "privacy_labels": [
+     "Data Linked to You",
+     "Data Not Linked to You"
+    ],
+    "screenshots": 7,
+    "url": "https://apps.apple.com/gb/app/huma-care/id6504637169"
+   },
+   "play": {
+    "missing": "no Google Play listing"
+   },
+   "reviews": {
+    "seen": 0,
+    "source": "reviews shown on the Play listing page, masked; App Store pages showed none",
+    "topics": {
+     "missing": "0 reviews visible, fewer than 30: no topic distribution"
+    }
+   },
+   "flags": [
+    "no App Store rating in GB"
+   ]
+  }
+ ],
+ "voids": [
+  {
+   "id": "tracksma",
+   "name": "TrackSMA",
+   "built_by": "S3 Connected Health for Biogen",
+   "why": "clinician tool deployed in APAC programmes; no public store listing found"
+  },
+  {
+   "id": "msdialog",
+   "name": "MSdialog",
+   "built_by": "S3 Connected Health for Merck",
+   "why": "2014 web and mobile programme; no current public listing found"
+  },
+  {
+   "id": "aptar",
+   "name": "Aptar Digital Health patient app",
+   "built_by": "Aptar Digital Health",
+   "why": "no public patient app found under Aptar's name"
+  }
+ ]
+}

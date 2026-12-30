@@ -1,0 +1,4670 @@
+{
+ "study": "s3",
+ "generated_at": "2026-12-02",
+ "note": "Votes per lens (casper, melchior, balthasar) from one in-session model: their agreement is not independence, so α is not a reliability figure (§ 3.4). Each item's note says what it was scored on.",
+ "items": [
+  {
+   "target": "s3",
+   "rubric": "vendor-decalogue",
+   "origin": "observed",
+   "note": "Computed checks on the captured pages: the lenses agree by construction.",
+   "evidence": [
+    "ia.json",
+    "consistency.json",
+    "stylometry.json",
+    "tmp/out/research/s3/chrome/tracking.json"
+   ],
+   "result": {
+    "rubric": "vendor-decalogue",
+    "items": {
+     "V1": {
+      "consensus": "FAIL",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "FAIL",
+       "melchior": "FAIL",
+       "balthasar": "FAIL"
+      },
+      "evidence": "1 minimal inconsistent set(s)"
+     },
+     "V2": {
+      "consensus": "UNKNOWN",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "UNKNOWN",
+       "melchior": "UNKNOWN",
+       "balthasar": "UNKNOWN"
+      },
+      "evidence": "the page names no body or number; registers not searched (not found is not false)"
+     },
+     "V3": {
+      "consensus": "FAIL",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "FAIL",
+       "melchior": "FAIL",
+       "balthasar": "FAIL"
+      },
+      "evidence": "no measured outcome against 2.53 unmeasured per 1,000 words"
+     },
+     "V4": {
+      "consensus": "UNKNOWN",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "UNKNOWN",
+       "melchior": "UNKNOWN",
+       "balthasar": "UNKNOWN"
+      },
+      "evidence": "white papers sit behind forms; no form is sent, so their PDFs were not read"
+     },
+     "V5": {
+      "consensus": "PASS",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "PASS",
+       "melchior": "PASS",
+       "balthasar": "PASS"
+      },
+      "evidence": "no analytics cookie before consent on 2 page(s); scripts requested: Google Tag Manager, HubSpot, HubSpot analytics, HubSpot cookie banner, HubSpot forms; banner seen: False"
+     },
+     "V6": {
+      "consensus": "FAIL",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "FAIL",
+       "melchior": "FAIL",
+       "balthasar": "FAIL"
+      },
+      "evidence": "no link to an accessibility statement on any of 18 pages"
+     },
+     "V7": {
+      "consensus": "FAIL",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "FAIL",
+       "melchior": "FAIL",
+       "balthasar": "FAIL"
+      },
+      "evidence": "paths: pharma yes, medtech yes, partner no, press no, candidate yes"
+     },
+     "V8": {
+      "consensus": "FAIL",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "FAIL",
+       "melchior": "FAIL",
+       "balthasar": "FAIL"
+      },
+      "evidence": "no publication date on the 2 page(s) read"
+     },
+     "V9": {
+      "consensus": "FAIL",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "FAIL",
+       "melchior": "FAIL",
+       "balthasar": "FAIL"
+      },
+      "evidence": "called a medical device with no class or intended purpose"
+     }
+    },
+    "aggregate": {
+     "PASS": 1,
+     "FAIL": 6,
+     "UNKNOWN": 2
+    },
+    "alpha": 1.0
+   }
+  },
+  {
+   "target": "nightbalance",
+   "rubric": "mars",
+   "origin": "inferred",
+   "result": {
+    "rubric": "mars",
+    "items": {
+     "M1": {
+      "consensus": 1.0,
+      "eii": {
+       "value": 0.2357,
+       "components": {
+        "d": 0.2357,
+        "j": 0.1847
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 2
+      }
+     },
+     "M2": {
+      "consensus": 2.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 2,
+       "melchior": 2,
+       "balthasar": 2
+      }
+     },
+     "M3": {
+      "consensus": 1.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "M4": {
+      "consensus": 2.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 2,
+       "melchior": 2,
+       "balthasar": 2
+      }
+     },
+     "M5": {
+      "consensus": 4.0,
+      "eii": {
+       "value": 0.2357,
+       "components": {
+        "d": 0.2357,
+        "j": 0.201
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 4,
+       "melchior": 4,
+       "balthasar": 3
+      }
+     },
+     "M6": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "M7": {
+      "consensus": 4.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 4,
+       "melchior": 4,
+       "balthasar": 4
+      }
+     },
+     "M8": {
+      "consensus": 4.0,
+      "eii": {
+       "value": 0.2357,
+       "components": {
+        "d": 0.2357,
+        "j": 0.201
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 4,
+       "melchior": 3,
+       "balthasar": 4
+      }
+     },
+     "M9": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "M10": {
+      "consensus": 4.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 4,
+       "melchior": 4,
+       "balthasar": 4
+      }
+     },
+     "M11": {
+      "consensus": 3.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 3,
+       "melchior": 3,
+       "balthasar": 3
+      }
+     },
+     "M12": {
+      "consensus": 3.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 3,
+       "melchior": 3,
+       "balthasar": 3
+      }
+     },
+     "M13": {
+      "consensus": 3.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 3,
+       "melchior": 3,
+       "balthasar": 3
+      }
+     },
+     "M14": {
+      "consensus": 2.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 2,
+       "melchior": 2,
+       "balthasar": 2
+      },
+      "evidence": "the week view shows averages but no target: what a good supine % or usage is stays unsaid"
+     },
+     "M15": {
+      "consensus": 2.0,
+      "eii": {
+       "value": 0.2357,
+       "components": {
+        "d": 0.2357,
+        "j": 0.201
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 2,
+       "melchior": 2,
+       "balthasar": 3
+      },
+      "evidence": "'Responses 86 %' carries no explanation on the screen"
+     },
+     "M16": {
+      "consensus": 2.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 2,
+       "melchior": 2,
+       "balthasar": 2
+      }
+     },
+     "M17": {
+      "consensus": 3.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 3,
+       "melchior": 3,
+       "balthasar": 3
+      }
+     },
+     "M18": {
+      "consensus": 4.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 4,
+       "melchior": 4,
+       "balthasar": 4
+      }
+     },
+     "M19": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "M20": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "M21": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "M22": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "M23": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     }
+    },
+    "aggregate": {
+     "sections": {
+      "A": 2.0,
+      "B": 4.0,
+      "C": 3.333,
+      "D": 2.667
+     },
+     "quality": 3.0,
+     "sections_missing": []
+    },
+    "alpha": 0.917
+   },
+   "note": "Rated on the public store listing and screenshots only; items not rated are null.",
+   "evidence": [
+    "tmp/out/research/s3/apps/nightbalance/",
+    "studies/s3/app-ratings.yaml"
+   ]
+  },
+  {
+   "target": "nightbalance",
+   "rubric": "zhang",
+   "origin": "inferred",
+   "result": {
+    "rubric": "zhang",
+    "items": {
+     "Z1": {
+      "consensus": 0.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 0,
+       "melchior": 0,
+       "balthasar": 0
+      }
+     },
+     "Z2": {
+      "consensus": 2.0,
+      "eii": {
+       "value": 0.2357,
+       "components": {
+        "d": 0.2357,
+        "j": 0.201
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 2,
+       "melchior": 1,
+       "balthasar": 2
+      },
+      "evidence": "pairing shows a spinner with no progress, timeout or failure state; sample data is dated May 2018"
+     },
+     "Z3": {
+      "consensus": 2.0,
+      "eii": {
+       "value": 0.2357,
+       "components": {
+        "d": 0.2357,
+        "j": 0.201
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 2,
+       "melchior": 2,
+       "balthasar": 1
+      }
+     },
+     "Z4": {
+      "consensus": 0.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 0,
+       "melchior": 0,
+       "balthasar": 0
+      }
+     },
+     "Z5": {
+      "consensus": 1.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "Z6": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "Z7": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "Z8": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "Z9": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "Z10": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "Z11": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "Z12": {
+      "consensus": 2.0,
+      "eii": {
+       "value": 0.2357,
+       "components": {
+        "d": 0.2357,
+        "j": 0.201
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 2,
+       "melchior": 3,
+       "balthasar": 2
+      },
+      "evidence": "Supine and Responses are clinical words for a patient screen"
+     },
+     "Z13": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "Z14": {
+      "consensus": 0.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 0,
+       "melchior": 0,
+       "balthasar": 0
+      }
+     }
+    },
+    "aggregate": 2.0,
+    "alpha": 0.8985
+   },
+   "note": "Rated on the public store listing and screenshots only; items not rated are null.",
+   "evidence": [
+    "tmp/out/research/s3/apps/nightbalance/",
+    "studies/s3/app-ratings.yaml"
+   ]
+  },
+  {
+   "target": "nightbalance",
+   "rubric": "design-decalogue",
+   "origin": "inferred",
+   "result": {
+    "rubric": "design-decalogue",
+    "items": {
+     "D1": {
+      "consensus": "UNKNOWN",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "UNKNOWN",
+       "melchior": "UNKNOWN",
+       "balthasar": "UNKNOWN"
+      }
+     },
+     "D2": {
+      "consensus": "UNKNOWN",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "UNKNOWN",
+       "melchior": "UNKNOWN",
+       "balthasar": "UNKNOWN"
+      }
+     },
+     "D3": {
+      "consensus": "UNKNOWN",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "UNKNOWN",
+       "melchior": "UNKNOWN",
+       "balthasar": "UNKNOWN"
+      }
+     },
+     "D4": {
+      "consensus": "PASS",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "PASS",
+       "melchior": "PASS",
+       "balthasar": "PASS"
+      },
+      "evidence": "pairing to the sensor is its own screen, an explicit state"
+     },
+     "D5": {
+      "consensus": "UNKNOWN",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "UNKNOWN",
+       "melchior": "UNKNOWN",
+       "balthasar": "UNKNOWN"
+      }
+     },
+     "D6": {
+      "consensus": "UNKNOWN",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "UNKNOWN",
+       "melchior": "UNKNOWN",
+       "balthasar": "UNKNOWN"
+      }
+     },
+     "D7": {
+      "consensus": "UNKNOWN",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "UNKNOWN",
+       "melchior": "UNKNOWN",
+       "balthasar": "UNKNOWN"
+      }
+     },
+     "D8": {
+      "consensus": "FAIL",
+      "eii": {
+       "value": 0.9183,
+       "components": {
+        "h": 0.9183,
+        "a": 0.3333,
+        "j": 0.5794
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "UNKNOWN",
+       "melchior": "FAIL",
+       "balthasar": "UNKNOWN"
+      },
+      "evidence": "melchior: the listing links no IFU and the iOS app was last updated on 2021-10-19; the others: the UI itself was not seen"
+     },
+     "D9": {
+      "consensus": "UNKNOWN",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "UNKNOWN",
+       "melchior": "UNKNOWN",
+       "balthasar": "UNKNOWN"
+      }
+     },
+     "D10": {
+      "consensus": "UNKNOWN",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "UNKNOWN",
+       "melchior": "UNKNOWN",
+       "balthasar": "UNKNOWN"
+      }
+     }
+    },
+    "aggregate": {
+     "PASS": 1,
+     "FAIL": 1,
+     "UNKNOWN": 8
+    },
+    "alpha": 0.729
+   },
+   "note": "Rated on the public store listing and screenshots only; items not rated are null.",
+   "evidence": [
+    "tmp/out/research/s3/apps/nightbalance/",
+    "studies/s3/app-ratings.yaml"
+   ]
+  },
+  {
+   "target": "nightbalance",
+   "rubric": "bct",
+   "origin": "inferred",
+   "result": {
+    "rubric": "bct",
+    "items": {
+     "BCT1.1": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "BCT1.2": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "BCT1.4": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "BCT1.5": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "BCT2.2": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "BCT2.3": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "BCT2.4": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "BCT3.1": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "BCT3.2": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "BCT4.1": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "BCT5.1": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "BCT6.1": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "BCT7.1": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "BCT8.3": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "BCT10.4": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "BCT12.5": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "BCT15.1": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     }
+    },
+    "aggregate": 4,
+    "alpha": 1.0
+   },
+   "note": "Rated on the public store listing and screenshots only; items not rated are null.",
+   "evidence": [
+    "tmp/out/research/s3/apps/nightbalance/",
+    "studies/s3/app-ratings.yaml"
+   ]
+  },
+  {
+   "target": "nightbalance",
+   "rubric": "psd",
+   "origin": "inferred",
+   "result": {
+    "rubric": "psd",
+    "items": {
+     "P1": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "P2": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P3": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P4": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P5": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "P6": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P7": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P8": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P9": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P10": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P11": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P12": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P13": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P14": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P15": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P16": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P17": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "P18": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P19": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "P20": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P21": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P22": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P23": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P24": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P25": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P26": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P27": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P28": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     }
+    },
+    "aggregate": {
+     "primary": 2,
+     "credibility": 2
+    },
+    "alpha": 1.0
+   },
+   "note": "Rated on the public store listing and screenshots only; items not rated are null.",
+   "evidence": [
+    "tmp/out/research/s3/apps/nightbalance/",
+    "studies/s3/app-ratings.yaml"
+   ]
+  },
+  {
+   "target": "medisafe",
+   "rubric": "mars",
+   "origin": "inferred",
+   "result": {
+    "rubric": "mars",
+    "items": {
+     "M1": {
+      "consensus": 3.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 3,
+       "melchior": 3,
+       "balthasar": 3
+      }
+     },
+     "M2": {
+      "consensus": 4.0,
+      "eii": {
+       "value": 0.2357,
+       "components": {
+        "d": 0.2357,
+        "j": 0.201
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 4,
+       "melchior": 3,
+       "balthasar": 4
+      }
+     },
+     "M3": {
+      "consensus": 4.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 4,
+       "melchior": 4,
+       "balthasar": 4
+      }
+     },
+     "M4": {
+      "consensus": 4.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 4,
+       "melchior": 4,
+       "balthasar": 4
+      }
+     },
+     "M5": {
+      "consensus": 4.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 4,
+       "melchior": 4,
+       "balthasar": 4
+      }
+     },
+     "M6": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "M7": {
+      "consensus": 4.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 4,
+       "melchior": 4,
+       "balthasar": 4
+      }
+     },
+     "M8": {
+      "consensus": 4.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 4,
+       "melchior": 4,
+       "balthasar": 4
+      }
+     },
+     "M9": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "M10": {
+      "consensus": 4.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 4,
+       "melchior": 4,
+       "balthasar": 4
+      }
+     },
+     "M11": {
+      "consensus": 3.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 3,
+       "melchior": 3,
+       "balthasar": 3
+      },
+      "evidence": "store screens show an iPhone 8 frame and dates from 2019"
+     },
+     "M12": {
+      "consensus": 3.0,
+      "eii": {
+       "value": 0.2357,
+       "components": {
+        "d": 0.2357,
+        "j": 0.201
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 3,
+       "melchior": 4,
+       "balthasar": 3
+      }
+     },
+     "M13": {
+      "consensus": 3.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 3,
+       "melchior": 3,
+       "balthasar": 3
+      }
+     },
+     "M14": {
+      "consensus": 4.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 4,
+       "melchior": 4,
+       "balthasar": 4
+      }
+     },
+     "M15": {
+      "consensus": 3.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 3,
+       "melchior": 3,
+       "balthasar": 3
+      }
+     },
+     "M16": {
+      "consensus": 4.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 4,
+       "melchior": 4,
+       "balthasar": 4
+      }
+     },
+     "M17": {
+      "consensus": 4.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 4,
+       "melchior": 4,
+       "balthasar": 4
+      }
+     },
+     "M18": {
+      "consensus": 3.0,
+      "eii": {
+       "value": 0.2357,
+       "components": {
+        "d": 0.2357,
+        "j": 0.201
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 3,
+       "melchior": 2,
+       "balthasar": 3
+      },
+      "evidence": "superlatives ('#1 by pharmacists', 'the best pill tracker') and celebrity reminder voices; Play rating 2.5 after the move to a subscription"
+     },
+     "M19": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "M20": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "M21": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "M22": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "M23": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     }
+    },
+    "aggregate": {
+     "sections": {
+      "A": 3.8,
+      "B": 4.0,
+      "C": 3.333,
+      "D": 3.5
+     },
+     "quality": 3.658,
+     "sections_missing": []
+    },
+    "alpha": 0.823
+   },
+   "note": "Rated on the public store listing and screenshots only; items not rated are null.",
+   "evidence": [
+    "tmp/out/research/s3/apps/medisafe/",
+    "studies/s3/app-ratings.yaml"
+   ]
+  },
+  {
+   "target": "medisafe",
+   "rubric": "zhang",
+   "origin": "inferred",
+   "result": {
+    "rubric": "zhang",
+    "items": {
+     "Z1": {
+      "consensus": 1.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "Z2": {
+      "consensus": 0.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 0,
+       "melchior": 0,
+       "balthasar": 0
+      }
+     },
+     "Z3": {
+      "consensus": 0.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 0,
+       "melchior": 0,
+       "balthasar": 0
+      }
+     },
+     "Z4": {
+      "consensus": 1.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "Z5": {
+      "consensus": 0.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 0,
+       "melchior": 0,
+       "balthasar": 0
+      }
+     },
+     "Z6": {
+      "consensus": 0.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 0,
+       "melchior": 0,
+       "balthasar": 0
+      }
+     },
+     "Z7": {
+      "consensus": 0.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 0,
+       "melchior": 0,
+       "balthasar": 0
+      }
+     },
+     "Z8": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "Z9": {
+      "consensus": 1.0,
+      "eii": {
+       "value": 0.2357,
+       "components": {
+        "d": 0.2357,
+        "j": 0.201
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 2,
+       "balthasar": 1
+      },
+      "evidence": "Take is one tap next to Skip; an undo or a double-dose guard is not shown"
+     },
+     "Z10": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "Z11": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "Z12": {
+      "consensus": 0.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 0,
+       "melchior": 0,
+       "balthasar": 0
+      }
+     },
+     "Z13": {
+      "consensus": 0.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 0,
+       "melchior": 0,
+       "balthasar": 0
+      }
+     },
+     "Z14": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     }
+    },
+    "aggregate": 1.0,
+    "alpha": 0.9864
+   },
+   "note": "Rated on the public store listing and screenshots only; items not rated are null.",
+   "evidence": [
+    "tmp/out/research/s3/apps/medisafe/",
+    "studies/s3/app-ratings.yaml"
+   ]
+  },
+  {
+   "target": "medisafe",
+   "rubric": "design-decalogue",
+   "origin": "inferred",
+   "result": {
+    "rubric": "design-decalogue",
+    "items": {
+     "D1": {
+      "consensus": "UNKNOWN",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "UNKNOWN",
+       "melchior": "UNKNOWN",
+       "balthasar": "UNKNOWN"
+      }
+     },
+     "D2": {
+      "consensus": "UNKNOWN",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "UNKNOWN",
+       "melchior": "UNKNOWN",
+       "balthasar": "UNKNOWN"
+      }
+     },
+     "D3": {
+      "consensus": "UNKNOWN",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "UNKNOWN",
+       "melchior": "UNKNOWN",
+       "balthasar": "UNKNOWN"
+      }
+     },
+     "D4": {
+      "consensus": "UNKNOWN",
+      "eii": {
+       "value": 0.9183,
+       "components": {
+        "h": 0.9183,
+        "a": 0.3333,
+        "j": 0.5794
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "PASS",
+       "melchior": "UNKNOWN",
+       "balthasar": "PASS"
+      },
+      "evidence": "a caregiver ('Medfriend') is invited as a separate role; one account can also hold a whole family's pillboxes"
+     },
+     "D5": {
+      "consensus": "UNKNOWN",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "UNKNOWN",
+       "melchior": "UNKNOWN",
+       "balthasar": "UNKNOWN"
+      }
+     },
+     "D6": {
+      "consensus": "UNKNOWN",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "UNKNOWN",
+       "melchior": "UNKNOWN",
+       "balthasar": "UNKNOWN"
+      }
+     },
+     "D7": {
+      "consensus": "UNKNOWN",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "UNKNOWN",
+       "melchior": "UNKNOWN",
+       "balthasar": "UNKNOWN"
+      }
+     },
+     "D8": {
+      "consensus": "UNKNOWN",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "UNKNOWN",
+       "melchior": "UNKNOWN",
+       "balthasar": "UNKNOWN"
+      }
+     },
+     "D9": {
+      "consensus": "FAIL",
+      "eii": {
+       "value": 0.9183,
+       "components": {
+        "h": 0.9183,
+        "a": 0.3333,
+        "j": 0.5794
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "UNKNOWN",
+       "melchior": "FAIL",
+       "balthasar": "UNKNOWN"
+      },
+      "evidence": "melchior: a missed dose is sent to a friend by text, email or call, health data leaving the app; the consent step is not shown"
+     },
+     "D10": {
+      "consensus": "UNKNOWN",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "UNKNOWN",
+       "melchior": "UNKNOWN",
+       "balthasar": "UNKNOWN"
+      }
+     }
+    },
+    "aggregate": {
+     "PASS": 0,
+     "FAIL": 1,
+     "UNKNOWN": 9
+    },
+    "alpha": 0.3012
+   },
+   "note": "Rated on the public store listing and screenshots only; items not rated are null.",
+   "evidence": [
+    "tmp/out/research/s3/apps/medisafe/",
+    "studies/s3/app-ratings.yaml"
+   ]
+  },
+  {
+   "target": "medisafe",
+   "rubric": "bct",
+   "origin": "inferred",
+   "result": {
+    "rubric": "bct",
+    "items": {
+     "BCT1.1": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "BCT1.2": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "BCT1.4": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "BCT1.5": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "BCT2.2": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "BCT2.3": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "BCT2.4": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "BCT3.1": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "BCT3.2": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "BCT4.1": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "BCT5.1": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "BCT6.1": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "BCT7.1": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "BCT8.3": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "BCT10.4": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "BCT12.5": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "BCT15.1": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     }
+    },
+    "aggregate": 10,
+    "alpha": 1.0
+   },
+   "note": "Rated on the public store listing and screenshots only; items not rated are null.",
+   "evidence": [
+    "tmp/out/research/s3/apps/medisafe/",
+    "studies/s3/app-ratings.yaml"
+   ]
+  },
+  {
+   "target": "medisafe",
+   "rubric": "psd",
+   "origin": "inferred",
+   "result": {
+    "rubric": "psd",
+    "items": {
+     "P1": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "P2": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P3": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P4": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "P5": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "P6": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P7": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P8": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P9": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P10": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "P11": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P12": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P13": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "P14": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P15": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P16": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "P17": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P18": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P19": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P20": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "P21": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P22": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P23": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P24": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P25": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P26": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "P27": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P28": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     }
+    },
+    "aggregate": {
+     "primary": 3,
+     "dialogue": 2,
+     "credibility": 2,
+     "social": 1
+    },
+    "alpha": 1.0
+   },
+   "note": "Rated on the public store listing and screenshots only; items not rated are null.",
+   "evidence": [
+    "tmp/out/research/s3/apps/medisafe/",
+    "studies/s3/app-ratings.yaml"
+   ]
+  },
+  {
+   "target": "mysugr",
+   "rubric": "mars",
+   "origin": "inferred",
+   "result": {
+    "rubric": "mars",
+    "items": {
+     "M1": {
+      "consensus": 4.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 4,
+       "melchior": 4,
+       "balthasar": 4
+      }
+     },
+     "M2": {
+      "consensus": 4.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 4,
+       "melchior": 4,
+       "balthasar": 4
+      }
+     },
+     "M3": {
+      "consensus": 4.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 4,
+       "melchior": 4,
+       "balthasar": 4
+      }
+     },
+     "M4": {
+      "consensus": 4.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 4,
+       "melchior": 4,
+       "balthasar": 4
+      }
+     },
+     "M5": {
+      "consensus": 5.0,
+      "eii": {
+       "value": 0.2357,
+       "components": {
+        "d": 0.2357,
+        "j": 0.1847
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 5,
+       "melchior": 4,
+       "balthasar": 5
+      }
+     },
+     "M6": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "M7": {
+      "consensus": 4.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 4,
+       "melchior": 4,
+       "balthasar": 4
+      }
+     },
+     "M8": {
+      "consensus": 3.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 3,
+       "melchior": 3,
+       "balthasar": 3
+      },
+      "evidence": "the store screens are tilted mock-ups, so the navigation is hard to judge"
+     },
+     "M9": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "M10": {
+      "consensus": 4.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 4,
+       "melchior": 4,
+       "balthasar": 4
+      }
+     },
+     "M11": {
+      "consensus": 4.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 4,
+       "melchior": 4,
+       "balthasar": 4
+      }
+     },
+     "M12": {
+      "consensus": 4.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 4,
+       "melchior": 4,
+       "balthasar": 4
+      }
+     },
+     "M13": {
+      "consensus": 4.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 4,
+       "melchior": 4,
+       "balthasar": 4
+      }
+     },
+     "M14": {
+      "consensus": 4.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 4,
+       "melchior": 4,
+       "balthasar": 4
+      }
+     },
+     "M15": {
+      "consensus": 4.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 4,
+       "melchior": 4,
+       "balthasar": 4
+      }
+     },
+     "M16": {
+      "consensus": 4.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 4,
+       "melchior": 4,
+       "balthasar": 4
+      }
+     },
+     "M17": {
+      "consensus": 4.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 4,
+       "melchior": 4,
+       "balthasar": 4
+      }
+     },
+     "M18": {
+      "consensus": 4.0,
+      "eii": {
+       "value": 0.2357,
+       "components": {
+        "d": 0.2357,
+        "j": 0.1734
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 4,
+       "melchior": 4,
+       "balthasar": 5
+      }
+     },
+     "M19": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "M20": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "M21": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "M22": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "M23": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     }
+    },
+    "aggregate": {
+     "sections": {
+      "A": 4.2,
+      "B": 3.5,
+      "C": 4.0,
+      "D": 4.0
+     },
+     "quality": 3.925,
+     "sections_missing": []
+    },
+    "alpha": 0.6736
+   },
+   "note": "Rated on the public store listing and screenshots only; items not rated are null.",
+   "evidence": [
+    "tmp/out/research/s3/apps/mysugr/",
+    "studies/s3/app-ratings.yaml"
+   ]
+  },
+  {
+   "target": "mysugr",
+   "rubric": "zhang",
+   "origin": "inferred",
+   "result": {
+    "rubric": "zhang",
+    "items": {
+     "Z1": {
+      "consensus": 0.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 0,
+       "melchior": 0,
+       "balthasar": 0
+      }
+     },
+     "Z2": {
+      "consensus": 0.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 0,
+       "melchior": 0,
+       "balthasar": 0
+      }
+     },
+     "Z3": {
+      "consensus": 1.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      },
+      "evidence": "'Make diabetes suck less' and the monster mascot: a playful tone some adults may not share"
+     },
+     "Z4": {
+      "consensus": 2.0,
+      "eii": {
+       "value": 0.2357,
+       "components": {
+        "d": 0.2357,
+        "j": 0.201
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 2,
+       "melchior": 2,
+       "balthasar": 1
+      },
+      "evidence": "the logbook packs many coloured value pills into each row"
+     },
+     "Z5": {
+      "consensus": 1.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "Z6": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "Z7": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "Z8": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "Z9": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "Z10": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "Z11": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "Z12": {
+      "consensus": 1.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "Z13": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "Z14": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     }
+    },
+    "aggregate": 2.0,
+    "alpha": 0.9115
+   },
+   "note": "Rated on the public store listing and screenshots only; items not rated are null.",
+   "evidence": [
+    "tmp/out/research/s3/apps/mysugr/",
+    "studies/s3/app-ratings.yaml"
+   ]
+  },
+  {
+   "target": "mysugr",
+   "rubric": "design-decalogue",
+   "origin": "inferred",
+   "result": {
+    "rubric": "design-decalogue",
+    "items": {
+     "D1": {
+      "consensus": "UNKNOWN",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "UNKNOWN",
+       "melchior": "UNKNOWN",
+       "balthasar": "UNKNOWN"
+      }
+     },
+     "D2": {
+      "consensus": "UNKNOWN",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "UNKNOWN",
+       "melchior": "UNKNOWN",
+       "balthasar": "UNKNOWN"
+      }
+     },
+     "D3": {
+      "consensus": "UNKNOWN",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "UNKNOWN",
+       "melchior": "UNKNOWN",
+       "balthasar": "UNKNOWN"
+      }
+     },
+     "D4": {
+      "consensus": "UNKNOWN",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "UNKNOWN",
+       "melchior": "UNKNOWN",
+       "balthasar": "UNKNOWN"
+      }
+     },
+     "D5": {
+      "consensus": "UNKNOWN",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "UNKNOWN",
+       "melchior": "UNKNOWN",
+       "balthasar": "UNKNOWN"
+      }
+     },
+     "D6": {
+      "consensus": "UNKNOWN",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "UNKNOWN",
+       "melchior": "UNKNOWN",
+       "balthasar": "UNKNOWN"
+      }
+     },
+     "D7": {
+      "consensus": "UNKNOWN",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "UNKNOWN",
+       "melchior": "UNKNOWN",
+       "balthasar": "UNKNOWN"
+      }
+     },
+     "D8": {
+      "consensus": "UNKNOWN",
+      "eii": {
+       "value": 0.9183,
+       "components": {
+        "h": 0.9183,
+        "a": 0.3333,
+        "j": 0.5794
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "PASS",
+       "melchior": "UNKNOWN",
+       "balthasar": "UNKNOWN"
+      },
+      "evidence": "casper: the listing states the jurisdiction and hardware clearance; the others: the in-app labelling was not seen"
+     },
+     "D9": {
+      "consensus": "UNKNOWN",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "UNKNOWN",
+       "melchior": "UNKNOWN",
+       "balthasar": "UNKNOWN"
+      }
+     },
+     "D10": {
+      "consensus": "UNKNOWN",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "UNKNOWN",
+       "melchior": "UNKNOWN",
+       "balthasar": "UNKNOWN"
+      },
+      "evidence": "the insulin calculator recommends doses (PRO, some countries); the override and log are not on public screens"
+     }
+    },
+    "aggregate": {
+     "PASS": 0,
+     "FAIL": 0,
+     "UNKNOWN": 10
+    },
+    "alpha": 0.0
+   },
+   "note": "Rated on the public store listing and screenshots only; items not rated are null.",
+   "evidence": [
+    "tmp/out/research/s3/apps/mysugr/",
+    "studies/s3/app-ratings.yaml"
+   ]
+  },
+  {
+   "target": "mysugr",
+   "rubric": "bct",
+   "origin": "inferred",
+   "result": {
+    "rubric": "bct",
+    "items": {
+     "BCT1.1": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "BCT1.2": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "BCT1.4": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "BCT1.5": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "BCT2.2": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "BCT2.3": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "BCT2.4": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "BCT3.1": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "BCT3.2": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "BCT4.1": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "BCT5.1": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "BCT6.1": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "BCT7.1": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "BCT8.3": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "BCT10.4": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.9183,
+       "components": {
+        "h": 0.9183,
+        "a": 0.3333,
+        "j": 0.5794
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 0,
+       "balthasar": 1
+      }
+     },
+     "BCT12.5": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "BCT15.1": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     }
+    },
+    "aggregate": 6,
+    "alpha": 0.0
+   },
+   "note": "Rated on the public store listing and screenshots only; items not rated are null.",
+   "evidence": [
+    "tmp/out/research/s3/apps/mysugr/",
+    "studies/s3/app-ratings.yaml"
+   ]
+  },
+  {
+   "target": "mysugr",
+   "rubric": "psd",
+   "origin": "inferred",
+   "result": {
+    "rubric": "psd",
+    "items": {
+     "P1": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "P2": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P3": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "P4": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "P5": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "P6": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P7": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P8": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "P9": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "P10": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "P11": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P12": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P13": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "P14": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P15": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P16": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P17": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P18": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P19": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P20": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "P21": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P22": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P23": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P24": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P25": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P26": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P27": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.9183,
+       "components": {
+        "h": 0.9183,
+        "a": 0.3333,
+        "j": 0.5794
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 0,
+       "balthasar": 1
+      }
+     },
+     "P28": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     }
+    },
+    "aggregate": {
+     "primary": 4,
+     "dialogue": 4,
+     "credibility": 1,
+     "social": 1
+    },
+    "alpha": 0.0
+   },
+   "note": "Rated on the public store listing and screenshots only; items not rated are null.",
+   "evidence": [
+    "tmp/out/research/s3/apps/mysugr/",
+    "studies/s3/app-ratings.yaml"
+   ]
+  },
+  {
+   "target": "huma-care",
+   "rubric": "mars",
+   "origin": "inferred",
+   "result": {
+    "rubric": "mars",
+    "items": {
+     "M1": {
+      "consensus": 2.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 2,
+       "melchior": 2,
+       "balthasar": 2
+      }
+     },
+     "M2": {
+      "consensus": 3.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 3,
+       "melchior": 3,
+       "balthasar": 3
+      }
+     },
+     "M3": {
+      "consensus": 3.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 3,
+       "melchior": 3,
+       "balthasar": 3
+      }
+     },
+     "M4": {
+      "consensus": 4.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 4,
+       "melchior": 4,
+       "balthasar": 4
+      }
+     },
+     "M5": {
+      "consensus": 3.0,
+      "eii": {
+       "value": 0.2357,
+       "components": {
+        "d": 0.2357,
+        "j": 0.201
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 3,
+       "melchior": 3,
+       "balthasar": 4
+      },
+      "evidence": "a general remote-monitoring app: no single condition or group is named"
+     },
+     "M6": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "M7": {
+      "consensus": 4.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 4,
+       "melchior": 4,
+       "balthasar": 4
+      }
+     },
+     "M8": {
+      "consensus": 4.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 4,
+       "melchior": 4,
+       "balthasar": 4
+      }
+     },
+     "M9": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "M10": {
+      "consensus": 4.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 4,
+       "melchior": 4,
+       "balthasar": 4
+      }
+     },
+     "M11": {
+      "consensus": 4.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 4,
+       "melchior": 4,
+       "balthasar": 4
+      }
+     },
+     "M12": {
+      "consensus": 4.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 4,
+       "melchior": 4,
+       "balthasar": 4
+      }
+     },
+     "M13": {
+      "consensus": 4.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 4,
+       "melchior": 4,
+       "balthasar": 4
+      }
+     },
+     "M14": {
+      "consensus": 3.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 3,
+       "melchior": 3,
+       "balthasar": 3
+      }
+     },
+     "M15": {
+      "consensus": 4.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 4,
+       "melchior": 4,
+       "balthasar": 4
+      }
+     },
+     "M16": {
+      "consensus": 4.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 4,
+       "melchior": 4,
+       "balthasar": 4
+      }
+     },
+     "M17": {
+      "consensus": 4.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 4,
+       "melchior": 4,
+       "balthasar": 4
+      }
+     },
+     "M18": {
+      "consensus": 4.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 4,
+       "melchior": 4,
+       "balthasar": 4
+      }
+     },
+     "M19": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "M20": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "M21": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "M22": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "M23": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     }
+    },
+    "aggregate": {
+     "sections": {
+      "A": 3.0,
+      "B": 4.0,
+      "C": 4.0,
+      "D": 3.833
+     },
+     "quality": 3.708,
+     "sections_missing": []
+    },
+    "alpha": 0.9149
+   },
+   "note": "Rated on the public store listing and screenshots only; items not rated are null.",
+   "evidence": [
+    "tmp/out/research/s3/apps/huma-care/",
+    "studies/s3/app-ratings.yaml"
+   ]
+  },
+  {
+   "target": "huma-care",
+   "rubric": "zhang",
+   "origin": "inferred",
+   "result": {
+    "rubric": "zhang",
+    "items": {
+     "Z1": {
+      "consensus": 0.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 0,
+       "melchior": 0,
+       "balthasar": 0
+      }
+     },
+     "Z2": {
+      "consensus": 0.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 0,
+       "melchior": 0,
+       "balthasar": 0
+      }
+     },
+     "Z3": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "Z4": {
+      "consensus": 0.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 0,
+       "melchior": 0,
+       "balthasar": 0
+      }
+     },
+     "Z5": {
+      "consensus": 0.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 0,
+       "melchior": 0,
+       "balthasar": 0
+      }
+     },
+     "Z6": {
+      "consensus": 0.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 0,
+       "melchior": 0,
+       "balthasar": 0
+      }
+     },
+     "Z7": {
+      "consensus": 1.0,
+      "eii": {
+       "value": 0.2357,
+       "components": {
+        "d": 0.2357,
+        "j": 0.1734
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 0,
+       "balthasar": 1
+      },
+      "evidence": "'Log all as taken' is a shortcut; balthasar and casper ask what happens when one dose was skipped"
+     },
+     "Z8": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "Z9": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "Z10": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "Z11": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "Z12": {
+      "consensus": 1.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      },
+      "evidence": "'Observe' and 'Seen' tags on the summary cards are not explained"
+     },
+     "Z13": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "Z14": {
+      "consensus": 0.0,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "d": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 0,
+       "melchior": 0,
+       "balthasar": 0
+      }
+     }
+    },
+    "aggregate": 1.0,
+    "alpha": 0.7579
+   },
+   "note": "Rated on the public store listing and screenshots only; items not rated are null.",
+   "evidence": [
+    "tmp/out/research/s3/apps/huma-care/",
+    "studies/s3/app-ratings.yaml"
+   ]
+  },
+  {
+   "target": "huma-care",
+   "rubric": "design-decalogue",
+   "origin": "inferred",
+   "result": {
+    "rubric": "design-decalogue",
+    "items": {
+     "D1": {
+      "consensus": "UNKNOWN",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "UNKNOWN",
+       "melchior": "UNKNOWN",
+       "balthasar": "UNKNOWN"
+      }
+     },
+     "D2": {
+      "consensus": "UNKNOWN",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "UNKNOWN",
+       "melchior": "UNKNOWN",
+       "balthasar": "UNKNOWN"
+      }
+     },
+     "D3": {
+      "consensus": "UNKNOWN",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "UNKNOWN",
+       "melchior": "UNKNOWN",
+       "balthasar": "UNKNOWN"
+      }
+     },
+     "D4": {
+      "consensus": "UNKNOWN",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "UNKNOWN",
+       "melchior": "UNKNOWN",
+       "balthasar": "UNKNOWN"
+      }
+     },
+     "D5": {
+      "consensus": "UNKNOWN",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "UNKNOWN",
+       "melchior": "UNKNOWN",
+       "balthasar": "UNKNOWN"
+      }
+     },
+     "D6": {
+      "consensus": "UNKNOWN",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "UNKNOWN",
+       "melchior": "UNKNOWN",
+       "balthasar": "UNKNOWN"
+      }
+     },
+     "D7": {
+      "consensus": "UNKNOWN",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "UNKNOWN",
+       "melchior": "UNKNOWN",
+       "balthasar": "UNKNOWN"
+      }
+     },
+     "D8": {
+      "consensus": "UNKNOWN",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "UNKNOWN",
+       "melchior": "UNKNOWN",
+       "balthasar": "UNKNOWN"
+      }
+     },
+     "D9": {
+      "consensus": "UNKNOWN",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "UNKNOWN",
+       "melchior": "UNKNOWN",
+       "balthasar": "UNKNOWN"
+      }
+     },
+     "D10": {
+      "consensus": "UNKNOWN",
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": "UNKNOWN",
+       "melchior": "UNKNOWN",
+       "balthasar": "UNKNOWN"
+      }
+     }
+    },
+    "aggregate": {
+     "PASS": 0,
+     "FAIL": 0,
+     "UNKNOWN": 10
+    },
+    "alpha": 1.0
+   },
+   "note": "Rated on the public store listing and screenshots only; items not rated are null.",
+   "evidence": [
+    "tmp/out/research/s3/apps/huma-care/",
+    "studies/s3/app-ratings.yaml"
+   ]
+  },
+  {
+   "target": "huma-care",
+   "rubric": "bct",
+   "origin": "inferred",
+   "result": {
+    "rubric": "bct",
+    "items": {
+     "BCT1.1": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "BCT1.2": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "BCT1.4": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "BCT1.5": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "BCT2.2": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "BCT2.3": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "BCT2.4": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "BCT3.1": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "BCT3.2": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "BCT4.1": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "BCT5.1": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "BCT6.1": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "BCT7.1": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "BCT8.3": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "BCT10.4": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "BCT12.5": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "BCT15.1": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     }
+    },
+    "aggregate": 8,
+    "alpha": 1.0
+   },
+   "note": "Rated on the public store listing and screenshots only; items not rated are null.",
+   "evidence": [
+    "tmp/out/research/s3/apps/huma-care/",
+    "studies/s3/app-ratings.yaml"
+   ]
+  },
+  {
+   "target": "huma-care",
+   "rubric": "psd",
+   "origin": "inferred",
+   "result": {
+    "rubric": "psd",
+    "items": {
+     "P1": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "P2": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "P3": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P4": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P5": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "P6": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P7": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P8": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P9": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P10": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "P11": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P12": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P13": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P14": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P15": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P16": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "P17": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P18": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P19": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      }
+     },
+     "P20": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P21": {
+      "consensus": 1,
+      "eii": {
+       "value": 0.0,
+       "components": {
+        "h": 0.0,
+        "a": 0.0,
+        "j": 0.0
+       },
+       "flags": []
+      },
+      "votes": {
+       "casper": 1,
+       "melchior": 1,
+       "balthasar": 1
+      },
+      "evidence": "the education article names its author and its update date"
+     },
+     "P22": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P23": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P24": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P25": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P26": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P27": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     },
+     "P28": {
+      "consensus": null,
+      "eii": null,
+      "votes": {}
+     }
+    },
+    "aggregate": {
+     "primary": 3,
+     "dialogue": 1,
+     "credibility": 3
+    },
+    "alpha": 1.0
+   },
+   "note": "Rated on the public store listing and screenshots only; items not rated are null.",
+   "evidence": [
+    "tmp/out/research/s3/apps/huma-care/",
+    "studies/s3/app-ratings.yaml"
+   ]
+  }
+ ]
+}

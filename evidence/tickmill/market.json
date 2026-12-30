@@ -1,0 +1,273 @@
+{
+ "study": "tickmill",
+ "read_at": "2026-12-05",
+ "entities": [
+  {
+   "id": "tickmill-europe",
+   "name": "Tickmill Europe Ltd",
+   "regulator": "CySEC (Cyprus)",
+   "site": "tickmill.com/eu",
+   "served_from_poland": true,
+   "compensation": "Investor Compensation Fund (ICF) of Cyprus",
+   "source": "https://www.tickmill.com/eu/about/why-tickmill"
+  },
+  {
+   "id": "tickmill-uk",
+   "name": "Tickmill UK Ltd",
+   "regulator": "FCA (UK); DFSA representative office",
+   "site": "tickmill.com/uk",
+   "served_from_poland": true,
+   "compensation": "FSCS (UK)",
+   "source": "https://www.tickmill.com/uk/about/vulnerable-clients"
+  },
+  {
+   "id": "tickmill-ltd",
+   "name": "Tickmill Ltd",
+   "regulator": "FSA (Seychelles)",
+   "site": "tickmill.com (global)",
+   "served_from_poland": false,
+   "note": "Not served from Poland: / redirects to /eu. Its legal text appears on the signed-out client login (my.tickmill.com/pl/login).",
+   "source": "https://my.tickmill.com/pl/login"
+  }
+ ],
+ "claims": [
+  {
+   "id": "C1",
+   "text": "1.3M registered accounts",
+   "page": "https://www.tickmill.com/eu",
+   "scope": "group, registered (not active, not funded)",
+   "state": "claimed"
+  },
+  {
+   "id": "C2",
+   "text": "1,350,000+ registered accounts; figures represent all Tickmill Group entities as of 08/2026",
+   "page": "https://www.tickmill.com/eu/about/why-tickmill",
+   "scope": "group, registered, August 2026",
+   "state": "claimed"
+  },
+  {
+   "id": "C3",
+   "text": "900M+ total trades executed",
+   "page": "https://www.tickmill.com/eu",
+   "scope": "group, all time",
+   "state": "claimed"
+  },
+  {
+   "id": "C4",
+   "text": "16M average monthly trades",
+   "page": "https://www.tickmill.com/eu/about/why-tickmill",
+   "scope": "group, August 2026",
+   "state": "claimed"
+  },
+  {
+   "id": "C5",
+   "text": "$350B average monthly trading volume",
+   "page": "https://www.tickmill.com/eu",
+   "scope": "group, period not stated",
+   "state": "claimed"
+  },
+  {
+   "id": "C6",
+   "text": "330+ employees globally",
+   "page": "https://www.tickmill.com/eu/about/why-tickmill",
+   "scope": "group, August 2026",
+   "state": "claimed"
+  },
+  {
+   "id": "C7",
+   "text": "£85,000 FSCS protection",
+   "page": "https://www.tickmill.com/eu",
+   "scope": "UK entity only; shown on the CySEC entity's home page",
+   "state": "scope-mismatch",
+   "against": "Tickmill Europe's own safety-of-funds page: member of the Investor Compensation Fund (ICF) of Cyprus"
+  },
+  {
+   "id": "C8",
+   "text": "$1M Lloyd's insurance",
+   "page": "https://www.tickmill.com/eu",
+   "scope": "group strip",
+   "state": "scope-mismatch",
+   "against": "Tickmill Europe's safety-of-funds page: insurance with Lloyd's from €20,000 to €1,000,000"
+  },
+  {
+   "id": "C9",
+   "text": "FCA Regulated, CySEC Regulated, FSC Regulated",
+   "page": "https://www.tickmill.com/eu",
+   "scope": "group strip on the CySEC entity's page",
+   "state": "scope-mismatch",
+   "against": "Tickmill Europe Ltd is authorised by CySEC only"
+  }
+ ],
+ "loss_rates": [
+  {
+   "firm": "Tickmill Europe Ltd",
+   "entity_of": "tickmill",
+   "pct": 74,
+   "page": "https://www.tickmill.com/eu",
+   "via": "headless"
+  },
+  {
+   "firm": "Tickmill UK Ltd",
+   "entity_of": "tickmill",
+   "pct": 68,
+   "page": "https://www.tickmill.com/uk",
+   "via": "headless"
+  },
+  {
+   "firm": "Plus500",
+   "pct": 82,
+   "page": "https://www.plus500.com/pl-pl/",
+   "via": "owner-chrome"
+  },
+  {
+   "firm": "Trading 212 (CFD)",
+   "pct": 77,
+   "page": "https://www.trading212.com/pl/cfd",
+   "via": "owner-chrome"
+  },
+  {
+   "firm": "Admirals",
+   "pct": 76,
+   "page": "https://admiralmarkets.com/pl",
+   "via": "owner-chrome"
+  },
+  {
+   "firm": "Pepperstone (EU)",
+   "pct": 74.1,
+   "page": "https://pepperstone.com/en-eu/",
+   "via": "owner-chrome"
+  },
+  {
+   "firm": "XTB",
+   "pct": 79,
+   "page": "https://www.xtb.com/pl",
+   "via": "headless"
+  },
+  {
+   "firm": "IG (Ireland site, Polish visitors)",
+   "pct": 74,
+   "page": "https://www.ig.com/ie/pl",
+   "via": "headless"
+  },
+  {
+   "firm": "CMC Markets",
+   "pct": 70,
+   "page": "https://www.cmcmarkets.com/pl-pl",
+   "via": "headless"
+  },
+  {
+   "firm": "AvaTrade",
+   "pct": 65,
+   "page": "https://www.avatrade.com/",
+   "via": "owner-chrome"
+  },
+  {
+   "firm": "eToro",
+   "pct": 55,
+   "page": "https://www.etoro.com/pl/",
+   "via": "headless"
+  }
+ ],
+ "history": [
+  {
+   "entity": "tickmill-europe",
+   "points": [
+    [
+     "2024-06",
+     70
+    ],
+    [
+     "2025-01",
+     71
+    ],
+    [
+     "2026-01",
+     73
+    ],
+    [
+     "2026-12",
+     74
+    ]
+   ]
+  },
+  {
+   "entity": "tickmill-uk",
+   "points": [
+    [
+     "2024-06",
+     71
+    ],
+    [
+     "2025-01",
+     72
+    ],
+    [
+     "2026-02",
+     72
+    ],
+    [
+     "2026-12",
+     68
+    ]
+   ]
+  }
+ ],
+ "filings": [
+  {
+   "firm": "XTB",
+   "period": "2025",
+   "text": "2.16 million clients; active clients up 69.7% y/y to over 1.19 million; revenue EUR 506.7 million (+16.4% y/y); net profit EUR 151.9 million",
+   "source": "https://ir.xtb.com/en/xtb-ends-2025-with-a-record-of-eur-506-7-mm-operating-income-and-2-16-mm-clients/",
+   "domain": "filing",
+   "state": "verified"
+  },
+  {
+   "firm": "Tickmill UK Ltd",
+   "period": "2025",
+   "text": "revenue about £5.5 million (2024: £6.2 million); trading revenue down 11%; client assets about £11.7 million",
+   "source": "https://www.financemagnates.com/forex/tickmill-uks-2025-trading-revenue-dropped-11-despite-demand-increase/",
+   "domain": "aggregator",
+   "state": "to-verify",
+   "note": "From the Companies House filing as reported by the press; the filing itself was not read."
+  },
+  {
+   "firm": "Plus500",
+   "period": "2025",
+   "text": "revenue about $792 million",
+   "source": "https://www.investegate.co.uk/announcement/rns/plus500-ltd-di---plus/year-end-trading-update/9346312",
+   "domain": "aggregator",
+   "state": "to-verify",
+   "note": "Read in the aggregator's summary, not the announcement text."
+  }
+ ],
+ "regulation": [
+  {
+   "id": "R1",
+   "text": "EU: leverage limits, margin close-out, negative balance protection, no incentives, a firm-specific warning at least the predominant font size, the loss percentage over 12 months […] [27 words]",
+   "source": "esma-2018-796"
+  },
+  {
+   "id": "R2",
+   "text": "Cyprus: national measures equivalent to ESMA's (ESMA opinion, 2019)",
+   "source": "esma-opinion-cysec-cfd"
+  },
+  {
+   "id": "R3",
+   "text": "UK: warning prominent, bordered, statically fixed at the top while scrolling, on every linked page; font size proportionate",
+   "source": "fca-cobs-22-5"
+  },
+  {
+   "id": "R4",
+   "text": "UK: Consumer Duty (consumer understanding) and fair treatment of vulnerable customers",
+   "source": [
+    "fca-ps22-9",
+    "fca-fg21-1"
+   ]
+  },
+  {
+   "id": "R5",
+   "text": "EU: the European Accessibility Act covers MiFID order execution for consumers since 28 June 2025",
+   "source": "eaa-2019-882"
+  }
+ ]
+}

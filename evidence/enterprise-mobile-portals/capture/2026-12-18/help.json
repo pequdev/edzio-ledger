@@ -1,0 +1,775 @@
+{
+ "date": "2026-12-18T02:24:23.643Z",
+ "providers": {
+  "1GLOBAL": {
+   "hubs": [
+    "https://www.1global.com/support",
+    "https://www.1global.com/support/enterprise",
+    "https://www.1global.com/support/finance",
+    "https://www.1global.com/support/iot",
+    "https://support.jira.1global.com/helpcenter/IOT/",
+    "https://docs.general.1global.com/",
+    "https://docs.connect.1global.com/",
+    "https://docs.things.1global.com/",
+    "https://docs.rsp.1global.com/",
+    "https://docs.entitlements.1global.com/",
+    "https://support.jira.1global.com/servicedesk/customer/portal/4"
+   ],
+   "pages": [
+    {
+     "url": "https://www.1global.com/support",
+     "title": "1GLOBAL Support",
+     "text": "[268 words, sha256 fd9dd357a3cc98f5ba95c7025ed32fc8e1f2a2820328fc11e820ac169adcb4e7]"
+    },
+    {
+     "url": "https://docs.rsp.1global.com/",
+     "title": "Home | 1GLOBAL RSP",
+     "text": "[307 words, sha256 911e26a42b56a53bf5c226560d25b4b12c2eda7eb66fa101f9915bb701988c20]"
+    },
+    {
+     "url": "https://support.jira.1global.com/servicedesk/customer/portal/4",
+     "title": "Website Help - Jira Service Management",
+     "text": "[60 words, sha256 b493a2018cda2e0ced17e4b81d93259e81d7e87906c7c29869da22a3d2bfa0a3]"
+    },
+    {
+     "url": "https://www.1global.com/support/enterprise",
+     "title": "Enterprise Support Home",
+     "text": "[1100 words, sha256 2eb9c8c45596582bc147a773e8b4ed67408e4cb572ee25ad8056b2bb096138fb]"
+    },
+    {
+     "url": "https://www.1global.com/support/enterprise/why-can-t-i-send-texts-to-short-codes",
+     "title": "Why Can't I Send Texts to Short Codes?",
+     "text": "[229 words, sha256 9aea0b3562b84159ebfe563911e58aff070acabf9b1cc2ae11c4b07ba3975310]"
+    },
+    {
+     "url": "https://www.1global.com/support/enterprise/migrating-with-a-physical-plastic-sim",
+     "title": "Migrating with a Physical Plastic SIM",
+     "text": "[347 words, sha256 436243fd2a8d98077bef2eba9889faf64aff0c476e4e929dedf0a3d5cf402503]"
+    },
+    {
+     "url": "https://www.1global.com/support/enterprise/migrating-with-esim",
+     "title": "Migrating with eSIM",
+     "text": "[268 words, sha256 58743378e124286eedd0cbd823297782c010e7bab5daa02c48ce304077e5951a]"
+    },
+    {
+     "url": "https://www.1global.com/support/enterprise/installing-your-new-esim-on-iphone",
+     "title": "How to activate eSIM on iPhone",
+     "text": "[327 words, sha256 747bb296b82971b5484f8d24ea5dc9cb1a486cff1fd18424061b2993ffe2eac4]"
+    },
+    {
+     "url": "https://www.1global.com/support/enterprise/installing-your-new-esim-on-android",
+     "title": "Installing Your New eSIM on Android",
+     "text": "[227 words, sha256 1b952e911bfb87a54ffbcde0f8e5c1ff6d6e7192199b057c41c4a5870bab8457]"
+    },
+    {
+     "url": "https://www.1global.com/support/enterprise/check-if-your-device-supports-esim",
+     "title": "Check if your device is eSIM compatible | 1GLOBAL Support",
+     "text": "[1111 words, sha256 30cb6565e8194f5e29b06c95b1cbafc78ffd3acab5f9b2b78f9f543631213f59]"
+    },
+    {
+     "url": "https://www.1global.com/support/enterprise/my-service-seems-unstable",
+     "title": "My Service Seems Unstable",
+     "text": "[248 words, sha256 4e585b94378c41306f907e3941d970842aebfdebc83a53da8a8c4dac5860fc36]"
+    },
+    {
+     "url": "https://www.1global.com/support/enterprise/why-can-t-i-make-a-call-whilst-overseas",
+     "title": "Why Can't I Make A Call Whilst Overseas?",
+     "text": "[339 words, sha256 16e86c7ab23e439e340e1ece172f30de84d3b9f9dde7e7316e2c99bea85f590f]"
+    },
+    {
+     "url": "https://www.1global.com/support/enterprise/why-can-t-i-make-voice-calls",
+     "title": "Why Can't I Make Voice Calls?",
+     "text": "[630 words, sha256 6999d8280fd9bb52e920b452876602612f6fda669e549f253f91a0d6271eea0b]"
+    },
+    {
+     "url": "https://www.1global.com/support/enterprise/what-is-smart-dialing",
+     "title": "What Is Smart Dialing?",
+     "text": "[371 words, sha256 ec1b0e05f6faf801d04ca91e4703748a50cd21475e99165cae3f02d6643783fd]"
+    },
+    {
+     "url": "https://www.1global.com/support/enterprise/how-to-activate-call-waiting",
+     "title": "How To Activate Call Waiting?",
+     "text": "[187 words, sha256 bac09f33bdd6e30744eedd261b78f0fe90ce0a0880f6931bcaf3c57fa9a69555]"
+    },
+    {
+     "url": "https://www.1global.com/support/enterprise/blocked-numbers",
+     "title": "Blocked Numbers",
+     "text": "[250 words, sha256 f161208f0b01a9813a404c7a30e02fa6febdd53528021b5440165727d6ab29ea]"
+    },
+    {
+     "url": "https://www.1global.com/support/enterprise/high-usage-alert-overview",
+     "title": "High Usage Alert Overview",
+     "text": "[642 words, sha256 e3c9cf0c5bd80cf4ad59fb17699b962e3ef80ec7eef19d0e2985a8a2058f19f4]"
+    },
+    {
+     "url": "https://www.1global.com/support/enterprise/how-to-check-data-usage",
+     "title": "How To Check Data Usage",
+     "text": "[222 words, sha256 8c6da91d116c7ccce43a03afa3209f5c4665db17c4c5d37392b0fd579471b261]"
+    },
+    {
+     "url": "https://www.1global.com/support/enterprise/what-is-data-roaming",
+     "title": "What Is Data Roaming?",
+     "text": "[393 words, sha256 c7187441d43b13df5fb0305cb50119b779843702713b3efcdd0068923271a506]"
+    },
+    {
+     "url": "https://www.1global.com/support/enterprise/how-do-i-estimate-my-data-usage",
+     "title": "How Do I Estimate My Data Usage?",
+     "text": "[269 words, sha256 d0109ee48eae28c1be51572d807e02cc4223bdc9f13186b53b38579d03e16c0d]"
+    },
+    {
+     "url": "https://www.1global.com/support/enterprise/data-explained",
+     "title": "Data Explained",
+     "text": "[344 words, sha256 7bfbccce419cb0a0bf749c317ee8e4c50500f463320fb1de3c49c13c65deb14a]"
+    },
+    {
+     "url": "https://www.1global.com/support/enterprise/what-is-a-b2b-enterprise-sim-swap",
+     "title": "What Is A B2B Enterprise SIM Swap?",
+     "text": "[281 words, sha256 897cf7a1a0c311614c5054da56ed70fe10ca09acc629885b4fc42dd92550c0c0]"
+    },
+    {
+     "url": "https://www.1global.com/support/enterprise/why-do-i-have-a-sim-card-error",
+     "title": "Why Do I Have A SIM Card Error?",
+     "text": "[255 words, sha256 1a74f5744a30c0f4a0aac5827b3db658725e425c9ce70135b3d44719cdcf980c]"
+    },
+    {
+     "url": "https://www.1global.com/support/enterprise/esim-for-business-plans",
+     "title": "eSIM For Business Plans",
+     "text": "[860 words, sha256 b8da9f5b029a23b59d7eefa0c10834d9297357153c11cfc7ff57b86ff4c7f8ca]"
+    },
+    {
+     "url": "https://www.1global.com/support/enterprise/dual-sim-guide",
+     "title": "1GLOBAL: Using Dual SIM on iOS & Android Devices",
+     "text": "[696 words, sha256 6f8c2b7a71558324b9103013f33e7b2ae60aade97ffa9f6bbb899b7ad3db128b]"
+    },
+    {
+     "url": "https://www.1global.com/support/finance",
+     "title": "Finance Support Home",
+     "text": "[374 words, sha256 e6ad847adbcda110448eb3482234fa123cc0e9a7919519261c125b783c96d6b2]"
+    }
+   ],
+   "skipped": []
+  },
+  "BetterRoaming": {
+   "hubs": [
+    "https://www.betterroaming.com/support/",
+    "https://www.betterroaming.com/support/watches/apple/",
+    "https://www.betterroaming.com/support/tablets/apple/"
+   ],
+   "pages": [
+    {
+     "url": "https://www.betterroaming.com/support/",
+     "title": "Support Center | BetterRoaming",
+     "text": "[303 words, sha256 36e674413d543d8ba58d77935cac2ed0188c996025d54db0d93cca491c729336]"
+    },
+    {
+     "url": "https://www.betterroaming.com/support/will-a-betterroaming-esim-work-on-my-device/",
+     "title": "Will a BetterRoaming eSIM work on my device?",
+     "text": "[317 words, sha256 a70519530661749b8959c17e26a0ef15bcf78a6d9ad49c25d1d93f9af85c12ba]"
+    },
+    {
+     "url": "https://www.betterroaming.com/support/how-do-i-get-a-betterroaming-esim-with-a-qr-code/",
+     "title": "How do I get a BetterRoaming eSIM with a QR code?",
+     "text": "[151 words, sha256 6e59d31339f1ab7ccdc284553ca3cb0f088b01913a0542987da3bb89aa319e40]"
+    },
+    {
+     "url": "https://www.betterroaming.com/support/can-i-use-my-regular-sim-and-a-betterroaming-esim-together/",
+     "title": "Can I use my regular SIM and a BetterRoaming eSIM together?",
+     "text": "[102 words, sha256 5fbc95ccf6212b1d50cfdfaf4e8e767533c062eab21bb487dc4ca104dedb19a7]"
+    },
+    {
+     "url": "https://www.betterroaming.com/support/unlocking-your-smartphone-for-esim/",
+     "title": "Unlocking your Smartphone for eSIM",
+     "text": "[123 words, sha256 db1b316aa625fd1dc30c8619e789d58d1c1980ba9c396fd7d77435c983100856]"
+    },
+    {
+     "url": "https://www.betterroaming.com/support/why-is-my-esim-not-working-smartphone/",
+     "title": "Why is my eSIM not working?",
+     "text": "[360 words, sha256 1b80a2cb3be2921997d27199e6ccec1d266d9c3b3018cf91e3ea87fe901f9fb4]"
+    },
+    {
+     "url": "https://www.betterroaming.com/support/does-my-esim-come-with-a-phone-number-smartphone/",
+     "title": "Does my eSIM come with a phone number?",
+     "text": "[60 words, sha256 f0765c8dc8851e922a06cbcc95fbef7b931c0fce7b2225bae03da16c501a5fe0]"
+    },
+    {
+     "url": "https://www.betterroaming.com/support/what-if-my-plan-expires-or-i-run-out-of-data/",
+     "title": "What happens if my plan expires or I run out of data?",
+     "text": "[108 words, sha256 7ff6bf9f333044653257bf25b9424d435af6bcf8ec76c1f21b8f007b0be9ca5a]"
+    },
+    {
+     "url": "https://www.betterroaming.com/support/how-do-i-set-a-data-limit/",
+     "title": "How Do I Set a Data Limit?",
+     "text": "[253 words, sha256 e2e041237fa2b6ad6ca8809ab97b84429d7d766b246438b3baad8a4ddb946404]"
+    },
+    {
+     "url": "https://www.betterroaming.com/support/can-i-uninstall-my-betterroaming-esim/",
+     "title": "Can I uninstall my BetterRoaming eSIM?",
+     "text": "[220 words, sha256 399188a8ac67135746a6202c591db59bb8b0062b03bdca4eaadb758506fb3778]"
+    },
+    {
+     "url": "https://www.betterroaming.com/support/when-should-i-set-up-my-esim/",
+     "title": "When should I set up my eSIM?",
+     "text": "[57 words, sha256 3de257470a5bec8853fd8f0268a390f60872f90173f3694974f619caf21bd06e]"
+    },
+    {
+     "url": "https://www.betterroaming.com/support/watches/apple/",
+     "title": "Support Center - Apple Watch | BetterRoaming",
+     "text": "[295 words, sha256 9f55ce50edfe50d68d55ce7046b87f966b44c2ebe2e53873c91f089d76f7e3de]"
+    },
+    {
+     "url": "https://www.betterroaming.com/support/watches/apple/account-management/",
+     "title": "Account Management",
+     "text": "[51 words, sha256 58f2bec09a676de1cf41806b70a17930b1da0ab1f89173f4d5cce48b809c7423]"
+    },
+    {
+     "url": "https://www.betterroaming.com/support/watches/apple/available-plans/",
+     "title": "Available Plans",
+     "text": "[297 words, sha256 b958f8918f9b766336e8421db3d71afa961e76923d1aef7786b46a774f689504]"
+    },
+    {
+     "url": "https://www.betterroaming.com/support/watches/apple/transferring-plans/",
+     "title": "Transferring Plans - Cellular Apple Watch",
+     "text": "[60 words, sha256 23c0c31b81155a3abddcd10c8c96771a479420e409dcabdfc8e4be66579f82f2]"
+    },
+    {
+     "url": "https://www.betterroaming.com/support/watches/apple/buying-a-plan/",
+     "title": "Buying a Plan - Apple Watch | BetterRoaming",
+     "text": "[147 words, sha256 fcbda05bbd00eb3f84ec6cdbcb08c00549d5fc94dbd38dbcdbbdd82d99decf79]"
+    },
+    {
+     "url": "https://www.betterroaming.com/support/watches/apple/payment-methods/",
+     "title": "Payment Methods - BetterRoaming Apple Watch Plans",
+     "text": "[212 words, sha256 ac0db51cfe88eacb6101b1b3c3687858b3cf1dbe93aa439308c07ecb35e8b5ba]"
+    },
+    {
+     "url": "https://www.betterroaming.com/support/watches/apple/cancelling-a-plan/",
+     "title": "Cancelling an Apple Watch data plan",
+     "text": "[128 words, sha256 88024adc836679538181c24bb6c45adecd774967e20b0e7bc6174d4e2f658709]"
+    },
+    {
+     "url": "https://www.betterroaming.com/support/watches/apple/support-with-payments/",
+     "title": "Support with payments",
+     "text": "[287 words, sha256 a2893dbd0999070b88c9c3677d23a25fa15e3fa9b5c1e498c1759fc464ed5142]"
+    },
+    {
+     "url": "https://www.betterroaming.com/support/watches/apple/online-portal/",
+     "title": "BetterRoaming Online portal - Cellular Apple Watch",
+     "text": "[133 words, sha256 767d679b50d97e9f9fcd77aa379931d476806fdf40d6c35babaaca1712734fc0]"
+    },
+    {
+     "url": "https://www.betterroaming.com/support/watches/apple/changing-countries-or-plans/",
+     "title": "Changing countries or plans for your Apple Watch",
+     "text": "[103 words, sha256 52ba7bab0196f770b2a5424d3402a278a9495fa1e6ee07c58863bcad8dfa9db0]"
+    },
+    {
+     "url": "https://www.betterroaming.com/support/watches/apple/usage-limits/",
+     "title": "Usage limits - BetterRoaming",
+     "text": "[69 words, sha256 6e88526711fe6ed205c05277e0147f55a9d930dcb30e9704d0db5b18117bc9c3]"
+    },
+    {
+     "url": "https://www.betterroaming.com/support/tablets/apple/",
+     "title": "Support Center - iPad | BetterRoaming",
+     "text": "[212 words, sha256 26f3be5ea4abe2884b6bf08efca439b1a5c89308bf35a50c0350605c549cce78]"
+    },
+    {
+     "url": "https://www.betterroaming.com/support/tablets/apple/ipad-what-is-an-esim/",
+     "title": "What is an eSIM?",
+     "text": "[229 words, sha256 5c616816b568f99b0551df8ae852c3ae212af62c41d5314ff5c360cd5ebae4cb]"
+    },
+    {
+     "url": "https://www.betterroaming.com/support/tablets/apple/our-ipad-data-plans/",
+     "title": "Betterroaming iPad cellular data plans",
+     "text": "[178 words, sha256 b178b8b5b54d1f4b69db8926c831dea30f12f475204cdee6ddf9ebdb2d02d72d]"
+    },
+    {
+     "url": "https://www.betterroaming.com/support/tablets/apple/how-to-buy-an-ipad-data-plan/",
+     "title": "How do I purchase a BetterRoaming mobile data plan on my iPad?",
+     "text": "[157 words, sha256 6ce075db31532410d820f5b6852beecac69fcc85c9670c924fb97339fa49bb50]"
+    }
+   ],
+   "skipped": []
+  },
+  "emnify": {
+   "hubs": [
+    "https://docs.emnify.com/",
+    "https://www.emnify.com/premium-support",
+    "https://www.emnify.com/buyers-guide-navigating-iot-connectivity",
+    "https://support.emnify.com/hc/en-us",
+    "https://www.emnify.com/integration-guides",
+    "https://support.emnify.com/hc/en-us/requests/new",
+    "https://docs.emnify.com/services/local-data-routing",
+    "https://docs.emnify.com/services/esims",
+    "https://docs.emnify.com/quickstart",
+    "https://docs.emnify.com/services",
+    "https://docs.emnify.com/portal",
+    "https://docs.emnify.com/developers",
+    "https://docs.emnify.com/support",
+    "https://docs.emnify.com/quickstart/trial",
+    "https://docs.emnify.com/quickstart/order-sims",
+    "https://docs.emnify.com/quickstart/register-sims",
+    "https://docs.emnify.com/quickstart/create-device",
+    "https://docs.emnify.com/apn-configuration",
+    "https://docs.emnify.com/quickstart/rest",
+    "https://docs.emnify.com/quickstart/troubleshooting",
+    "https://docs.emnify.com/apn-configuration/android",
+    "https://docs.emnify.com/apn-configuration/ios",
+    "https://docs.emnify.com/apn-configuration/cellular-modules",
+    "https://docs.emnify.com/apn-configuration/gps-trackers",
+    "https://docs.emnify.com/apn-configuration/industrial-routers",
+    "https://docs.emnify.com/services/global-iot-network",
+    "https://docs.emnify.com/services/iot-supernetwork-satellite",
+    "https://docs.emnify.com/services/breakout-region-update",
+    "https://docs.emnify.com/services/cloud-connect",
+    "https://docs.emnify.com/services/openvpn",
+    "https://docs.emnify.com/services/consumer-esim",
+    "https://docs.emnify.com/services/sim-lifecycle-management",
+    "https://docs.emnify.com/services/factory-test-mode",
+    "https://docs.emnify.com/services/sms",
+    "https://docs.emnify.com/services/quota-management",
+    "https://docs.emnify.com/services/technical-guidelines-satellite",
+    "https://docs.emnify.com/multicloud-data-streamer",
+    "https://docs.emnify.com/multicloud-data-streamer/connection-types",
+    "https://docs.emnify.com/multicloud-data-streamer/stream-types",
+    "https://docs.emnify.com/multicloud-data-streamer/manage-data-streams",
+    "https://docs.emnify.com/multicloud-data-streamer/usage",
+    "https://docs.emnify.com/multicloud-data-streamer/integrations",
+    "https://docs.emnify.com/system-events",
+    "https://docs.emnify.com/system-events/event-types",
+    "https://docs.emnify.com/system-events/event-types/generic-events",
+    "https://docs.emnify.com/system-events/event-types/network-attachment-and-location",
+    "https://docs.emnify.com/system-events/event-types/data-connection-lifecycle",
+    "https://docs.emnify.com/system-events/event-types/flow-logs",
+    "https://docs.emnify.com/system-events/event-types/application-and-user-authentication",
+    "https://docs.emnify.com/system-events/event-types/user-management",
+    "https://docs.emnify.com/system-events/event-types/device-status-management",
+    "https://docs.emnify.com/system-events/event-types/esim-profile-lifecycle",
+    "https://docs.emnify.com/system-events/event-types/esim-operations",
+    "https://docs.emnify.com/system-events/event-types/limit-enforcement",
+    "https://docs.emnify.com/system-events/event-types/policy-management",
+    "https://docs.emnify.com/system-events/event-types/data-quota-management",
+    "https://docs.emnify.com/system-events/event-types/sms-quota-management",
+    "https://docs.emnify.com/system-events/event-types/cloud-connect-lifecycle",
+    "https://docs.emnify.com/system-events/event-types/openvpn-lifecycle",
+    "https://docs.emnify.com/system-events/event-types/organization-and-billing",
+    "https://docs.emnify.com/system-events/event-types/custom-events",
+    "https://docs.emnify.com/system-events/usage",
+    "https://docs.emnify.com/services/automations",
+    "https://docs.emnify.com/services/security"
+   ],
+   "pages": [
+    {
+     "url": "https://docs.emnify.com/",
+     "title": "emnify IoT SuperNetwork | emnify Documentation",
+     "text": "[388 words, sha256 1d4368d0198246cbc40e98d0d774bd9256dc62ff55bd39cd0746b4c6f04b5b8f]"
+    },
+    {
+     "url": "https://docs.emnify.com/services/esims",
+     "title": "emnify eSIMs | emnify Documentation",
+     "text": "[1493 words, sha256 1d5eab99c3a4b62ab888a21a2f75d015312f70b748a6c1a49354e5bd963fcaca]"
+    },
+    {
+     "url": "https://docs.emnify.com/portal",
+     "title": "Dashboard | emnify Documentation",
+     "text": "[396 words, sha256 affbd8873321400b48c9232258b668053690d6fa46c6e20a74edb20f311adc90]"
+    },
+    {
+     "url": "https://docs.emnify.com/developers",
+     "title": "Getting started | emnify Documentation",
+     "text": "[552 words, sha256 fd9185996e3345a5d82ba89500547e91735b82a12bc41781e6bfd058b57a7262]"
+    },
+    {
+     "url": "https://docs.emnify.com/quickstart",
+     "title": "Sign up for an account | emnify Documentation",
+     "text": "[418 words, sha256 76ac7ec9f743d42f9f360333d6d01bbd30e98a7bda0fd8f7798f89aa3d2bdd79]"
+    },
+    {
+     "url": "https://docs.emnify.com/quickstart/trial",
+     "title": "emnify Trial plan | emnify Documentation",
+     "text": "[437 words, sha256 620b7a6152d7471e6dcb1d969a69702c1e54df6aabe547e72ee56ce9ae1b34b7]"
+    },
+    {
+     "url": "https://docs.emnify.com/quickstart/order-sims",
+     "title": "Order and auto-register SIMs | emnify Documentation",
+     "text": "[913 words, sha256 d7c77fd06164d2ad4dd11c831dced0ce426cc1bf29c558292c0ed290eae8fec0]"
+    },
+    {
+     "url": "https://docs.emnify.com/quickstart/register-sims",
+     "title": "Register SIMs | emnify Documentation",
+     "text": "[648 words, sha256 5069bf70e804d63bff035fbb0f43745a6cb711392b835e6fa8735a41bd166908]"
+    },
+    {
+     "url": "https://docs.emnify.com/quickstart/rest",
+     "title": "emnify REST API | emnify Documentation",
+     "text": "[378 words, sha256 27c7041ba8de4e293c5b3f99b2ad35fbef1f6d25abf85e44ab9b1d5df6e03739]"
+    },
+    {
+     "url": "https://docs.emnify.com/services/consumer-esim",
+     "title": "Consumer eSIM Global | emnify Documentation",
+     "text": "[726 words, sha256 df1a427a37a9d79dd1bb6d6ad804b5b47dca712a60dea86a620ba34daff461b5]"
+    },
+    {
+     "url": "https://docs.emnify.com/services/sim-lifecycle-management",
+     "title": "SIM lifecycle management | emnify Documentation",
+     "text": "[551 words, sha256 4ee5a700cbda26f308d229b26a83cf832443fcd9082d2e0aa3805d22aed13c65]"
+    },
+    {
+     "url": "https://docs.emnify.com/multicloud-data-streamer/usage",
+     "title": "Use the Data Streamer | emnify Documentation",
+     "text": "[1689 words, sha256 92ac5fe9384f59fc2f04b77cf363bae41464496346786c63e4d61da66d783936]"
+    },
+    {
+     "url": "https://docs.emnify.com/system-events/event-types/application-and-user-authentication",
+     "title": "Application and user authentication | emnify Documentation",
+     "text": "[388 words, sha256 e9fe26ea7944b9ff94905b295ade68e5cdebe7476a08c5a4f8eb4a14e578cf1b]"
+    },
+    {
+     "url": "https://docs.emnify.com/system-events/event-types/user-management",
+     "title": "User and application token management | emnify Documentation",
+     "text": "[523 words, sha256 e4a126b1ec89d02b9e0dc70f0c449409578cafc10c947afedc37bd1be1c162ed]"
+    },
+    {
+     "url": "https://docs.emnify.com/system-events/event-types/esim-profile-lifecycle",
+     "title": "eSIM profile lifecycle | emnify Documentation",
+     "text": "[1418 words, sha256 c65ad0902c5fc64fc818bc5c2b223eecb85b8a08319ff023afd65a3951a7503d]"
+    },
+    {
+     "url": "https://docs.emnify.com/system-events/event-types/esim-operations",
+     "title": "eSIM operations | emnify Documentation",
+     "text": "[2859 words, sha256 a060358d7db250efc81c0d6a7de959d1fa459db90d4599c53972e129e3e91a07]"
+    },
+    {
+     "url": "https://docs.emnify.com/system-events/event-types/limit-enforcement",
+     "title": "Limit enforcement | emnify Documentation",
+     "text": "[661 words, sha256 8366def81b9797ad75641d18f3c9f4de1fcf32d95eb99334c0b03d304ea261d0]"
+    },
+    {
+     "url": "https://docs.emnify.com/system-events/event-types/organization-and-billing",
+     "title": "Organization and billing | emnify Documentation",
+     "text": "[347 words, sha256 ee5cf29379ef9699df8497218d65d802c10dda16a166bd01a7012e2186eea1cb]"
+    },
+    {
+     "url": "https://docs.emnify.com/system-events/usage",
+     "title": "Work with system events | emnify Documentation",
+     "text": "[1229 words, sha256 6048a911812665867da8d229b30e3900f70938b4874fb6c4cb1da819f7a97fa7]"
+    },
+    {
+     "url": "https://docs.emnify.com/services/security",
+     "title": "Security | emnify Documentation",
+     "text": "[1444 words, sha256 c416480ec58ae1174001026eae08798fe466a3bf36b73cc901428a4bb0f95873]"
+    },
+    {
+     "url": "https://www.emnify.com/premium-support",
+     "title": "Support Options | emnify",
+     "text": "[578 words, sha256 3ab3d2b6cd2420f820bf511e7ec19943fda189dbccce4343cf615b5b8092ede0]"
+    },
+    {
+     "url": "https://www.emnify.com/buyers-guide-navigating-iot-connectivity",
+     "title": "Buyer's Guide | Navigating IoT Connectivity Services",
+     "text": "[3025 words, sha256 6c7ad8f65c854b8806822e20e8cf3c7b41da4c72a2e175ff000a2e02ab5ed277]"
+    },
+    {
+     "url": "https://support.emnify.com/hc/en-us",
+     "title": "Just a moment...",
+     "text": "[37 words, sha256 14680309cff4308efb7faf6997698544f6837b2b130cbdab908c40eb5c05850a]"
+    },
+    {
+     "url": "https://www.emnify.com/integration-guides",
+     "title": "Integration Guides | emnify",
+     "text": "[864 words, sha256 56ad34e8dbbd484eb17d81b87c4b90abe68688c381a0e51539660874ced792b5]"
+    },
+    {
+     "url": "https://www.emnify.com/integration-guides/smpp-integration-flespi-wialon-gurtam",
+     "title": "EMnify SMS via SMPP integration with Gurtams' flespi and Wialon",
+     "text": "[1076 words, sha256 b610b3243be01e3ec5ce57e91c0c6b447016f8d69f36c284f8c2635fd391b8be]"
+    },
+    {
+     "url": "https://www.emnify.com/integration-guides/datastreamer-integration-google-bigquery",
+     "title": "DataStreamer integration for BigQuery | Developer Blog",
+     "text": "[2256 words, sha256 bbdf1590c96ad7993d1f5d09f4cd7e21d2b0ed53066a3f0fd189cf254b056aba]"
+    }
+   ],
+   "skipped": []
+  },
+  "Airalo Partners": {
+   "hubs": [
+    "https://blog.partners.airalo.com/blog/guide-to-esim-technology"
+   ],
+   "pages": [
+    {
+     "url": "https://blog.partners.airalo.com/blog/guide-to-esim-technology",
+     "title": "Guide to eSIM technology: definition, benefits, and business impact",
+     "text": "[969 words, sha256 9629642957623f29388c4872d4a5fa4653c2c7b870a1c1827b4e9926191d211a]"
+    },
+    {
+     "url": "https://partners.airalo.com/sign-up?utm_source=blog&utm_medium=referral&utm_content=cta&utm_campaign=guide_to_esim_technology_definition_benefits_and_business_impact",
+     "title": "Airalo Partners: Partner with the world's leading eSIM provider | Airalo Partners",
+     "text": "[511 words, sha256 04f07c29fbd3db13b257cce889562ec4b8c3f94bea9bf946eee3355946aab2c0]"
+    },
+    {
+     "url": "https://partners.airalo.com/sign-up?utm_source=blog&utm_medium=referral&utm_content=cta&utm_campaign=guide_to_esim_technology:_definition,_benefits,_and_business_impact",
+     "title": "Airalo Partners: Partner with the world's leading eSIM provider | Airalo Partners",
+     "text": "[511 words, sha256 04f07c29fbd3db13b257cce889562ec4b8c3f94bea9bf946eee3355946aab2c0]"
+    },
+    {
+     "url": "https://www.airalo.com/help/about-airalo%2FNFHQSUXFCZOM%2Fwhat-devices-support-esim%2FD2N6OZSVVM9W/NFHQSUXFCZOM/about-airalo%2FNFHQSUXFCZOM%2Fwhat-devices-support-esim%2FD2N6OZSVVM9W/D2N6OZSVVM9W?srsltid=AfmBOopY0524ROlQNfLilEfZ88_kGTUqwsZ80W99e98bKsUohPW897wK",
+     "title": "November 2026: What devices support eSIM? - Airalo Help Center",
+     "text": "[2286 words, sha256 68e56ec34b4b4d08a21e78aeb68b322fb099e32372d1c18fb0dd8246045f2a6d]"
+    }
+   ],
+   "skipped": []
+  },
+  "Holafly Business": {
+   "hubs": [
+    "https://esim.holafly.com/faq/"
+   ],
+   "pages": [
+    {
+     "url": "https://esim.holafly.com/faq/",
+     "title": "eSIM Frequently Asked Questions - Holafly",
+     "text": "[216 words, sha256 e380edc4bdef53ee7f069348df9c5219790518da40a264e5c569cc018422d653]"
+    },
+    {
+     "url": "https://esim.holafly.com/faq/tools-and-benefits/can-i-reuse-esim/",
+     "title": "Can I reuse my eSIM for multiple trips? - Holafly FAQs",
+     "text": "[1563 words, sha256 25699e83b607ea22a5d9f465e751d34ac01c03a85aec6fb8860ed3adfd2f3d2d]"
+    },
+    {
+     "url": "https://esim.holafly.com/faq/how-to-use-an-esim/how-to-transfer-esim/",
+     "title": "How does eSIM and trip transfer work in Holafly? - Holafly FAQs",
+     "text": "[1758 words, sha256 afa93ef56071201bfcc96dfeec8e7a6a36d413d266a7146ba9881de698cb28c8]"
+    },
+    {
+     "url": "https://esim.holafly.com/faq/how-to-use-an-esim/how-to-find-esim-iphone-android/",
+     "title": "How to find your eSIM on iPhone and Android? - Holafly FAQs",
+     "text": "[1576 words, sha256 9ae126b41d952704fc5f66ad52403897404bcb8543f7eb1dc5a051fcd7bfe756]"
+    },
+    {
+     "url": "https://esim.holafly.com/faq/tools-and-benefits/stay-online-with-always-on/",
+     "title": "What is Always On and how does it work? - Holafly FAQs",
+     "text": "[1519 words, sha256 bae61824d5a17015588f28bc294b805c49fc8346803f0a18e7f9d73670e4bca7]"
+    },
+    {
+     "url": "https://esim.holafly.com/faq/esim-setup-guide/when-should-i-set-up-my-esim/",
+     "title": "When to activate your eSIM: Does it start when installed? - Holafly FAQs",
+     "text": "[866 words, sha256 e49345c8a936aed98aaa77c7302d63e7c17360edee29e6afa87e6d73e1426e96]"
+    },
+    {
+     "url": "https://esim.holafly.com/faq/about-esims/",
+     "title": "About eSIM FAQs | Holafly",
+     "text": "[64 words, sha256 9ae41b020035f5c22580307b688672aaf88e040052fa051fabf0116c285b71e9]"
+    },
+    {
+     "url": "https://esim.holafly.com/faq/compatibility/",
+     "title": "eSIM Compatibility FAQs | Holafly",
+     "text": "[62 words, sha256 c6413ee285a6a01681ff779420d69ba37d9802f9fd20b60fdc4942fc8900bcb2]"
+    },
+    {
+     "url": "https://esim.holafly.com/faq/connection-or-qr-issues/",
+     "title": "eSIM QR Code & Connection FAQs | Holafly",
+     "text": "[71 words, sha256 49b4acf56274ab5b821fe31ae326cb2a57f74c238789646be5899a34ebe506ef]"
+    },
+    {
+     "url": "https://esim.holafly.com/faq/esim-setup-guide/",
+     "title": "eSIM Setup Guide FAQs | Holafly",
+     "text": "[148 words, sha256 0d53c632f67e316a0d82c63dbac1ca8b7ac23e199dd7b85a4e5a32459800c76c]"
+    },
+    {
+     "url": "https://esim.holafly.com/faq/tools-and-benefits/",
+     "title": "eSIM Benefits, Tools & Services FAQs | Holafly",
+     "text": "[60 words, sha256 beb3c2f1f52176ac186af04b43526802f6c8dcf620e194212df925d7a4ca54a4]"
+    },
+    {
+     "url": "https://esim.holafly.com/faq/how-to-use-an-esim/",
+     "title": "How to Use an eSIM: FAQs | Holafly",
+     "text": "[68 words, sha256 e6d12fe66ee4742cf21fd69f6c455c7350f952077d4ceaeaeb27cf45d3edb660]"
+    }
+   ],
+   "skipped": []
+  },
+  "Ubigi Business": {
+   "hubs": [
+    "https://cellulardata.ubigi.com/help-center/faq/",
+    "https://business.ubigi.com/resources/faqs/",
+    "https://business.ubigi.com/resources/installation-guides/",
+    "https://cellulardata.ubigi.com/help-center/",
+    "https://cellulardata.ubigi.com/help-center/faqs/",
+    "https://cellulardata.ubigi.com/help-center/troubleshooting/",
+    "https://cellulardata.ubigi.com/help-center/assistance/video-tutorials/",
+    "https://cellulardata.ubigi.com/help-center/contact/",
+    "https://cellulardata.ubigi.com/da/help-center/faq/",
+    "https://cellulardata.ubigi.com/de/hilfe-center/faq/",
+    "https://cellulardata.ubigi.com/es/centro-de-ayuda/faq/",
+    "https://cellulardata.ubigi.com/fi/help-center/faq/",
+    "https://cellulardata.ubigi.com/fr/aide-en-ligne/faq/",
+    "https://cellulardata.ubigi.com/it/help-center/faq/",
+    "https://cellulardata.ubigi.com/ja/help-center/faq/",
+    "https://cellulardata.ubigi.com/ko/help-center/faq/",
+    "https://cellulardata.ubigi.com/ms/help-center/faq/",
+    "https://cellulardata.ubigi.com/nb/help-center/faq/",
+    "https://cellulardata.ubigi.com/nl/help-center/faq/",
+    "https://cellulardata.ubigi.com/pl/help-center/faq/",
+    "https://cellulardata.ubigi.com/pt/help-center/faq/",
+    "https://cellulardata.ubigi.com/sv/help-center/faq/",
+    "https://cellulardata.ubigi.com/tl/help-center/faq/",
+    "https://cellulardata.ubigi.com/tr/help-center/faq/",
+    "https://cellulardata.ubigi.com/zh/help-center/faq/",
+    "https://cellulardata.ubigi.com/help-center/faq/?wmc-currency=EUR",
+    "https://cellulardata.ubigi.com/help-center/faq/?wmc-currency=USD",
+    "https://cellulardata.ubigi.com/help-center/faq/?wmc-currency=AUD",
+    "https://cellulardata.ubigi.com/help-center/faq/?wmc-currency=GBP",
+    "https://cellulardata.ubigi.com/help-center/faq/?wmc-currency=CAD",
+    "https://cellulardata.ubigi.com/help-center/faq/?wmc-currency=CNY",
+    "https://cellulardata.ubigi.com/help-center/faq/?wmc-currency=JPY",
+    "https://cellulardata.ubigi.com/help-center/faq/ubigi-esim-service/",
+    "https://cellulardata.ubigi.com/help-center/faq/esim-data-plan/",
+    "https://cellulardata.ubigi.com/help-center/assistance/"
+   ],
+   "pages": [
+    {
+     "url": "https://cellulardata.ubigi.com/help-center/faq/",
+     "title": "Ubigi - Answers to Your Questions about Ubigi and eSIM",
+     "text": "[603 words, sha256 aee69bed3eda0d467d75be193d8a7cc5e2bcdf1991d42f05d5af66f179f472c7]"
+    },
+    {
+     "url": "https://business.ubigi.com/resources/installation-guides/",
+     "title": "Ubigi Business eSIM & SIM Installation Guide | Quick Activation",
+     "text": "[1035 words, sha256 05a6d0f5db8dccc57ff6ba44a8e32a292de13bf9dbd052a748294ba3676ccac2]"
+    },
+    {
+     "url": "https://cellulardata.ubigi.com/help-center/faq/ubigi-esim-service/",
+     "title": "Answers to Your Questions About Ubigi Services - Ubigi FAQ",
+     "text": "[2212 words, sha256 aa5bd6bc5d01eaf06f2b6183c2c00a1f43995b07694165a61d538643858279ac]"
+    },
+    {
+     "url": "https://cellulardata.ubigi.com/help-center/faq/esim-data-plan/",
+     "title": "Prepaid / Pay As You Go eSIM Data Plans - Ubigi FAQ",
+     "text": "[2507 words, sha256 0234a7c6f78c5819ba8c7a7db87df9c9ec3f70fe28cfc29e10caf4a30b3952bf]"
+    },
+    {
+     "url": "https://business.ubigi.com/resources/faqs/",
+     "title": "Ubigi for Business - FAQs",
+     "text": "[355 words, sha256 50d84fde52790fb01764adb1c455632544b451130c1ce58c0306625ff0d1444f]"
+    },
+    {
+     "url": "https://business.ubigi.com/de/ressourcen/faqs/",
+     "title": "Ubigi for Business - FAQs",
+     "text": "[320 words, sha256 3f2bb2254a9163a62b6099f0cd44df2e01e099235f62c07b55036de94ed9bd52]"
+    },
+    {
+     "url": "https://business.ubigi.com/fr/ressources/faqs/",
+     "title": "Ubigi for Business - FAQs",
+     "text": "[410 words, sha256 3b6311cea22e8409f943b417b6df0975555ad3872bd7446ebad351c065298edf]"
+    },
+    {
+     "url": "https://business.ubigi.com/resources/faqs/general/can-i-manage-my-services-directly-using-apis/",
+     "title": "Can I manage my services directly using APIs?",
+     "text": "[360 words, sha256 99d7ef2d1a8d69ce362429b507f9f78b2328e0bb67163c9f6c09528d0d606981]"
+    },
+    {
+     "url": "https://business.ubigi.com/resources/faqs/esim/what-steps-should-i-follow-to-activate-my-esim-when-traveling-abroad/",
+     "title": "What are the steps to prepare an employee to use their eSIM when traveling abroad?​",
+     "text": "[377 words, sha256 6fbe338b592d159c8248a5fede857413e6e03609f58e7aa916ba30fd80fb5e28]"
+    },
+    {
+     "url": "https://business.ubigi.com/resources/faqs/esim/is-there-a-cost-to-activate-an-esim/",
+     "title": "Is there a cost to activate an eSIM?",
+     "text": "[288 words, sha256 835df3a566e3d1976788c0e861b79f0669a719eeda876035fba872d09de00e7f]"
+    },
+    {
+     "url": "https://business.ubigi.com/resources/faqs/esim/how-long-does-an-esim-or-physical-sim-last/",
+     "title": "How long does an eSIM or physical SIM last?",
+     "text": "[296 words, sha256 3bc42dc216a59f90d5b94c8f94f047719b5f4f807774dee06a529242cf5700a0]"
+    },
+    {
+     "url": "https://business.ubigi.com/resources/faqs/esim/what-is-the-delivery-time-for-sim-cards-and-esims/",
+     "title": "What is the delivery time for SIM cards and eSIMs?",
+     "text": "[277 words, sha256 d77397d7df9e8930c9646abacf3bc8cf488766b3df07dfe1ca975de43ddf49fc]"
+    },
+    {
+     "url": "https://business.ubigi.com/resources/faqs/esim/do-i-need-to-change-my-esim-for-each-new-destination/",
+     "title": "Do I need to change my eSIM for each new destination?",
+     "text": "[277 words, sha256 cc64073558dec330c6d72e199d8d8a4ea8d6bc9f2e62b787255a20365f8c3963]"
+    },
+    {
+     "url": "https://business.ubigi.com/resources/faqs/esim/am-i-automatically-switched-back-to-my-local-provider-after-my-trip-ends/",
+     "title": "Is the end-user automatically switched back to the local provider when they return to their home country?​",
+     "text": "[283 words, sha256 cc0a9da631d86de498523bad8836e01de608db2406603ea13411bdf2c208f992]"
+    },
+    {
+     "url": "https://business.ubigi.com/resources/faqs/esim/",
+     "title": "FAQ - eSIM questions - Ubigi for Business",
+     "text": "[230 words, sha256 c3644d9f10b5a0acfd071282f72d3d86d0dd39899169b157d62669ca24492c34]"
+    },
+    {
+     "url": "https://business.ubigi.com/resources/faqs/sim-management-portal/how-can-i-access-the-auriga-portal/",
+     "title": "How can I access the SIM management portal?​",
+     "text": "[249 words, sha256 f81c874a19e0e94de590f092e561940a57927c703859b4619e0fc88afa459558]"
+    },
+    {
+     "url": "https://business.ubigi.com/resources/faqs/sim-management-portal/how-can-i-activate-a-single-sim-card/",
+     "title": "How to activate SIMs or eSIM?​",
+     "text": "[274 words, sha256 d654b28fc3e3bf364a3fb2bbc00b3ad04e7cb8324319560dfbca924caf8dad96]"
+    },
+    {
+     "url": "https://business.ubigi.com/resources/faqs/sim-management-portal/how-can-i-see-an-overview-of-my-sim-cards-on-the-home-page/",
+     "title": "Can I easily view the SIM inventory?",
+     "text": "[252 words, sha256 21e149d596be53e45a03d1f554a9ff296ab2d1e9f77fc25c34bc7819f5fb5714]"
+    },
+    {
+     "url": "https://business.ubigi.com/resources/faqs/sim-management-portal/how-can-i-view-and-download-reports-in-auriga/",
+     "title": "Can I view and download reports in the SIM management portal?​",
+     "text": "[254 words, sha256 040023af2116110ef93c475c72ef9601219be42c1aab190722459bb1e24fc848]"
+    },
+    {
+     "url": "https://business.ubigi.com/resources/faqs/sim-management-portal/can-i-manage-data-plans-for-individual-sims-through-auriga/",
+     "title": "Can I manage data plans for individual SIMs through the SIM management portal?​",
+     "text": "[244 words, sha256 018e4f74512b8deea18a51bf6cf13827fd743f63a6a083df711fa9baf253a458]"
+    },
+    {
+     "url": "https://business.ubigi.com/resources/faqs/sim-management-portal/how-do-i-perform-a-bulk-activation-of-sim-cards/",
+     "title": "Can actions be performed in bulk in the portal?",
+     "text": "[246 words, sha256 8853acb2f7997aea24ada2f27b8d62324bf2270e9a50336e31e73de28ad65555]"
+    },
+    {
+     "url": "https://business.ubigi.com/resources/faqs/sim-management-portal/",
+     "title": "FAQ - SIM Management Portal questions - Ubigi for Business",
+     "text": "[196 words, sha256 17b6e091c6052b2014b9619fb6034db1051b25d70b565c40c2cb45aa0e291a41]"
+    },
+    {
+     "url": "https://business.ubigi.com/resources/faqs/pricing/how-can-i-change-price-plans/",
+     "title": "How can I change price plans ?",
+     "text": "[217 words, sha256 a8440f5f95670f1945bdd147fb99de0c6ff0df8ed86f2065e58587ac95a3bc8b]"
+    },
+    {
+     "url": "https://business.ubigi.com/resources/faqs/pricing/how-does-billing-work-for-international-customers/",
+     "title": "How does billing work for international customers? ",
+     "text": "[192 words, sha256 1136519fc677d5c6e85e28f1da298169207e6cd29b66e8b4afcf7a2aa5566c48]"
+    },
+    {
+     "url": "https://business.ubigi.com/resources/faqs/pricing/is-it-possible-to-receive-a-detailed-invoice-for-our-accounting-records/",
+     "title": "Is it possible to receive a detailed invoice for our accounting records?",
+     "text": "[238 words, sha256 1e1b364fd2255aa05a58a15f0b662c581fd2aa44a21b2c337eadea9d5b438583]"
+    },
+    {
+     "url": "https://business.ubigi.com/de/ressourcen/installation-guides/",
+     "title": "Ubigi Business eSIM- und SIM-Installationsanleitung | Schnelle Aktivierung",
+     "text": "[1004 words, sha256 6479588074df85085f94a7d3e7192aabed2ed3dd694f12b3a4781097b67958ff]"
+    }
+   ],
+   "skipped": []
+  },
+  "Vodafone Business": {
+   "hubs": [
+    "https://www.vodafone.com/business/contact-us/vodafone-support"
+   ],
+   "pages": [
+    {
+     "url": "https://www.vodafone.com/business/contact-us/vodafone-support",
+     "title": "Local Vodafone support",
+     "text": "[181 words, sha256 02aad3696b8e0f8dae4648a1e80a983d81cbd5a117d512afbadd290619dbcbe5]"
+    }
+   ],
+   "skipped": []
+  }
+ }
+}

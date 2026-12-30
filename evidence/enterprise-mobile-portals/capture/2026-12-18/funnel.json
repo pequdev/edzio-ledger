@@ -1,0 +1,158 @@
+{
+ "date": "2026-12-18T02:51:09.412Z",
+ "note": "Forms read, never filled or submitted; no personal data typed. Clicks from the business page to the first form with an email field.",
+ "providers": {
+  "1GLOBAL": {
+   "start": "https://www.1global.com/enterprise",
+   "clicks": 0,
+   "path": [
+    "https://www.1global.com/enterprise"
+   ],
+   "note": null,
+   "form": {
+    "fields": 6,
+    "required": 6,
+    "choices": 0,
+    "labels": [
+     "First name *",
+     "Last name *",
+     "Business email *",
+     "Company name *",
+     "Country *",
+     "Phone *"
+    ]
+   }
+  },
+  "BetterRoaming": {
+   "start": "https://betterroaming.com/enterprise",
+   "clicks": 0,
+   "path": [
+    "https://betterroaming.com/enterprise"
+   ],
+   "note": "no call to action; an email link only (address masked)",
+   "form": null
+  },
+  "emnify": {
+   "start": "https://www.emnify.com",
+   "clicks": 1,
+   "path": [
+    "https://www.emnify.com",
+    "Get in Touch → https://www.emnify.com/talk-to-us"
+   ],
+   "note": null,
+   "form": {
+    "fields": 10,
+    "required": 8,
+    "choices": 3,
+    "labels": [
+     "First Name *",
+     "Last Name *",
+     "Business Email *",
+     "Country *",
+     " *",
+     "Phone Number *",
+     "Est. number of SIMs in the next 12 months *",
+     "How did you hear about us? *",
+     "Your Message (optional)",
+     "I wish to receive updates on emnify products and events."
+    ]
+   }
+  },
+  "Airalo Partners": {
+   "start": "https://partners.airalo.com",
+   "clicks": 1,
+   "path": [
+    "https://partners.airalo.com",
+    "Contact sales → https://app.partners.airalo.com/onboarding/contact-us?utm_content=cms-value-landing-pages"
+   ],
+   "note": null,
+   "form": {
+    "fields": 7,
+    "required": 0,
+    "choices": 0,
+    "labels": [
+     "Type your first name",
+     "Type your last name",
+     "Type your email",
+     "Phone number",
+     "Select your country",
+     "Type company name",
+     "Tell us about your business and how we can assist you — any "
+    ]
+   }
+  },
+  "Holafly Business": {
+   "start": "https://esim.holafly.com/business/",
+   "clicks": 1,
+   "path": [
+    "https://esim.holafly.com/business/",
+    "For Business → https://partners.holafly.com/"
+   ],
+   "note": null,
+   "form": {
+    "fields": 9,
+    "required": 7,
+    "choices": 2,
+    "labels": [
+     "First Name *",
+     "Last Name",
+     "Email *",
+     " *",
+     "Phone Number *",
+     "Company name *",
+     "How many employees in your company travel frequently? *",
+     "Would you like to share anything else to personalise your re",
+     "I accept the Terms and Conditions and Privacy Policy. *"
+    ]
+   }
+  },
+  "Ubigi Business": {
+   "start": "https://www.ubigi.com/business",
+   "clicks": 1,
+   "path": [
+    "https://www.ubigi.com/business",
+    "BOOK A DEMO → https://business.ubigi.com/u4b-enterprise-connectivity/#u4b-contact-page"
+   ],
+   "note": null,
+   "form": {
+    "fields": 9,
+    "required": 9,
+    "choices": 3,
+    "labels": [
+     "First name *",
+     "Last name *",
+     "Company *",
+     "E-Mail *",
+     "Country *",
+     " *",
+     "Phone number *",
+     "Preferred Date *",
+     "Select Time *"
+    ]
+   }
+  },
+  "Vodafone Business": {
+   "start": "https://www.vodafone.com/business",
+   "clicks": 2,
+   "path": [
+    "https://www.vodafone.com/business",
+    "Contact us (opens in page)",
+    "Business Sales Enquiry → https://www.vodafone.com/business/contact-us/business-sales-enquiries"
+   ],
+   "note": null,
+   "form": {
+    "fields": 6,
+    "required": 6,
+    "choices": 0,
+    "labels": [
+     "First Name *",
+     "Last Name *",
+     "Email Address *",
+     "Company *",
+     "Mobile Number *",
+     "Type your enquiry here *"
+    ]
+   }
+  }
+ }
+}

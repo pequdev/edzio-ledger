@@ -1,0 +1,248 @@
+{
+ "study": "zalando",
+ "generated_at": "2026-12-04",
+ "note": "in-session, one model for all six roles: not independent (ACHERON App. D.10)",
+ "items": [
+  {
+   "lens": "casper",
+   "kind": "magi",
+   "config": {
+    "Pi": [
+     0.05,
+     0.98,
+     0.02,
+     0.1,
+     0.05,
+     0.0
+    ],
+    "model": "in-session, one model for all six roles: not independent (ACHERON App. D.10)",
+    "brief": "tools/edzio/src/edzio/lenses/prompts/casper.md"
+   },
+   "snapshot": "data/research/zalando snapshot sha256:4522ef9bd3ee… (7 files, 2026-12-04)",
+   "scope": "BRO-220 synthesis: matrix, ecosystem ledger, tokens, findings, literature",
+   "started_at": "2026-12-04",
+   "claims": [
+    {
+     "id": "C1",
+     "target": "reach",
+     "claim": "Of five public surfaces, only zalando.de exposes the ZDS semantic tokens; Lounge and zeos.eu run utility-first sets with their own names, ABOUT YOU exposes none.",
+     "evidence": [
+      "tokens.json: surfaces[].adoption"
+     ],
+     "confidence": 0.85
+    },
+    {
+     "id": "C2",
+     "target": "debt",
+     "claim": "18 deprecated colour tokens and two pill radii ship on zalando.de.",
+     "evidence": [
+      "tokens.json: observations O1, O2"
+     ],
+     "confidence": 0.8
+    },
+    {
+     "id": "C3",
+     "target": "ZEOS figures",
+     "claim": "zeos.eu states 27 and 28 markets on two pages seen the same day; one page adds 'soon Norway', which explains the gap if 28 counts it.",
+     "evidence": [
+      "consistency.json"
+     ],
+     "confidence": 0.75
+    }
+   ],
+   "failed_attempts": [],
+   "origin": "inferred"
+  },
+  {
+   "lens": "melchior",
+   "kind": "magi",
+   "config": {
+    "Pi": [
+     0.15,
+     0.85,
+     0.2,
+     0.4,
+     0.25,
+     -0.3
+    ],
+    "model": "in-session, one model for all six roles: not independent (ACHERON App. D.10)",
+    "brief": "tools/edzio/src/edzio/lenses/prompts/melchior.md"
+   },
+   "snapshot": "data/research/zalando snapshot sha256:4522ef9bd3ee… (7 files, 2026-12-04)",
+   "scope": "BRO-220 synthesis: matrix, ecosystem ledger, tokens, findings, literature",
+   "started_at": "2026-12-04",
+   "claims": [
+    {
+     "id": "M2",
+     "target": "register",
+     "claim": "Zalando's own posts frame the system as a socio-technical product with co-ownership; the vocabulary the team uses is shared ownership, not control.",
+     "evidence": [
+      "claims.json: D13, D14, D19"
+     ],
+     "confidence": 0.7
+    }
+   ],
+   "failed_attempts": [],
+   "origin": "inferred"
+  },
+  {
+   "lens": "balthasar",
+   "kind": "magi",
+   "config": {
+    "Pi": [
+     0.1,
+     0.9,
+     0.1,
+     0.0,
+     0.1,
+     0.0
+    ],
+    "model": "in-session, one model for all six roles: not independent (ACHERON App. D.10)",
+    "brief": "tools/edzio/src/edzio/lenses/prompts/balthasar.md"
+   },
+   "snapshot": "data/research/zalando snapshot sha256:4522ef9bd3ee… (7 files, 2026-12-04)",
+   "scope": "BRO-220 synthesis: matrix, ecosystem ledger, tokens, findings, literature",
+   "started_at": "2026-12-04",
+   "claims": [
+    {
+     "id": "B1",
+     "target": "question",
+     "question": "Which of Lounge, ABOUT YOU and the ZEOS tools consume ZDS today, and which are meant to?",
+     "claim": "The adoption map decides the whole plan.",
+     "evidence": [
+      "void V3"
+     ],
+     "confidence": 0.9
+    },
+    {
+     "id": "B2",
+     "target": "question",
+     "question": "What does a light contribution take today, from request to release?",
+     "claim": "Without it the contribution path cannot be judged.",
+     "evidence": [
+      "void: lead time"
+     ],
+     "confidence": 0.8
+    },
+    {
+     "id": "B3",
+     "target": "question",
+     "question": "Is there an internal adoption or satisfaction measure since the 2023 survey plan?",
+     "claim": "The public record stops in 2023.",
+     "evidence": [
+      "findings ZDS-6"
+     ],
+     "confidence": 0.8
+    },
+    {
+     "id": "B4",
+     "target": "question",
+     "question": "How is generated imagery (Content Services, AI Face Swap) labelled to shoppers?",
+     "claim": "Article 50 has applied to deployers since 2 August 2026.",
+     "evidence": [
+      "ai-act-art50",
+      "void V5"
+     ],
+     "confidence": 0.7
+    }
+   ],
+   "failed_attempts": [],
+   "origin": "inferred"
+  },
+  {
+   "lens": "samael",
+   "kind": "achiral",
+   "config": {
+    "Pi": [
+     0.85,
+     0.3,
+     0.9,
+     0.95,
+     0.8,
+     0.85
+    ],
+    "model": "in-session, one model for all six roles: not independent (ACHERON App. D.10)",
+    "brief": "tools/edzio/src/edzio/lenses/prompts/samael.md"
+   },
+   "snapshot": "data/research/zalando snapshot sha256:4522ef9bd3ee… (7 files, 2026-12-04)",
+   "scope": "BRO-220 synthesis: matrix, ecosystem ledger, tokens, findings, literature",
+   "started_at": "2026-12-04",
+   "claims": [
+    {
+     "id": "S1",
+     "target": "capture",
+     "claim": "Signed-out, headless and German-locale views; zalando.de refused the headless browser at 1440, read instead in the owner's Chrome. Apps and internal tools were not seen.",
+     "evidence": [
+      "tokens.json scope"
+     ],
+     "confidence": 0.9
+    }
+   ],
+   "failed_attempts": [],
+   "origin": "synthetic"
+  },
+  {
+   "lens": "asmodeus",
+   "kind": "achiral",
+   "config": {
+    "Pi": [
+     0.95,
+     0.2,
+     0.95,
+     0.9,
+     0.95,
+     -0.9
+    ],
+    "model": "in-session, one model for all six roles: not independent (ACHERON App. D.10)",
+    "brief": "tools/edzio/src/edzio/lenses/prompts/asmodeus.md"
+   },
+   "snapshot": "data/research/zalando snapshot sha256:4522ef9bd3ee… (7 files, 2026-12-04)",
+   "scope": "BRO-220 synthesis: matrix, ecosystem ledger, tokens, findings, literature",
+   "started_at": "2026-12-04",
+   "claims": [
+    {
+     "id": "A1",
+     "target": "C1",
+     "claim": "Separate systems are the strategy: three apps for three customer needs, and a B2B unit that operates independently. One look for all would be a mistake.",
+     "evidence": [
+      "claims.json: G09, I1"
+     ],
+     "confidence": 0.6
+    },
+    {
+     "id": "A2",
+     "target": "C2",
+     "claim": "Deprecated tokens kept for a migration are good practice, not debt.",
+     "evidence": [
+      "D7"
+     ],
+     "confidence": 0.5
+    }
+   ],
+   "failed_attempts": [],
+   "origin": "synthetic"
+  },
+  {
+   "lens": "lilith",
+   "kind": "achiral",
+   "config": {
+    "Pi": [
+     0.7,
+     0.1,
+     0.8,
+     1.0,
+     0.9,
+     1.0
+    ],
+    "model": "in-session, one model for all six roles: not independent (ACHERON App. D.10)",
+    "brief": "tools/edzio/src/edzio/lenses/prompts/lilith.md"
+   },
+   "snapshot": "data/research/zalando snapshot sha256:4522ef9bd3ee… (7 files, 2026-12-04)",
+   "scope": "BRO-220 synthesis: matrix, ecosystem ledger, tokens, findings, literature",
+   "started_at": "2026-12-04",
+   "claims": [],
+   "failed_attempts": [],
+   "origin": "synthetic"
+  }
+ ]
+}

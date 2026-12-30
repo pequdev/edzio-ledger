@@ -1,0 +1,175 @@
+{
+ "study": "zalando",
+ "generated_at": "2026-12-04",
+ "note": "Likelihood ratios are declared judgments; one source family counts once (its strongest ratio).",
+ "items": [
+  {
+   "id": "HZ1",
+   "statement": {
+    "en": "The system's reach stops at the Fashion Store: the group's other public surfaces run separate systems"
+   },
+   "prior_odds": 1.0,
+   "evidence": [
+    {
+     "ref": "tokens.json: adoption states of five surfaces",
+     "source_family": "site-capture",
+     "likelihood_ratio": 2.5,
+     "basis": "observed tokens"
+    },
+    {
+     "ref": "ecosystem void V3: no public statement of ZDS use beyond the Fashion Store",
+     "source_family": "corporate",
+     "likelihood_ratio": 1.3,
+     "basis": "absence, weak"
+    },
+    {
+     "ref": "Asmodeus A1: the multi-app strategy is deliberate",
+     "source_family": "adversary",
+     "likelihood_ratio": 0.8,
+     "basis": "counter-argument on intent, not reach"
+    }
+   ],
+   "log_odds": 0.9555,
+   "probability": 0.7222,
+   "next_action": "adoption map: interviews with Lounge, ABOUT YOU and ZEOS design leads, and a token scan of their code"
+  },
+  {
+   "id": "HZ2",
+   "statement": {
+    "en": "'Beyond consistency' means enabling others (prototyping, contribution, measurement), not more components"
+   },
+   "prior_odds": 1.0,
+   "evidence": [
+    {
+     "ref": "claims.json D12, D19: surveys planned; a theme team must not become a bottleneck",
+     "source_family": "zds-blog",
+     "likelihood_ratio": 1.4,
+     "basis": "the team's own words"
+    }
+   ],
+   "log_odds": 1.0296,
+   "probability": 0.7368,
+   "next_action": "ask 12 feature teams what blocks them, ranked"
+  },
+  {
+   "id": "HZ3",
+   "statement": {
+    "en": "ZEOS's merchant tools need dense-data components and states the consumer system does not cover"
+   },
+   "prior_odds": 0.8,
+   "evidence": [
+    {
+     "ref": "claims.json Z28: ZEOS One handles articles, stock, orders, fulfilment and returns",
+     "source_family": "zeos-site",
+     "likelihood_ratio": 1.6,
+     "basis": "described"
+    },
+    {
+     "ref": "void V2: no public ZEOS One screens",
+     "source_family": "adversary",
+     "likelihood_ratio": 0.8,
+     "basis": "cannot be checked from outside"
+    }
+   ],
+   "log_odds": 0.206,
+   "probability": 0.5513,
+   "next_action": "walk one ZEOS One flow with its designers"
+  },
+  {
+   "id": "HZ4",
+   "statement": {
+    "en": "Duplicated components and values are the main maintenance cost as the system evolves"
+   },
+   "prior_odds": 1.0,
+   "evidence": [
+    {
+     "ref": "claims.json D02: ownership of common components is 'extremely difficult'",
+     "source_family": "zds-blog",
+     "likelihood_ratio": 1.8,
+     "basis": "the team's own words"
+    },
+    {
+     "ref": "tokens.json O2: two pill radii",
+     "source_family": "site-capture",
+     "likelihood_ratio": 1.2,
+     "basis": "observed"
+    },
+    {
+     "ref": "claims.json D11: ten product card components",
+     "source_family": "zds-blog",
+     "likelihood_ratio": 1.3,
+     "basis": "same family: counts once"
+    },
+    {
+     "ref": "Asmodeus: ten cards may serve ten real contexts",
+     "source_family": "adversary",
+     "likelihood_ratio": 0.8,
+     "basis": "counter-argument"
+    }
+   ],
+   "log_odds": 0.547,
+   "probability": 0.6334,
+   "next_action": "internal scan: values per purpose, components per role, detached instances"
+  },
+  {
+   "id": "HZ5",
+   "statement": {
+    "en": "Accessibility failures come from shared components, so fixes in the system clear many pages"
+   },
+   "prior_odds": 1.0,
+   "evidence": [
+    {
+     "ref": "findings ZDS-2: the same dialog failure in two separate systems",
+     "source_family": "site-capture",
+     "likelihood_ratio": 1.5,
+     "basis": "observed"
+    },
+    {
+     "ref": "lamine-cheng-2022: component behaviour dominates design-system issues",
+     "source_family": "literature",
+     "likelihood_ratio": 1.1,
+     "basis": "general"
+    },
+    {
+     "ref": "Lilith: one failing node per page is a small sample",
+     "source_family": "adversary",
+     "likelihood_ratio": 0.8,
+     "basis": "counter-argument"
+    }
+   ],
+   "log_odds": 0.2776,
+   "probability": 0.569,
+   "next_action": "trace each critical and serious axe node on zalando.de to its component"
+  },
+  {
+   "id": "HZ6",
+   "statement": {
+    "en": "Generated content and assistant answers need a disclosure pattern in the system"
+   },
+   "prior_odds": 1.0,
+   "evidence": [
+    {
+     "ref": "claims.json Z26: AI Face Swap in ZEOS Content Services",
+     "source_family": "zeos-site",
+     "likelihood_ratio": 1.8,
+     "basis": "offered to brands"
+    },
+    {
+     "ref": "ai-act-art50: deployers disclose deep fakes from 2 August 2026",
+     "source_family": "literature",
+     "likelihood_ratio": 1.5,
+     "basis": "law; scope is a legal question"
+    },
+    {
+     "ref": "Asmodeus: a generated packshot on a model may not be a deep fake",
+     "source_family": "adversary",
+     "likelihood_ratio": 0.8,
+     "basis": "counter-argument"
+    }
+   ],
+   "log_odds": 0.7701,
+   "probability": 0.6835,
+   "next_action": "review generated-content surfaces with legal"
+  }
+ ]
+}

@@ -1,0 +1,420 @@
+{
+ "study": "1global",
+ "generated_at": "2026-12-18",
+ "note": "Public, signed-out pages only. FAIL means the public pages don't show it, never that the product lacks it. Only 1GLOBAL's pages were audited for accessibility (EP10 is UNKNOWN for the others). EP3 reads how a task is done per help page, not per sentence: 1GLOBAL's alert article says profiles are changed by calling customer service, yet the page also names online steps, so EP3 passes; a per-sentence reading may fail it.",
+ "items": [
+  {
+   "target": "1GLOBAL",
+   "rubric": "enterprise-portal-decalogue",
+   "origin": "extracted",
+   "evidence": [
+    "publications.json ep-matrix (reviewed, quote-checked)",
+    "capture/2026-12-18/tasks.json",
+    "capture/2026-12-15/surface.json"
+   ],
+   "result": {
+    "items": {
+     "EP1": {
+      "verdict": "PASS",
+      "detail": "pass"
+     },
+     "EP2": {
+      "verdict": "PASS",
+      "detail": "5 of 9 tasks documented"
+     },
+     "EP3": {
+      "verdict": "PASS",
+      "detail": "no task documented as people-only"
+     },
+     "EP4": {
+      "verdict": "PASS",
+      "detail": "alerts: documented in help"
+     },
+     "EP5": {
+      "verdict": "FAIL",
+      "detail": "billing: not shown on the public pages read"
+     },
+     "EP6": {
+      "verdict": "PASS",
+      "detail": "roles or SSO: shown on public pages"
+     },
+     "EP7": {
+      "verdict": "PASS",
+      "detail": "customer API: shown on public pages"
+     },
+     "EP8": {
+      "verdict": "PASS",
+      "detail": "pass"
+     },
+     "EP9": {
+      "verdict": "FAIL",
+      "detail": "fail (on request)"
+     },
+     "EP10": {
+      "verdict": "FAIL",
+      "detail": "serious violations on 12 of 12 pages"
+     }
+    },
+    "aggregate": {
+     "PASS": 7,
+     "FAIL": 3,
+     "UNKNOWN": 0
+    }
+   }
+  },
+  {
+   "target": "BetterRoaming",
+   "rubric": "enterprise-portal-decalogue",
+   "origin": "extracted",
+   "evidence": [
+    "publications.json ep-matrix (reviewed, quote-checked)",
+    "capture/2026-12-18/tasks.json",
+    "capture/2026-12-15/surface.json"
+   ],
+   "result": {
+    "items": {
+     "EP1": {
+      "verdict": "FAIL",
+      "detail": "fail"
+     },
+     "EP2": {
+      "verdict": "FAIL",
+      "detail": "4 of 9 tasks documented"
+     },
+     "EP3": {
+      "verdict": "FAIL",
+      "detail": "only through people: alert"
+     },
+     "EP4": {
+      "verdict": "PASS",
+      "detail": "alerts: documented in help"
+     },
+     "EP5": {
+      "verdict": "PASS",
+      "detail": "billing: shown on public pages"
+     },
+     "EP6": {
+      "verdict": "FAIL",
+      "detail": "roles or SSO: not shown on the public pages read"
+     },
+     "EP7": {
+      "verdict": "FAIL",
+      "detail": "customer API: not shown on the public pages read"
+     },
+     "EP8": {
+      "verdict": "PASS",
+      "detail": "pass"
+     },
+     "EP9": {
+      "verdict": "FAIL",
+      "detail": "fail"
+     },
+     "EP10": {
+      "verdict": "UNKNOWN",
+      "detail": "pages not audited"
+     }
+    },
+    "aggregate": {
+     "PASS": 3,
+     "FAIL": 6,
+     "UNKNOWN": 1
+    }
+   }
+  },
+  {
+   "target": "emnify",
+   "rubric": "enterprise-portal-decalogue",
+   "origin": "extracted",
+   "evidence": [
+    "publications.json ep-matrix (reviewed, quote-checked)",
+    "capture/2026-12-18/tasks.json",
+    "capture/2026-12-15/surface.json"
+   ],
+   "result": {
+    "items": {
+     "EP1": {
+      "verdict": "PASS",
+      "detail": "pass (public tour)"
+     },
+     "EP2": {
+      "verdict": "PASS",
+      "detail": "7 of 9 tasks documented"
+     },
+     "EP3": {
+      "verdict": "PASS",
+      "detail": "no task documented as people-only"
+     },
+     "EP4": {
+      "verdict": "PASS",
+      "detail": "alerts: shown on public pages"
+     },
+     "EP5": {
+      "verdict": "PASS",
+      "detail": "billing: documented in help"
+     },
+     "EP6": {
+      "verdict": "PASS",
+      "detail": "roles or SSO: documented in help"
+     },
+     "EP7": {
+      "verdict": "PASS",
+      "detail": "customer API: shown on public pages"
+     },
+     "EP8": {
+      "verdict": "FAIL",
+      "detail": "fail"
+     },
+     "EP9": {
+      "verdict": "PASS",
+      "detail": "pass"
+     },
+     "EP10": {
+      "verdict": "UNKNOWN",
+      "detail": "pages not audited"
+     }
+    },
+    "aggregate": {
+     "PASS": 8,
+     "FAIL": 1,
+     "UNKNOWN": 1
+    }
+   }
+  },
+  {
+   "target": "Airalo Partners",
+   "rubric": "enterprise-portal-decalogue",
+   "origin": "extracted",
+   "evidence": [
+    "publications.json ep-matrix (reviewed, quote-checked)",
+    "capture/2026-12-18/tasks.json",
+    "capture/2026-12-15/surface.json"
+   ],
+   "result": {
+    "items": {
+     "EP1": {
+      "verdict": "FAIL",
+      "detail": "fail"
+     },
+     "EP2": {
+      "verdict": "FAIL",
+      "detail": "1 of 9 tasks documented"
+     },
+     "EP3": {
+      "verdict": "PASS",
+      "detail": "no task documented as people-only"
+     },
+     "EP4": {
+      "verdict": "FAIL",
+      "detail": "alerts: not shown on the public pages read"
+     },
+     "EP5": {
+      "verdict": "FAIL",
+      "detail": "billing: not shown on the public pages read"
+     },
+     "EP6": {
+      "verdict": "PASS",
+      "detail": "roles or SSO: shown on public pages"
+     },
+     "EP7": {
+      "verdict": "PASS",
+      "detail": "customer API: shown on public pages"
+     },
+     "EP8": {
+      "verdict": "FAIL",
+      "detail": "fail"
+     },
+     "EP9": {
+      "verdict": "FAIL",
+      "detail": "fail"
+     },
+     "EP10": {
+      "verdict": "UNKNOWN",
+      "detail": "pages not audited"
+     }
+    },
+    "aggregate": {
+     "PASS": 3,
+     "FAIL": 6,
+     "UNKNOWN": 1
+    }
+   }
+  },
+  {
+   "target": "Holafly Business",
+   "rubric": "enterprise-portal-decalogue",
+   "origin": "extracted",
+   "evidence": [
+    "publications.json ep-matrix (reviewed, quote-checked)",
+    "capture/2026-12-18/tasks.json",
+    "capture/2026-12-15/surface.json"
+   ],
+   "result": {
+    "items": {
+     "EP1": {
+      "verdict": "PASS",
+      "detail": "pass"
+     },
+     "EP2": {
+      "verdict": "FAIL",
+      "detail": "3 of 9 tasks documented"
+     },
+     "EP3": {
+      "verdict": "PASS",
+      "detail": "no task documented as people-only"
+     },
+     "EP4": {
+      "verdict": "FAIL",
+      "detail": "alerts: not shown on the public pages read"
+     },
+     "EP5": {
+      "verdict": "PASS",
+      "detail": "billing: shown on public pages"
+     },
+     "EP6": {
+      "verdict": "FAIL",
+      "detail": "roles or SSO: not shown on the public pages read"
+     },
+     "EP7": {
+      "verdict": "FAIL",
+      "detail": "customer API: not shown on the public pages read"
+     },
+     "EP8": {
+      "verdict": "FAIL",
+      "detail": "fail"
+     },
+     "EP9": {
+      "verdict": "PASS",
+      "detail": "pass"
+     },
+     "EP10": {
+      "verdict": "UNKNOWN",
+      "detail": "pages not audited"
+     }
+    },
+    "aggregate": {
+     "PASS": 4,
+     "FAIL": 5,
+     "UNKNOWN": 1
+    }
+   }
+  },
+  {
+   "target": "Ubigi Business",
+   "rubric": "enterprise-portal-decalogue",
+   "origin": "extracted",
+   "evidence": [
+    "publications.json ep-matrix (reviewed, quote-checked)",
+    "capture/2026-12-18/tasks.json",
+    "capture/2026-12-15/surface.json"
+   ],
+   "result": {
+    "items": {
+     "EP1": {
+      "verdict": "PASS",
+      "detail": "pass"
+     },
+     "EP2": {
+      "verdict": "PASS",
+      "detail": "7 of 9 tasks documented"
+     },
+     "EP3": {
+      "verdict": "PASS",
+      "detail": "no task documented as people-only"
+     },
+     "EP4": {
+      "verdict": "FAIL",
+      "detail": "alerts: not shown on the public pages read"
+     },
+     "EP5": {
+      "verdict": "PASS",
+      "detail": "billing: documented in help"
+     },
+     "EP6": {
+      "verdict": "FAIL",
+      "detail": "roles or SSO: not shown on the public pages read"
+     },
+     "EP7": {
+      "verdict": "PASS",
+      "detail": "customer API: documented in help"
+     },
+     "EP8": {
+      "verdict": "FAIL",
+      "detail": "fail"
+     },
+     "EP9": {
+      "verdict": "PASS",
+      "detail": "pass"
+     },
+     "EP10": {
+      "verdict": "UNKNOWN",
+      "detail": "pages not audited"
+     }
+    },
+    "aggregate": {
+     "PASS": 6,
+     "FAIL": 3,
+     "UNKNOWN": 1
+    }
+   }
+  },
+  {
+   "target": "Vodafone Business",
+   "rubric": "enterprise-portal-decalogue",
+   "origin": "extracted",
+   "evidence": [
+    "publications.json ep-matrix (reviewed, quote-checked)",
+    "capture/2026-12-18/tasks.json",
+    "capture/2026-12-15/surface.json"
+   ],
+   "result": {
+    "items": {
+     "EP1": {
+      "verdict": "PASS",
+      "detail": "pass (device security only)"
+     },
+     "EP2": {
+      "verdict": "FAIL",
+      "detail": "0 of 9 tasks documented"
+     },
+     "EP3": {
+      "verdict": "UNKNOWN",
+      "detail": "no task documented"
+     },
+     "EP4": {
+      "verdict": "FAIL",
+      "detail": "alerts: not shown on the public pages read"
+     },
+     "EP5": {
+      "verdict": "FAIL",
+      "detail": "billing: not shown on the public pages read"
+     },
+     "EP6": {
+      "verdict": "FAIL",
+      "detail": "roles or SSO: not shown on the public pages read"
+     },
+     "EP7": {
+      "verdict": "FAIL",
+      "detail": "customer API: not shown on the public pages read"
+     },
+     "EP8": {
+      "verdict": "FAIL",
+      "detail": "fail"
+     },
+     "EP9": {
+      "verdict": "FAIL",
+      "detail": "fail"
+     },
+     "EP10": {
+      "verdict": "UNKNOWN",
+      "detail": "pages not audited"
+     }
+    },
+    "aggregate": {
+     "PASS": 1,
+     "FAIL": 7,
+     "UNKNOWN": 2
+    }
+   }
+  }
+ ]
+}

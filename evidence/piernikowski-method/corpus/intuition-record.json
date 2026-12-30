@@ -1,0 +1,247 @@
+{
+ "id": "piernikowski-method-intuition-record",
+ "ticket": "BRO-302 (#444)",
+ "created": "2026-12-19",
+ "status": "scored from sources (D-021); the owner may overrule any score",
+ "purpose": "The operator term's track record (Kahneman and Klein 2009: intuition is trusted only where cues are valid and feedback came). Each case is one call made on intuition, with what happened afterwards.",
+ "rules": [
+  "Facts are prefilled only from sources, with a pointer. Anything without a source is OWNER.",
+  "basis: 'intuition-only' (no data at the time), 'against-data' (the data pointed elsewhere), 'intuition-plus-data' (intuition chose among options the data allowed).",
+  "score: 'hit', 'miss', 'mixed' or 'unscored'. A case without an outcome source stays 'unscored' and does not count.",
+  "retrospective: true means it was written down after the outcome, so hindsight applies (R-004 item 5). Prospective cases (written before the outcome) weigh more.",
+  "Misses count as much as hits. A record with only hits is not a calibration."
+ ],
+ "cases": [
+  {
+   "id": "I-01",
+   "study": "scigacz",
+   "year": "2011",
+   "decision": "Design version 3.4 as one of its readers, with no research; introduce an atomic design system and component library before the term existed.",
+   "source": [
+    "docs/stylometric-review.md:211 (fact 4)",
+    "docs/stylometric-review.md:213 (fact 6)"
+   ],
+   "basis": "intuition-only",
+   "outcome": "Version 3.4 grew for a decade without a redesign; the shop integration earned the portal's owner almost 1 million PLN; riders used the same UI until the end.",
+   "outcome_source": [
+    "data/projects.json: scigacz (decade without a redesign; almost 1 million PLN)",
+    "docs/stylometric-review.md:212 (fact 5)"
+   ],
+   "score": "hit",
+   "retrospective": true,
+   "confidence": "high",
+   "score_by": "model (D-021): read from outcome_source by the rule below; the owner may overrule"
+  },
+  {
+   "id": "I-02",
+   "study": "rocket-internet",
+   "year": "2011-2012",
+   "decision": "Refuse to design every venture from scratch; build a component system in plain PHP templates instead of Magento (\"I give you the building blocks, you adjust and rescale them\").",
+   "source": [
+    "docs/stylometric-review.md:90 (fact 5)"
+   ],
+   "basis": "against-data",
+   "outcome": "More than 15 launches fit into a few years, and the same blueprints carried ventures into Europe, Russia, Turkey, India, Australia, Latin America and Southeast Asia.",
+   "outcome_source": [
+    "data/projects.json: rocket-internet (15 launches; blueprints across markets)"
+   ],
+   "score": "hit",
+   "retrospective": true,
+   "basis_note": "the ventures wanted every shop designed from scratch (docs/stylometric-review.md:90)",
+   "confidence": "high",
+   "score_by": "model (D-021): read from outcome_source by the rule below; the owner may overrule"
+  },
+  {
+   "id": "I-03",
+   "study": "rocket-internet",
+   "year": "2011-2012",
+   "decision": "Treat Bamarang, Fabfurnish and Uncharted as experiments: test with data, abort bad ideas fast.",
+   "source": [
+    "docs/stylometric-review.md:92 (fact 7)"
+   ],
+   "basis": "intuition-plus-data",
+   "outcome": "The experiments were aborted fast and their lessons carried into ventures such as Wimdu.",
+   "outcome_source": [
+    "docs/stylometric-review.md:92 (fact 7)"
+   ],
+   "score": "hit",
+   "retrospective": true,
+   "confidence": "low",
+   "note": "The source shows the policy, not a measured gain from it.",
+   "score_by": "model (D-021): read from outcome_source by the rule below; the owner may overrule"
+  },
+  {
+   "id": "I-04",
+   "study": "nu-3",
+   "year": "2012-2013",
+   "decision": "No separate mobile web surface: one responsive, mobile-first experience with pictographic product properties, when phones barely mattered.",
+   "source": [
+    "docs/stylometric-review.md:127 (fact 6)"
+   ],
+   "basis": "against-data",
+   "outcome": "Adopted quickly (\"the golden shot\").",
+   "outcome_source": [
+    "data/projects.json: nu-3 (\"the golden shot: customers adopted it quickly\")",
+    "docs/stylometric-review.md:127 (fact 6)"
+   ],
+   "score": "hit",
+   "retrospective": true,
+   "basis_note": "phones barely mattered at the time (docs/stylometric-review.md:127)",
+   "confidence": "medium",
+   "score_by": "model (D-021): read from outcome_source by the rule below; the owner may overrule"
+  },
+  {
+   "id": "I-05",
+   "study": "kiveda",
+   "year": "2013",
+   "decision": "Pre-render effects into the 3D assets, inspired by Diablo II's pseudo-3D engine, to save computing power in the browser.",
+   "source": [
+    "docs/stylometric-review.md:77 (fact 5)"
+   ],
+   "basis": "intuition-plus-data",
+   "outcome": "The configurator handled 1.2 million configurations, each correctly aligned, and the interface stayed simple.",
+   "outcome_source": [
+    "data/projects.json: kiveda (1.2 million configurations, each correctly aligned)"
+   ],
+   "score": "hit",
+   "retrospective": true,
+   "basis_note": "weeks of V-Ray experiments before the choice (docs/stylometric-review.md:76)",
+   "confidence": "medium",
+   "note": "The outcome is the configurator's; the pre-rendering is one of several causes.",
+   "score_by": "model (D-021): read from outcome_source by the rule below; the owner may overrule"
+  },
+  {
+   "id": "I-06",
+   "study": "amerano",
+   "year": "2011",
+   "decision": "Promote through sponsored content in Gründerszene and German fashion portals.",
+   "source": [
+    "docs/stylometric-review.md:325 (fact 7)"
+   ],
+   "basis": "intuition-only",
+   "outcome": "Social media was the missed opportunity; he would focus on Instagram today.",
+   "outcome_source": [
+    "data/projects.json: amerano (\"The channel we missed was social media\")",
+    "docs/stylometric-review.md:325 (fact 7)"
+   ],
+   "score": "miss",
+   "retrospective": true,
+   "confidence": "high",
+   "score_by": "model (D-021): read from outcome_source by the rule below; the owner may overrule"
+  },
+  {
+   "id": "I-07",
+   "study": "spool",
+   "year": "2022-2023",
+   "decision": "Run the workshops as \"Human Graph Theory\": ask the right questions, defuse emotions, manage each person's ego; build one pseudo operating system for DeFi, white-labelled at scale.",
+   "source": [
+    "corpus/operator-questions.json, answers.studies.spool (D-020)"
+   ],
+   "basis": "intuition-plus-data",
+   "outcome": "Spool went on to hold more than 150 million USDT in total value locked.",
+   "outcome_source": [
+    "data/projects.json: spool (more than 150 million USDT TVL)"
+   ],
+   "score": "hit",
+   "retrospective": true,
+   "basis_note": "principles carried from Rocket, Delivery Hero and Siroop (D-020)",
+   "confidence": "low",
+   "note": "A product and team outcome; the workshops' share of it can't be separated.",
+   "score_by": "model (D-021): read from outcome_source by the rule below; the owner may overrule"
+  },
+  {
+   "id": "I-08",
+   "study": "acheron",
+   "year": "2026",
+   "decision": "Suspend ACHERON at pre-seed after the regulatory reading, and move the resources into EDZIO and EDZIO-ledger.",
+   "source": [
+    "corpus/operator-questions.json, answers.studies.acheron (D-020)",
+    "resume: ACHERON 2026-02 to 2026-11, EDZIO from 2026-12"
+   ],
+   "basis": "intuition-plus-data",
+   "outcome": "The reallocation shipped: EDZIO's first public release on 6 Dec 2026 and edzio-ledger v0.5.0, within weeks of the cut.",
+   "outcome_source": [
+    "git -C tools/edzio/engine log 58d8bb4",
+    "pequdev/edzio-ledger release v0.5.0"
+   ],
+   "score": "hit",
+   "retrospective": true,
+   "basis_note": "the owner's reading of the EU AI Act (D-020)",
+   "confidence": "low",
+   "note": "Early: weeks, not years. Re-check in 2027.",
+   "score_by": "model (D-021): read from outcome_source by the rule below; the owner may overrule"
+  },
+  {
+   "id": "I-11",
+   "study": "acheron",
+   "year": "2026",
+   "decision": "Invest own money in the pre-seed product before getting legal advice.",
+   "source": [
+    "corpus/operator-questions.json, answers.studies.acheron (D-020): \"I made a fatal mistake\""
+   ],
+   "basis": "intuition-only",
+   "outcome": "The EU AI Act made the product undeliverable at its peak, in the owner's reading; the work was suspended.",
+   "outcome_source": [
+    "D-020 (owner's answer)",
+    "resume: ACHERON ends 2026-11"
+   ],
+   "score": "miss",
+   "confidence": "high",
+   "retrospective": true,
+   "score_by": "model (D-021): read from outcome_source by the rule below; the owner may overrule"
+  },
+  {
+   "id": "I-09",
+   "study": "piernikowski-method",
+   "year": "2026-12-19",
+   "decision": "D-017: cut the research (KISS, DRY, YAGNI) to ship sooner.",
+   "source": [
+    "pequdev/bro#451, D-017"
+   ],
+   "basis": "intuition-plus-data",
+   "expected": "PM S2 closes within one 5-hour window; the release ships by Mon 21 Dec 16:00 Warsaw.",
+   "check_date": "2026-12-21T15:00Z",
+   "outcome": "Both parts met. PM S2 took the 5-hour window from 20% to 46% (26 points), within one window. The release merged on Sat 19 Dec 2026 at 18:14 UTC (19:14 Warsaw) and the deploy succeeded at 18:20 UTC, two days before Mon 21 Dec 16:00 Warsaw",
+   "outcome_source": [
+    "docs/research-piernikowski-method-plan.md, Token log, session 2 (bro 1e42233)",
+    "pequdev/bro#459, merge commit e4310f1",
+    "pequdev/bro GitHub Actions build-and-deploy run 50522225850"
+   ],
+   "score": "hit",
+   "retrospective": false,
+   "confidence": "medium",
+   "note": "prospective, scored 20 Dec before its check date (21 Dec 15:00 UTC): both conditions were already settled and could not change. Medium, not high: the sources show the expected outcome the scope cut contributed to, not that the cut caused it"
+  },
+  {
+   "id": "I-10",
+   "study": "piernikowski-method",
+   "year": "2026-12-19",
+   "decision": "D-018 first judgement: accept the four recommended fixes to the methods matrix.",
+   "source": [
+    "pequdev/bro#447, D-018"
+   ],
+   "basis": "intuition-plus-data",
+   "expected": "The proposed method's C2 to C4 are re-scored from work-ledger records in PM S4; if the records don't show the design working, it stays in the low band.",
+   "check_date": "2026-12-20",
+   "outcome": "M re-scored from work-ledger records in PM S4 (D-023): c2 and c3 caps lifted on fixed tests, c4 kept; M moved from the low band (7) to the middle band (9)",
+   "outcome_source": [
+    "data/research/piernikowski-method/corpus/work-ledger.json",
+    "data/research/piernikowski-method/corpus/methods.json ledger_test",
+    "pequdev/bro#443"
+   ],
+   "score": "hit",
+   "retrospective": false,
+   "confidence": "medium",
+   "note": "prospective: the expected re-score happened on its date; the band moved because the records met the tests, a conditional the expectation allowed"
+  }
+ ],
+ "scoring_rule": "D-021: hit if the outcome source shows the call worked as intended, miss if it shows it failed or the owner names it a mistake, mixed if both; confidence is high when the source states the outcome of this call, medium when it states an outcome the call contributed to, low when the outcome is a team result or too recent. Scores come from the sources' words only, never from a profile of the person or from stylometry (ACHERON § 10.4 and § 10.8): the record tests intuition, so it can't be scored from a model of it.",
+ "summary": {
+  "cases": 11,
+  "scored": 11,
+  "hits": 9,
+  "misses": 2,
+  "prospective_scored": 2,
+  "reading": "Nine scored cases are retrospective and from the owner's own accounts and case studies, so hindsight and selection apply: the case studies were chosen to publish. Two prospective cases (I-10, I-09) are scored, both hits. The operator weight is reported as 'retrospective prior, 9 scored accounts, 2 prospective outcomes'."
+ }
+}

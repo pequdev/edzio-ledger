@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<!-- data/research/1global/mockup/alerts.html (BRO-286): a one-screen clickable mock-up of self-service alert profiles
+     in an enterprise mobile portal. Synthetic data, generic names, no product's look or brand. Concept:
+     data/research/1global/alerts-concept.md. Open the file in a browser; no build, no network. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alerts · Example Co mobile portal (mock-up)</title>
+<style>
+  :root { --ink: #1d2330; --muted: #5b6475; --line: #d9dde5; --bg: #f5f6f8; --card: #fff; --accent: #2f5bd3; --warn: #b4530a; --ok: #1f7a4d; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: var(--bg); }
+  header { display: flex; align-items: center; gap: 16px; padding: 12px 24px; background: var(--card); border-bottom: 1px solid var(--line); }
+  header strong { font-size: 16px; }
+  nav a { color: var(--muted); text-decoration: none; margin-right: 16px; padding: 6px 0; }
+  nav a[aria-current="page"] { color: var(--ink); border-bottom: 2px solid var(--accent); }
+  .role { margin-left: auto; display: flex; gap: 8px; align-items: center; color: var(--muted); }
+  main { max-width: 1100px; margin: 24px auto; padding: 0 24px; }
+  h1 { font-size: 24px; margin: 0 0 4px; } .lead { color: var(--muted); margin: 0 0 20px; }
+  .note { background: #eef3ff; border: 1px solid #c9d6fb; padding: 10px 14px; border-radius: 8px; margin-bottom: 20px; }
+  table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+  th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 13px; color: var(--muted); font-weight: 600; background: #fafbfc; }
+  th small, td small { color: var(--muted); display: block; font-weight: 400; }
+  button { font: inherit; cursor: pointer; border-radius: 6px; border: 1px solid var(--line); background: var(--card); padding: 8px 14px; min-height: 40px; }
+  button.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+  button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid #9db4f0; outline-offset: 2px; }
+  button[disabled] { opacity: .5; cursor: not-allowed; }
+  .grid { display: grid; grid-template-columns: 2fr 1fr; gap: 20px; margin-top: 20px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 16px; }
+  .card h2 { font-size: 16px; margin: 0 0 10px; }
+  ol.log { margin: 0; padding-left: 18px; color: var(--muted); } ol.log li { margin-bottom: 6px; }
+  dialog { border: none; border-radius: 10px; padding: 0; width: min(560px, 94vw); box-shadow: 0 20px 60px rgba(0,0,0,.25); }
+  dialog form { padding: 20px 22px; } dialog h2 { margin: 0 0 4px; font-size: 20px; }
+  fieldset { border: 1px solid var(--line); border-radius: 8px; margin: 14px 0; padding: 10px 14px; }
+  legend { font-weight: 600; padding: 0 4px; }
+  label { display: block; margin: 6px 0; } .row { display: flex; gap: 10px; align-items: center; }
+  input[type=number], select { font: inherit; padding: 7px 9px; border: 1px solid var(--line); border-radius: 6px; min-height: 40px; }
+  .preview { background: #fff7ed; border: 1px solid #f3d3b0; border-radius: 8px; padding: 10px 14px; color: var(--warn); }
+  .actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 16px; }
+  .badge { font-size: 12px; padding: 2px 8px; border-radius: 99px; background: #e7f4ee; color: var(--ok); }
+  @media (max-width: 760px) { .grid { grid-template-columns: 1fr; } nav { display: none; } th:nth-child(4), td:nth-child(4) { display: none; } }
+</style>
+</head>
+<body>
+<header>
+  <strong>Example Co · mobile portal</strong>
+  <nav aria-label="Portal"><a href="#">Lines</a><a href="#">Usage</a><a href="#" aria-current="page">Alerts</a><a href="#">Invoices</a></nav>
+  <label class="role">View as
+    <select id="role" aria-label="View as role"><option>Admin</option><option>Reporting</option></select>
+  </label>
+</header>
+<main>
+  <h1>Alerts</h1>
+  <p class="lead">Who is told, and when, as lines approach their allowance or spend more than planned.</p>
+  <p class="note" id="roleNote">You can change these profiles yourself. Changes apply from the next billing day and are logged.</p>
+  <table aria-describedby="roleNote">
+    <thead><tr><th scope="col">Profile</th><th scope="col">Usage alert</th><th scope="col">Spend alert</th><th scope="col">Who is told</th><th scope="col"><span class="sr">Action</span></th></tr></thead>
+    <tbody id="profiles"></tbody>
+  </table>
+  <div class="grid">
+    <section class="card" aria-labelledby="h-last"><h2 id="h-last">Last month</h2><p id="lastMonth"></p></section>
+    <section class="card" aria-labelledby="h-log"><h2 id="h-log">Change log</h2><ol class="log" id="log"></ol></section>
+  </div>
+</main>
+
+<dialog id="edit" aria-labelledby="editTitle">
+  <form method="dialog" id="form">
+    <h2 id="editTitle">Edit profile</h2>
+    <p class="lead" id="editScope"></p>
+    <fieldset><legend>Usage alert</legend>
+      <label class="row">Alert when <input type="number" id="pct" min="5" max="50" step="5" aria-describedby="pctHelp"> % of the allowance remains</label>
+      <small id="pctHelp">Default 10%. Voice, text and data are watched separately.</small>
+    </fieldset>
+    <fieldset><legend>Spend alert</legend>
+      <label class="row">Alert when out-of-bundle spend passes <input type="number" id="spend" min="5" step="5"> <select id="cur" aria-label="Currency"><option>EUR</option><option>GBP</option><option>USD</option><option>PLN</option></select></label>
+    </fieldset>
+    <fieldset><legend>Who is told</legend>
+      <label><input type="checkbox" id="sms"> The line's user, by SMS</label>
+      <label><input type="checkbox" id="mailAdmin"> Administrators, by email</label>
+      <label><input type="checkbox" id="mailBill"> Bill-payer, by email</label>
+    </fieldset>
+    <p class="preview" id="preview" role="status" aria-live="polite"></p>
+    <div class="actions"><button value="cancel" type="submit" formnovalidate>Cancel</button><button class="primary" value="save" type="submit">Save profile</button></div>
+  </form>
+</dialog>
+
+<script>
+  // Synthetic: 120 lines in five groups, last month's share of allowance used and out-of-bundle spend per line.
+  const rand = (s => () => (s = (s * 16807) % 2147483647) / 2147483647)(7);
+  const GROUPS = { "Account default": 52, "Shared plans": 30, "Tablets": 12, "Travellers, Asia-Pacific": 18, "Finance team": 8 };
+  const LINES = Object.entries(GROUPS).flatMap(([g, n]) => Array.from({ length: n }, () => ({ g, used: Math.min(1, rand() * 1.15), spend: rand() < 0.2 ? Math.round(rand() * 120) : 0 })));
+  const profiles = [
+    { name: "Account default", pct: 10, spend: 50, cur: "EUR", sms: true, mailAdmin: true, mailBill: false },
+    { name: "Shared plans", pct: 10, spend: 50, cur: "EUR", sms: false, mailAdmin: true, mailBill: true },
+    { name: "Tablets", pct: 10, spend: 50, cur: "EUR", sms: false, mailAdmin: true, mailBill: false },
+    { name: "Travellers, Asia-Pacific", pct: 20, spend: 30, cur: "EUR", sms: true, mailAdmin: true, mailBill: false },
+    { name: "Finance team", pct: 10, spend: 50, cur: "EUR", sms: true, mailAdmin: false, mailBill: false },
+  ];
+  const log = [["12 Dec", "Admin A.", "Travellers, Asia-Pacific: usage alert 10% → 20%"], ["2 Dec", "Admin B.", "Tablets: SMS to the user off (tablets may not receive SMS)"]];
+  const $ = id => document.getElementById(id);
+  const who = p => [p.sms && "user (SMS)", p.mailAdmin && "admins (email)", p.mailBill && "bill-payer (email)"].filter(Boolean).join(", ") || "nobody";
+  const hits = p => LINES.filter(l => l.g === p.name && (l.used >= 1 - p.pct / 100 || l.spend > p.spend)).length;
+  let current = null;
+  function render() {
+    const admin = $("role").value === "Admin";
+    $("roleNote").textContent = admin ? "You can change these profiles yourself. Changes apply from the next billing day and are logged." : "Reporting role: you can see the profiles and the log; an Admin changes them.";
+    $("profiles").innerHTML = profiles.map((p, i) => `<tr><th scope="row">${p.name}<small>${GROUPS[p.name]} lines</small></th>
+      <td>${p.pct}% remaining</td><td>${p.spend} ${p.cur}</td><td>${who(p)}</td>
+      <td><button data-i="${i}" ${admin ? "" : "disabled"} aria-label="Edit ${p.name}">Edit</button></td></tr>`).join("");
+    const total = profiles.reduce((n, p) => n + hits(p), 0);
+    $("lastMonth").innerHTML = `${total} of ${LINES.length} lines would have been alerted with these profiles. <span class="badge">synthetic data</span>`;
+    $("log").innerHTML = log.map(([d, w, t]) => `<li><strong>${d}</strong> · ${w} · ${t}</li>`).join("");
+  }
+  function preview() {
+    const p = { ...current, pct: +$("pct").value, spend: +$("spend").value };
+    $("preview").textContent = `Last month this profile would have alerted ${hits(p)} of ${GROUPS[p.name]} lines, telling ${who({ ...p, sms: $("sms").checked, mailAdmin: $("mailAdmin").checked, mailBill: $("mailBill").checked })}.`;
+  }
+  $("profiles").addEventListener("click", e => {
+    const b = e.target.closest("button[data-i]"); if (!b) return;
+    current = profiles[+b.dataset.i];
+    $("editTitle").textContent = `Edit profile: ${current.name}`;
+    $("editScope").textContent = `Applies to ${GROUPS[current.name]} lines.`;
+    for (const k of ["pct", "spend", "cur"]) $(k).value = current[k];
+    for (const k of ["sms", "mailAdmin", "mailBill"]) $(k).checked = current[k];
+    preview(); $("edit").showModal();
+  });
+  $("form").addEventListener("input", preview);
+  $("edit").addEventListener("close", () => {
+    if ($("edit").returnValue !== "save" || !current) return;
+    const before = `${current.pct}%`;
+    Object.assign(current, { pct: +$("pct").value, spend: +$("spend").value, cur: $("cur").value, sms: $("sms").checked, mailAdmin: $("mailAdmin").checked, mailBill: $("mailBill").checked });
+    log.unshift(["Today", "You", `${current.name}: usage alert ${before} → ${current.pct}%, spend ${current.spend} ${current.cur}`]);
+    render();
+  });
+  $("role").addEventListener("change", render);
+  render();
+</script>
+<style>.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }</style>
+</body>
+</html>

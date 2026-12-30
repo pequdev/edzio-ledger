@@ -1,0 +1,151 @@
+{
+ "study": "tickmill",
+ "generated_at": "2026-12-05",
+ "snapshot": {
+  "digest": "sha256:366df571e340e00f61d2c1049d89b1c33ffc266ac395fa073aaa5c9688d26b43",
+  "files": {
+   "benchmark.json": "sha256:679ac9ce729d9482ffdcb2b5a9ba8189ffb854757e748c087dd4c132ace0dd1e",
+   "consent.json": "sha256:77fdba60ba7b595c5a1be003ac3d0ce6a751f5607f59adf3a711561588ce045d",
+   "copy.json": "sha256:d1949a36b7199d175ebd0e4f6ec7a4f78bfc8edc952595d7d0664a963b85847d",
+   "costs.json": "sha256:7c68ee034df023376a9f3991b7b9bcfc86ba0fe92f58495f8a990c0676f73c75",
+   "disclosure.json": "sha256:c38d1c0d26a88c628076e0d9b83a4870c23d86467b41b34dc9d10d8fcc21fa66",
+   "findings.json": "sha256:b988646a60cca0dec7c1cb443ce17c12d1146f3eaa1a26d97dc3ef3f26f24c1e",
+   "history.json": "sha256:eca8e4d27347deab8e54185309afac71f2414eb9b05abacc50380a057953edbd",
+   "literature.json": "sha256:18a4531b8844410c8870227166d8ee380cdd322ff4f41cdfde7a55586ad275f2",
+   "market.json": "sha256:03d586f300bffc8b008b03706eef59e147acf02993745f9db4467687f1a2902f",
+   "reference-matrix.json": "sha256:da5da345239ed12d015df3e3ffb70463debf7eb40abe83b170ee4da582cc5513",
+   "tokens.json": "sha256:442216219f530f5559d12b7075941e30abfd7dac1dce815c165f3ea177649280"
+  }
+ },
+ "decalogue": [
+  {
+   "id": "T1",
+   "check": "Risk before money: the risk warning is on the first screen of every page that sells, explains cost or opens an account, the client entry included",
+   "state": "FAIL",
+   "evidence": "no warning on 1 page(s): https://my.tickmill.com/pl/login",
+   "peers": {
+    "check": "B1",
+    "states": {
+     "PASS": 8,
+     "UNKNOWN": 1
+    }
+   }
+  },
+  {
+   "id": "T2",
+   "check": "Readable risk: the warning is at least the size of the page's body text and meets WCAG 2.2 contrast at every width",
+   "state": "FAIL",
+   "evidence": "smaller than body text on 39 of 58 views (down to 0.67)",
+   "peers": {
+    "check": "B3",
+    "states": {
+     "PASS": 5,
+     "FAIL": 3,
+     "UNKNOWN": 1
+    }
+   }
+  },
+  {
+   "id": "T3",
+   "check": "Total cost stated: the total cost of one example trade can be worked out from public figures, each with its unit",
+   "state": "FAIL",
+   "evidence": "raw: swap not stated; classic: spread, swap not stated"
+  },
+  {
+   "id": "T4",
+   "check": "Cost within reach: the typical spread of the most traded instrument is at most three steps from the home page",
+   "state": "FAIL",
+   "evidence": "5 steps to the typical spread"
+  },
+  {
+   "id": "T5",
+   "check": "Cost matches the account: every published cost figure names the account type it applies to",
+   "state": "FAIL",
+   "evidence": "no account type on: the live spreads and swaps table (/eu and /uk)",
+   "peers": {
+    "check": "B5",
+    "states": {
+     "PASS": 2,
+     "FAIL": 6,
+     "UNKNOWN": 1
+    }
+   }
+  },
+  {
+   "id": "T6",
+   "check": "One system across entities: entity and language sites share one token set and one header component (builds inside the system are reported, not judged here)",
+   "state": "PASS",
+   "evidence": "entity and language sites share one token set and header; 2 front-end builds inside it, the same on every entity"
+  },
+  {
+   "id": "T7",
+   "check": "One system across surfaces: the marketing site and the client area share tokens, or the split is stated",
+   "state": "FAIL",
+   "evidence": "client area shares 12% of the palette; split not stated"
+  },
+  {
+   "id": "T8",
+   "check": "Accessible and accountable: no critical axe failure in shared components, and an accessibility statement is linked",
+   "state": "FAIL",
+   "evidence": "29 critical axe nodes in shared components; no accessibility statement linked"
+  },
+  {
+   "id": "T9",
+   "check": "Consent before tracking: the visitor is shown a choice, and no analytics or advertising cookie is set before it",
+   "state": "FAIL",
+   "evidence": "consent box not shown on 6 of 6 first visits; set before any choice: _ga (/uk), _ga_1KQF7MN5TZ (/uk), _ga_Q003PPV42B (/uk), _ga_V5QSJ1FRBW (/uk), _ga_X3HLTDF6DK (/uk), _gcl_au (/uk)",
+   "peers": {
+    "check": "B7",
+    "states": {
+     "PASS": 4,
+     "UNKNOWN": 5
+    }
+   }
+  },
+  {
+   "id": "T10",
+   "check": "Observation, not signal: every figure shown to a trader (signals, calendars, calculators) carries its source, sample and date",
+   "state": "UNKNOWN",
+   "evidence": "no evidence given"
+  }
+ ],
+ "decisions": [
+  {
+   "id": "DR2",
+   "decision": "Public, signed-out pages only; no account, demo, deposit, trade or form",
+   "why": "consent and terms; § 10.8"
+  },
+  {
+   "id": "DR3",
+   "decision": "Peers that refuse a headless browser read in the owner's Chrome as a visitor, desktop only, marked owner-chrome",
+   "why": "the stop rule on bot defence"
+  },
+  {
+   "id": "DR4",
+   "decision": "The global (Seychelles) site is out of reach from Poland and stays so",
+   "why": "never work around a geo-redirect"
+  },
+  {
+   "id": "DR5",
+   "decision": "Lens votes are one model: one source family",
+   "why": "App. D.10"
+  },
+  {
+   "id": "DR6",
+   "decision": "No investment advice and no ranking of firms; the benchmark describes pages on one day",
+   "why": "scope and law"
+  },
+  {
+   "id": "DR7",
+   "decision": "Separate builds are reported as 'separate', never 'forked'",
+   "why": "intent is not visible from outside (§ 7.3.2)"
+  }
+ ],
+ "caveats": [
+  "An outside view: public, signed-out pages from Poland, two widths, on 4–5 December 2026. The client area after sign-in, the app and MetaTrader were not seen.",
+  "Loss figures change quarterly; each is stored with its date and page.",
+  "Five peers were read in the owner's Chrome, desktop only, with no cookie reading.",
+  "The six roles are one model; their agreement is not independent evidence.",
+  "ICE inputs are declared judgments; the rank-stability check says how much the order depends on them."
+ ]
+}

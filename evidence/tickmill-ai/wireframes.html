@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TM Mob assistant: key screens (wireframes, BRO-254)</title>
+<style>
+/* Tokens observed on tickmill.com/eu (tickmill-tokens.yaml). Concept wireframes, not a Tickmill product. */
+:root{--base-100:#f4f4f4;--base-200:#e6e6e6;--base-300:#fbfbfb;--content:#1a1a1a;--primary:#cfcfcf;--secondary:#777777;
+--accent:#157d40;--success:#157d40;--warning:#8a5800;--error:#980028;--info:#7353ff;--neutral:#ffffff;--muted:#555555;
+--r-box:2rem;--r-field:.7rem;--sans:system-ui,"Helvetica Neue",Arial,sans-serif;--serif:system-ui,"Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box}body{margin:0;padding:32px;background:#fafafa;font-family:var(--sans);color:var(--content)}
+h1{font-family:var(--serif);font-weight:600;margin:0 0 4px}p.lead{color:var(--muted);margin:0 0 24px;max-width:70ch}
+.row{display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start}
+.screen{width:360px}.cap{font-size:13px;color:var(--muted);margin:10px 4px 0;line-height:1.45}
+.phone{width:360px;min-height:760px;border-radius:40px;background:var(--base-100);border:8px solid #000;overflow:hidden;position:relative;display:flex;flex-direction:column}
+.bar{display:flex;justify-content:space-between;align-items:center;padding:14px 18px 8px;font-size:13px}
+.title{font-family:var(--serif);font-size:22px;padding:4px 18px 10px}
+.body{padding:0 14px;flex:1;overflow:hidden;display:flex;flex-direction:column;gap:10px}
+.card{background:var(--neutral);border:1px solid #bdbdbd;border-radius:20px;padding:14px}
+.card h2.h3, .card h3{margin:0 0 6px;font-size:14px;font-weight:600}
+.k{display:flex;justify-content:space-between;font-size:13px;padding:6px 0;border-bottom:1px solid #ffffff14}.k:last-child{border:0}
+.k b{font-weight:600}
+.chip{display:inline-block;border:1px solid var(--content);border-radius:999px;padding:2px 10px;font-size:12px;margin:2px 4px 2px 0}
+.chip.on{border-color:var(--success);color:var(--success)}
+.btn{display:block;text-align:center;border-radius:999px;padding:12px;font-weight:600;font-size:14px}
+.btn.primary{background:var(--primary);color:#1a1a1a}
+.btn.out{border:1.5px solid var(--success);color:var(--success);box-shadow:0 3px 6px -2px #157d404d}
+.btn.ghost{border:1.5px solid #8a8a8a}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.warn{background:#fff;border:1px solid #1a1a1a;border-radius:12px;padding:8px 10px;font-size:11px;line-height:1.4}
+.voice{border-left:3px solid var(--info);padding:2px 0 2px 10px;font-size:14px;line-height:1.45}
+.against{background:#7353ff1f;border-radius:14px;padding:10px 12px;font-size:13px;line-height:1.45}
+.against b{color:#5a3fd6}
+.lvl{display:grid;grid-template-columns:repeat(4,1fr);gap:4px}
+.lvl span{font-size:11px;text-align:center;padding:8px 2px;border-radius:10px;background:var(--base-200)}
+.lvl span.on{background:var(--success);color:#ffffff;font-weight:600}
+.meter{height:8px;border-radius:8px;background:#ffffff1f;overflow:hidden;margin-top:6px}.meter i{display:block;height:100%}
+.pos{color:var(--success)}.neg{color:var(--error)}.amber{color:var(--warning)}
+.status{display:flex;align-items:center;gap:8px;font-size:13px}.dot{width:10px;height:10px;border-radius:50%}
+.timer{font-variant-numeric:tabular-nums;color:var(--warning);font-weight:600}
+.tl{font-size:12px;line-height:1.5}.tl div{padding:6px 0 6px 14px;border-left:2px solid #8a8a8a;position:relative}
+.tl div::before{content:"";position:absolute;left:-5px;top:11px;width:8px;height:8px;border-radius:50%;background:var(--content)}
+.chart{height:120px;border-radius:14px;background:var(--base-300);position:relative;overflow:hidden}
+.nav{display:grid;grid-template-columns:repeat(4,1fr);font-size:11px;text-align:center;padding:10px 0 16px;background:var(--base-300)}
+.nav .on{color:var(--success)}
+</style>
+</head>
+<body>
+<main>
+<h1>TM Mob assistant: key screens</h1>
+<p class="lead">Concept wireframes in the tokens observed on tickmill.com (TM Mob's own screens are not public). One
+example client throughout: €2,000 budget, EUR/USD, GBP/USD and gold, €200 weekly loss limit, leverage 1:10, 3 trades a
+day. Amounts are illustrative.</p>
+<div class="row">
+
+<!-- 1 Limits setup -->
+<div class="screen"><div class="phone">
+ <div class="bar"><span>‹ Assistant</span><span>Step 3 of 4</span></div>
+ <div class="title">Your limits</div>
+ <div class="body">
+  <div class="voice">I trade only inside the limits you set here. Chat can't change them; only this screen can.</div>
+  <div class="card"><h2 class="h3">Money I can use</h2>
+   <div class="k"><span>Budget set aside</span><b>€2,000</b></div>
+   <div class="k"><span>Weekly loss limit (stops new trades)</span><b>€200</b></div>
+   <div class="k"><span>Worst case in a gap</span><b>about €320</b></div>
+   <div class="k"><span>Most I can risk per trade</span><b>€30</b></div>
+   <div class="k"><span>Leverage cap</span><b>1:10</b></div></div>
+  <div class="card"><h2 class="h3">Your rule</h2><div style="font-size:13px;line-height:1.45">Breakout: 1-hour close above the previous day's high, volume above its 20-bar average; stop 30 pips, target 60</div></div>
+  <div class="card"><h2 class="h3">What and when</h2>
+   <span class="chip on">EUR/USD</span><span class="chip on">GBP/USD</span><span class="chip on">Gold</span><span class="chip">+ Add</span>
+   <div class="k"><span>Trades per day</span><b>3 max</b></div>
+   <div class="k"><span>Hours</span><b>Mon–Fri 08–20 CET</b></div>
+   <div class="k"><span>Around high-impact news</span><b>Don't trade</b></div></div>
+  <div class="warn">CFDs are complex instruments and come with a high risk of losing money rapidly due to leverage. 74% of retail investor accounts lose money when trading CFDs with this provider.</div>
+  <div class="btn primary">Save limits and start in shadow mode</div>
+ </div></div>
+ <p class="cap">Setup: limits before any control (A1). The first level is shadow mode: suggestions only, with the would-have results.</p></div>
+
+<!-- 2 Intent -->
+<div class="screen"><div class="phone">
+ <div class="bar"><span>10:40</span><span class="status"><i class="dot" style="background:var(--success)"></i>Within limits</span></div>
+ <div class="title">I plan to buy</div>
+ <div class="body">
+  <div class="card"><div style="font-size:20px;font-weight:600">EUR/USD · 0.10 lot</div>
+   <div class="k"><span>At about</span><b>1.0850</b></div>
+   <div class="k"><span>Stop / target</span><b>1.0820 / 1.0910</b></div>
+   <div class="k"><span>Risk</span><b>about €28 · 1.4% of budget</b></div>
+   <div class="k"><span>Weekly loss left</span><b>€200 of €200</b></div></div>
+  <div class="voice">Why: price closed above 1.0850 with rising volume. That's your plan's breakout rule.</div>
+  <div class="against"><b>Why I might be wrong:</b> the ECB speaks at 14:30, and the last two breakouts this week reversed.</div>
+  <div style="text-align:center;font-size:13px">Placing in <span class="timer">1:52</span> unless you cancel. If you don't open this, it lapses.</div>
+  <div class="two"><div class="btn ghost">Cancel</div><div class="btn primary">Approve now</div></div>
+  <div class="warn">74% of retail investor accounts lose money when trading CFDs with this provider.</div>
+ </div></div>
+ <p class="cap">Say before doing (A4) with the case against (A6). Limits are checked again at execution; if anything changed, the intent lapses.</p></div>
+
+<!-- 3 Reasoning and replay -->
+<div class="screen"><div class="phone">
+ <div class="bar"><span>‹ Activity</span><span>10:42</span></div>
+ <div class="title">I bought EUR/USD</div>
+ <div class="body">
+  <div class="chart"><svg viewBox="0 0 330 120" width="100%" height="120"><polyline fill="none" stroke="#1a1a1a" stroke-width="2" points="0,80 30,76 60,82 90,70 120,72 150,66 180,58 210,50 240,54 270,46 300,40 330,42"/><line x1="0" x2="330" y1="62" y2="62" stroke="#8a5800" stroke-dasharray="4 4"/><line x1="0" x2="330" y1="92" y2="92" stroke="#980028" stroke-dasharray="4 4"/><circle cx="180" cy="58" r="5" fill="#157d40"/><text x="6" y="58" fill="#8a5800" font-size="10">1.0850 rule</text><text x="6" y="88" fill="#980028" font-size="10">stop 1.0820</text></svg></div>
+  <div class="card"><h2 class="h3">What I saw at 10:42 (saved, unchanged)</h2>
+   <div class="k"><span>Close above 1.0850</span><b class="pos">yes</b></div>
+   <div class="k"><span>Volume vs 20-bar average</span><b>1.6×</b></div>
+   <div class="k"><span>Spread at fill</span><b>0.1 pip</b></div>
+   <div class="k"><span>News in the next 2 h</span><b class="amber">ECB 14:30</b></div>
+   <div class="k"><span>Price data age</span><b>0.4 s</b></div></div>
+  <div class="card"><h2 class="h3">Filled</h2><div class="k"><span>0.10 lot at</span><b>1.0851</b></div><div class="k"><span>Stop set</span><b>1.0820</b></div></div>
+  <div class="btn out">Compare with doing nothing</div>
+ </div></div>
+ <p class="cap">Explain after, as it was (A5): the reasons are recorded at decision time and replayed unchanged, so a later stop-out can be traced (P5).</p></div>
+
+<!-- 4 Control centre -->
+<div class="screen"><div class="phone">
+ <div class="bar"><span>Assistant</span><span class="status"><i class="dot" style="background:var(--success)"></i>Active</span></div>
+ <div class="title">Control centre</div>
+ <div class="body">
+  <div class="btn primary">Pause now</div>
+  <div class="card"><h2 class="h3">How much I can do</h2>
+   <div class="lvl"><span>Watch</span><span>Suggest</span><span>Ask first</span><span class="on">Within limits</span></div>
+   <div style="font-size:12px;color:var(--muted);margin-top:8px">Raising a level waits 24 h. Lowering is immediate.</div></div>
+  <div class="card"><h2 class="h3">This week</h2>
+   <div class="k"><span>Loss used</span><b>€96 of €200</b></div><div class="meter"><i style="width:48%;background:var(--warning)"></i></div>
+   <div class="k" style="margin-top:6px"><span>Trades today</span><b>1 of 3</b></div>
+   <div class="k"><span>Result incl. fees</span><b class="neg">−€41</b></div>
+   <div class="k"><span>Doing nothing</span><b>€0</b></div></div>
+  <div class="card"><h2 class="h3">Limits</h2><span class="chip on">EUR/USD</span><span class="chip on">GBP/USD</span><span class="chip on">Gold</span>
+   <div class="k"><span>Per trade / week</span><b>€30 / €200</b></div><div class="btn ghost" style="margin-top:6px;padding:8px">Tighten or change</div></div>
+  <div class="btn ghost" style="border-color:var(--error);color:var(--error)">Revoke access</div>
+ </div>
+ <div class="nav"><span>Markets</span><span>Positions</span><span class="on">Assistant</span><span>Account</span></div></div>
+ <p class="cap">Control centre: pause is the first thing on the screen (A7); the level and limits are visible; the record shows fees and the do-nothing line (A9).</p></div>
+
+<!-- 5 Loss and margin -->
+<div class="screen"><div class="phone">
+ <div class="bar"><span>14:36</span><span class="status"><i class="dot" style="background:var(--warning)"></i>Suggestions only</span></div>
+ <div class="title">Stopped out</div>
+ <div class="body">
+  <div class="card"><div style="font-size:24px;font-weight:600" class="neg">−€29 · EUR/USD</div>
+   <div class="k"><span>Closed at</span><b>1.0820 (your stop)</b></div>
+   <div class="k"><span>Cause</span><b>reversal after ECB, 14:31</b></div>
+   <div class="k"><span>This week</span><b>−€125 of €200</b></div></div>
+  <div class="voice">That's €1 more than the €28 I planned: the entry filled 1 pip higher. Your breakout rule fired as set; the price reversed after the ECB. Third loss in a row, so I've switched to suggestions only until you decide.</div>
+  <div class="card"><h2 class="h3">Margin in my sub-account</h2><div class="k"><span>Equity now</span><b>€1,930</b></div><div class="k"><span>Open positions</span><b>none</b></div><div style="font-size:12px;line-height:1.45;margin-top:4px">Close-out starts at 50% margin level. With your limits I can't get near it; your main account is separate.</div></div>
+  <div class="btn out">See the replay</div>
+  <div class="two"><div class="btn ghost">Narrow limits</div><div class="btn ghost">Keep suggesting</div></div>
+  <div class="btn ghost" style="border-color:var(--error);color:var(--error)">Turn off</div>
+ </div></div>
+ <p class="cap">After a loss: explain first, never sell (P6). Automatic step-down after 3 losses (A10); the sub-account keeps margin apart from the client's own trades. Choices smaller than "off".</p></div>
+
+</div>
+</main>
+</body>
+</html>

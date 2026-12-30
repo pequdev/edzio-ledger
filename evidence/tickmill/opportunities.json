@@ -1,0 +1,160 @@
+{
+ "study": "tickmill",
+ "generated_at": "2026-12-05",
+ "manifest": "sha256:366df571e340e00f61d2c1049d89b1c33ffc266ac395fa073aaa5c9688d26b43",
+ "note": "ICE inputs are declared judgments from an outside view. Rank stability: share of 500 runs (σ 0.75) in which the item's rank moved by one place at most; Kendall τ mean 0.7553, p05 0.5556. Lane: fix_now only where a severity-3 finding has no open adversary question.",
+ "items": [
+  {
+   "id": "OP2",
+   "title": {
+    "en": "The risk warning at body size from one token, the wording kept"
+   },
+   "theme": "risk",
+   "findings": [
+    "TM-4",
+    "TM-9"
+   ],
+   "hypothesis": "HT3",
+   "metric": "warning size ratio on every page and width (target 1.0 or more)",
+   "method": "disclosure probe on every release. ICE inputs (impact, confidence, ease): 6, 9, 9",
+   "ice": 7.86,
+   "rank": 1,
+   "rank_stability": 0.674,
+   "lane": "validate_first"
+  },
+  {
+   "id": "OP3",
+   "title": {
+    "en": "Entity-scoped trust strip: each page shows its own entity's protections and licence"
+   },
+   "theme": "risk",
+   "findings": [
+    "TM-10",
+    "TM-2"
+   ],
+   "hypothesis": "HT5",
+   "metric": "trust and licence strings that match the page's entity (target all)",
+   "method": "string inventory by entity, then one data source per entity. ICE inputs (impact, confidence, ease): 8, 8, 7",
+   "ice": 7.65,
+   "rank": 2,
+   "rank_stability": 0.7,
+   "lane": "validate_first"
+  },
+  {
+   "id": "OP5",
+   "title": {
+    "en": "Accessibility in the shared components: fix the header once, axe in component tests, a statement for the EU entity"
+   },
+   "theme": "access",
+   "findings": [
+    "TM-5"
+   ],
+   "hypothesis": "HT2",
+   "metric": "critical axe nodes per page (target 0)",
+   "method": "axe in CI on the shared components. ICE inputs (impact, confidence, ease): 6, 9, 8",
+   "ice": 7.56,
+   "rank": 3,
+   "rank_stability": 0.672,
+   "lane": "validate_first"
+  },
+  {
+   "id": "OP4",
+   "title": {
+    "en": "A consent choice on every first visit, nothing beyond necessary before it"
+   },
+   "theme": "trust",
+   "findings": [
+    "TM-3"
+   ],
+   "metric": "first visits with the box shown; trackers set before choice (target none)",
+   "method": "consent probe per entity. ICE inputs (impact, confidence, ease): 7, 8, 7",
+   "ice": 7.32,
+   "rank": 4,
+   "rank_stability": 0.77,
+   "lane": "validate_first"
+  },
+  {
+   "id": "OP1",
+   "title": {
+    "en": "A worked total per account: spread, commission and one night's swap for one EUR/USD lot"
+   },
+   "theme": "cost",
+   "findings": [
+    "TM-1",
+    "TM-7"
+   ],
+   "hypothesis": "HT1",
+   "metric": "share of test traders who state one lot's overnight cost correctly; support contacts about costs",
+   "method": "five-trader comparison test, then an A/B test on the accounts page. ICE inputs (impact, confidence, ease): 9, 7, 6",
+   "ice": 7.23,
+   "rank": 5,
+   "rank_stability": 0.63,
+   "lane": "validate_first"
+  },
+  {
+   "id": "OP8",
+   "title": {
+    "en": "Measure the path to a first deposit, from the public page to the funded account"
+   },
+   "theme": "evidence",
+   "findings": [],
+   "metric": "conversion and time to first deposit by entity and language",
+   "method": "front-end events on the shared components. ICE inputs (impact, confidence, ease): 8, 6, 5",
+   "ice": 6.21,
+   "rank": 6,
+   "rank_stability": 0.834,
+   "lane": "validate_first"
+  },
+  {
+   "id": "OP6",
+   "title": {
+    "en": "The client entry carries the visitor's entity, its warning and the site's tokens"
+   },
+   "theme": "system",
+   "findings": [
+    "TM-2",
+    "TM-6"
+   ],
+   "hypothesis": "HT4",
+   "metric": "entity match and warning presence on the sign-in page; palette overlap",
+   "method": "map the entry and the first deposit with the client-area team. ICE inputs (impact, confidence, ease): 7, 6, 5",
+   "ice": 5.94,
+   "rank": 7,
+   "rank_stability": 0.968,
+   "lane": "validate_first"
+  },
+  {
+   "id": "OP9",
+   "title": {
+    "en": "The UK vulnerable-clients page opens its help and offers a person before a form"
+   },
+   "theme": "care",
+   "findings": [
+    "TM-8"
+   ],
+   "metric": "contacts through the page; time to a person",
+   "method": "review with the UK compliance team. ICE inputs (impact, confidence, ease): 4, 6, 8",
+   "ice": 5.77,
+   "rank": 8,
+   "rank_stability": 0.842,
+   "lane": "validate_first"
+  },
+  {
+   "id": "OP7",
+   "title": {
+    "en": "One system: retire the second build into the main one"
+   },
+   "theme": "system",
+   "findings": [
+    "TM-6"
+   ],
+   "hypothesis": "HT2",
+   "metric": "pages on the main build (target all)",
+   "method": "component inventory of both builds. ICE inputs (impact, confidence, ease): 6, 5, 3",
+   "ice": 4.48,
+   "rank": 9,
+   "rank_stability": 1.0,
+   "lane": "validate_first"
+  }
+ ]
+}

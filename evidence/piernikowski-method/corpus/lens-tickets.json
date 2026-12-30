@@ -1,0 +1,283 @@
+{
+ "study": "piernikowski-method",
+ "generated_at": "2026-12-24",
+ "lens": "programme-decalogue",
+ "edition": "after edition 4, not published",
+ "model": "sonnet, one model on five slices of the records, then a second read by another model; neither is independent. Quotes checked verbatim",
+ "read": "the plan and the programme's 13 tickets with every comment, the decision log among them",
+ "note": "MIXED: the records show it in one place and the opposite in another. The programme judges itself here.",
+ "rows": [
+  {
+   "id": "PD1",
+   "label": "Named decision owners",
+   "verdict": "PASS",
+   "records": [
+    {
+     "verdict": "FAIL",
+     "source": "plan",
+     "quote": "D-024: the reviewer is the owner, the author. This is a human gate, but not an outside one.",
+     "reason": "Gates name the owner and say models don't commit without a verifier. But the records don't give criteria for every gate. They also don't say what a model may not decide. The owner is the sole decider and the author.",
+     "rejected": "the quote names who decides, which is what the check asks for"
+    },
+    {
+     "verdict": "PASS",
+     "source": "#451",
+     "quote": "the owner reads the draft in S6 and posts his verdict per chapter as a comment (approve, change or reject). Nothing is marked reviewed before […] [28 words]",
+     "reason": "D-024 names the owner as the human gate and sets verdict options. The plan section title says \"the operator decides\". Model limits are only partly explicit."
+    },
+    {
+     "verdict": "PASS",
+     "source": "#451",
+     "quote": "Release tags only with the owner's OK.",
+     "reason": "Standing rules name the owner as decider and bar the model from merging PRs or tagging releases. Per-gate criteria are only partly shown."
+    },
+    {
+     "verdict": "PASS",
+     "source": "#445",
+     "quote": "D-024 on #451: the owner is the named reviewer, labelled 'reviewed by the author, not independently'.",
+     "reason": "The owner is named as the decider on gates and decisions. The epics set limits on what a model may not decide, for example team-graph inference. Criteria are pre-registered."
+    }
+   ]
+  },
+  {
+   "id": "PD2",
+   "label": "Decision records",
+   "verdict": "PASS",
+   "records": [
+    {
+     "verdict": "PASS",
+     "source": "plan",
+     "quote": "The first judgement is never edited; a revision is a new record (§ 10.8).",
+     "reason": "The decision record format holds an id and date, the owner's words, the expected outcome and a check date. It is posted as a comment, so it has an author and a time. Revisions are new records."
+    },
+    {
+     "verdict": "PASS",
+     "source": "#451",
+     "quote": "Expected outcome and check date: PM S2 closes within one 5-hour window, and the release ships by Mon 21 Dec 16:00 Warsaw. Check on 21 […] [28 words]",
+     "reason": "D-017 records a time-stamped first judgement, a reason, an expected outcome and a check date. D-016 says later changes are new D-records. Early records D-001 to D-007 were posted late."
+    },
+    {
+     "verdict": "PASS",
+     "source": "#451",
+     "quote": "Score I-09 from its sources only (the D-018 token log), never from a profile.",
+     "reason": "Decision records carry author, date and reason, with check dates such as I-09 due 21 Dec 15:00 UTC. Revisions become new records (D-040, edition 2). Expected outcomes are not uniform."
+    },
+    {
+     "verdict": "PASS",
+     "source": "#455",
+     "quote": "**Expected outcome and check date:** the Polish PDF is live beside the English one, with R-017 passing. Check on the deploy after the owner's approval.",
+     "reason": "Decision records carry date, reason, expected outcome and check date. Corrections are new records (R-022 corrects D-044)."
+    },
+    {
+     "verdict": "PASS",
+     "source": "#447",
+     "quote": "**Expected outcome and check date:** M's C2 to C4 are re-scored from work-ledger records in PM S4 (20 Dec).",
+     "reason": "Records give author, date, reason, expected outcome and check date (D-018). D-037 revises D-036 as a new record. Not every record has a check date."
+    }
+   ]
+  },
+  {
+   "id": "PD3",
+   "label": "One versioned work system",
+   "verdict": "PASS",
+   "records": [
+    {
+     "verdict": "PASS",
+     "source": "plan",
+     "quote": "GitHub is the work system: tickets, plans, documents, diagrams, assets and the decision log. No Google Docs.",
+     "reason": "Tickets, plans, data and decisions live in versioned Git repositories. Sub-issues, blocked-by links and linked branches connect them."
+    },
+    {
+     "verdict": "PASS",
+     "source": "#451",
+     "quote": "Each decision is a comment on its ticket (D-nnn).",
+     "reason": "Tickets, decisions, branches, milestones and sub-issue and blocked-by links all live on GitHub. Branches are created from tickets, and comments are hashed."
+    },
+    {
+     "verdict": "PASS",
+     "source": "#451",
+     "quote": "Commit and push each step: submodules first, then the bro pointer, then open a new branch from the default.",
+     "reason": "Tickets, decisions, data and ledger releases sit in linked versioned repos, with decision records on the ticket and pointers from #451."
+    },
+    {
+     "verdict": "PASS",
+     "source": "#450",
+     "quote": "13 sub-issue links and 12 blocked-by links.",
+     "reason": "Tickets, plans, decisions and branches live on GitHub and are linked. The ledger notes that some pre-March 2026 drafts were in Google Docs."
+    }
+   ]
+  },
+  {
+   "id": "PD4",
+   "label": "Problem before solution",
+   "verdict": "UNKNOWN",
+   "records": [
+    {
+     "verdict": "FAIL",
+     "source": "plan",
+     "quote": "Fields and their sources are defined before mining, and tickets an agent created in batches are flagged",
+     "reason": "A question is written and owner-approved (D-020). But the plan shows no written problem or user definition agreed before the build. It also shows no problem-first step before the solution.",
+     "rejected": "the quote is about defining fields before mining; it shows no skipped step"
+    }
+   ]
+  },
+  {
+   "id": "PD5",
+   "label": "Riskiest assumption tested",
+   "verdict": "MIXED",
+   "records": [
+    {
+     "verdict": "FAIL",
+     "source": "plan",
+     "quote": "Pre-registered, not yet tested (`corpus/github-matrix-prereg.json`)",
+     "reason": "The plan names no riskiest assumption to test first. The premises are checked, but the GitHub matrix, the operator weight and the team graph are not tested first. The team graph win 'holds by construction'."
+    },
+    {
+     "verdict": "PASS",
+     "source": "#447",
+     "quote": "M is designed, not demonstrated: the work ledger (S4) is its test.",
+     "reason": "The weakest assumption is named. The GitHub matrix criteria were frozen before scoring, and the work ledger was set up as the test."
+    }
+   ]
+  },
+  {
+   "id": "PD6",
+   "label": "Small batches by cost of delay",
+   "verdict": "PASS",
+   "records": [
+    {
+     "verdict": "PASS",
+     "source": "plan",
+     "quote": "Seven sessions of at most five hours carry eleven epics",
+     "reason": "Work is time-boxed in sessions with a stated minimum release, cut by scope. The ordering is by dependency and the owner's decisions. Cost of delay isn't named as the basis, so this is partly met."
+    },
+    {
+     "verdict": "PASS",
+     "source": "#451",
+     "quote": "Minimum release is now F1, F3, F5, F7, F9, F11, F12 and F14.",
+     "reason": "The records show time-boxed sessions, a stated minimum release (D-014) and a fallback (D-011). Ordering by cost of delay is not shown explicitly."
+    },
+    {
+     "verdict": "PASS",
+     "source": "#455",
+     "quote": "The minimum release (F1, F3, F5, F7, F9, F11, F14) is built (D-033, R-007).",
+     "reason": "Work shipped in numbered editions with a stated minimum release and a scored, ordered backlog. The score is value, confidence and work, not literally cost of delay."
+    },
+    {
+     "verdict": "PASS",
+     "source": "#445",
+     "quote": "Built (minimum release, D-031):",
+     "reason": "The work is time-boxed to one session of at most 5 hours, split into S6a and S6b, with a stated minimum release. Ordering by cost of delay is not shown."
+    }
+   ]
+  },
+  {
+   "id": "PD7",
+   "label": "Teams follow the dependencies",
+   "verdict": "PASS",
+   "records": [
+    {
+     "verdict": "PASS",
+     "source": "plan",
+     "quote": "BRO-302 ← BRO-299, BRO-301. BRO-305, BRO-306 ← BRO-299.",
+     "reason": "Blocked-by dependencies are recorded in the tickets, and sub-issues cross repositories to follow the work."
+    },
+    {
+     "verdict": "PASS",
+     "source": "#451",
+     "quote": "13 sub-issue links and 12 blocked-by links.",
+     "reason": "D-008 records the dependencies. D-014 adds \"BRO-306 is now blocked by BRO-301\". Epics map to repositories and milestones."
+    },
+    {
+     "verdict": "PASS",
+     "source": "#455",
+     "quote": "Item 2 scores higher but needs a ledger release, so it rides edition 4's.",
+     "reason": "Dependencies between items, such as ledger releases, owner input and the outside reviewer, are recorded and drive the batching."
+    },
+    {
+     "verdict": "PASS",
+     "source": "#450",
+     "quote": "13 sub-issue links and 12 blocked-by links.",
+     "reason": "Dependencies between tickets are recorded as relationships, and epics are split by strand."
+    }
+   ]
+  },
+  {
+   "id": "PD8",
+   "label": "Delivery measured on several dimensions",
+   "verdict": "MIXED",
+   "records": [
+    {
+     "verdict": "PASS",
+     "source": "#451",
+     "quote": "Outcome measures and a falsifiable framing under the question (item 4).",
+     "reason": "D-014 accepted the measures (lead time, rework, reversals, defect escape) on 19 Dec, before the S2 to S7 work. The ledger then measures several dimensions."
+    },
+    {
+     "verdict": "FAIL",
+     "source": "#455",
+     "quote": "No saving can be claimed. The plan's token log has three session readings, stops at PM S4 and has no before and after.",
+     "reason": "Outcome measures were not defined before the work. Only activity counts and token logs exist, and no lead time, rework or reversal measures."
+    }
+   ]
+  },
+  {
+   "id": "PD9",
+   "label": "Model output checked before it counts",
+   "verdict": "PASS",
+   "records": [
+    {
+     "verdict": "PASS",
+     "source": "plan",
+     "quote": "Each gate is marked as mechanical (tests, axe-core, the leak check, the fact check), same-model review (counts once), or human review.",
+     "reason": "Every gate is labelled. Same-model reviews are labelled as not independent."
+    },
+    {
+     "verdict": "PASS",
+     "source": "#451",
+     "quote": "One model played all six roles, so the reviewers aren't independent.",
+     "reason": "R-005 and R-006 say this, and the gates are labelled mechanical, same-model or author's review (D-024)."
+    },
+    {
+     "verdict": "PASS",
+     "source": "#451",
+     "quote": "Every review is labelled same-model, author or mechanical; none is independent.",
+     "reason": "Model output goes through reviews, mechanical checks and the owner's approval, and same-model reviews are labelled not independent."
+    },
+    {
+     "verdict": "PASS",
+     "source": "#455",
+     "quote": "**Kind of review:** same-model. One model (sonnet) in six roles, one round each, so it is not independent and counts once.",
+     "reason": "Model output gets mechanical checks (R-016 to R-020) and same-model reviews are labelled as not independent."
+    },
+    {
+     "verdict": "PASS",
+     "source": "#445",
+     "quote": "**Who reviewed:** the same model in six roles (MAGI, then ACHIRAL), not independent.",
+     "reason": "Model output is reviewed by other lenses and labelled as not independent. The owner reviews chapters, labelled as a human review."
+    }
+   ]
+  },
+  {
+   "id": "PD10",
+   "label": "Rules are acceptance criteria",
+   "verdict": "UNKNOWN",
+   "records": [
+    {
+     "verdict": "FAIL",
+     "source": "plan",
+     "quote": "Quality gates (fact check, MAGI and ACHIRAL, stylometry, a11y) may get smaller, but none is dropped to meet the date.",
+     "reason": "Accessibility and AI rules show up as gates run before release, not as acceptance criteria from the first ticket. The a11y and legal check is a late audit, and the plan notes a rule found late in the ACHERON case.",
+     "rejected": "the quote says no gate was dropped; it doesn't show a late audit"
+    },
+    {
+     "verdict": "PASS",
+     "source": "#445",
+     "quote": "**Check:** `validate:data` now applies the BRO-179 alt rule to publication galleries",
+     "reason": "Accessibility alt rules and a leak check are enforced mechanically, and AI Act and legal boundaries were set in the epic from the start.",
+     "rejected": "the rule was added during the work, so it doesn't show a criterion from the first ticket"
+    }
+   ]
+  }
+ ]
+}

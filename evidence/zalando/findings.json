@@ -1,0 +1,415 @@
+{
+ "study": "zalando",
+ "generated_at": "2026-12-04T12:00:00Z",
+ "items": [
+  {
+   "id": "ZDS-1",
+   "title": {
+    "en": "Five public surfaces, four token schemes: the system's reach stops at the Fashion Store"
+   },
+   "site": "group",
+   "page": "zalando.de, Lounge, ABOUT YOU, zeos.eu, partner.zalando.com",
+   "viewport": "both",
+   "template": "global",
+   "heuristics": [
+    "H4"
+   ],
+   "checklist": [
+    "D2",
+    "D6"
+   ],
+   "severity": 3,
+   "effort": "L",
+   "evidence": [
+    {
+     "note": "zalando: adopted; lounge: separate; aboutyou: separate; zeos: separate; partner: partly"
+    }
+   ],
+   "recommendation": {
+    "en": "Map before converging: name the layers every surface should share (accessibility, interaction patterns, data-dense B2B components, motion) and the layers that stay brand-specific, then measure adoption per layer, not per brand."
+   },
+   "hypothesis": {
+    "en": "A shared core for accessibility and interaction removes repeated failures (O5) without forcing one look on brands built to differ."
+   },
+   "mechanisms": [],
+   "votes": {
+    "casper": 3,
+    "melchior": 2,
+    "balthasar": 3
+   },
+   "divergence": 0.5794,
+   "eii": {
+    "value": 0.2357,
+    "components": {
+     "d": 0.2357,
+     "j": 0.201
+    },
+    "flags": []
+   },
+   "state": "active",
+   "adversary": [
+    {
+     "by": "asmodeus",
+     "claim": "The multi-app strategy is deliberate: Lounge and ABOUT YOU are meant to look different.",
+     "outcome": "unresolved"
+    },
+    {
+     "by": "samael",
+     "claim": "Marketing sites (zeos.eu) may be agency-built; the merchant portal behind them was not seen.",
+     "outcome": "unresolved"
+    }
+   ],
+   "provenance": {
+    "origin": "observed",
+    "source": "tmp/out/research/zalando/surfaces/",
+    "captured_at": "2026-12-04T12:00:00Z",
+    "tool": "edzio capture/browser.py (styles.js, axe-core); votes in-session, one model (not independent)"
+   }
+  },
+  {
+   "id": "ZDS-2",
+   "title": {
+    "en": "The same dialog failure in two separate systems"
+   },
+   "site": "group",
+   "page": "Lounge and ABOUT YOU home",
+   "viewport": "both",
+   "template": "dialog",
+   "heuristics": [
+    "H4"
+   ],
+   "checklist": [
+    "D8",
+    "WCAG 4.1.2"
+   ],
+   "severity": 2,
+   "effort": "S",
+   "evidence": [
+    {
+     "note": "aria-dialog-name (serious) on both surfaces at both widths (O5)"
+    }
+   ],
+   "recommendation": {
+    "en": "Offer a shared, accessible dialog and consent pattern that separate systems can adopt without taking the visual layer."
+   },
+   "hypothesis": {
+    "en": "One shared component fixes the failure in every system that adopts it."
+   },
+   "mechanisms": [],
+   "votes": {
+    "casper": 2,
+    "melchior": 2,
+    "balthasar": 3
+   },
+   "divergence": 0.5794,
+   "eii": {
+    "value": 0.2357,
+    "components": {
+     "d": 0.2357,
+     "j": 0.201
+    },
+    "flags": []
+   },
+   "state": "nominal",
+   "adversary": [
+    {
+     "by": "lilith",
+     "claim": "One failing node per page is a small sample.",
+     "outcome": "merged"
+    }
+   ],
+   "provenance": {
+    "origin": "observed",
+    "source": "tmp/out/research/zalando/surfaces/",
+    "captured_at": "2026-12-04T12:00:00Z",
+    "tool": "edzio capture/browser.py (styles.js, axe-core); votes in-session, one model (not independent)"
+   }
+  },
+  {
+   "id": "ZDS-3",
+   "title": {
+    "en": "zeos.eu: critical ARIA structure failures and low contrast, no accessibility statement"
+   },
+   "site": "zeos",
+   "page": "/",
+   "viewport": "both",
+   "template": "global",
+   "heuristics": [
+    "H4"
+   ],
+   "checklist": [
+    "D8",
+    "EAA"
+   ],
+   "severity": 2,
+   "effort": "M",
+   "evidence": [
+    {
+     "note": "desktop {'critical': 7, 'serious': 10, 'moderate': 1}; mobile {'critical': 7, 'serious': 6, 'moderate': 1}"
+    }
+   ],
+   "recommendation": {
+    "en": "Bring the B2B surfaces into the same accessibility gate as the Fashion Store: lists and roles, contrast tokens checked at build time."
+   },
+   "hypothesis": {
+    "en": "Merchant-facing pages pass the same axe baseline as the shop, and procurement finds a statement."
+   },
+   "mechanisms": [],
+   "votes": {
+    "casper": 3,
+    "melchior": 2,
+    "balthasar": 2
+   },
+   "divergence": 0.5794,
+   "eii": {
+    "value": 0.2357,
+    "components": {
+     "d": 0.2357,
+     "j": 0.201
+    },
+    "flags": []
+   },
+   "state": "active",
+   "adversary": [
+    {
+     "by": "asmodeus",
+     "claim": "B2B sites may fall outside the EAA's consumer scope.",
+     "outcome": "unresolved"
+    }
+   ],
+   "provenance": {
+    "origin": "observed",
+    "source": "tmp/out/research/zalando/surfaces/",
+    "captured_at": "2026-12-04T12:00:00Z",
+    "tool": "edzio capture/browser.py (styles.js, axe-core); votes in-session, one model (not independent)"
+   }
+  },
+  {
+   "id": "ZDS-4",
+   "title": {
+    "en": "zalando.de mobile: one critical and two serious axe rules on the home page"
+   },
+   "site": "zalando",
+   "page": "/",
+   "viewport": "mobile",
+   "template": "home",
+   "heuristics": [
+    "H4"
+   ],
+   "checklist": [
+    "D8"
+   ],
+   "severity": 2,
+   "effort": "S",
+   "evidence": [
+    {
+     "note": "aria-allowed-attr (critical, 1), label-title-only (serious, 1), target-size (serious, 1)"
+    }
+   ],
+   "recommendation": {
+    "en": "Trace each failing node to its component and add the rule to the component's tests."
+   },
+   "hypothesis": {
+    "en": "Failures that come from shared components disappear across every page that uses them."
+   },
+   "mechanisms": [],
+   "votes": {
+    "casper": 2,
+    "melchior": 2,
+    "balthasar": 2
+   },
+   "divergence": 0.0,
+   "eii": {
+    "value": 0.0,
+    "components": {
+     "d": 0.0,
+     "j": 0.0
+    },
+    "flags": []
+   },
+   "state": "nominal",
+   "adversary": [
+    {
+     "by": "samael",
+     "claim": "A signed-out headless view; the logged-in app may differ.",
+     "outcome": "merged"
+    }
+   ],
+   "provenance": {
+    "origin": "observed",
+    "source": "tmp/out/research/zalando/surfaces/",
+    "captured_at": "2026-12-04T12:00:00Z",
+    "tool": "edzio capture/browser.py (styles.js, axe-core); votes in-session, one model (not independent)"
+   }
+  },
+  {
+   "id": "ZDS-5",
+   "title": {
+    "en": "Duplicates the system already names: two pill radii, ten product cards, deprecated tokens still shipped"
+   },
+   "site": "zalando",
+   "page": "root tokens and library",
+   "viewport": "desktop",
+   "template": "global",
+   "heuristics": [
+    "H4"
+   ],
+   "checklist": [
+    "D1",
+    "D4"
+   ],
+   "severity": 2,
+   "effort": "M",
+   "evidence": [
+    {
+     "note": "O1, O2; ten product card components (2023 post); common-component ownership as a pain point (2022 post)"
+    }
+   ],
+   "recommendation": {
+    "en": "Track duplicates as a metric: values per purpose, components per role, deprecated tokens with a removal date and their remaining uses."
+   },
+   "hypothesis": {
+    "en": "Fewer variants per role lowers maintenance and makes theme changes predictable."
+   },
+   "mechanisms": [],
+   "votes": {
+    "casper": 2,
+    "melchior": 1,
+    "balthasar": 2
+   },
+   "divergence": 0.5794,
+   "eii": {
+    "value": 0.2357,
+    "components": {
+     "d": 0.2357,
+     "j": 0.201
+    },
+    "flags": []
+   },
+   "state": "active",
+   "adversary": [
+    {
+     "by": "asmodeus",
+     "claim": "Ten product cards may serve ten real contexts.",
+     "outcome": "unresolved"
+    }
+   ],
+   "provenance": {
+    "origin": "observed",
+    "source": "tmp/out/research/zalando/surfaces/",
+    "captured_at": "2026-12-04T12:00:00Z",
+    "tool": "edzio capture/browser.py (styles.js, axe-core); votes in-session, one model (not independent)"
+   }
+  },
+  {
+   "id": "ZDS-6",
+   "title": {
+    "en": "No public measure of the system's adoption or satisfaction since 2022"
+   },
+   "site": "zds",
+   "page": "public record",
+   "viewport": "desktop",
+   "template": "governance",
+   "heuristics": [
+    "H10"
+   ],
+   "checklist": [
+    "void:adoption metric"
+   ],
+   "severity": 2,
+   "effort": "S",
+   "evidence": [
+    {
+     "note": "web adoption 'close to 100%' (2022); regular surveys planned (2023); nothing later found"
+    }
+   ],
+   "recommendation": {
+    "en": "Publish a small set of observed measures with their samples: adoption per layer, detach rate, request-to-release time, accessibility defects per component."
+   },
+   "hypothesis": {
+    "en": "Leaders decide on evidence, and teams see the system's value without a pitch."
+   },
+   "mechanisms": [],
+   "votes": {
+    "casper": 2,
+    "melchior": 1,
+    "balthasar": 2
+   },
+   "divergence": 0.5794,
+   "eii": {
+    "value": 0.2357,
+    "components": {
+     "d": 0.2357,
+     "j": 0.201
+    },
+    "flags": []
+   },
+   "state": "nominal",
+   "adversary": [
+    {
+     "by": "lilith",
+     "claim": "Internal dashboards may exist and simply not be public.",
+     "outcome": "merged"
+    }
+   ],
+   "provenance": {
+    "origin": "observed",
+    "source": "tmp/out/research/zalando/surfaces/",
+    "captured_at": "2026-12-04T12:00:00Z",
+    "tool": "edzio capture/browser.py (styles.js, axe-core); votes in-session, one model (not independent)"
+   }
+  },
+  {
+   "id": "ZDS-7",
+   "title": {
+    "en": "A typo in the Designer catalogue's page title"
+   },
+   "site": "zalando",
+   "page": "/premium-range/",
+   "viewport": "desktop",
+   "template": "catalogue",
+   "heuristics": [
+    "H4"
+   ],
+   "checklist": [
+    "content"
+   ],
+   "severity": 1,
+   "effort": "S",
+   "evidence": [
+    {
+     "note": "O4"
+    }
+   ],
+   "recommendation": {
+    "en": "Run copy through a check before release, as the claims guard does for this report."
+   },
+   "hypothesis": {
+    "en": "Search snippets for the premium range read correctly."
+   },
+   "mechanisms": [],
+   "votes": {
+    "casper": 1,
+    "melchior": 2,
+    "balthasar": 1
+   },
+   "divergence": 0.5794,
+   "eii": {
+    "value": 0.2357,
+    "components": {
+     "d": 0.2357,
+     "j": 0.201
+    },
+    "flags": []
+   },
+   "state": "active",
+   "adversary": [],
+   "provenance": {
+    "origin": "observed",
+    "source": "tmp/out/research/zalando/surfaces/",
+    "captured_at": "2026-12-04T12:00:00Z",
+    "tool": "edzio capture/browser.py (styles.js, axe-core); votes in-session, one model (not independent)"
+   }
+  }
+ ]
+}

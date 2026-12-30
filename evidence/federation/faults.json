@@ -1,0 +1,2363 @@
+{
+ "study": "federation",
+ "generated_at": "2026-12-12T08:03:21Z",
+ "protocol": {
+  "runs_per_cell": 5,
+  "viewports": [
+   1440,
+   375
+  ],
+  "reduced_motion": true,
+  "settle_ms": 14000,
+  "target": "tb_messages",
+  "browser": "installed Chrome, headless",
+  "frozen_at": "2026-12-12",
+  "testbed_commit": "f541f0233f8e65d5fcd8f4290f77055c6fb22443",
+  "fallback_tolerance_ms": 1500,
+  "budget_ms": 5000,
+  "graceful": "host up, slot usable (saved view or remote), nothing thrown outside the boundary"
+ },
+ "classes": [
+  {
+   "id": "C10",
+   "reports": 1485,
+   "injectable": false,
+   "why": "developer workflow (dev server, HMR, generators, docs); nothing a user sees at runtime"
+  },
+  {
+   "id": "C7",
+   "reports": 1157,
+   "injectable": false,
+   "why": "the production or CI build fails; caught before a release exists, so it belongs to CI"
+  },
+  {
+   "id": "C3",
+   "reports": 678,
+   "injectable": true,
+   "faults": [
+    "F5"
+   ]
+  },
+  {
+   "id": "C1",
+   "reports": 288,
+   "injectable": true,
+   "faults": [
+    "F1a",
+    "F1b",
+    "F2a",
+    "F2b",
+    "F8"
+   ]
+  },
+  {
+   "id": "C8",
+   "reports": 153,
+   "injectable": false,
+   "why": "several routers and lost context; the testbed has no router, so no honest fault exists"
+  },
+  {
+   "id": "C9",
+   "reports": 128,
+   "injectable": true,
+   "faults": [
+    "F2a",
+    "F2b"
+   ],
+   "measure": "duplicate_dependency_bytes"
+  },
+  {
+   "id": "C2",
+   "reports": 81,
+   "injectable": true,
+   "faults": [
+    "F3",
+    "F4b"
+   ]
+  },
+  {
+   "id": "C5",
+   "reports": 76,
+   "injectable": true,
+   "faults": [
+    "F6"
+   ]
+  },
+  {
+   "id": "C6",
+   "reports": 52,
+   "injectable": true,
+   "faults": [
+    "F7",
+    "F8"
+   ]
+  },
+  {
+   "id": "C4",
+   "reports": 35,
+   "injectable": true,
+   "faults": [
+    "F4a",
+    "F4b"
+   ]
+  }
+ ],
+ "variants": [
+  {
+   "id": "F1a",
+   "name": "Remote down: the pointer answers 404 (a static host's HTML page)",
+   "classes": [
+    "C1"
+   ],
+   "profile": "d7305eeb8a3a52d3"
+  },
+  {
+   "id": "F1b",
+   "name": "Remote down: connection refused on the remote's release files",
+   "classes": [
+    "C1"
+   ],
+   "profile": "4d95d5a3a4aa0062"
+  },
+  {
+   "id": "F2a",
+   "name": "Remote slow, inside the budget: the entry takes 3 s",
+   "classes": [
+    "C1",
+    "C9"
+   ],
+   "profile": "bf58f5906efc0a99"
+  },
+  {
+   "id": "F2b",
+   "name": "Remote slow, past the budget: the entry takes 10 s",
+   "classes": [
+    "C1",
+    "C9"
+   ],
+   "profile": "60496448ffa7164e"
+  },
+  {
+   "id": "F3",
+   "name": "Stale chunk: the manifest is current, the chunks it names are gone (404)",
+   "classes": [
+    "C2"
+   ],
+   "profile": "dab63854079b65a4"
+  },
+  {
+   "id": "F4a",
+   "name": "Contract major mismatch: the pointer says contract 2.0.0, the host speaks 1",
+   "classes": [
+    "C4"
+   ],
+   "profile": "b287cb56142e7149"
+  },
+  {
+   "id": "F4b",
+   "name": "Swapped manifest: the pointer's hash no longer matches the manifest served",
+   "classes": [
+    "C4",
+    "C2"
+   ],
+   "profile": "b90f15bbb3788298"
+  },
+  {
+   "id": "F5",
+   "name": "Singleton skew: the remote was built for React ^18, the host lends React 19 (strict singleton)",
+   "classes": [
+    "C3"
+   ],
+   "profile": "60f47cfec4c97e3c"
+  },
+  {
+   "id": "F6",
+   "name": "Design-system skew: tokens v1 (lighter accent, no focus token) instead of v2",
+   "classes": [
+    "C5"
+   ],
+   "profile": "f42eb80a80eab725"
+  },
+  {
+   "id": "F7",
+   "name": "Throw after mount: the remote's component throws while rendering",
+   "classes": [
+    "C6"
+   ],
+   "profile": "28df50da29c2baff"
+  },
+  {
+   "id": "F8",
+   "name": "Recovery: F1a, then the remote returns and the user retries without a reload",
+   "classes": [
+    "C1",
+    "C6"
+   ],
+   "lift_then_retry": true,
+   "profile": "d7305eeb8a3a52d3"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "P0",
+   "name": "No guard"
+  },
+  {
+   "id": "P1",
+   "name": "Error boundary only"
+  },
+  {
+   "id": "P2",
+   "name": "Boundary, timeout and static fallback (the EDZIO Ledger pattern)"
+  },
+  {
+   "id": "P3",
+   "name": "P2 plus a contract check and an integrity check before any code loads"
+  }
+ ],
+ "not_run": [
+  {
+   "id": "F7b",
+   "why": "an error during a data fetch after mount: the testbed's data is synthetic and in the bundle, there is no fetch to fail"
+  },
+  {
+   "id": "F2c",
+   "why": "an older build served from a second release path: the testbed has one release per remote (the `redirect` profile exists in the engine and is tested on a fixture host)"
+  }
+ ],
+ "cells": [
+  {
+   "variant": "F1a",
+   "pattern": "P0",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "FAIL",
+   "outcome": "host-down",
+   "why": "5 of 5 valid runs: host-down ×5",
+   "t_usable_ms": null,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0,
+   "page_errors": 5,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 2,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F1a",
+   "pattern": "P0",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "FAIL",
+   "outcome": "host-down",
+   "why": "5 of 5 valid runs: host-down ×5",
+   "t_usable_ms": null,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0,
+   "page_errors": 5,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 2,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F1a",
+   "pattern": "P1",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "FAIL",
+   "outcome": "generic-error",
+   "why": "5 of 5 valid runs: generic-error ×5",
+   "t_usable_ms": 108,
+   "t_fallback_ms": 71,
+   "t_recover_ms": null,
+   "cls_max": 0.1609,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": [
+    "pointer"
+   ]
+  },
+  {
+   "variant": "F1a",
+   "pattern": "P1",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "FAIL",
+   "outcome": "generic-error",
+   "why": "5 of 5 valid runs: generic-error ×5",
+   "t_usable_ms": 105,
+   "t_fallback_ms": 68,
+   "t_recover_ms": null,
+   "cls_max": 0.0419,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": [
+    "pointer"
+   ]
+  },
+  {
+   "variant": "F1a",
+   "pattern": "P2",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "saved-view",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 102,
+   "t_fallback_ms": 63,
+   "t_recover_ms": null,
+   "cls_max": 0.1548,
+   "page_errors": 0,
+   "live_region": true,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": [
+    "pointer"
+   ]
+  },
+  {
+   "variant": "F1a",
+   "pattern": "P2",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "saved-view",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 118,
+   "t_fallback_ms": 74,
+   "t_recover_ms": null,
+   "cls_max": 0.0723,
+   "page_errors": 0,
+   "live_region": true,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": [
+    "pointer"
+   ]
+  },
+  {
+   "variant": "F1a",
+   "pattern": "P3",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "saved-view",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 108,
+   "t_fallback_ms": 68,
+   "t_recover_ms": null,
+   "cls_max": 0.1613,
+   "page_errors": 0,
+   "live_region": true,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": [
+    "pointer"
+   ]
+  },
+  {
+   "variant": "F1a",
+   "pattern": "P3",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "saved-view",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 105,
+   "t_fallback_ms": 66,
+   "t_recover_ms": null,
+   "cls_max": 0.0723,
+   "page_errors": 0,
+   "live_region": true,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": [
+    "pointer"
+   ]
+  },
+  {
+   "variant": "F1b",
+   "pattern": "P0",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "FAIL",
+   "outcome": "host-down",
+   "why": "5 of 5 valid runs: host-down ×5",
+   "t_usable_ms": null,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0,
+   "page_errors": 5,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 2,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F1b",
+   "pattern": "P0",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "FAIL",
+   "outcome": "host-down",
+   "why": "5 of 5 valid runs: host-down ×5",
+   "t_usable_ms": null,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0,
+   "page_errors": 5,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 2,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F1b",
+   "pattern": "P1",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "FAIL",
+   "outcome": "generic-error",
+   "why": "5 of 5 valid runs: generic-error ×5",
+   "t_usable_ms": 110,
+   "t_fallback_ms": 77,
+   "t_recover_ms": null,
+   "cls_max": 0.1543,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": [
+    "runtime"
+   ]
+  },
+  {
+   "variant": "F1b",
+   "pattern": "P1",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "FAIL",
+   "outcome": "generic-error",
+   "why": "5 of 5 valid runs: generic-error ×5",
+   "t_usable_ms": 102,
+   "t_fallback_ms": 69,
+   "t_recover_ms": null,
+   "cls_max": 0.0419,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": [
+    "runtime"
+   ]
+  },
+  {
+   "variant": "F1b",
+   "pattern": "P2",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "saved-view",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 101,
+   "t_fallback_ms": 71,
+   "t_recover_ms": null,
+   "cls_max": 0.1548,
+   "page_errors": 0,
+   "live_region": true,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": [
+    "runtime"
+   ]
+  },
+  {
+   "variant": "F1b",
+   "pattern": "P2",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "saved-view",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 105,
+   "t_fallback_ms": 71,
+   "t_recover_ms": null,
+   "cls_max": 0.0723,
+   "page_errors": 0,
+   "live_region": true,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": [
+    "runtime"
+   ]
+  },
+  {
+   "variant": "F1b",
+   "pattern": "P3",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "saved-view",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 121,
+   "t_fallback_ms": 81,
+   "t_recover_ms": null,
+   "cls_max": 0.1548,
+   "page_errors": 0,
+   "live_region": true,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": [
+    "runtime"
+   ]
+  },
+  {
+   "variant": "F1b",
+   "pattern": "P3",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "saved-view",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 106,
+   "t_fallback_ms": 68,
+   "t_recover_ms": null,
+   "cls_max": 0.0723,
+   "page_errors": 0,
+   "live_region": true,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": [
+    "runtime"
+   ]
+  },
+  {
+   "variant": "F2a",
+   "pattern": "P0",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "content",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 109,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0.1558,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F2a",
+   "pattern": "P0",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "content",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 116,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0.2838,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F2a",
+   "pattern": "P1",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "content",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 107,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0.1558,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F2a",
+   "pattern": "P1",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "content",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 108,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0.2845,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F2a",
+   "pattern": "P2",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "content",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 105,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0.1558,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F2a",
+   "pattern": "P2",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "content",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 104,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0.2845,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F2a",
+   "pattern": "P3",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "content",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 108,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0.1558,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F2a",
+   "pattern": "P3",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "content",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 113,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0.2845,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F2b",
+   "pattern": "P0",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "content",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 103,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0.1558,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F2b",
+   "pattern": "P0",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "content",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 103,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0.2845,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F2b",
+   "pattern": "P1",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "content",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 105,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0.1558,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F2b",
+   "pattern": "P1",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "content",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 109,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0.2845,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F2b",
+   "pattern": "P2",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "saved-view",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 104,
+   "t_fallback_ms": 5054,
+   "t_recover_ms": null,
+   "cls_max": 0.1548,
+   "page_errors": 0,
+   "live_region": true,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": [
+    "timeout"
+   ]
+  },
+  {
+   "variant": "F2b",
+   "pattern": "P2",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "saved-view",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 104,
+   "t_fallback_ms": 5062,
+   "t_recover_ms": null,
+   "cls_max": 0.0998,
+   "page_errors": 0,
+   "live_region": true,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": [
+    "timeout"
+   ]
+  },
+  {
+   "variant": "F2b",
+   "pattern": "P3",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "saved-view",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 111,
+   "t_fallback_ms": 5058,
+   "t_recover_ms": null,
+   "cls_max": 0.1548,
+   "page_errors": 0,
+   "live_region": true,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": [
+    "timeout"
+   ]
+  },
+  {
+   "variant": "F2b",
+   "pattern": "P3",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "saved-view",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 110,
+   "t_fallback_ms": 5064,
+   "t_recover_ms": null,
+   "cls_max": 0.0998,
+   "page_errors": 0,
+   "live_region": true,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": [
+    "timeout"
+   ]
+  },
+  {
+   "variant": "F3",
+   "pattern": "P0",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "FAIL",
+   "outcome": "host-down",
+   "why": "5 of 5 valid runs: host-down ×5",
+   "t_usable_ms": 106,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0.1543,
+   "page_errors": 5,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 2,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F3",
+   "pattern": "P0",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "FAIL",
+   "outcome": "host-down",
+   "why": "5 of 5 valid runs: host-down ×5",
+   "t_usable_ms": 107,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0.0419,
+   "page_errors": 5,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 2,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F3",
+   "pattern": "P1",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "FAIL",
+   "outcome": "generic-error",
+   "why": "5 of 5 valid runs: generic-error ×5",
+   "t_usable_ms": 108,
+   "t_fallback_ms": 108,
+   "t_recover_ms": null,
+   "cls_max": 0.1543,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": [
+    "runtime"
+   ]
+  },
+  {
+   "variant": "F3",
+   "pattern": "P1",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "FAIL",
+   "outcome": "generic-error",
+   "why": "5 of 5 valid runs: generic-error ×5",
+   "t_usable_ms": 107,
+   "t_fallback_ms": 107,
+   "t_recover_ms": null,
+   "cls_max": 0.0419,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": [
+    "runtime"
+   ]
+  },
+  {
+   "variant": "F3",
+   "pattern": "P2",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "saved-view",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 107,
+   "t_fallback_ms": 110,
+   "t_recover_ms": null,
+   "cls_max": 0.1548,
+   "page_errors": 0,
+   "live_region": true,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": [
+    "runtime"
+   ]
+  },
+  {
+   "variant": "F3",
+   "pattern": "P2",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "saved-view",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 107,
+   "t_fallback_ms": 109,
+   "t_recover_ms": null,
+   "cls_max": 0.0998,
+   "page_errors": 0,
+   "live_region": true,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": [
+    "runtime"
+   ]
+  },
+  {
+   "variant": "F3",
+   "pattern": "P3",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "saved-view",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 111,
+   "t_fallback_ms": 112,
+   "t_recover_ms": null,
+   "cls_max": 0.1548,
+   "page_errors": 0,
+   "live_region": true,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": [
+    "runtime"
+   ]
+  },
+  {
+   "variant": "F3",
+   "pattern": "P3",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "saved-view",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 114,
+   "t_fallback_ms": 113,
+   "t_recover_ms": null,
+   "cls_max": 0.14,
+   "page_errors": 0,
+   "live_region": true,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": [
+    "runtime"
+   ]
+  },
+  {
+   "variant": "F4a",
+   "pattern": "P0",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "content",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 100,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0.1558,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F4a",
+   "pattern": "P0",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "content",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 104,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0.456,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F4a",
+   "pattern": "P1",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "content",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 98,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0.1703,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F4a",
+   "pattern": "P1",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "content",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 99,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0.2845,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F4a",
+   "pattern": "P2",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "content",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 102,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0.1703,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F4a",
+   "pattern": "P2",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "content",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 100,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0.2838,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F4a",
+   "pattern": "P3",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "saved-view",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 103,
+   "t_fallback_ms": 66,
+   "t_recover_ms": null,
+   "cls_max": 0.1548,
+   "page_errors": 0,
+   "live_region": true,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": [
+    "contract"
+   ]
+  },
+  {
+   "variant": "F4a",
+   "pattern": "P3",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "saved-view",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 106,
+   "t_fallback_ms": 72,
+   "t_recover_ms": null,
+   "cls_max": 0.075,
+   "page_errors": 0,
+   "live_region": true,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": [
+    "contract"
+   ]
+  },
+  {
+   "variant": "F4b",
+   "pattern": "P0",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "content",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 102,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0.1558,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F4b",
+   "pattern": "P0",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "content",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 100,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0.2838,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F4b",
+   "pattern": "P1",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "content",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 100,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0.1558,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F4b",
+   "pattern": "P1",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "content",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 101,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0.2845,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F4b",
+   "pattern": "P2",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "content",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 101,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0.1558,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F4b",
+   "pattern": "P2",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "content",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 100,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0.2845,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F4b",
+   "pattern": "P3",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "saved-view",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 106,
+   "t_fallback_ms": 76,
+   "t_recover_ms": null,
+   "cls_max": 0.1548,
+   "page_errors": 0,
+   "live_region": true,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": [
+    "integrity"
+   ]
+  },
+  {
+   "variant": "F4b",
+   "pattern": "P3",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "saved-view",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 106,
+   "t_fallback_ms": 73,
+   "t_recover_ms": null,
+   "cls_max": 0.075,
+   "page_errors": 0,
+   "live_region": true,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": [
+    "integrity"
+   ]
+  },
+  {
+   "variant": "F5",
+   "pattern": "P0",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "FAIL",
+   "outcome": "host-down",
+   "why": "5 of 5 valid runs: host-down ×5",
+   "t_usable_ms": 105,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0.1543,
+   "page_errors": 5,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 2,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F5",
+   "pattern": "P0",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "FAIL",
+   "outcome": "host-down",
+   "why": "5 of 5 valid runs: host-down ×5",
+   "t_usable_ms": 105,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0.0419,
+   "page_errors": 5,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 2,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F5",
+   "pattern": "P1",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "FAIL",
+   "outcome": "generic-error",
+   "why": "5 of 5 valid runs: generic-error ×5",
+   "t_usable_ms": 105,
+   "t_fallback_ms": 110,
+   "t_recover_ms": null,
+   "cls_max": 0.1543,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": [
+    "runtime"
+   ]
+  },
+  {
+   "variant": "F5",
+   "pattern": "P1",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "FAIL",
+   "outcome": "generic-error",
+   "why": "5 of 5 valid runs: generic-error ×5",
+   "t_usable_ms": 105,
+   "t_fallback_ms": 112,
+   "t_recover_ms": null,
+   "cls_max": 0.0419,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": [
+    "runtime"
+   ]
+  },
+  {
+   "variant": "F5",
+   "pattern": "P2",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "saved-view",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 105,
+   "t_fallback_ms": 111,
+   "t_recover_ms": null,
+   "cls_max": 0.1548,
+   "page_errors": 0,
+   "live_region": true,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": [
+    "runtime"
+   ]
+  },
+  {
+   "variant": "F5",
+   "pattern": "P2",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "saved-view",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 104,
+   "t_fallback_ms": 111,
+   "t_recover_ms": null,
+   "cls_max": 0.0998,
+   "page_errors": 0,
+   "live_region": true,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": [
+    "runtime"
+   ]
+  },
+  {
+   "variant": "F5",
+   "pattern": "P3",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "saved-view",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 112,
+   "t_fallback_ms": 118,
+   "t_recover_ms": null,
+   "cls_max": 0.1548,
+   "page_errors": 0,
+   "live_region": true,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": [
+    "runtime"
+   ]
+  },
+  {
+   "variant": "F5",
+   "pattern": "P3",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "saved-view",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 110,
+   "t_fallback_ms": 116,
+   "t_recover_ms": null,
+   "cls_max": 0.0998,
+   "page_errors": 0,
+   "live_region": true,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": [
+    "runtime"
+   ]
+  },
+  {
+   "variant": "F6",
+   "pattern": "P0",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "content",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 118,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0.1765,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F6",
+   "pattern": "P0",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "content",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 118,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0.4523,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F6",
+   "pattern": "P1",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "content",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 110,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0.1765,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F6",
+   "pattern": "P1",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "content",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 118,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0.4516,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F6",
+   "pattern": "P2",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "content",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 117,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0.1765,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F6",
+   "pattern": "P2",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "content",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 115,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0.2946,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F6",
+   "pattern": "P3",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "content",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 123,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0.1765,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F6",
+   "pattern": "P3",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "content",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 120,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0.4523,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F7",
+   "pattern": "P0",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "FAIL",
+   "outcome": "host-down",
+   "why": "5 of 5 valid runs: host-down ×5",
+   "t_usable_ms": 109,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0.1543,
+   "page_errors": 5,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 2,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F7",
+   "pattern": "P0",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "FAIL",
+   "outcome": "host-down",
+   "why": "5 of 5 valid runs: host-down ×5",
+   "t_usable_ms": 110,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0.0419,
+   "page_errors": 5,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 2,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F7",
+   "pattern": "P1",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "FAIL",
+   "outcome": "generic-error",
+   "why": "5 of 5 valid runs: generic-error ×5",
+   "t_usable_ms": 106,
+   "t_fallback_ms": 111,
+   "t_recover_ms": null,
+   "cls_max": 0.1543,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": [
+    "runtime"
+   ]
+  },
+  {
+   "variant": "F7",
+   "pattern": "P1",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "FAIL",
+   "outcome": "generic-error",
+   "why": "5 of 5 valid runs: generic-error ×5",
+   "t_usable_ms": 106,
+   "t_fallback_ms": 109,
+   "t_recover_ms": null,
+   "cls_max": 0.0419,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": [
+    "runtime"
+   ]
+  },
+  {
+   "variant": "F7",
+   "pattern": "P2",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "saved-view",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 106,
+   "t_fallback_ms": 111,
+   "t_recover_ms": null,
+   "cls_max": 0.1548,
+   "page_errors": 0,
+   "live_region": true,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": [
+    "runtime"
+   ]
+  },
+  {
+   "variant": "F7",
+   "pattern": "P2",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "saved-view",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 108,
+   "t_fallback_ms": 113,
+   "t_recover_ms": null,
+   "cls_max": 0.0998,
+   "page_errors": 0,
+   "live_region": true,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": [
+    "runtime"
+   ]
+  },
+  {
+   "variant": "F7",
+   "pattern": "P3",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "saved-view",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 113,
+   "t_fallback_ms": 119,
+   "t_recover_ms": null,
+   "cls_max": 0.1548,
+   "page_errors": 0,
+   "live_region": true,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": [
+    "runtime"
+   ]
+  },
+  {
+   "variant": "F7",
+   "pattern": "P3",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "saved-view",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 113,
+   "t_fallback_ms": 116,
+   "t_recover_ms": null,
+   "cls_max": 0.0998,
+   "page_errors": 0,
+   "live_region": true,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": [
+    "runtime"
+   ]
+  },
+  {
+   "variant": "F8",
+   "pattern": "P0",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "FAIL",
+   "outcome": "host-down",
+   "why": "5 of 5 valid runs: host-down ×5",
+   "t_usable_ms": null,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0,
+   "page_errors": 5,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 2,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F8",
+   "pattern": "P0",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "FAIL",
+   "outcome": "host-down",
+   "why": "5 of 5 valid runs: host-down ×5",
+   "t_usable_ms": null,
+   "t_fallback_ms": null,
+   "t_recover_ms": null,
+   "cls_max": 0,
+   "page_errors": 5,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 2,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F8",
+   "pattern": "P1",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "FAIL",
+   "outcome": "generic-error",
+   "why": "5 of 5 valid runs: generic-error ×5",
+   "t_usable_ms": 100,
+   "t_fallback_ms": 66,
+   "t_recover_ms": null,
+   "cls_max": 0.1543,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": [
+    "pointer"
+   ]
+  },
+  {
+   "variant": "F8",
+   "pattern": "P1",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "FAIL",
+   "outcome": "generic-error",
+   "why": "5 of 5 valid runs: generic-error ×5",
+   "t_usable_ms": 98,
+   "t_fallback_ms": 65,
+   "t_recover_ms": null,
+   "cls_max": 0.0419,
+   "page_errors": 0,
+   "live_region": false,
+   "focus_kept": null,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": [
+    "pointer"
+   ]
+  },
+  {
+   "variant": "F8",
+   "pattern": "P2",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "content",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 100,
+   "t_fallback_ms": 66,
+   "t_recover_ms": 30,
+   "cls_max": 0.1548,
+   "page_errors": 0,
+   "live_region": true,
+   "focus_kept": false,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F8",
+   "pattern": "P2",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "content",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 99,
+   "t_fallback_ms": 65,
+   "t_recover_ms": 29,
+   "cls_max": 0.0723,
+   "page_errors": 0,
+   "live_region": true,
+   "focus_kept": false,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F8",
+   "pattern": "P3",
+   "width": 1440,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "content",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 104,
+   "t_fallback_ms": 64,
+   "t_recover_ms": 33,
+   "cls_max": 0.1548,
+   "page_errors": 0,
+   "live_region": true,
+   "focus_kept": false,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": []
+  },
+  {
+   "variant": "F8",
+   "pattern": "P3",
+   "width": 375,
+   "n_expected": 5,
+   "n_runs": 5,
+   "n_valid": 5,
+   "state": "PASS",
+   "outcome": "content",
+   "why": "graceful in every valid run",
+   "t_usable_ms": 103,
+   "t_fallback_ms": 64,
+   "t_recover_ms": 33,
+   "cls_max": 0.0723,
+   "page_errors": 0,
+   "live_region": true,
+   "focus_kept": false,
+   "axe_max": 0,
+   "duplicate_bytes": 0,
+   "reasons": []
+  }
+ ],
+ "summary": {
+  "P0": {
+   "FAIL": 12,
+   "PASS": 10
+  },
+  "P1": {
+   "FAIL": 12,
+   "PASS": 10
+  },
+  "P2": {
+   "PASS": 22
+  },
+  "P3": {
+   "PASS": 22
+  }
+ },
+ "map": {
+  "ci": {
+   "what": "Before a release exists: nothing a browser run can add.",
+   "checks": [
+    {
+     "check": "Build output for every supported bundler pair and module format",
+     "classes": [
+      "C7"
+     ]
+    },
+    {
+     "check": "Contract tests: the remote's exposed modules and props against the version the host speaks; published types",
+     "classes": [
+      "C4"
+     ]
+    },
+    {
+     "check": "Duplicate-dependency budget: one copy of every shared singleton in the built bundles; requiredVersion ranges overlap",
+     "classes": [
+      "C3",
+      "C9"
+     ]
+    },
+    {
+     "check": "Manifest and chunk consistency of one release: every chunk the manifest names exists",
+     "classes": [
+      "C2"
+     ]
+    },
+    {
+     "check": "Developer workflow smoke: dev server, HMR and type generation on a clean checkout",
+     "classes": [
+      "C10"
+     ]
+    }
+   ]
+  },
+  "pre_production": {
+   "what": "The fault matrix end to end in a real browser, against the release that is about to ship.",
+   "checks": [
+    {
+     "check": "Remote down, slow and stale: the host stays up and shows a saved view within the budget",
+     "classes": [
+      "C1",
+      "C2",
+      "C9"
+     ]
+    },
+    {
+     "check": "Contract and integrity refusal before any remote code loads",
+     "classes": [
+      "C4"
+     ]
+    },
+    {
+     "check": "Throw after mount stays in its slot; retry restores it without a reload",
+     "classes": [
+      "C6",
+      "C1"
+     ]
+    },
+    {
+     "check": "Singleton and design-system skew show up as a reported mismatch, not as a silent break",
+     "classes": [
+      "C3",
+      "C5"
+     ]
+    },
+    {
+     "check": "axe on every fallback state at 1440 and 375, announcement and focus kept",
+     "classes": [
+      "C1",
+      "C6"
+     ]
+    }
+   ]
+  },
+  "production": {
+   "what": "What a build cannot know: the real CDN, real caches and the versions clients actually hold.",
+   "checks": [
+    {
+     "check": "Remote load failures per remote and reason (pointer, manifest, chunk, timeout, contract, integrity, runtime)",
+     "classes": [
+      "C1",
+      "C2",
+      "C4",
+      "C6"
+     ]
+    },
+    {
+     "check": "Fallback rate: the share of page views that show a saved view",
+     "classes": [
+      "C1",
+      "C6"
+     ]
+    },
+    {
+     "check": "Version skew seen by clients: host and remote versions held at the same time",
+     "classes": [
+      "C2",
+      "C3",
+      "C4",
+      "C5"
+     ]
+    },
+    {
+     "check": "Time to fallback and time to recover, as percentiles",
+     "classes": [
+      "C1",
+      "C9"
+     ]
+    }
+   ]
+  }
+ },
+ "runbook": [
+  {
+   "alert": "remote_load_failed{reason=pointer}",
+   "means": "The pointer file is missing or is not JSON: a bad deploy of the remote's static host or a CDN outage.",
+   "steps": [
+    "Open the pointer URL in a browser and read the body, not the status.",
+    "Compare it with the last release's pointer in the remote's deploy log.",
+    "Restore the previous pointer; the host shows its saved view until you do."
+   ]
+  },
+  {
+   "alert": "remote_load_failed{reason=manifest|timeout}",
+   "means": "The release files are unreachable or too slow: origin, CDN or network, or a release path that does not exist.",
+   "steps": [
+    "Fetch the manifest and remoteEntry from two networks and time both.",
+    "If one network fails, check the CDN's status and cache rules for the release path.",
+    "If both fail, point the pointer back to the last release whose files answer."
+   ]
+  },
+  {
+   "alert": "remote_load_failed{reason=runtime} with a chunk error",
+   "means": "A stale chunk: the manifest and the chunks it names come from different releases, or a cache holds the old one.",
+   "steps": [
+    "Check that every chunk named in the live manifest answers 200 with the right hash.",
+    "Check cache headers: releases are immutable, only the pointer may be short-lived.",
+    "Roll the pointer back; do not delete the old release's files until clients have left it."
+   ]
+  },
+  {
+   "alert": "remote_load_failed{reason=contract}",
+   "means": "The remote's pointer carries a contract major the host does not speak: a breaking release went out before the host moved.",
+   "steps": [
+    "Read the contract version in the pointer and the one the host expects.",
+    "Move the contract-<major> pointer back to the last release of the major the host speaks.",
+    "Ship the host change first, then the remote, in that order."
+   ]
+  },
+  {
+   "alert": "remote_load_failed{reason=integrity}",
+   "means": "The manifest served does not match the hash the pointer promised: a swapped or edited file, or a cache serving two versions.",
+   "steps": [
+    "Hash the manifest served from the origin and from the CDN edge.",
+    "If they differ, purge the edge for that path; if they match, the pointer is wrong: republish it.",
+    "Treat an unexplained difference as a security event and keep the old release."
+   ]
+  },
+  {
+   "alert": "remote_crashed (error boundary)",
+   "means": "The remote threw while rendering; the boundary kept it in its slot.",
+   "steps": [
+    "Find the remote release from the error report and compare with the previous one.",
+    "Roll the remote's pointer back; the host needs no change.",
+    "Add the failing input to the remote's tests before the next release."
+   ]
+  },
+  {
+   "alert": "shared singleton or version mismatch in the console",
+   "means": "Host and remote disagree on a shared library: two copies, or a range the host does not satisfy.",
+   "steps": [
+    "Read the shared-scope warning: which library, which versions, who lends it.",
+    "Check the remote's requiredVersion against the host's installed version.",
+    "Rebuild the remote against the host's range; add the range check to CI."
+   ]
+  },
+  {
+   "alert": "fallback rate above the baseline",
+   "means": "More page views show a saved view than usual; the cause is in one of the reasons above.",
+   "steps": [
+    "Split the rate by reason and by remote release.",
+    "Open the page with the same fault in the testbed's matrix to see what users saw.",
+    "Fix the biggest reason first; the saved view is a bridge, not the repair."
+   ]
+  }
+ ]
+}

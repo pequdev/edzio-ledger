@@ -1,0 +1,257 @@
+{
+ "study": "s3",
+ "generated_at": "2026-12-02T10:38:59+00:00",
+ "note": "Buying-committee roles, never people; values are judgment ranges, not measurements.",
+ "items": [
+  {
+   "id": "pharma-brand-lead",
+   "name": {
+    "en": "Pharma brand lead"
+   },
+   "H": {
+    "category_knowledge": [
+     5,
+     8
+    ],
+    "digital_literacy": [
+     5,
+     8
+    ],
+    "price_sensitivity": [
+     4,
+     7
+    ],
+    "jargon_tolerance": [
+     4,
+     7
+    ],
+    "social_proof": [
+     7,
+     10
+    ],
+    "risk_aversion": [
+     6,
+     9
+    ],
+    "time_budget_min": [
+     8,
+     20
+    ],
+    "regulatory_focus": "prevention",
+    "decision_rule": "elimination_by_aspects",
+    "wish": "a patient programme that lifts adherence for my brand",
+    "fear": "a partner with no proof in my therapy area",
+    "alarm": "no outcome data and no named pharma client"
+   },
+   "D": {
+    "desktop": 0.6,
+    "mobile_web": 0.25,
+    "linkedin": 0.15
+   },
+   "U": {
+    "job": "shortlist two or three digital health partners",
+    "journeys": [
+     "evaluate-partner"
+    ]
+   },
+   "M": {
+    "committee_role": "economic buyer",
+    "deal": "programme budget",
+    "buying_cycle": "3–9 months"
+   },
+   "origin": "synthetic",
+   "sources": [
+    "data/research/s3/findings.json",
+    "data/research/s3/stylometry.json",
+    "literature: gartner-b2b-2018 (committee-led, self-directed buying)"
+   ]
+  },
+  {
+   "id": "medtech-pm",
+   "name": {
+    "en": "Medtech product manager"
+   },
+   "H": {
+    "category_knowledge": [
+     6,
+     9
+    ],
+    "digital_literacy": [
+     6,
+     9
+    ],
+    "price_sensitivity": [
+     5,
+     8
+    ],
+    "jargon_tolerance": [
+     6,
+     9
+    ],
+    "social_proof": [
+     5,
+     8
+    ],
+    "risk_aversion": [
+     5,
+     8
+    ],
+    "time_budget_min": [
+     10,
+     25
+    ],
+    "regulatory_focus": "prevention",
+    "decision_rule": "compensatory",
+    "wish": "connect my device to an app and a cloud we can certify",
+    "fear": "rebuilding the software stack after the notified body review",
+    "alarm": "the platform's device status is unclear"
+   },
+   "D": {
+    "desktop": 0.7,
+    "mobile_web": 0.2,
+    "linkedin": 0.1
+   },
+   "U": {
+    "job": "check fit for a connected-device programme",
+    "journeys": [
+     "device-programme"
+    ]
+   },
+   "M": {
+    "committee_role": "champion",
+    "deal": "development contract",
+    "buying_cycle": "2–6 months"
+   },
+   "origin": "synthetic",
+   "sources": [
+    "data/research/s3/findings.json",
+    "data/research/s3/stylometry.json",
+    "literature: gartner-b2b-2018 (committee-led, self-directed buying)"
+   ]
+  },
+  {
+   "id": "ra-qa-lead",
+   "name": {
+    "en": "Regulatory and quality lead"
+   },
+   "H": {
+    "category_knowledge": [
+     8,
+     10
+    ],
+    "digital_literacy": [
+     5,
+     8
+    ],
+    "price_sensitivity": [
+     2,
+     5
+    ],
+    "jargon_tolerance": [
+     8,
+     10
+    ],
+    "social_proof": [
+     3,
+     6
+    ],
+    "risk_aversion": [
+     8,
+     10
+    ],
+    "time_budget_min": [
+     10,
+     30
+    ],
+    "regulatory_focus": "prevention",
+    "decision_rule": "lexicographic",
+    "wish": "certificates, scope and a QMS I can audit",
+    "fear": "signing off a supplier whose claims I cannot verify",
+    "alarm": "a standard named wrongly or without a certificate"
+   },
+   "D": {
+    "desktop": 0.9,
+    "mobile_web": 0.1
+   },
+   "U": {
+    "job": "pass or fail the supplier on certifications and the quality system",
+    "journeys": [
+     "due-diligence"
+    ]
+   },
+   "M": {
+    "committee_role": "gatekeeper",
+    "deal": "supplier qualification",
+    "buying_cycle": "2–8 weeks"
+   },
+   "origin": "synthetic",
+   "sources": [
+    "data/research/s3/findings.json",
+    "data/research/s3/stylometry.json",
+    "literature: gartner-b2b-2018 (committee-led, self-directed buying)"
+   ]
+  },
+  {
+   "id": "procurement-itsec",
+   "name": {
+    "en": "Procurement and IT security"
+   },
+   "H": {
+    "category_knowledge": [
+     3,
+     6
+    ],
+    "digital_literacy": [
+     6,
+     9
+    ],
+    "price_sensitivity": [
+     6,
+     9
+    ],
+    "jargon_tolerance": [
+     4,
+     7
+    ],
+    "social_proof": [
+     4,
+     7
+    ],
+    "risk_aversion": [
+     7,
+     10
+    ],
+    "time_budget_min": [
+     10,
+     25
+    ],
+    "regulatory_focus": "prevention",
+    "decision_rule": "elimination_by_aspects",
+    "wish": "ISO 27001, data residency and an accessibility answer on file",
+    "fear": "a gap found after the contract",
+    "alarm": "no accessibility statement, no security page"
+   },
+   "D": {
+    "desktop": 0.95,
+    "mobile_web": 0.05
+   },
+   "U": {
+    "job": "complete the vendor questionnaire",
+    "journeys": [
+     "due-diligence"
+    ]
+   },
+   "M": {
+    "committee_role": "gatekeeper",
+    "deal": "framework agreement",
+    "buying_cycle": "4–12 weeks"
+   },
+   "origin": "synthetic",
+   "sources": [
+    "data/research/s3/findings.json",
+    "data/research/s3/stylometry.json",
+    "literature: gartner-b2b-2018 (committee-led, self-directed buying)"
+   ]
+  }
+ ]
+}

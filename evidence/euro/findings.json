@@ -1,0 +1,722 @@
+{
+ "study": "euro",
+ "generated_at": "2026-12-01",
+ "note": "BRO-202 navigation and filters. Lens votes in-session, one model.",
+ "items": [
+  {
+   "id": "IA-1",
+   "title": {
+    "pl": "Menu miesza kategorie produktów z kampaniami",
+    "en": "The menu mixes product categories with campaigns"
+   },
+   "site": "euro",
+   "page": "/ (menu: Wszystkie kategorie)",
+   "viewport": "desktop",
+   "template": "navigation",
+   "heuristics": [
+    "H4",
+    "H8"
+   ],
+   "severity": 2,
+   "effort": "S",
+   "evidence": [
+    {
+     "note": "18 pozycji: 14 produktowych, 4 promocyjne"
+    }
+   ],
+   "recommendation": {
+    "pl": "Oddzielić 14 kategorii produktów od wejść promocyjnych (Black Friday Weeks, Nowości i sezon, Outlet, Nasze Marki) wizualnie lub w osobnej sekcji.",
+    "en": "Separate the 14 product categories from the 4 promotional entries visually or in their own section."
+   },
+   "hypothesis": {
+    "pl": "Rozdzielenie skróci czas znalezienia kategorii w teście pierwszego kliknięcia."
+   },
+   "mechanisms": [],
+   "votes": {
+    "casper": 2,
+    "melchior": 2,
+    "balthasar": 1
+   },
+   "divergence": 0.5794,
+   "eii": {
+    "value": 0.2357,
+    "components": {
+     "d": 0.2357,
+     "j": 0.201
+    },
+    "flags": []
+   },
+   "state": "active",
+   "adversary": [
+    {
+     "by": "asmodeus",
+     "claim": "Kampanie w menu sprzedają w tygodniu Black Friday; ich miejsce to decyzja handlowa.",
+     "outcome": "unresolved"
+    }
+   ],
+   "provenance": {
+    "origin": "inferred",
+    "source": "tmp/out/research/euro/chrome/",
+    "captured_at": "2026-12-01T07:47:06+00:00",
+    "tool": "euro/02_findings.py; lens votes in-session (not independent)"
+   }
+  },
+  {
+   "id": "IA-2",
+   "title": {
+    "pl": "Te same nagłówki w dwóch gałęziach menu",
+    "en": "The same headings in two menu branches"
+   },
+   "site": "euro",
+   "page": "/ (menu)",
+   "viewport": "desktop",
+   "template": "navigation",
+   "heuristics": [
+    "H4"
+   ],
+   "severity": 2,
+   "effort": "S",
+   "evidence": [
+    {
+     "note": "Powtórzone: Akcesoria AGD, Okapy, Sprzątanie, Zlewozmywaki"
+    }
+   ],
+   "recommendation": {
+    "pl": "Zachować wielodziedziczenie, ale nazwać zakres: np. \"Okapy wolnostojące\" i \"Okapy do zabudowy\"; \"Sprzątanie\" w AGD małe i w Narzędziach rozróżnić.",
+    "en": "Keep the cross-listing but name the scope (freestanding vs built-in hoods; household vs workshop cleaning)."
+   },
+   "hypothesis": {
+    "pl": "Doprecyzowane etykiety zmniejszą błędne wejścia w teście drzewa."
+   },
+   "mechanisms": [],
+   "votes": {
+    "casper": 1,
+    "melchior": 2,
+    "balthasar": 2
+   },
+   "divergence": 0.5794,
+   "eii": {
+    "value": 0.2357,
+    "components": {
+     "d": 0.2357,
+     "j": 0.201
+    },
+    "flags": []
+   },
+   "state": "nominal",
+   "adversary": [
+    {
+     "by": "lilith",
+     "claim": "Powtórzenia to celowe skróty (cross-linking), nie dubel w danych.",
+     "outcome": "upheld"
+    }
+   ],
+   "provenance": {
+    "origin": "inferred",
+    "source": "tmp/out/research/euro/chrome/",
+    "captured_at": "2026-12-01T07:47:06+00:00",
+    "tool": "euro/02_findings.py; lens votes in-session (not independent)"
+   }
+  },
+  {
+   "id": "IA-3",
+   "title": {
+    "pl": "Etykiety branżowe na najwyższym poziomie",
+    "en": "Trade labels at the top level"
+   },
+   "site": "euro",
+   "page": "/ (menu)",
+   "viewport": "desktop",
+   "template": "navigation",
+   "heuristics": [
+    "H2"
+   ],
+   "severity": 2,
+   "effort": "M",
+   "evidence": [],
+   "recommendation": {
+    "pl": "Sprawdzić w teście drzewa i sortowaniu kart, czy \"AGD duże / małe / do zabudowy\" działają dla kupujących; rozważyć etykiety zadaniowe (pranie, kuchnia) jako drugą drogę.",
+    "en": "Tree-test the trade labels (large / small / built-in appliances) and consider task-based labels (laundry, kitchen) as a second path."
+   },
+   "hypothesis": {
+    "pl": "Kupujący spoza branży częściej zaczynają od zadania niż od podziału na duże i małe AGD."
+   },
+   "mechanisms": [
+    "fluency_loss"
+   ],
+   "votes": {
+    "casper": 1,
+    "melchior": 3,
+    "balthasar": 2
+   },
+   "divergence": 1.0,
+   "eii": {
+    "value": 0.4387,
+    "components": {
+     "d": 0.4082,
+     "j": 0.4387
+    },
+    "flags": []
+   },
+   "state": "active",
+   "adversary": [
+    {
+     "by": "asmodeus",
+     "claim": "Te etykiety są standardem rynku (Media Expert używa tych samych): zmiana kosztuje rozpoznawalność.",
+     "outcome": "unresolved"
+    }
+   ],
+   "provenance": {
+    "origin": "inferred",
+    "source": "tmp/out/research/euro/chrome/",
+    "captured_at": "2026-12-01T07:47:06+00:00",
+    "tool": "euro/02_findings.py; lens votes in-session (not independent)"
+   }
+  },
+  {
+   "id": "IA-4",
+   "title": {
+    "pl": "34 grup filtrów na liście pralek",
+    "en": "34 filter groups on the washing-machine list"
+   },
+   "site": "euro",
+   "page": "/pralki.bhtml",
+   "viewport": "desktop",
+   "template": "category",
+   "heuristics": [
+    "H8",
+    "H7"
+   ],
+   "severity": 2,
+   "effort": "M",
+   "evidence": [
+    {
+     "note": "Euro 34 grup, OleOle! 37, Media Expert 30, Morele 20; Głębokość na pozycji 7"
+    }
+   ],
+   "recommendation": {
+    "pl": "Pokazywać najpierw filtry decyzyjne (wymiary, pojemność, cena, klasa, hałas), resztę zwinąć; wymiary w jednym bloku z podpowiedzią \"zmieści się?\".",
+    "en": "Lead with the decision filters (dimensions, capacity, price, energy class, noise), collapse the rest, and group dimensions with a fit helper."
+   },
+   "hypothesis": {
+    "pl": "Blok \"wymiary\" z podpowiedzią zmniejszy zwroty z powodu niedopasowania i skróci drogę do listy krótkiej."
+   },
+   "mechanisms": [
+    "superego_alarm"
+   ],
+   "votes": {
+    "casper": 2,
+    "melchior": 2,
+    "balthasar": 2
+   },
+   "divergence": 0.0,
+   "eii": {
+    "value": 0.0,
+    "components": {
+     "d": 0.0,
+     "j": 0.0
+    },
+    "flags": []
+   },
+   "state": "nominal",
+   "adversary": [
+    {
+     "by": "samael",
+     "claim": "Liczba grup mogła wzrosnąć przez kampanię (Promocja, Raty) w tygodniu Black Friday.",
+     "outcome": "upheld"
+    }
+   ],
+   "provenance": {
+    "origin": "inferred",
+    "source": "tmp/out/research/euro/chrome/",
+    "captured_at": "2026-12-01T07:47:06+00:00",
+    "tool": "euro/02_findings.py; lens votes in-session (not independent)"
+   }
+  },
+  {
+   "id": "IA-5",
+   "title": {
+    "pl": "Te same filtry, inne nazwy w RTV EURO AGD i OleOle!",
+    "en": "Same filters, different names at RTV EURO AGD and OleOle!"
+   },
+   "site": "euro",
+   "page": "/pralki.bhtml (euro, oleole)",
+   "viewport": "desktop",
+   "template": "category",
+   "heuristics": [
+    "H4"
+   ],
+   "severity": 1,
+   "effort": "M",
+   "evidence": [
+    {
+     "note": "Sposób załadunku / Typ załadunku; Kolor / Kolor urządzenia; Maksymalna prędkość wirowania / Maksymalne obroty wirowania"
+    }
+   ],
+   "recommendation": {
+    "pl": "Ujednolicić słownik atrybutów obu marek (jedna taksonomia, dwie skórki).",
+    "en": "Unify the attribute vocabulary of both brands (one taxonomy, two skins)."
+   },
+   "hypothesis": {
+    "pl": "Jeden słownik obniży koszt utrzymania i błędy w danych produktowych."
+   },
+   "mechanisms": [],
+   "votes": {
+    "casper": 1,
+    "melchior": 1,
+    "balthasar": 1
+   },
+   "divergence": 0.0,
+   "eii": {
+    "value": 0.0,
+    "components": {
+     "d": 0.0,
+     "j": 0.0
+    },
+    "flags": []
+   },
+   "state": "active",
+   "adversary": [
+    {
+     "by": "asmodeus",
+     "claim": "Inne nazwy mogą wynikać z innego tonu marki OleOle!.",
+     "outcome": "unresolved"
+    }
+   ],
+   "provenance": {
+    "origin": "inferred",
+    "source": "tmp/out/research/euro/chrome/",
+    "captured_at": "2026-12-01T07:47:06+00:00",
+    "tool": "euro/02_findings.py; lens votes in-session (not independent)"
+   }
+  },
+  {
+   "id": "H-1",
+   "title": {
+    "pl": "Brak głównego punktu orientacyjnego <main> na każdym szablonie",
+    "en": "No <main> landmark on any template"
+   },
+   "site": "euro",
+   "page": "/, /pralki.bhtml, karta produktu",
+   "viewport": "desktop",
+   "template": "all",
+   "heuristics": [
+    "H4"
+   ],
+   "checklist": [
+    "WCAG 1.3.1",
+    "EAA"
+   ],
+   "severity": 3,
+   "effort": "S",
+   "evidence": [
+    {
+     "note": "region: 620 węzłów na liście, 144 na karcie, 64 na stronie głównej; landmark-one-main na każdym szablonie"
+    }
+   ],
+   "recommendation": {
+    "pl": "Owinąć treść strony w <main> i nadać sekcjom role; to jedna zmiana w szablonie, a usuwa setki naruszeń \"region\".",
+    "en": "Wrap page content in <main> and give sections landmarks: one template change removes hundreds of 'region' violations."
+   },
+   "hypothesis": {
+    "pl": "Czytnik ekranu dociera do listy produktów jednym skrótem zamiast przewijania nagłówka."
+   },
+   "mechanisms": [],
+   "votes": {
+    "casper": 3,
+    "melchior": 2,
+    "balthasar": 3
+   },
+   "divergence": 0.5794,
+   "eii": {
+    "value": 0.2357,
+    "components": {
+     "d": 0.2357,
+     "j": 0.201
+    },
+    "flags": []
+   },
+   "state": "nominal",
+   "adversary": [
+    {
+     "by": "samael",
+     "claim": "axe uruchomiony w kopii przeglądarki właściciela; wynik zależy od stanu strony.",
+     "outcome": "upheld"
+    }
+   ],
+   "provenance": {
+    "origin": "inferred",
+    "source": "tmp/out/research/euro/chrome/ + capture/",
+    "captured_at": "2026-12-01T07:47:10+00:00",
+    "tool": "euro/03_audit.py; lens votes in-session (not independent)"
+   }
+  },
+  {
+   "id": "H-2",
+   "title": {
+    "pl": "38 przycisków bez nazwy na liście produktów",
+    "en": "38 buttons without a name on the product list"
+   },
+   "site": "euro",
+   "page": "/pralki.bhtml",
+   "viewport": "desktop",
+   "template": "category",
+   "heuristics": [
+    "H4"
+   ],
+   "checklist": [
+    "WCAG 4.1.2",
+    "EAA"
+   ],
+   "severity": 3,
+   "effort": "S",
+   "evidence": [
+    {
+     "note": "button-name: krytyczne 38, nested-interactive: 38, empty-heading: 14, aria-command-name: 14"
+    }
+   ],
+   "recommendation": {
+    "pl": "Nadać nazwy przyciskom na kafelkach (porównaj, obserwuj, raty) i nie zagnieżdżać ich w linkach produktu.",
+    "en": "Name the tile buttons (compare, watch, installments) and stop nesting them inside product links."
+   },
+   "hypothesis": {
+    "pl": "Użytkownik czytnika ekranu doda produkt do porównania bez zgadywania."
+   },
+   "mechanisms": [
+    "withdrawal"
+   ],
+   "votes": {
+    "casper": 4,
+    "melchior": 3,
+    "balthasar": 3
+   },
+   "divergence": 0.5794,
+   "eii": {
+    "value": 0.2357,
+    "components": {
+     "d": 0.2357,
+     "j": 0.1734
+    },
+    "flags": []
+   },
+   "state": "nominal",
+   "adversary": [
+    {
+     "by": "lilith",
+     "claim": "button-name (38) i nested-interactive (38) to ten sam element na kafelku: jedna poprawka.",
+     "outcome": "merged"
+    }
+   ],
+   "provenance": {
+    "origin": "inferred",
+    "source": "tmp/out/research/euro/chrome/ + capture/",
+    "captured_at": "2026-12-01T07:47:10+00:00",
+    "tool": "euro/03_audit.py; lens votes in-session (not independent)"
+   }
+  },
+  {
+   "id": "H-3",
+   "title": {
+    "pl": "Cena główna to cena z kodem",
+    "en": "The headline price is the price with a code"
+   },
+   "site": "euro",
+   "page": "/pralki/bosch-wan2827npl-9kg-1400obr-min.bhtml",
+   "viewport": "desktop",
+   "template": "product",
+   "heuristics": [
+    "H1",
+    "H5"
+   ],
+   "checklist": [
+    "D4 JSON-LD"
+   ],
+   "severity": 3,
+   "effort": "M",
+   "evidence": [
+    {
+     "note": "Z KODEM -600 zł: 1 699 zł; bez kodu 2 299 zł; JSON-LD podaje 1 699 zł (D4 do weryfikacji)"
+    }
+   ],
+   "recommendation": {
+    "pl": "Pokazać obok siebie cenę bez kodu i z kodem, a kod dodać automatycznie w koszyku albo jednym kliknięciem.",
+    "en": "Show both prices side by side and apply the code automatically in the cart or with one click."
+   },
+   "hypothesis": {
+    "pl": "Mniej porzuceń koszyka z powodu \"ceny wyższej niż na liście\"."
+   },
+   "mechanisms": [
+    "superego_alarm"
+   ],
+   "votes": {
+    "casper": 2,
+    "melchior": 3,
+    "balthasar": 3
+   },
+   "divergence": 0.5794,
+   "eii": {
+    "value": 0.2357,
+    "components": {
+     "d": 0.2357,
+     "j": 0.201
+    },
+    "flags": []
+   },
+   "state": "active",
+   "adversary": [
+    {
+     "by": "asmodeus",
+     "claim": "Kod jest publiczny i widoczny przy cenie; to mechanizm kampanii, a nie ukryty warunek.",
+     "outcome": "unresolved"
+    }
+   ],
+   "provenance": {
+    "origin": "inferred",
+    "source": "tmp/out/research/euro/chrome/ + capture/",
+    "captured_at": "2026-12-01T07:47:10+00:00",
+    "tool": "euro/03_audit.py; lens votes in-session (not independent)"
+   }
+  },
+  {
+   "id": "H-4",
+   "title": {
+    "pl": "Kafelek listy przeładowany komunikatami",
+    "en": "List tiles overloaded with messages"
+   },
+   "site": "euro",
+   "page": "/pralki.bhtml",
+   "viewport": "desktop",
+   "template": "category",
+   "heuristics": [
+    "H8"
+   ],
+   "checklist": [],
+   "severity": 2,
+   "effort": "M",
+   "evidence": [
+    {
+     "note": "Na 1440 px widać 2 kafelki nad linią zgięcia; znaczniki: SPRAWDŹ PRODUKTY NA ŚWIĘTA, 4 RATY GRATIS, BLACK FRIDAY WEEK"
+    }
+   ],
+   "recommendation": {
+    "pl": "Zostawić na kafelku cenę, raty, ocenę, kluczowe parametry i jeden znacznik; resztę przenieść na kartę produktu.",
+    "en": "Keep price, installments, rating, key specs and one badge on the tile; move the rest to the product page."
+   },
+   "hypothesis": {
+    "pl": "Mniej znaczników na kafelku zwiększy liczbę kafelków w polu widzenia i kliknięcia w produkt."
+   },
+   "mechanisms": [
+    "peripheral_cue",
+    "fluency_loss"
+   ],
+   "votes": {
+    "casper": 1,
+    "melchior": 3,
+    "balthasar": 2
+   },
+   "divergence": 1.0,
+   "eii": {
+    "value": 0.4387,
+    "components": {
+     "d": 0.4082,
+     "j": 0.4387
+    },
+    "flags": []
+   },
+   "state": "active",
+   "adversary": [
+    {
+     "by": "asmodeus",
+     "claim": "Znaczniki (raty gratis, Black Friday) podnoszą konwersję w kampanii.",
+     "outcome": "unresolved"
+    },
+    {
+     "by": "samael",
+     "claim": "Zrzut w tygodniu Black Friday: liczba znaczników może być sezonowa.",
+     "outcome": "unresolved"
+    }
+   ],
+   "provenance": {
+    "origin": "inferred",
+    "source": "tmp/out/research/euro/chrome/ + capture/",
+    "captured_at": "2026-12-01T07:47:10+00:00",
+    "tool": "euro/03_audit.py; lens votes in-session (not independent)"
+   }
+  },
+  {
+   "id": "H-5",
+   "title": {
+    "pl": "Brak czatu lub asystenta na przechwyconych stronach",
+    "en": "No chat or assistant on the captured pages"
+   },
+   "site": "euro",
+   "page": "/, /pralki.bhtml, karta produktu",
+   "viewport": "desktop",
+   "template": "all",
+   "heuristics": [
+    "H10"
+   ],
+   "checklist": [],
+   "severity": 1,
+   "effort": "M",
+   "evidence": [],
+   "recommendation": {
+    "pl": "Sprawdzić w ścieżkach posprzedażowych (BRO-204), czy Contact Center wystarcza; rozważyć czat na karcie produktu dużego AGD.",
+    "en": "Check in the post-purchase journeys (BRO-204) whether the Contact Center suffices; consider chat on large-appliance pages."
+   },
+   "hypothesis": {
+    "pl": "Czat przy dużym AGD skróci czas decyzji o wymiarach i montażu."
+   },
+   "mechanisms": [],
+   "votes": {
+    "casper": 1,
+    "melchior": 1,
+    "balthasar": 2
+   },
+   "divergence": 0.5794,
+   "eii": {
+    "value": 0.2357,
+    "components": {
+     "d": 0.2357,
+     "j": 0.201
+    },
+    "flags": []
+   },
+   "state": "active",
+   "adversary": [
+    {
+     "by": "asmodeus",
+     "claim": "Contact Center i sklepy to świadomy kanał pomocy zamiast czatu.",
+     "outcome": "unresolved"
+    }
+   ],
+   "provenance": {
+    "origin": "inferred",
+    "source": "tmp/out/research/euro/chrome/ + capture/",
+    "captured_at": "2026-12-01T07:47:10+00:00",
+    "tool": "euro/03_audit.py; lens votes in-session (not independent)"
+   }
+  },
+  {
+   "id": "H-6",
+   "title": {
+    "pl": "Nowa aplikacja nie jest promowana na stronie",
+    "en": "The new app is not promoted on the site"
+   },
+   "site": "euro",
+   "page": "/, /pralki.bhtml, karta produktu",
+   "viewport": "desktop",
+   "template": "all",
+   "heuristics": [
+    "H7"
+   ],
+   "checklist": [],
+   "severity": 2,
+   "effort": "S",
+   "evidence": [
+    {
+     "note": "app_banner nieobecny na 3 szablonach Euro (desktop); obecny u Media Expert, x-kom, MediaMarkt, Komputronik, Morele; aplikacja Euro od X 2026, 140 ocen"
+    }
+   ],
+   "recommendation": {
+    "pl": "Dodać zachętę do aplikacji tam, gdzie daje korzyść (śledzenie zamówienia, powiadomienia o cenie, mobilna strona), mierzyć instalacje z webu.",
+    "en": "Prompt the app where it adds value (order tracking, price alerts, mobile web) and measure installs from the web."
+   },
+   "hypothesis": {
+    "pl": "Kontekstowa zachęta zwiększy instalacje aplikacji bez spadku konwersji webu."
+   },
+   "mechanisms": [],
+   "votes": {
+    "casper": 2,
+    "melchior": 2,
+    "balthasar": 1
+   },
+   "divergence": 0.5794,
+   "eii": {
+    "value": 0.2357,
+    "components": {
+     "d": 0.2357,
+     "j": 0.201
+    },
+    "flags": []
+   },
+   "state": "active",
+   "adversary": [
+    {
+     "by": "samael",
+     "claim": "Zrzuty desktopowe; zachęta może istnieć tylko na mobilnym webie.",
+     "outcome": "unresolved"
+    },
+    {
+     "by": "asmodeus",
+     "claim": "Aplikacja ma 5 tygodni; promocja może czekać na dojrzałość produktu.",
+     "outcome": "unresolved"
+    }
+   ],
+   "provenance": {
+    "origin": "inferred",
+    "source": "tmp/out/research/euro/chrome/ + capture/",
+    "captured_at": "2026-12-01T07:47:10+00:00",
+    "tool": "euro/03_audit.py; lens votes in-session (not independent)"
+   }
+  },
+  {
+   "id": "S-1",
+   "title": {
+    "pl": "Mocna strona: termin dostawy, sklep i usługi na karcie produktu",
+    "en": "Strength: delivery date, store and services on the product page"
+   },
+   "site": "euro",
+   "page": "/pralki/bosch-wan2827npl-9kg-1400obr-min.bhtml",
+   "viewport": "desktop",
+   "template": "product",
+   "heuristics": [
+    "H1"
+   ],
+   "checklist": [],
+   "severity": 0,
+   "effort": "S",
+   "evidence": [
+    {
+     "note": "Możliwa dostawa jutro, zamów w ciągu 15 h; W sklepie: już jutro; wniesienie i instalacja od 89,99 zł; Q&A"
+    }
+   ],
+   "recommendation": {
+    "pl": "Zachować; użyć jako wzorca dla aplikacji mobilnej.",
+    "en": "Keep it and use it as the pattern for the mobile app."
+   },
+   "hypothesis": {
+    "pl": "Odliczanie do dostawy i \"W sklepie: już jutro\" zmniejszają niepewność dużego zakupu."
+   },
+   "mechanisms": [],
+   "votes": {
+    "casper": 0,
+    "melchior": 0,
+    "balthasar": 0
+   },
+   "divergence": 0.0,
+   "eii": {
+    "value": 0.0,
+    "components": {
+     "d": 0.0,
+     "j": 0.0
+    },
+    "flags": []
+   },
+   "state": "active",
+   "adversary": [
+    {
+     "by": "samael",
+     "claim": "Odliczanie zależy od godziny wizyty.",
+     "outcome": "upheld"
+    }
+   ],
+   "provenance": {
+    "origin": "inferred",
+    "source": "tmp/out/research/euro/chrome/ + capture/",
+    "captured_at": "2026-12-01T07:47:10+00:00",
+    "tool": "euro/03_audit.py; lens votes in-session (not independent)"
+   }
+  }
+ ]
+}

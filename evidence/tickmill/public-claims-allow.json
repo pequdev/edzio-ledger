@@ -1,0 +1,106 @@
+{
+ "study": "tickmill",
+ "note": "Approved by the owner on 6 December 2026 (BRO-239, pequdev/edzio#1). Each quote is verbatim from the public PDF and states the value; 'text' is a plain label where the quote is a table row or doesn't stand alone. The export re-checks every quote. The owner approved 7 more claims on 30 December 2026 (BRO-351): findings-n, cost-steps, history-eu, history-uk, lloyds-eu, b3-pass, b4-pass. lloyds-eu is left out: the export reads no number in '$1M', so it can't check the quote. b3-pass and b4-pass are held back (review R-008): the PDF's Peers column counts Tickmill, and row T3 shows check B4, a typical spread, under 'total cost'.",
+ "publication": {
+  "url": "https://pequ.dev/publications/tickmill/",
+  "pdf": "cost-and-risk-before-money-moves.pdf"
+ },
+ "reviewed": {
+  "by": "owner",
+  "at": "2026-12-30"
+ },
+ "items": [
+  {
+   "id": "lit-n",
+   "quote": "The literature register holds 17 graded sources: the rules themselves, studies of retail trading behaviour and of how people read risk."
+  },
+  {
+   "id": "pages-n",
+   "quote": "I captured 60 page views at 1440 and 375 pixels wide, in Polish locale and Warsaw time, with screenshots, HTML, accessibility trees, computed styles and […] [28 words]"
+  },
+  {
+   "id": "eu-loss",
+   "quote": "On the Polish home page it reads 74% and sits in a sticky bar.",
+   "text": "Tickmill Europe's risk warning on the Polish home page states that 74% of retail accounts lose money."
+  },
+  {
+   "id": "tm-ratio",
+   "quote": "The bar is set at 0.78 of the page's body text on the Polish home page on desktop, and smaller than body text on 39 […] [28 words]"
+  },
+  {
+   "id": "tm-ratio-min",
+   "quote": "The warning is set smaller than the body text on 39 of 58 page views, down to 0.67 of it on phones, where the EU […] [37 words]"
+  },
+  {
+   "id": "tm-size-fail",
+   "quote": "The warning is set smaller than the body text on 39 of 58 page views, down to 0.67 of it on phones, where the EU […] [37 words]"
+  },
+  {
+   "id": "tm-www",
+   "quote": "The warning is set smaller than the body text on 39 of 58 page views, down to 0.67 of it on phones, where the EU […] [37 words]"
+  },
+  {
+   "id": "losses",
+   "quote": "The loss figures in the peer set run from 55% to 82% of retail accounts."
+  },
+  {
+   "id": "registered",
+   "quote": "Tickmill's home page counts 1.3M registered accounts."
+  },
+  {
+   "id": "fscs",
+   "quote": "C7: £85,000 FSCS protection: UK entity only; shown on the CySEC entity's home page.",
+   "text": "Tickmill Europe's home page shows '£85,000 FSCS protection', which belongs to the UK entity only."
+  },
+  {
+   "id": "lloyds",
+   "quote": "The first belongs to the UK entity; Tickmill Europe's own safety page names the Investor Compensation Fund of Cyprus and insurance with Lloyd's from €20,000 […] [27 words]"
+  },
+  {
+   "id": "b4-peers",
+   "quote": "Of the 8 peer cost pages I read, none states a EUR/USD swap with its unit, and only 2 state a typical spread."
+  },
+  {
+   "id": "palette",
+   "quote": "A second build carries the cost, calculator and calendar pages, and the client area shares only 0.115 of the site's palette: a separate product to […] [27 words]"
+  },
+  {
+   "id": "copy-tm",
+   "quote": "Without the mandated warning and the legal footer, Tickmill's Polish home page uses more risk words than promise words (ratio 0.88)."
+  },
+  {
+   "id": "copy-xtb",
+   "quote": "XTB's runs the other way (3.17).",
+   "text": "XTB's Polish home page uses more promise words than risk words (ratio 3.17)."
+  },
+  {
+   "id": "ig-spread",
+   "quote": "IG: minimum 0.8, average 0.93",
+   "text": "IG states a typical EUR/USD spread: minimum 0.8, average 0.93."
+  },
+  {
+   "id": "pp-spread",
+   "quote": "Pepperstone: Razor: minimum 0, average 0.1; Standard: minimum 1, average 1.1",
+   "text": "Pepperstone states typical EUR/USD spreads per account: Razor minimum 0, average 0.1; Standard minimum 1, average 1.1."
+  },
+  {
+   "id": "findings-n",
+   "quote": "Findings 10 findings, each with its evidence, the heuristic or rule it rests on, three lens votes and adversaries who argue Tickmill's side.",
+   "text": "10 findings, each with its evidence, the heuristic or rule it rests on, three lens votes and adversaries who argue Tickmill's side."
+  },
+  {
+   "id": "cost-steps",
+   "quote": "Reaching the typical EUR/USD spread takes 5 steps from the home page: the menu, the spreads page, the Forex table, and paging through an alphabetical […] [26 words]"
+  },
+  {
+   "id": "history-eu",
+   "quote": "Tickmill Europe 70% (2024-06) → 71% (2025-01) → 73% (2026-01) → 74% (2026-12)",
+   "text": "Tickmill Europe's risk warning over time: 70% (2024-06), 71% (2025-01), 73% (2026-01), 74% (2026-12)."
+  },
+  {
+   "id": "history-uk",
+   "quote": "Tickmill Uk 71% (2024-06) → 72% (2025-01) → 72% (2026-02) → 68% (2026-12)",
+   "text": "Tickmill UK's risk warning over time: 71% (2024-06), 72% (2025-01), 72% (2026-02), 68% (2026-12)."
+  }
+ ]
+}

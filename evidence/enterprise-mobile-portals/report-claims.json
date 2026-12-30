@@ -1,0 +1,992 @@
+{
+ "study": "1global",
+ "generated_at": "2026-12-18",
+ "items": [
+  {
+   "id": "providers",
+   "subject": "study",
+   "predicate": "providers",
+   "value": 7,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-15T14:00:01Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/derived.json:providers"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "capabilities",
+   "subject": "study",
+   "predicate": "capabilities",
+   "value": 14,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-15T14:00:01Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/derived.json:capabilities"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "pages-read",
+   "subject": "study",
+   "predicate": "pages read",
+   "value": 29,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-15T14:00:01Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/derived.json:pages_read"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "api-pages",
+   "subject": "connect-api",
+   "predicate": "doc pages",
+   "value": 22,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-15T14:00:01Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/derived.json:api_pages"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "api-recipes",
+   "subject": "connect-api",
+   "predicate": "recipes",
+   "value": 12,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-15T14:00:01Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/derived.json:api_recipes"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "usage-threshold",
+   "subject": "connect-api",
+   "predicate": "usage threshold",
+   "value": 80,
+   "unit": "%",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/derived.json:usage_threshold_pct"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "audit-pages",
+   "subject": "page-audit",
+   "predicate": "pages",
+   "value": 12,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-15T14:00:01Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/derived.json:audit_pages"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "audit-loads",
+   "subject": "page-audit",
+   "predicate": "loads",
+   "value": 24,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-15T14:00:01Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/derived.json:audit_loads"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "audit-answered",
+   "subject": "page-audit",
+   "predicate": "answered",
+   "value": 23,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-15T14:00:01Z",
+    "to": "2026-12-18T02:51:09Z"
+   },
+   "tx": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/derived.json:audit_answered"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "target-size-pages",
+   "subject": "page-audit",
+   "predicate": "pages with small touch targets",
+   "value": 11,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-15T14:00:01Z",
+    "to": "2026-12-18T02:51:09Z"
+   },
+   "tx": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/derived.json:target_size_pages"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "z-scale",
+   "subject": "voice-1global",
+   "predicate": "scale claims (z)",
+   "value": 2.4,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-15T14:00:01Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/derived.json:z_1global.scale"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "z-technical",
+   "subject": "voice-1global",
+   "predicate": "technical terms (z)",
+   "value": 1.7,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-15T14:00:01Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/derived.json:z_1global.technical"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "z-superlative",
+   "subject": "voice-1global",
+   "predicate": "superlatives (z)",
+   "value": 1.5,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-15T14:00:01Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/derived.json:z_1global.superlative"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "z-control",
+   "subject": "voice-1global",
+   "predicate": "control and insight (z)",
+   "value": -0.6,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-15T14:00:01Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/derived.json:z_1global.control"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "z-cost",
+   "subject": "voice-1global",
+   "predicate": "cost (z)",
+   "value": -0.5,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-15T14:00:01Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/derived.json:z_1global.cost"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "tasks-coded",
+   "subject": "help-pages",
+   "predicate": "admin tasks coded",
+   "value": 9,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/derived.json:w2_tasks_coded"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "help-pages-1global",
+   "subject": "help-1global",
+   "predicate": "help pages read",
+   "value": 26,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/derived.json:w2_help_pages.1GLOBAL"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "tasks-1global",
+   "subject": "help-1global",
+   "predicate": "admin tasks documented (of 9)",
+   "value": 5,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/derived.json:w2_tasks_documented.1GLOBAL"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "decalogue-1global",
+   "subject": "decalogue-1global",
+   "predicate": "checks passed (of 10)",
+   "value": 7,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/derived.json:w2_decalogue_pass.1GLOBAL"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "decalogue-emnify",
+   "subject": "decalogue-emnify",
+   "predicate": "checks passed (of 10)",
+   "value": 8,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/derived.json:w2_decalogue_pass.emnify"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "readiness-checks",
+   "subject": "readiness",
+   "predicate": "checks",
+   "value": 9,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/derived.json:w2_readiness_checks"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "readiness-review-failed",
+   "subject": "readiness",
+   "predicate": "rule hits failed in review",
+   "value": 8,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/derived.json:w2_readiness_review_failed"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "iso-27001-providers",
+   "subject": "readiness",
+   "predicate": "providers showing ISO/IEC 27001",
+   "value": 3,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/derived.json:w2_iso_27001.providers"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "a11y-answered",
+   "subject": "a11y-1global",
+   "predicate": "loads answered (of 24)",
+   "value": 24,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": "audit-answered",
+   "support": {
+    "for": [
+     "data/research/derived.json:w2_a11y.answered"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "a11y-target-size-pages",
+   "subject": "a11y-1global",
+   "predicate": "pages with small touch targets (of 12)",
+   "value": 12,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": "target-size-pages",
+   "support": {
+    "for": [
+     "data/research/derived.json:w2_a11y_rules_pages.target-size"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "a11y-contrast-pages",
+   "subject": "a11y-1global",
+   "predicate": "pages with low contrast",
+   "value": 3,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/derived.json:w2_a11y_rules_pages.color-contrast"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "a11y-statements",
+   "subject": "a11y",
+   "predicate": "providers linking an accessibility statement",
+   "value": 2,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/derived.json:w2_a11y.statements"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "funnel-1global-clicks",
+   "subject": "funnel-1global",
+   "predicate": "clicks to the sales form",
+   "value": 0,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/derived.json:w2_funnel_clicks.1GLOBAL"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "funnel-1global-required",
+   "subject": "funnel-1global",
+   "predicate": "required form fields",
+   "value": 6,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-18T02:51:09Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/derived.json:w2_funnel_required.1GLOBAL"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  }
+ ]
+}

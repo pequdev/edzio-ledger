@@ -1,0 +1,134 @@
+{
+ "study": "s3",
+ "note": "Approved by the owner on 6 December 2026 (BRO-239, pequdev/edzio#1). Each quote is verbatim from the public PDF and states the value; 'text' is a plain label where the quote is a table row or doesn't stand alone. The export re-checks every quote. The owner approved 1 more claim on 30 December 2026 (BRO-351): s3-regimes.",
+ "publication": {
+  "url": "https://pequ.dev/publications/s3-connected-health/",
+  "pdf": "connected-health-from-the-outside.pdf"
+ },
+ "reviewed": {
+  "by": "owner",
+  "at": "2026-12-30"
+ },
+ "items": [
+  {
+   "id": "ni-last-ios",
+   "quote": "The one public app S3 built, NightBalance, last changed on iOS on 2021-10-19, while the benchmark apps ship every 12.5 to 22 days."
+  },
+  {
+   "id": "me-last-ios",
+   "quote": "Medisafe 3.7 19.5 2026-11-29",
+   "text": "Medisafe's iOS app was last updated on 2026-11-29."
+  },
+  {
+   "id": "my-last-ios",
+   "quote": "mySugr 3.9 12.5 2026-11-29",
+   "text": "mySugr's iOS app was last updated on 2026-11-29."
+  },
+  {
+   "id": "hu-last-ios",
+   "quote": "Huma Care 3.7 22 2026-11-23",
+   "text": "Huma Care's iOS app was last updated on 2026-11-23."
+  },
+  {
+   "id": "nb-median-days",
+   "quote": "NightBalance 3.0 286 2021-10-19",
+   "text": "NightBalance's iOS releases are a median 286 days apart."
+  },
+  {
+   "id": "nb-play-rating",
+   "quote": "Its iOS app last changed on 2021-10-19; on Play it has 3.0 stars from 5 reviews.",
+   "text": "NightBalance has 3.0 stars on Google Play."
+  },
+  {
+   "id": "nb-play-reviews",
+   "quote": "Its iOS app last changed on 2021-10-19; on Play it has 3.0 stars from 5 reviews.",
+   "text": "NightBalance's Google Play rating rests on 5 reviews."
+  },
+  {
+   "id": "ms-ios-rating",
+   "quote": "Medisafe shows that ratings depend on the store: 4.64 on iOS from 13,483 ratings, 2.5 on Play after the move to a subscription."
+  },
+  {
+   "id": "ms-ios-count",
+   "quote": "Medisafe shows that ratings depend on the store: 4.64 on iOS from 13,483 ratings, 2.5 on Play after the move to a subscription."
+  },
+  {
+   "id": "ms-play-rating",
+   "quote": "Medisafe shows that ratings depend on the store: 4.64 on iOS from 13,483 ratings, 2.5 on Play after the move to a subscription."
+  },
+  {
+   "id": "ms-median-days",
+   "quote": "Medisafe 3.7 19.5 2026-11-29",
+   "text": "Medisafe's iOS releases are a median 19.5 days apart."
+  },
+  {
+   "id": "my-median-days",
+   "quote": "mySugr 3.9 12.5 2026-11-29",
+   "text": "mySugr's iOS releases are a median 12.5 days apart."
+  },
+  {
+   "id": "hu-median-days",
+   "quote": "Huma Care 3.7 22 2026-11-23",
+   "text": "Huma Care's iOS releases are a median 22 days apart."
+  },
+  {
+   "id": "nb-mars",
+   "quote": "NightBalance 3.0 286 2021-10-19",
+   "text": "NightBalance scores 3.0 on MARS sections A–D, rated on public screens."
+  },
+  {
+   "id": "ms-mars",
+   "quote": "Medisafe 3.7 19.5 2026-11-29",
+   "text": "Medisafe scores 3.7 on MARS sections A–D, rated on public screens."
+  },
+  {
+   "id": "my-mars",
+   "quote": "mySugr 3.9 12.5 2026-11-29",
+   "text": "mySugr scores 3.9 on MARS sections A–D, rated on public screens."
+  },
+  {
+   "id": "hu-mars",
+   "quote": "Huma Care 3.7 22 2026-11-23",
+   "text": "Huma Care scores 3.7 on MARS sections A–D, rated on public screens."
+  },
+  {
+   "id": "findings-n",
+   "quote": "These 10 findings come from the site review.",
+   "text": "The review of S3 Connected Health's public site produced 10 findings."
+  },
+  {
+   "id": "readmore-n",
+   "quote": "“Read More” 71 times: links that say nothing out of context",
+   "text": "S3's site uses “Read More” as link text 71 times."
+  },
+  {
+   "id": "pages-n",
+   "quote": "I studied S3 Connected Health from the outside: 18 public pages of its site, 12 vendors in its market and four patient apps, all captured […] [29 words]"
+  },
+  {
+   "id": "vendors-n",
+   "quote": "I studied S3 Connected Health from the outside: 18 public pages of its site, 12 vendors in its market and four patient apps, all captured […] [29 words]"
+  },
+  {
+   "id": "s3-ai-rate",
+   "quote": "The field talks AI and speed; S3's copy does not: AI comes up 0.7 times per 1,000 words, against a median of 4.4 for the […] [27 words]"
+  },
+  {
+   "id": "ai-median-others",
+   "quote": "The field talks AI and speed; S3's copy does not: AI comes up 0.7 times per 1,000 words, against a median of 4.4 for the […] [27 words]"
+  },
+  {
+   "id": "decalogue-unknown",
+   "quote": "On public screens, 93% of the verdicts are UNKNOWN, and that is the result: a store page cannot show whether doses add up or whether […] [31 words]"
+  },
+  {
+   "id": "positioning-since",
+   "quote": "The home page has said 'The specialist digital health partner for life sciences companies' since 2022."
+  },
+  {
+   "id": "s3-regimes",
+   "quote": "The market S3 names 9 regulatory regimes, as many as anyone.",
+   "text": "S3 names 9 regulatory regimes, as many as anyone."
+  }
+ ]
+}

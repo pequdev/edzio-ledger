@@ -1,0 +1,362 @@
+{
+ "study": "federation",
+ "generated_at": "2026-12-11T12:00:00Z",
+ "note": "Checked 2026-12-11 through api.crossref.org and api.semanticscholar.org at the DOIs below; W3C and semver.org at their own pages.",
+ "grades": {
+  "A": "meta-analysis, or a large randomised field experiment",
+  "B": "preregistered or replicated experiments, or a large observational study with a strong design",
+  "C": "a single experiment, a correlational or development study, or a review without new data",
+  "WP": "working paper, not yet peer-reviewed",
+  "N": "normative: a standard, law or regulator's guidance; states a requirement, not evidence of effect",
+  "P": "practice: an expert method, book or industry survey without a published method",
+  "M": "the owner's own method (ACHERON); never cited as evidence"
+ },
+ "statuses": {
+  "record": "the bibliographic record and abstract (or the official page) were read and match",
+  "catalogue": "a paywalled standard checked at its catalogue page (scope, edition), not the full text",
+  "secondary": "part of the entry rests on a secondary source; the caveat says which part",
+  "to-verify": "not yet checked; cannot be cited in the report"
+ },
+ "items": [
+  {
+   "id": "peltonen-2021-mlr",
+   "practice": "Treat micro-frontends as a trade-off: independent teams and deployments, paid for with payload size, duplicated code and governance work",
+   "source": {
+    "authors": "Peltonen, S., Mezzalira, L., Taibi, D.",
+    "year": 2021,
+    "title": "Motivations, benefits, and issues for adopting Micro-Frontends: A Multivocal Literature Review",
+    "venue": "Information and Software Technology 136, 106571",
+    "doi": "10.1016/j.infsof.2021.106571",
+    "url": "https://doi.org/10.1016/j.infsof.2021.106571"
+   },
+   "kind": "review",
+   "grade": "C",
+   "grade_reason": "A multivocal review: peer-reviewed and grey literature together, no new data.",
+   "finding": "Collects the motivations (team independence, scaling development, legacy migration), the benefits and the issues reported for micro-frontends, the issues including larger payloads, duplicated dependencies and added complexity.",
+   "status": "secondary",
+   "checked_at": "2026-12-11",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1016/j.infsof.2021.106571"
+   ],
+   "caveats": [
+    "Crossref and Semantic Scholar hold no abstract; the finding follows the paper's stated structure (motivations, benefits, issues) and needs the full text before the report cites any detail."
+   ]
+  },
+  {
+   "id": "taibi-2022-mfe",
+   "practice": "Micro-frontends let teams own a slice from database to frontend and decide within shared guardrails",
+   "source": {
+    "authors": "Taibi, D., Mezzalira, L.",
+    "year": 2022,
+    "title": "Micro-Frontends: Principles, Implementations, and Pitfalls",
+    "venue": "ACM SIGSOFT Software Engineering Notes 47(4), 25–29",
+    "doi": "10.1145/3561846.3561853",
+    "url": "https://doi.org/10.1145/3561846.3561853"
+   },
+   "kind": "review",
+   "grade": "C",
+   "grade_reason": "A short practitioner-oriented article without new data.",
+   "finding": "Describes micro-frontends as decomposing the frontend into semi-independent applications owned by full-stack teams, names adopters, and sets out advantages and drawbacks.",
+   "status": "record",
+   "checked_at": "2026-12-11",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1145/3561846.3561853"
+   ]
+  },
+  {
+   "id": "basiri-2016-chaos",
+   "practice": "Verify a distributed system's resilience by experiments that inject failures, not by inspection alone",
+   "source": {
+    "authors": "Basiri, A., Behnam, N., de Rooij, R., Hochstein, L., Kosewski, L., Reynolds, J., Rosenthal, C.",
+    "year": 2016,
+    "title": "Chaos Engineering",
+    "venue": "IEEE Software 33(3), 35–41",
+    "doi": "10.1109/MS.2016.60",
+    "url": "https://doi.org/10.1109/MS.2016.60"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "An industry experience report setting out principles; no controlled evaluation.",
+   "finding": "Distributed services have complex failure modes; Netflix verifies reliability by running experiments on the system and states the principles behind them.",
+   "status": "record",
+   "checked_at": "2026-12-11",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1109/MS.2016.60",
+    "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1109/MS.2016.60"
+   ]
+  },
+  {
+   "id": "raemaekers-2017-semver",
+   "practice": "Do not trust a version number to signal a breaking change; check the contract itself",
+   "source": {
+    "authors": "Raemaekers, S., van Deursen, A., Visser, J.",
+    "year": 2017,
+    "title": "Semantic versioning and impact of breaking changes in the Maven repository",
+    "venue": "Journal of Systems and Software 129, 140–158",
+    "doi": "10.1016/j.jss.2016.04.008",
+    "url": "https://doi.org/10.1016/j.jss.2016.04.008"
+   },
+   "kind": "empirical",
+   "grade": "B",
+   "grade_reason": "A large observational study: more than 100,000 jar files over several years.",
+   "finding": "Backward-incompatible interface changes are widespread in libraries, they cause rework in clients, and developers often do not follow the versioning guidelines.",
+   "status": "record",
+   "checked_at": "2026-12-11",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1016/j.jss.2016.04.008",
+    "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.jss.2016.04.008"
+   ]
+  },
+  {
+   "id": "decan-2021-semver",
+   "practice": "Version constraints trade control over updates against the risk of breaking changes; choose them per dependency",
+   "source": {
+    "authors": "Decan, A., Mens, T.",
+    "year": 2021,
+    "title": "What Do Package Dependencies Tell Us About Semantic Versioning?",
+    "venue": "IEEE Transactions on Software Engineering 47(6), 1226–1240",
+    "doi": "10.1109/TSE.2019.2918315",
+    "url": "https://doi.org/10.1109/TSE.2019.2918315"
+   },
+   "kind": "empirical",
+   "grade": "B",
+   "grade_reason": "A large observational study of package ecosystems.",
+   "finding": "Semantic versioning tells maintainers whether a release may break them; dependants express how much control they want through version constraints, which the paper measures across ecosystems.",
+   "status": "record",
+   "checked_at": "2026-12-11",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1109/TSE.2019.2918315",
+    "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1109/TSE.2019.2918315"
+   ]
+  },
+  {
+   "id": "semver-2",
+   "practice": "A major version signals an incompatible change to the public API",
+   "source": {
+    "authors": "Preston-Werner, T.",
+    "year": 2013,
+    "title": "Semantic Versioning 2.0.0",
+    "venue": "semver.org",
+    "url": "https://semver.org/spec/v2.0.0.html"
+   },
+   "kind": "normative",
+   "grade": "N",
+   "grade_reason": "The specification the contract majors follow; states a convention, not evidence.",
+   "finding": "MAJOR for incompatible API changes, MINOR for backward-compatible functionality, PATCH for backward-compatible fixes.",
+   "status": "record",
+   "checked_at": "2026-12-11",
+   "checked_via": [
+    "https://semver.org/spec/v2.0.0.html"
+   ]
+  },
+  {
+   "id": "kalliamvakou-2014-perils",
+   "practice": "Check what a GitHub repository is before counting it: many are personal, inactive or misrecorded",
+   "source": {
+    "authors": "Kalliamvakou, E., Gousios, G., Blincoe, K., Singer, L., German, D. M., Damian, D.",
+    "year": 2014,
+    "title": "The promises and perils of mining GitHub",
+    "venue": "Proceedings of the 11th Working Conference on Mining Software Repositories (MSR 2014), 92–101",
+    "doi": "10.1145/2597073.2597074",
+    "url": "https://doi.org/10.1145/2597073.2597074"
+   },
+   "kind": "empirical",
+   "grade": "C",
+   "grade_reason": "A single observational study with a manual check of samples.",
+   "finding": "Most GitHub projects are personal and inactive, GitHub serves as storage and hosting too, and many pull requests appear unmerged although they were merged.",
+   "status": "secondary",
+   "checked_at": "2026-12-11",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1145/2597073.2597074",
+    "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1145/2597073.2597074"
+   ],
+   "caveats": [
+    "The finding rests on Semantic Scholar's summary; the abstract is not in Crossref."
+   ]
+  },
+  {
+   "id": "herzig-2013-misclass",
+   "practice": "Do not trust an issue's own type label; classify from its text",
+   "source": {
+    "authors": "Herzig, K., Just, S., Zeller, A.",
+    "year": 2013,
+    "title": "It's not a bug, it's a feature: How misclassification impacts bug prediction",
+    "venue": "35th International Conference on Software Engineering (ICSE 2013), 392–401",
+    "doi": "10.1109/ICSE.2013.6606585",
+    "url": "https://doi.org/10.1109/ICSE.2013.6606585"
+   },
+   "kind": "empirical",
+   "grade": "C",
+   "grade_reason": "A single manual classification study of issue reports from several projects.",
+   "finding": "A large share of issue reports filed as bugs are not bugs when read by hand, and the misclassification distorts studies that rely on the labels.",
+   "status": "secondary",
+   "checked_at": "2026-12-11",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1109/ICSE.2013.6606585"
+   ],
+   "caveats": [
+    "No abstract in Crossref or Semantic Scholar; the finding follows the paper's title and standard reading. The exact share is not cited until the full text is read."
+   ]
+  },
+  {
+   "id": "herbold-2020-issue-types",
+   "practice": "Expect reported issue types to disagree with the issue's content; measure the classifier against hand labels",
+   "source": {
+    "authors": "Herbold, S., Trautsch, A., Trautsch, F.",
+    "year": 2020,
+    "title": "On the feasibility of automated prediction of bug and non-bug issues",
+    "venue": "Empirical Software Engineering 25(6), 5333–5369",
+    "doi": "10.1007/s10664-020-09885-w",
+    "url": "https://doi.org/10.1007/s10664-020-09885-w"
+   },
+   "kind": "empirical",
+   "grade": "C",
+   "grade_reason": "A single study of issue-type prediction against manually validated data.",
+   "finding": "Past research shows reported issue types often do not match the description; the study evaluates how far automated prediction of bug and non-bug issues has matured.",
+   "status": "record",
+   "checked_at": "2026-12-11",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1007/s10664-020-09885-w"
+   ]
+  },
+  {
+   "id": "gilardi-2023-llm-annotation",
+   "practice": "A language model can label text at scale, but its labels need a measured check against people",
+   "source": {
+    "authors": "Gilardi, F., Alizadeh, M., Kubli, M.",
+    "year": 2023,
+    "title": "ChatGPT outperforms crowd workers for text-annotation tasks",
+    "venue": "Proceedings of the National Academy of Sciences 120(30)",
+    "doi": "10.1073/pnas.2305016120",
+    "url": "https://doi.org/10.1073/pnas.2305016120"
+   },
+   "kind": "empirical",
+   "grade": "C",
+   "grade_reason": "A single comparison on four samples of tweets and news articles; another domain and an older model.",
+   "finding": "On 6,183 tweets and news articles, ChatGPT outperformed crowd workers on several annotation tasks, including relevance, stance, topics and frame detection.",
+   "status": "record",
+   "checked_at": "2026-12-11",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1073/pnas.2305016120"
+   ],
+   "caveats": [
+    "Different domain and model; used only to justify checking, not to assume accuracy."
+   ]
+  },
+  {
+   "id": "cohen-1960-kappa",
+   "practice": "Report agreement between two coders corrected for chance",
+   "source": {
+    "authors": "Cohen, J.",
+    "year": 1960,
+    "title": "A Coefficient of Agreement for Nominal Scales",
+    "venue": "Educational and Psychological Measurement 20(1), 37–46",
+    "doi": "10.1177/001316446002000104",
+    "url": "https://doi.org/10.1177/001316446002000104"
+   },
+   "kind": "method",
+   "grade": "C",
+   "grade_reason": "The method paper for the statistic; not evidence of an effect.",
+   "finding": "Defines kappa: the proportion of agreement after chance agreement is removed, for two raters on a nominal scale.",
+   "status": "secondary",
+   "checked_at": "2026-12-11",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1177/001316446002000104"
+   ],
+   "caveats": [
+    "No abstract online; the definition is the standard one and is tested in tests/evidence/test_agreement.py."
+   ]
+  },
+  {
+   "id": "landis-koch-1977",
+   "practice": "Read kappa against a stated scale and say which one",
+   "source": {
+    "authors": "Landis, J. R., Koch, G. G.",
+    "year": 1977,
+    "title": "The Measurement of Observer Agreement for Categorical Data",
+    "venue": "Biometrics 33(1), 159–174",
+    "doi": "10.2307/2529310",
+    "url": "https://doi.org/10.2307/2529310"
+   },
+   "kind": "method",
+   "grade": "C",
+   "grade_reason": "A methods paper; its benchmark bands are a convention, not a result.",
+   "finding": "Develops kappa-type measures of observer agreement; the paper's bands are the usual reading, with 0.61 to 0.80 as substantial.",
+   "status": "secondary",
+   "checked_at": "2026-12-11",
+   "checked_via": [
+    "https://api.crossref.org/works/10.2307/2529310",
+    "https://api.semanticscholar.org/graph/v1/paper/DOI:10.2307/2529310"
+   ],
+   "caveats": [
+    "The bands are quoted from the standard reading; confirm in the full text before the report cites them."
+   ]
+  },
+  {
+   "id": "wcag22-4-1-3",
+   "practice": "Announce a status change, such as a fallback taking over, without moving focus",
+   "source": {
+    "authors": "W3C",
+    "year": 2023,
+    "title": "Web Content Accessibility Guidelines (WCAG) 2.2, Success Criterion 4.1.3 Status Messages",
+    "venue": "W3C Recommendation",
+    "url": "https://www.w3.org/TR/WCAG22/#status-messages"
+   },
+   "kind": "normative",
+   "grade": "N",
+   "grade_reason": "The accessibility standard; states a requirement.",
+   "finding": "Status messages must be programmatically determinable through role or properties so assistive technology can present them without receiving focus.",
+   "rubrics": [
+    "federation-decalogue"
+   ],
+   "status": "record",
+   "checked_at": "2026-12-11",
+   "checked_via": [
+    "https://www.w3.org/TR/WCAG22/#status-messages"
+   ]
+  },
+  {
+   "id": "wcag22-2-4-3",
+   "practice": "Keep focus in a meaningful place when a remote is swapped for its fallback",
+   "source": {
+    "authors": "W3C",
+    "year": 2023,
+    "title": "Web Content Accessibility Guidelines (WCAG) 2.2, Success Criterion 2.4.3 Focus Order",
+    "venue": "W3C Recommendation",
+    "url": "https://www.w3.org/TR/WCAG22/#focus-order"
+   },
+   "kind": "normative",
+   "grade": "N",
+   "grade_reason": "The accessibility standard; states a requirement.",
+   "finding": "When content can be navigated sequentially, focusable parts receive focus in an order that preserves meaning and operability.",
+   "rubrics": [
+    "federation-decalogue"
+   ],
+   "status": "record",
+   "checked_at": "2026-12-11",
+   "checked_via": [
+    "https://www.w3.org/TR/WCAG22/#focus-order"
+   ]
+  },
+  {
+   "id": "acheron-referee",
+   "practice": "A check without input is UNKNOWN, never PASS",
+   "source": {
+    "authors": "Piernikowski, M.",
+    "year": 2026,
+    "title": "ACHERON whitepaper v17, § 12 (referee)",
+    "venue": "pequdev/edzio docs/acheron",
+    "url": "https://github.com/pequdev/edzio"
+   },
+   "kind": "method",
+   "grade": "M",
+   "grade_reason": "The owner's own method; never cited as evidence.",
+   "finding": "Referee states with UNKNOWN distinct from PASS, as EDZIO implements them.",
+   "status": "record",
+   "checked_at": "2026-12-11",
+   "checked_via": [
+    "https://github.com/pequdev/edzio"
+   ]
+  }
+ ]
+}

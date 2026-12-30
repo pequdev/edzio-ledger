@@ -1,0 +1,468 @@
+{
+ "date": "2026-12-15T13:46:16.435Z",
+ "base": "https://www.1global.com",
+ "results": [
+  {
+   "route": "/",
+   "width": 1440,
+   "status": 200,
+   "title": "1GLOBAL - eSIM connectivity, IoT & Compliance Solutions",
+   "description": "Discover 1GLOBAL's solutions for Business Roaming, IoT Connectivity, Compliance & Recording and Remote SIM Provisioning.",
+   "h1": 1,
+   "lang": "en",
+   "overflow": false,
+   "lcp": 1360,
+   "kb": 1057,
+   "violations": [
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "nodes": 28
+    }
+   ]
+  },
+  {
+   "route": "/enterprise",
+   "width": 1440,
+   "status": 200,
+   "title": "Business Mobile & Tablet Plans for Global Enterprises",
+   "description": "Coverage in up to 190 countries | Zero-touch options via Local number eSIMs or SIM cards | Prepaid and postpaid plan options",
+   "h1": 1,
+   "lang": "en",
+   "overflow": false,
+   "lcp": 344,
+   "kb": 6023,
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "nodes": 3
+    },
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "nodes": 28
+    }
+   ]
+  },
+  {
+   "route": "/plans-enterprise",
+   "width": 1440,
+   "status": 200,
+   "title": "Business Communication Solution - Data, Voice & SMS",
+   "description": "eSIM-powered business plan, offering tailored solutions and coverage in 190+ countries.",
+   "h1": 1,
+   "lang": "en",
+   "overflow": false,
+   "lcp": 316,
+   "kb": 759,
+   "violations": [
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "nodes": 28
+    }
+   ]
+  },
+  {
+   "route": "/data-roaming-enterprise",
+   "width": 1440,
+   "status": 200,
+   "title": "Prepaid Business Data Roaming | SmartEnterprise",
+   "description": "Instantly connect your employees with eSIMs across 160+ countries on one prepaid data roaming plan with 1GLOBAL SmartEnterprise. ",
+   "h1": 1,
+   "lang": "en",
+   "overflow": false,
+   "lcp": 360,
+   "kb": 635,
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "nodes": 10
+    },
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "nodes": 28
+    }
+   ]
+  },
+  {
+   "route": "/enterprise/coverage",
+   "width": 1440,
+   "status": 200,
+   "title": "Global Coverage for Enterprises | 1GLOBAL",
+   "description": "Check 1GLOBAL's network coverage for enterprise services. Ensure seamless connectivity wherever you need it most.",
+   "h1": 1,
+   "lang": "en",
+   "overflow": false,
+   "lcp": 476,
+   "kb": 497,
+   "violations": [
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "nodes": 27
+    }
+   ]
+  },
+  {
+   "route": "/product-releases/b2b-portal/enterprise-portal-preview",
+   "width": 1440,
+   "status": 403,
+   "title": "1GLOBAL Enterprise Portal - Preview",
+   "description": "We’ve launched a new enterprise customer portal in preview, built as a completely new platform to give you greater control, visibility, and flexibility in managing your connectivity.",
+   "h1": 1,
+   "lang": "en",
+   "overflow": false,
+   "lcp": 1220,
+   "kb": 881,
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "nodes": 1
+    },
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "nodes": 27
+    }
+   ]
+  },
+  {
+   "route": "/product-releases/b2b-portal/enterprise-launch",
+   "width": 1440,
+   "status": 200,
+   "title": "1GLOBAL New Enterprise Portal Launch",
+   "description": "",
+   "h1": 1,
+   "lang": "en",
+   "overflow": false,
+   "lcp": 392,
+   "kb": 714,
+   "violations": [
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "nodes": 27
+    }
+   ]
+  },
+  {
+   "route": "/partnerships/jamf-trial",
+   "width": 1440,
+   "status": 200,
+   "title": "Free 1GLOBAL eSIM Pilot for Jamf Pro users",
+   "description": "Our exclusive offer to Jamf Pro users - 50 GB free data in 80 countries to effectively manage your remote device deployment and connectivity.",
+   "h1": 1,
+   "lang": "en",
+   "overflow": false,
+   "lcp": 704,
+   "kb": 533,
+   "violations": [
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "nodes": 28
+    }
+   ]
+  },
+  {
+   "route": "/webinars/quickconnect-webinar-mdm-and-esims",
+   "width": 1440,
+   "status": 200,
+   "title": "MDM and eSIM | 1GLOBAL QuickConnect Webinar",
+   "description": "Simplify eSIM activation and management across your growing device fleet. Reduce manual processes, user intervention and unnecessary complexity.",
+   "h1": 0,
+   "lang": "en",
+   "overflow": false,
+   "lcp": 1108,
+   "kb": 778,
+   "violations": [
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "nodes": 27
+    }
+   ]
+  },
+  {
+   "route": "/support",
+   "width": 1440,
+   "status": 200,
+   "title": "1GLOBAL Support",
+   "description": "Explore FAQs, support documents, or contact our team via phone or email for quick assistance. Get the help you need with 1GLOBAL.",
+   "h1": 1,
+   "lang": "en",
+   "overflow": false,
+   "lcp": 300,
+   "kb": 522,
+   "violations": [
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "nodes": 27
+    }
+   ]
+  },
+  {
+   "route": "/contact",
+   "width": 1440,
+   "status": 200,
+   "title": "Contact Sales | 1GLOBAL",
+   "description": "Our teams of experts will be happy to answer any questions and provide a deeper dive into our products and services.",
+   "h1": 1,
+   "lang": "en",
+   "overflow": false,
+   "lcp": 296,
+   "kb": 534,
+   "violations": [
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "nodes": 28
+    }
+   ]
+  },
+  {
+   "route": "/telco-as-a-service/docs/platform/authentication",
+   "width": 1440,
+   "status": 200,
+   "title": "Authentication",
+   "description": "",
+   "h1": 2,
+   "lang": "en",
+   "overflow": false,
+   "lcp": 264,
+   "kb": 558,
+   "violations": [
+    {
+     "id": "scrollable-region-focusable",
+     "impact": "serious",
+     "nodes": 1
+    },
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "nodes": 27
+    }
+   ]
+  },
+  {
+   "route": "/",
+   "width": 375,
+   "status": 200,
+   "title": "1GLOBAL - eSIM connectivity, IoT & Compliance Solutions",
+   "description": "Discover 1GLOBAL's solutions for Business Roaming, IoT Connectivity, Compliance & Recording and Remote SIM Provisioning.",
+   "h1": 1,
+   "lang": "en",
+   "overflow": false,
+   "lcp": 748,
+   "kb": 1022,
+   "violations": [
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "nodes": 3
+    }
+   ]
+  },
+  {
+   "route": "/enterprise",
+   "width": 375,
+   "status": 200,
+   "title": "Business Mobile & Tablet Plans for Global Enterprises",
+   "description": "Coverage in up to 190 countries | Zero-touch options via Local number eSIMs or SIM cards | Prepaid and postpaid plan options",
+   "h1": 1,
+   "lang": "en",
+   "overflow": false,
+   "lcp": 328,
+   "kb": 6313,
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "nodes": 3
+    },
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "nodes": 1
+    }
+   ]
+  },
+  {
+   "route": "/plans-enterprise",
+   "width": 375,
+   "status": 200,
+   "title": "Business Communication Solution - Data, Voice & SMS",
+   "description": "eSIM-powered business plan, offering tailored solutions and coverage in 190+ countries.",
+   "h1": 1,
+   "lang": "en",
+   "overflow": false,
+   "lcp": 252,
+   "kb": 1014,
+   "violations": [
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "nodes": 1
+    }
+   ]
+  },
+  {
+   "route": "/data-roaming-enterprise",
+   "width": 375,
+   "status": 200,
+   "title": "Prepaid Business Data Roaming | SmartEnterprise",
+   "description": "Instantly connect your employees with eSIMs across 160+ countries on one prepaid data roaming plan with 1GLOBAL SmartEnterprise. ",
+   "h1": 1,
+   "lang": "en",
+   "overflow": false,
+   "lcp": 300,
+   "kb": 904,
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "nodes": 10
+    },
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "nodes": 1
+    }
+   ]
+  },
+  {
+   "route": "/enterprise/coverage",
+   "width": 375,
+   "status": 200,
+   "title": "Global Coverage for Enterprises | 1GLOBAL",
+   "description": "Check 1GLOBAL's network coverage for enterprise services. Ensure seamless connectivity wherever you need it most.",
+   "h1": 1,
+   "lang": "en",
+   "overflow": false,
+   "lcp": 292,
+   "kb": 832,
+   "violations": []
+  },
+  {
+   "route": "/product-releases/b2b-portal/enterprise-portal-preview",
+   "width": 375,
+   "status": 200,
+   "title": "1GLOBAL Enterprise Portal - Preview",
+   "description": "We’ve launched a new enterprise customer portal in preview, built as a completely new platform to give you greater control, visibility, and flexibility in managing your connectivity.",
+   "h1": 1,
+   "lang": "en",
+   "overflow": false,
+   "lcp": 648,
+   "kb": 1226,
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "nodes": 1
+    }
+   ]
+  },
+  {
+   "route": "/product-releases/b2b-portal/enterprise-launch",
+   "width": 375,
+   "status": 200,
+   "title": "1GLOBAL New Enterprise Portal Launch",
+   "description": "",
+   "h1": 1,
+   "lang": "en",
+   "overflow": false,
+   "lcp": 392,
+   "kb": 1045,
+   "violations": []
+  },
+  {
+   "route": "/partnerships/jamf-trial",
+   "width": 375,
+   "status": 200,
+   "title": "Free 1GLOBAL eSIM Pilot for Jamf Pro users",
+   "description": "Our exclusive offer to Jamf Pro users - 50 GB free data in 80 countries to effectively manage your remote device deployment and connectivity.",
+   "h1": 1,
+   "lang": "en",
+   "overflow": false,
+   "lcp": 276,
+   "kb": 865,
+   "violations": [
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "nodes": 1
+    }
+   ]
+  },
+  {
+   "route": "/webinars/quickconnect-webinar-mdm-and-esims",
+   "width": 375,
+   "status": 200,
+   "title": "MDM and eSIM | 1GLOBAL QuickConnect Webinar",
+   "description": "Simplify eSIM activation and management across your growing device fleet. Reduce manual processes, user intervention and unnecessary complexity.",
+   "h1": 0,
+   "lang": "en",
+   "overflow": false,
+   "lcp": 636,
+   "kb": 1032,
+   "violations": []
+  },
+  {
+   "route": "/support",
+   "width": 375,
+   "status": 200,
+   "title": "1GLOBAL Support",
+   "description": "Explore FAQs, support documents, or contact our team via phone or email for quick assistance. Get the help you need with 1GLOBAL.",
+   "h1": 1,
+   "lang": "en",
+   "overflow": false,
+   "lcp": 280,
+   "kb": 848,
+   "violations": []
+  },
+  {
+   "route": "/contact",
+   "width": 375,
+   "status": 200,
+   "title": "Contact Sales | 1GLOBAL",
+   "description": "Our teams of experts will be happy to answer any questions and provide a deeper dive into our products and services.",
+   "h1": 1,
+   "lang": "en",
+   "overflow": false,
+   "lcp": 264,
+   "kb": 869,
+   "violations": [
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "nodes": 1
+    }
+   ]
+  },
+  {
+   "route": "/telco-as-a-service/docs/platform/authentication",
+   "width": 375,
+   "status": 200,
+   "title": "Authentication",
+   "description": "",
+   "h1": 2,
+   "lang": "en",
+   "overflow": false,
+   "lcp": 228,
+   "kb": 893,
+   "violations": [
+    {
+     "id": "scrollable-region-focusable",
+     "impact": "serious",
+     "nodes": 2
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,375 @@
+{
+ "study": "euro",
+ "generated_at": "2026-12-01",
+ "note": "Stimuli 0–10 are judgments grounded in captured evidence; steps marked 'nie testowane' are outside the public, robots-allowed pages.",
+ "items": [
+  {
+   "id": "big-appliance",
+   "name": {
+    "pl": "Planowany zakup dużego AGD"
+   },
+   "personas": [
+    "planner"
+   ],
+   "channel": [
+    "desktop",
+    "mobile_web"
+   ],
+   "steps": [
+    {
+     "id": "s1",
+     "stage": "orientacja",
+     "action": {
+      "pl": "Menu: AGD duże → Pralki"
+     },
+     "url": "/",
+     "stimulus": {
+      "complexity": 5,
+      "jargon": 5,
+      "effort": 4,
+      "trust_cues": 5,
+      "appeal": 5,
+      "time_min": 2
+     },
+     "barriers": [
+      "IA-1",
+      "IA-3"
+     ],
+     "opportunities": []
+    },
+    {
+     "id": "s2",
+     "stage": "wybór",
+     "action": {
+      "pl": "Lista 377 pralek, 34 grupy filtrów, wymiary na pozycji 7–9"
+     },
+     "url": "/pralki.bhtml",
+     "stimulus": {
+      "complexity": 8,
+      "jargon": 5,
+      "effort": 7,
+      "price_shock": 3,
+      "trust_cues": 4,
+      "appeal": 5,
+      "time_min": 8
+     },
+     "barriers": [
+      "IA-4",
+      "H-4"
+     ],
+     "opportunities": [
+      "blok wymiarów z podpowiedzią"
+     ],
+     "business_view": {
+      "pl": "znaczniki kampanii podnoszą sprzedaż w Black Friday"
+     }
+    },
+    {
+     "id": "s3",
+     "stage": "porównanie",
+     "action": {
+      "pl": "Porównanie 2–3 modeli, opinie"
+     },
+     "url": "/pralki.bhtml",
+     "stimulus": {
+      "complexity": 6,
+      "jargon": 4,
+      "effort": 5,
+      "trust_cues": 7,
+      "appeal": 6,
+      "time_min": 8
+     },
+     "barriers": [],
+     "opportunities": []
+    },
+    {
+     "id": "s4",
+     "stage": "decyzja",
+     "action": {
+      "pl": "Karta produktu: cena z kodem −600 zł, raty 0%, termin dostawy"
+     },
+     "url": "/pralki/…bhtml",
+     "stimulus": {
+      "complexity": 6,
+      "jargon": 3,
+      "effort": 3,
+      "price_shock": 6,
+      "trust_cues": 7,
+      "reassurance": 7,
+      "appeal": 7,
+      "time_min": 4
+     },
+     "barriers": [
+      "H-3"
+     ],
+     "opportunities": [
+      "dwie ceny obok siebie, kod w koszyku"
+     ],
+     "business_view": {
+      "pl": "kod to mechanizm kampanii, widoczny przy cenie"
+     }
+    },
+    {
+     "id": "s5",
+     "stage": "usługi",
+     "action": {
+      "pl": "Wniesienie, instalacja, odbiór starej pralki, ochrona"
+     },
+     "url": "/pralki/…bhtml",
+     "stimulus": {
+      "complexity": 5,
+      "jargon": 3,
+      "effort": 3,
+      "price_shock": 3,
+      "trust_cues": 6,
+      "reassurance": 8,
+      "appeal": 6,
+      "time_min": 3
+     },
+     "barriers": [],
+     "opportunities": [
+      "S-1 jako wzorzec"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quick-replace",
+   "name": {
+    "pl": "Szybka wymiana po numerze modelu"
+   },
+   "personas": [
+    "replacer"
+   ],
+   "channel": [
+    "mobile_web"
+   ],
+   "steps": [
+    {
+     "id": "s1",
+     "stage": "wyszukanie",
+     "action": {
+      "pl": "Wyszukiwarka: numer modelu"
+     },
+     "url": "(search; robots.txt: nie testowane automatycznie)",
+     "stimulus": {
+      "complexity": 3,
+      "jargon": 2,
+      "effort": 3,
+      "appeal": 5,
+      "time_min": 1
+     },
+     "barriers": [],
+     "opportunities": []
+    },
+    {
+     "id": "s2",
+     "stage": "weryfikacja",
+     "action": {
+      "pl": "Karta produktu: dostępność, dostawa jutro"
+     },
+     "url": "/…bhtml",
+     "stimulus": {
+      "complexity": 3,
+      "jargon": 2,
+      "effort": 2,
+      "trust_cues": 7,
+      "reassurance": 8,
+      "appeal": 7,
+      "time_min": 2
+     },
+     "barriers": [],
+     "opportunities": [
+      "odliczanie do dostawy"
+     ]
+    },
+    {
+     "id": "s3",
+     "stage": "zakup",
+     "action": {
+      "pl": "Koszyk i dostawa (nie testowane: robots.txt)"
+     },
+     "url": "(cart)",
+     "stimulus": {
+      "complexity": 4,
+      "jargon": 2,
+      "effort": 5,
+      "price_shock": 2,
+      "trust_cues": 6,
+      "reassurance": 6,
+      "appeal": 5,
+      "time_min": 3
+     },
+     "barriers": [],
+     "opportunities": []
+    }
+   ]
+  },
+  {
+   "id": "ropo",
+   "name": {
+    "pl": "Research online, zakup w sklepie"
+   },
+   "personas": [
+    "ropo"
+   ],
+   "channel": [
+    "mobile_web",
+    "store"
+   ],
+   "steps": [
+    {
+     "id": "s1",
+     "stage": "wybór",
+     "action": {
+      "pl": "Lista produktów na telefonie"
+     },
+     "url": "/pralki.bhtml",
+     "stimulus": {
+      "complexity": 7,
+      "jargon": 5,
+      "effort": 7,
+      "trust_cues": 4,
+      "appeal": 5,
+      "time_min": 6
+     },
+     "barriers": [
+      "IA-4",
+      "H-4"
+     ],
+     "opportunities": []
+    },
+    {
+     "id": "s2",
+     "stage": "dostępność",
+     "action": {
+      "pl": "W sklepie: już jutro; sprawdź dostępność w sklepach"
+     },
+     "url": "/…bhtml",
+     "stimulus": {
+      "complexity": 4,
+      "jargon": 2,
+      "effort": 4,
+      "trust_cues": 6,
+      "reassurance": 6,
+      "appeal": 6,
+      "time_min": 3
+     },
+     "barriers": [],
+     "opportunities": [
+      "rezerwacja z godziną odbioru"
+     ]
+    },
+    {
+     "id": "s3",
+     "stage": "wizyta",
+     "action": {
+      "pl": "Dojazd i odbiór w sklepie"
+     },
+     "url": "(sklep)",
+     "stimulus": {
+      "complexity": 3,
+      "jargon": 1,
+      "effort": 6,
+      "trust_cues": 6,
+      "reassurance": 5,
+      "appeal": 5,
+      "time_min": 6
+     },
+     "barriers": [],
+     "opportunities": []
+    }
+   ]
+  },
+  {
+   "id": "after-purchase",
+   "name": {
+    "pl": "Po zakupie: status, zmiana terminu, reklamacja"
+   },
+   "personas": [
+    "after"
+   ],
+   "channel": [
+    "mobile_web",
+    "app",
+    "contact_center"
+   ],
+   "steps": [
+    {
+     "id": "s1",
+     "stage": "status",
+     "action": {
+      "pl": "Gdzie jest moje zamówienie?"
+     },
+     "url": "(konto; nie testowane: logowanie)",
+     "stimulus": {
+      "complexity": 5,
+      "jargon": 3,
+      "effort": 5,
+      "trust_cues": 4,
+      "reassurance": 4,
+      "appeal": 3,
+      "time_min": 4
+     },
+     "barriers": [
+      "H-5",
+      "H-6"
+     ],
+     "opportunities": [
+      "śledzenie w aplikacji"
+     ]
+    },
+    {
+     "id": "s2",
+     "stage": "zmiana",
+     "action": {
+      "pl": "Zmiana terminu dostawy"
+     },
+     "url": "(konto)",
+     "stimulus": {
+      "complexity": 6,
+      "jargon": 3,
+      "effort": 6,
+      "trust_cues": 4,
+      "reassurance": 3,
+      "appeal": 3,
+      "time_min": 6
+     },
+     "barriers": [
+      "H-5"
+     ],
+     "opportunities": [
+      "samoobsługa terminu"
+     ],
+     "business_view": {
+      "pl": "Contact Center obsługuje zmiany i to świadomy kanał"
+     }
+    },
+    {
+     "id": "s3",
+     "stage": "reklamacja",
+     "action": {
+      "pl": "Formularz reklamacji lub infolinia"
+     },
+     "url": "(reklamacje)",
+     "stimulus": {
+      "complexity": 7,
+      "jargon": 5,
+      "effort": 7,
+      "price_shock": 0,
+      "trust_cues": 3,
+      "reassurance": 3,
+      "appeal": 2,
+      "time_min": 8
+     },
+     "barriers": [
+      "H-5"
+     ],
+     "opportunities": [
+      "status reklamacji online"
+     ]
+    }
+   ]
+  }
+ ]
+}

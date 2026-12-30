@@ -1,0 +1,2022 @@
+{
+ "study": "s3",
+ "generated_at": "2026-12-02T10:02:40+00:00",
+ "note": "Offer signals from each site's public copy (rates per 1,000 words; 0 = not stated on the pages read); business facts by source precedence with conflicts kept; claims in claims.json; identity hypotheses in identity.json. Segments are reported only with their stability.",
+ "segments": {
+  "k": 5,
+  "features": [
+   "platform",
+   "services",
+   "consulting",
+   "devices",
+   "dtx_samd",
+   "companion",
+   "clinical_data",
+   "operation",
+   "ai",
+   "speed",
+   "regimes"
+  ],
+  "excluded_constant": [],
+  "groups": [
+   {
+    "id": "S1",
+    "members": [
+     "s3",
+     "aptar",
+     "newel"
+    ],
+    "leans_on": [
+     "devices",
+     "dtx_samd"
+    ]
+   },
+   {
+    "id": "S2",
+    "members": [
+     "brightinsight",
+     "kaiku",
+     "cambridge",
+     "sagentia",
+     "miquido"
+    ],
+    "leans_on": [
+     "consulting",
+     "services"
+    ]
+   },
+   {
+    "id": "S3",
+    "members": [
+     "dataart",
+     "spyrosoft"
+    ],
+    "leans_on": [
+     "operation",
+     "services"
+    ]
+   },
+   {
+    "id": "S4",
+    "members": [
+     "huma"
+    ],
+    "leans_on": [
+     "clinical_data",
+     "platform"
+    ]
+   },
+   {
+    "id": "S5",
+    "members": [
+     "medisafe"
+    ],
+    "leans_on": [
+     "companion",
+     "platform"
+    ]
+   }
+  ],
+  "stability": {
+   "seeds_mean_ari": 0.597,
+   "bootstrap_mean_ari": 0.602,
+   "bootstrap_runs": 50,
+   "threshold": 0.75,
+   "reported": false,
+   "by_k": {
+    "2": {
+     "seeds_mean_ari": 0.266,
+     "bootstrap_mean_ari": 0.437
+    },
+    "3": {
+     "seeds_mean_ari": 0.452,
+     "bootstrap_mean_ari": 0.469
+    },
+    "4": {
+     "seeds_mean_ari": 0.534,
+     "bootstrap_mean_ari": 0.572
+    },
+    "5": {
+     "seeds_mean_ari": 0.597,
+     "bootstrap_mean_ari": 0.602
+    }
+   }
+  },
+  "lilith_non_discriminating": []
+ },
+ "axes": {
+  "s3": {
+   "platform_share": 0.261,
+   "regimes": 9,
+   "speed_rate": 0.72,
+   "segment": "S1"
+  },
+  "brightinsight": {
+   "platform_share": 0.665,
+   "regimes": 7,
+   "speed_rate": 0.58,
+   "segment": "S2"
+  },
+  "huma": {
+   "platform_share": 0.793,
+   "regimes": 9,
+   "speed_rate": 4.02,
+   "segment": "S4"
+  },
+  "aptar": {
+   "platform_share": 0.601,
+   "regimes": 5,
+   "speed_rate": 2.32,
+   "segment": "S1"
+  },
+  "medisafe": {
+   "platform_share": 0.811,
+   "regimes": 6,
+   "speed_rate": 3.12,
+   "segment": "S5"
+  },
+  "newel": {
+   "platform_share": 0.524,
+   "regimes": 9,
+   "speed_rate": 0.64,
+   "segment": "S1"
+  },
+  "kaiku": {
+   "platform_share": 0.25,
+   "regimes": 1,
+   "speed_rate": 0.36,
+   "segment": "S2"
+  },
+  "cambridge": {
+   "platform_share": 0.091,
+   "regimes": 3,
+   "speed_rate": 2.3,
+   "segment": "S2"
+  },
+  "sagentia": {
+   "platform_share": 0.0,
+   "regimes": 1,
+   "speed_rate": 3.44,
+   "segment": "S2"
+  },
+  "dataart": {
+   "platform_share": 0.422,
+   "regimes": 8,
+   "speed_rate": 5.79,
+   "segment": "S3"
+  },
+  "miquido": {
+   "platform_share": 0.448,
+   "regimes": 4,
+   "speed_rate": 3.33,
+   "segment": "S2"
+  },
+  "spyrosoft": {
+   "platform_share": 0.044,
+   "regimes": 6,
+   "speed_rate": 4.54,
+   "segment": "S3"
+  }
+ },
+ "items": [
+  {
+   "site": "s3",
+   "attributes": {
+    "offer.platform": {
+     "value": 2.68,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:57:38+00:00",
+     "source": "https://www.s3connectedhealth.com/",
+     "note": "37 mentions; e.g. “Platform”"
+    },
+    "offer.services": {
+     "value": 2.53,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:57:38+00:00",
+     "source": "https://www.s3connectedhealth.com/",
+     "note": "35 mentions; e.g. “Design and development of a digital health solution for rare disease”"
+    },
+    "offer.consulting": {
+     "value": 5.06,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:57:38+00:00",
+     "source": "https://www.s3connectedhealth.com/",
+     "note": "70 mentions; e.g. “Digital health consultancy”"
+    },
+    "offer.devices": {
+     "value": 3.25,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:57:38+00:00",
+     "source": "https://www.s3connectedhealth.com/",
+     "note": "45 mentions; e.g. “Connected medical devices and solutions”"
+    },
+    "offer.dtx_samd": {
+     "value": 2.82,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:57:38+00:00",
+     "source": "https://www.s3connectedhealth.com/",
+     "note": "39 mentions; e.g. “Digital therapeutics”"
+    },
+    "offer.companion": {
+     "value": 1.88,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:57:38+00:00",
+     "source": "https://www.s3connectedhealth.com/",
+     "note": "26 mentions; e.g. “Digital companions”"
+    },
+    "offer.clinical_data": {
+     "value": 0.94,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:57:38+00:00",
+     "source": "https://www.s3connectedhealth.com/",
+     "note": "13 mentions; e.g. “We partnered with smartQare to develop the digital health platform for a remote patient monitoring solution called viQtor—a wearable device worn on the upper arm”"
+    },
+    "offer.operation": {
+     "value": 0.87,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:57:38+00:00",
+     "source": "https://www.s3connectedhealth.com/pharma-digital-health",
+     "note": "12 mentions; e.g. “ISO 27001 Information Security Management System for the provision of S3 Connected Health’s Digital Health products and managed services to clients worldwide”"
+    },
+    "offer.ai": {
+     "value": 0.72,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:57:38+00:00",
+     "source": "https://www.s3connectedhealth.com/",
+     "note": "10 mentions; e.g. “What \"Cognitive Surrender\" Means for Pharma's AI-Powered Health Strategy”"
+    },
+    "offer.speed": {
+     "value": 0.72,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:57:38+00:00",
+     "source": "https://www.s3connectedhealth.com/pharma-digital-health",
+     "note": "10 mentions; e.g. “We support our partners in pharma through co-creation, development, and commercialization of solutions, bringing them to market quickly, operating them efficiently, and ensuring successful adoption.”"
+    },
+    "regulatory.stated": {
+     "value": [
+      "eu mdr",
+      "fda",
+      "gdpr",
+      "hipaa",
+      "iec 62304",
+      "iec 62366",
+      "iso 13485",
+      "iso 14971",
+      "iso 27001"
+     ],
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:57:38+00:00",
+     "source": "https://www.s3connectedhealth.com/",
+     "note": "named on the site, a mention and not a certificate; eu mdr: https://www.s3connectedhealth.com/pharma-digital-health; fda: https://www.s3connectedhealth.com/about-us-digital-health-connected-health; gdpr: https://www.s3connectedhealth.com/connected-medical-devices-and-digital-health-solutions; hipaa: https://www.s3connectedhealth.com/connected-medical-devices-and-digital-health-solutions; iec 62304: https://www.s3connectedhealth.com/pharma-digital-health; iec 62366: https://www.s3connectedhealth.com/pharma-digital-health; iso 13485: https://www.s3connectedhealth.com/pharma-digital-health; iso 14971: https://www.s3connectedhealth.com/pharma-digital-health; iso 27001: https://www.s3connectedhealth.com/pharma-digital-health"
+    },
+    "therapy_areas": {
+     "value": [
+      "cardiometabolic",
+      "diabetes",
+      "hearing",
+      "immunology",
+      "neurology",
+      "oncology",
+      "pain",
+      "rare disease",
+      "respiratory",
+      "women's health"
+     ],
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:57:38+00:00",
+     "source": "https://www.s3connectedhealth.com/"
+    },
+    "certificates.linked": {
+     "value": null,
+     "missing": "not_captured",
+     "origin": "inferred",
+     "captured_at": "2026-12-02T10:47:52+00:00",
+     "note": "no certificate file linked on the pages read"
+    },
+    "business.founded": {
+     "value": 1986,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T00:00:00+00:00",
+     "source": "https://en.wikipedia.org/wiki/S3_Group",
+     "note": "Silicon & Software Systems, a Philips spin-out; management buyout 2006; domain aggregator",
+     "source_family": "wiki-s3-group"
+    },
+    "business.ownership": {
+     "value": "S3 Group (private, Dublin)",
+     "origin": "extracted",
+     "captured_at": "2026-12-02T00:00:00+00:00",
+     "source": "https://www.s3connectedhealth.com/",
+     "note": "domain site",
+     "source_family": "site-s3"
+    },
+    "business.deal": {
+     "value": "S3 Semiconductors sold to Adesto (2018), leaving S3 Group a connected-health company",
+     "origin": "extracted",
+     "captured_at": "2026-12-02T00:00:00+00:00",
+     "source": "https://www.irishtimes.com/business/technology/s3-group-to-sell-semiconductor-unit-to-us-based-adesto-1.3490340",
+     "note": "2018; domain press",
+     "source_family": "irishtimes-2018-s3"
+    },
+    "business.headcount": {
+     "value": 170,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T00:00:00+00:00",
+     "source": "https://fora.ie/s3-semiconductors-4003880-May2018/",
+     "note": "2018; connected health arm in Ireland, Poland and the US; domain press",
+     "source_family": "fora-2018-s3"
+    },
+    "evidence.density": {
+     "value": {
+      "claims": 65,
+      "outcome": 0,
+      "outcome_with_source": 0,
+      "regulatory": 25,
+      "scale": 18,
+      "unsourced_numbers": 22
+     },
+     "origin": "inferred",
+     "captured_at": "2026-12-02T09:57:38+00:00",
+     "lineage": [
+      "claims.json"
+     ]
+    },
+    "corpus.words": {
+     "value": 13825,
+     "origin": "observed",
+     "captured_at": "2026-12-02T09:57:38+00:00",
+     "source": "https://www.s3connectedhealth.com/",
+     "note": "12 pages, boilerplate lines once per site"
+    }
+   },
+   "independent_sources": 4,
+   "segment": "S1"
+  },
+  {
+   "site": "brightinsight",
+   "attributes": {
+    "offer.platform": {
+     "value": 2.7,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:57:52+00:00",
+     "source": "https://brightinsight.com/",
+     "note": "14 mentions; e.g. “The platform behind the experience”"
+    },
+    "offer.services": {
+     "value": 0.39,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:57:52+00:00",
+     "source": "https://brightinsight.com/solution-overview",
+     "note": "2 mentions; e.g. “Build the program”"
+    },
+    "offer.consulting": {
+     "value": 0.97,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:57:52+00:00",
+     "source": "https://brightinsight.com/our-purpose-and-people",
+     "note": "5 mentions; e.g. “Executive Vice President, Sales & Commercial Strategy”"
+    },
+    "offer.devices": {
+     "value": 0.0,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:57:52+00:00",
+     "source": "https://brightinsight.com/",
+     "note": "not stated on the 7 pages read (not found is not absent)"
+    },
+    "offer.dtx_samd": {
+     "value": 0.97,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:57:52+00:00",
+     "source": "https://brightinsight.com/compliance-quality-and-security",
+     "note": "5 mentions; e.g. “SaMD”"
+    },
+    "offer.companion": {
+     "value": 0.77,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:57:52+00:00",
+     "source": "https://brightinsight.com/case-studies",
+     "note": "4 mentions; e.g. “Sanofi & Regeneron · Patient app”"
+    },
+    "offer.clinical_data": {
+     "value": 0.0,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:57:52+00:00",
+     "source": "https://brightinsight.com/",
+     "note": "not stated on the 7 pages read (not found is not absent)"
+    },
+    "offer.operation": {
+     "value": 0.19,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:57:52+00:00",
+     "source": "https://brightinsight.com/solution-overview",
+     "note": "1 mentions; e.g. “That experience shapes how we configure, launch and operate your program.”"
+    },
+    "offer.ai": {
+     "value": 1.74,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:57:52+00:00",
+     "source": "https://brightinsight.com/",
+     "note": "9 mentions; e.g. “Quality, privacy and security shape how the experience is built and how patient information and AI are used.”"
+    },
+    "offer.speed": {
+     "value": 0.58,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:57:52+00:00",
+     "source": "https://brightinsight.com/solution-overview",
+     "note": "3 mentions; e.g. “A quick response should feel easy”"
+    },
+    "regulatory.stated": {
+     "value": [
+      "eu mdr",
+      "gdpr",
+      "hipaa",
+      "hitrust",
+      "iec 62304",
+      "iso 13485",
+      "iso 27001"
+     ],
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:57:52+00:00",
+     "source": "https://brightinsight.com/",
+     "note": "named on the site, a mention and not a certificate; eu mdr: https://brightinsight.com/compliance-quality-and-security; gdpr: https://brightinsight.com/compliance-quality-and-security; hipaa: https://brightinsight.com/compliance-quality-and-security; hitrust: https://brightinsight.com/compliance-quality-and-security; iec 62304: https://brightinsight.com/compliance-quality-and-security; iso 13485: https://brightinsight.com/; iso 27001: https://brightinsight.com/compliance-quality-and-security"
+    },
+    "therapy_areas": {
+     "value": [
+      "cardiometabolic",
+      "diabetes",
+      "immunology",
+      "mental health",
+      "neurology",
+      "oncology",
+      "rare disease",
+      "respiratory"
+     ],
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:57:52+00:00",
+     "source": "https://brightinsight.com/"
+    },
+    "certificates.linked": {
+     "value": null,
+     "missing": "not_captured",
+     "origin": "inferred",
+     "captured_at": "2026-12-02T10:47:52+00:00",
+     "note": "no certificate file linked on the pages read"
+    },
+    "business.ownership": {
+     "value": "private, venture-backed; started inside Flex",
+     "origin": "extracted",
+     "captured_at": "2026-12-02T00:00:00+00:00",
+     "source": "https://brightinsight.com/our-purpose-and-people",
+     "note": "domain site",
+     "source_family": "site-brightinsight"
+    },
+    "business.funding_usd_m": {
+     "value": 13,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T00:00:00+00:00",
+     "source": "https://pulse2.com/brightinsight-13-million-funding/amp/",
+     "note": "2026-01; domain press",
+     "source_family": "brightinsight-2026-01-round"
+    },
+    "evidence.density": {
+     "value": {
+      "claims": 20,
+      "outcome": 0,
+      "outcome_with_source": 0,
+      "regulatory": 17,
+      "scale": 3,
+      "unsourced_numbers": 3
+     },
+     "origin": "inferred",
+     "captured_at": "2026-12-02T09:57:52+00:00",
+     "lineage": [
+      "claims.json"
+     ]
+    },
+    "corpus.words": {
+     "value": 5177,
+     "origin": "observed",
+     "captured_at": "2026-12-02T09:57:52+00:00",
+     "source": "https://brightinsight.com/",
+     "note": "7 pages, boilerplate lines once per site"
+    }
+   },
+   "independent_sources": 3,
+   "conflicts": [
+    {
+     "attribute": "business.funding_usd_m",
+     "displayed": 13,
+     "values": [
+      {
+       "value": 13,
+       "origin": "extracted",
+       "captured_at": "2026-12-02T00:00:00+00:00",
+       "source": "https://pulse2.com/brightinsight-13-million-funding/amp/",
+       "note": "2026-01; domain press",
+       "source_family": "brightinsight-2026-01-round"
+      },
+      {
+       "value": 101,
+       "origin": "extracted",
+       "captured_at": "2026-12-02T00:00:00+00:00",
+       "source": "https://www.zoominfo.com/financial/brightinsight-inc/18679574",
+       "note": "2021 Series C; domain aggregator",
+       "source_family": "zoominfo-brightinsight"
+      }
+     ]
+    }
+   ],
+   "segment": "S2"
+  },
+  {
+   "site": "huma",
+   "attributes": {
+    "offer.platform": {
+     "value": 7.71,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:29+00:00",
+     "source": "https://www.huma.com/",
+     "note": "23 mentions; e.g. “It creates a governed model of reality by unifying clinical, operational, research, and enterprise data into a single trusted platform.”"
+    },
+    "offer.services": {
+     "value": 0.67,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:29+00:00",
+     "source": "https://www.huma.com/",
+     "note": "2 mentions; e.g. “Our forward deployment engineers build the remaining capabilities for each customer, while our regulatory engine turns them into cleared products in weeks rather than years.”"
+    },
+    "offer.consulting": {
+     "value": 1.34,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:29+00:00",
+     "source": "https://www.huma.com/",
+     "note": "4 mentions; e.g. “A unified consultation platform for faster, safer triage”"
+    },
+    "offer.devices": {
+     "value": 0.34,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:29+00:00",
+     "source": "https://www.huma.com/solutions/life-sciences-clinical-research",
+     "note": "1 mentions; e.g. “Connected devices”"
+    },
+    "offer.dtx_samd": {
+     "value": 0.67,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:29+00:00",
+     "source": "https://www.huma.com/legal/quality-regulatory",
+     "note": "2 mentions; e.g. “Our product is certified CE-marked Medical Device (Software as a medical Device)”"
+    },
+    "offer.companion": {
+     "value": 0.0,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:29+00:00",
+     "source": "https://www.huma.com/",
+     "note": "not stated on the 8 pages read (not found is not absent)"
+    },
+    "offer.clinical_data": {
+     "value": 7.37,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:29+00:00",
+     "source": "https://www.huma.com/",
+     "note": "22 mentions; e.g. “Life sciences still run clinical trials through email and legacy tools”"
+    },
+    "offer.operation": {
+     "value": 0.0,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:29+00:00",
+     "source": "https://www.huma.com/",
+     "note": "not stated on the 8 pages read (not found is not absent)"
+    },
+    "offer.ai": {
+     "value": 11.06,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:29+00:00",
+     "source": "https://www.huma.com/",
+     "note": "33 mentions; e.g. “If an AI model can’t be audited, approved, and deployed in healthcare or government, that’s not a missing feature”"
+    },
+    "offer.speed": {
+     "value": 4.02,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:29+00:00",
+     "source": "https://www.huma.com/",
+     "note": "12 mentions; e.g. “Built on this foundation, organisations can rapidly design, build, and deploy mission-critical software, AI agents, intelligent workflows, and digital services”"
+    },
+    "regulatory.stated": {
+     "value": [
+      "eu mdr",
+      "fda",
+      "hipaa",
+      "iec 62304",
+      "iec 62366",
+      "iso 13485",
+      "iso 14971",
+      "iso 27001",
+      "soc 2"
+     ],
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:29+00:00",
+     "source": "https://www.huma.com/",
+     "note": "named on the site, a mention and not a certificate; eu mdr: https://www.huma.com/solutions/life-sciences-clinical-research; fda: https://www.huma.com/solutions/life-sciences-clinical-research; hipaa: https://www.huma.com/solutions/life-sciences-clinical-research; iec 62304: https://www.huma.com/solutions/life-sciences-clinical-research; iec 62366: https://www.huma.com/solutions/life-sciences-clinical-research; iso 13485: https://www.huma.com/solutions/life-sciences-clinical-research; iso 14971: https://www.huma.com/solutions/life-sciences-clinical-research; iso 27001: https://www.huma.com/solutions/life-sciences-clinical-research; soc 2: https://www.huma.com/solutions/life-sciences-clinical-research"
+    },
+    "therapy_areas": {
+     "value": [
+      "cardiometabolic",
+      "diabetes",
+      "mental health",
+      "neurology",
+      "oncology",
+      "respiratory",
+      "women's health"
+     ],
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:29+00:00",
+     "source": "https://www.huma.com/"
+    },
+    "certificates.linked": {
+     "value": null,
+     "missing": "not_captured",
+     "origin": "inferred",
+     "captured_at": "2026-12-02T10:47:52+00:00",
+     "note": "no certificate file linked on the pages read"
+    },
+    "business.founded": {
+     "value": 2011,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T00:00:00+00:00",
+     "source": "https://www.digitalhealth.net/2020/04/medopad-rebrands-huma/",
+     "note": "as Medopad; domain press",
+     "source_family": "digitalhealth-2020-huma"
+    },
+    "business.funding_usd_m": {
+     "value": 80,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T00:00:00+00:00",
+     "source": "https://www.bloomberg.com/news/articles/2024-07-16/health-ai-startup-huma-gets-80-million-at-near-1-billion-value",
+     "note": "2024-07 Series D; over $300M raised in all; domain press",
+     "source_family": "bloomberg-2024-huma"
+    },
+    "business.deal": {
+     "value": "acquired Aluna (US respiratory monitoring), May 2025",
+     "origin": "extracted",
+     "captured_at": "2026-12-02T00:00:00+00:00",
+     "source": "https://www.globenewswire.com/de/news-release/2025/05/16/3083203/0/en/Huma-Announces-Partnership-with-Eckuity-Capital-to-Accelerate-M-A-and-Acquires-Aluna.html",
+     "note": "2025-05; domain press",
+     "source_family": "huma-2025-05-aluna"
+    },
+    "evidence.density": {
+     "value": {
+      "claims": 36,
+      "outcome": 0,
+      "outcome_with_source": 0,
+      "regulatory": 30,
+      "scale": 3,
+      "unsourced_numbers": 5
+     },
+     "origin": "inferred",
+     "captured_at": "2026-12-02T10:01:29+00:00",
+     "lineage": [
+      "claims.json"
+     ]
+    },
+    "corpus.words": {
+     "value": 2985,
+     "origin": "observed",
+     "captured_at": "2026-12-02T10:01:29+00:00",
+     "source": "https://www.huma.com/",
+     "note": "8 pages, boilerplate lines once per site"
+    }
+   },
+   "independent_sources": 4,
+   "segment": "S4"
+  },
+  {
+   "site": "aptar",
+   "attributes": {
+    "offer.platform": {
+     "value": 2.09,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:58:30+00:00",
+     "source": "https://aptardigitalhealth.com/",
+     "note": "9 mentions; e.g. “Disease Management Platform”"
+    },
+    "offer.services": {
+     "value": 0.23,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:58:30+00:00",
+     "source": "https://aptardigitalhealth.com/therapeutic-areas/oncology/",
+     "note": "1 mentions; e.g. “Aptar Digital Health develops customized, end-to-end digital therapeutics for oncology, accessible through a mobile app for patients and EHRs and web portals for care teams.”"
+    },
+    "offer.consulting": {
+     "value": 1.16,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:58:30+00:00",
+     "source": "https://aptardigitalhealth.com/what-we-do/study-and-data-services/",
+     "note": "5 mentions; e.g. “Leverage anonymized, aggregated data to explore usage patterns, patient experience trends, and disease burden at scale, supporting research, strategy, and lifecycle planning.”"
+    },
+    "offer.devices": {
+     "value": 3.72,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:58:30+00:00",
+     "source": "https://aptardigitalhealth.com/",
+     "note": "16 mentions; e.g. “Connected Devices”"
+    },
+    "offer.dtx_samd": {
+     "value": 2.56,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:58:30+00:00",
+     "source": "https://aptardigitalhealth.com/",
+     "note": "11 mentions; e.g. “Software as a Medical Device (SaMD)”"
+    },
+    "offer.companion": {
+     "value": 4.88,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:58:30+00:00",
+     "source": "https://aptardigitalhealth.com/",
+     "note": "21 mentions; e.g. “You are running a Patient Support Program available or have one in development and you would like to add a digital layer onto it.”"
+    },
+    "offer.clinical_data": {
+     "value": 3.02,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:58:30+00:00",
+     "source": "https://aptardigitalhealth.com/",
+     "note": "13 mentions; e.g. “ls your drug currently on the market or under clinical trials?”"
+    },
+    "offer.operation": {
+     "value": 0.23,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:58:30+00:00",
+     "source": "https://aptardigitalhealth.com/what-we-do/study-and-data-services/",
+     "note": "1 mentions; e.g. “Post-Market Monitoring”"
+    },
+    "offer.ai": {
+     "value": 0.23,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:58:30+00:00",
+     "source": "https://aptardigitalhealth.com/",
+     "note": "1 mentions; e.g. “Aptar Digital Health Announces Licensing Agreement with AstraZeneca to Develop AI-Powered Screening Algorithms”"
+    },
+    "offer.speed": {
+     "value": 2.32,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:58:30+00:00",
+     "source": "https://aptardigitalhealth.com/",
+     "note": "10 mentions; e.g. “You are looking for a partner to accelerate and derisk the execution of a clinical or post-marketing study for your brand, leveraging digital capabilities such as Real-World Evidence generation or vir”"
+    },
+    "regulatory.stated": {
+     "value": [
+      "fda",
+      "gdpr",
+      "hipaa",
+      "iso 13485",
+      "iso 27001"
+     ],
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:58:30+00:00",
+     "source": "https://aptardigitalhealth.com/",
+     "note": "named on the site, a mention and not a certificate; fda: https://aptardigitalhealth.com/; gdpr: https://aptardigitalhealth.com/; hipaa: https://aptardigitalhealth.com/; iso 13485: https://aptardigitalhealth.com/; iso 27001: https://aptardigitalhealth.com/"
+    },
+    "therapy_areas": {
+     "value": [
+      "cardiometabolic",
+      "diabetes",
+      "immunology",
+      "mental health",
+      "neurology",
+      "oncology",
+      "pain",
+      "rare disease",
+      "respiratory",
+      "women's health"
+     ],
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:58:30+00:00",
+     "source": "https://aptardigitalhealth.com/"
+    },
+    "certificates.linked": {
+     "value": null,
+     "missing": "not_captured",
+     "origin": "inferred",
+     "captured_at": "2026-12-02T10:47:52+00:00",
+     "note": "no certificate file linked on the pages read"
+    },
+    "business.ownership": {
+     "value": "a division of Aptar Pharma (AptarGroup, NYSE: ATR)",
+     "origin": "extracted",
+     "captured_at": "2026-12-02T00:00:00+00:00",
+     "source": "https://aptardigitalhealth.com/about-us/a-division-of-aptar-pharma/",
+     "note": "domain site",
+     "source_family": "site-aptar"
+    },
+    "business.deal": {
+     "value": "AptarGroup acquired Voluntis: 64.6% in September 2021, 100% after the squeeze-out in Q4 2021",
+     "origin": "extracted",
+     "captured_at": "2026-12-02T00:00:00+00:00",
+     "source": "https://www.sec.gov/Archives/edgar/data/896622/000089662222000006/atr-20211231.htm",
+     "note": "2021; domain filing",
+     "source_family": "sec-aptar-10k-2021"
+    },
+    "evidence.density": {
+     "value": {
+      "claims": 11,
+      "outcome": 1,
+      "outcome_with_source": 0,
+      "regulatory": 5,
+      "scale": 5,
+      "unsourced_numbers": 6
+     },
+     "origin": "inferred",
+     "captured_at": "2026-12-02T09:58:30+00:00",
+     "lineage": [
+      "claims.json"
+     ]
+    },
+    "corpus.words": {
+     "value": 4303,
+     "origin": "observed",
+     "captured_at": "2026-12-02T09:58:30+00:00",
+     "source": "https://aptardigitalhealth.com/",
+     "note": "9 pages, boilerplate lines once per site"
+    }
+   },
+   "independent_sources": 2,
+   "segment": "S1"
+  },
+  {
+   "site": "medisafe",
+   "attributes": {
+    "offer.platform": {
+     "value": 8.52,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:58:44+00:00",
+     "source": "https://medisafe.com/",
+     "note": "30 mentions; e.g. “Platform”"
+    },
+    "offer.services": {
+     "value": 1.7,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:58:44+00:00",
+     "source": "https://medisafe.com/solutions/for-pharma",
+     "note": "6 mentions; e.g. “custom builds”"
+    },
+    "offer.consulting": {
+     "value": 0.28,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:58:44+00:00",
+     "source": "https://medisafe.com/platform",
+     "note": "1 mentions; e.g. “Access real-world adherence insights to inform commercial and medical strategy”"
+    },
+    "offer.devices": {
+     "value": 0.0,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:58:44+00:00",
+     "source": "https://medisafe.com/",
+     "note": "not stated on the 6 pages read (not found is not absent)"
+    },
+    "offer.dtx_samd": {
+     "value": 0.0,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:58:44+00:00",
+     "source": "https://medisafe.com/",
+     "note": "not stated on the 6 pages read (not found is not absent)"
+    },
+    "offer.companion": {
+     "value": 10.22,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:58:44+00:00",
+     "source": "https://medisafe.com/",
+     "note": "36 mentions; e.g. “Extend patient support programs into daily patient behavior and scale engagement across all brands and markets.”"
+    },
+    "offer.clinical_data": {
+     "value": 0.57,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:58:44+00:00",
+     "source": "https://medisafe.com/solutions/for-pharma",
+     "note": "2 mentions; e.g. “Clinical Trial Support”"
+    },
+    "offer.operation": {
+     "value": 0.28,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:58:44+00:00",
+     "source": "https://medisafe.com/solutions/for-pharma",
+     "note": "1 mentions; e.g. “From pre-launch planning to post-market persistence, Medisafe plugs into your existing workflows and amplifies every patient touchpoint.”"
+    },
+    "offer.ai": {
+     "value": 1.99,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:58:44+00:00",
+     "source": "https://medisafe.com/",
+     "note": "7 mentions; e.g. “AI-Generated Messages for Medication Adherence: What 7,520 Ratings Reveal”"
+    },
+    "offer.speed": {
+     "value": 3.12,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:58:44+00:00",
+     "source": "https://medisafe.com/solutions/for-pharma",
+     "note": "11 mentions; e.g. “One platform to accelerate drug launches, supercharge your hub and PSP programs, and deliver validated outcomes across your entire portfolio — in weeks, not quarters.”"
+    },
+    "regulatory.stated": {
+     "value": [
+      "fda",
+      "gdpr",
+      "hipaa",
+      "iso 13485",
+      "iso 27001",
+      "soc 2"
+     ],
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:58:44+00:00",
+     "source": "https://medisafe.com/",
+     "note": "named on the site, a mention and not a certificate; fda: https://medisafe.com/; gdpr: https://medisafe.com/solutions/for-pharma; hipaa: https://medisafe.com/solutions/for-pharma; iso 13485: https://medisafe.com/solutions/for-pharma; iso 27001: https://medisafe.com/solutions/for-pharma; soc 2: https://medisafe.com/solutions/for-pharma"
+    },
+    "therapy_areas": {
+     "value": [
+      "cardiometabolic",
+      "immunology",
+      "mental health",
+      "neurology",
+      "oncology"
+     ],
+     "origin": "extracted",
+     "captured_at": "2026-12-02T09:58:44+00:00",
+     "source": "https://medisafe.com/"
+    },
+    "certificates.linked": {
+     "value": null,
+     "missing": "not_captured",
+     "origin": "inferred",
+     "captured_at": "2026-12-02T10:47:53+00:00",
+     "note": "no certificate file linked on the pages read"
+    },
+    "business.founded": {
+     "value": 2012,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T00:00:00+00:00",
+     "source": "https://www.mobihealthnews.com/news/medisafe-raises-6m-medication-adherence-app-relocates-boston",
+     "note": "Haifa; headquarters moved to Boston in 2015; domain press",
+     "source_family": "mobihealthnews-2015-medisafe"
+    },
+    "business.funding_usd_m": {
+     "value": 30,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T00:00:00+00:00",
+     "source": "https://www.healthcareittoday.com/2021/02/25/medisafe-secures-30m-in-series-c-funding-to-build-future-model-of-patient-support/",
+     "note": "2021-02 Series C, led by Sanofi Ventures and ALIVE; domain press",
+     "source_family": "medisafe-2021-series-c"
+    },
+    "evidence.density": {
+     "value": {
+      "claims": 28,
+      "outcome": 0,
+      "outcome_with_source": 0,
+      "regulatory": 13,
+      "scale": 7,
+      "unsourced_numbers": 9
+     },
+     "origin": "inferred",
+     "captured_at": "2026-12-02T09:58:44+00:00",
+     "lineage": [
+      "claims.json"
+     ]
+    },
+    "corpus.words": {
+     "value": 3523,
+     "origin": "observed",
+     "captured_at": "2026-12-02T09:58:44+00:00",
+     "source": "https://medisafe.com/",
+     "note": "6 pages, boilerplate lines once per site"
+    }
+   },
+   "independent_sources": 3,
+   "segment": "S5"
+  },
+  {
+   "site": "newel",
+   "attributes": {
+    "offer.platform": {
+     "value": 2.69,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:46+00:00",
+     "source": "https://www.newel.health/",
+     "note": "21 mentions; e.g. “AI Platform”"
+    },
+    "offer.services": {
+     "value": 0.77,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:46+00:00",
+     "source": "https://newel.health/about-us",
+     "note": "6 mentions; e.g. “We co-develop custom SaMDs including digital endpoints, companion therapeutics, and patient support programs, and take on full regulatory responsibility from design control to post-market surveillance”"
+    },
+    "offer.consulting": {
+     "value": 1.67,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:46+00:00",
+     "source": "https://newel.health/about-us",
+     "note": "13 mentions; e.g. “Today, it stands on a strong foundation of certified legal manufacturing capability, a proprietary platform, strategic partnerships, CE marked products, and a growing pipeline across high impact condi”"
+    },
+    "offer.devices": {
+     "value": 2.69,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:46+00:00",
+     "source": "https://newel.health/hcore",
+     "note": "21 mentions; e.g. “From wearable sync to clinical alert — select any node to see what H.Core does at that stage.”"
+    },
+    "offer.dtx_samd": {
+     "value": 3.72,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:46+00:00",
+     "source": "https://www.newel.health/",
+     "note": "29 mentions; e.g. “Certified SaMD Legal Manufacturer”"
+    },
+    "offer.companion": {
+     "value": 1.54,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:46+00:00",
+     "source": "https://www.newel.health/",
+     "note": "12 mentions; e.g. “We build digital interventions that extend clinical care into daily life, reducing blood pressure, improving adherence, and cutting cardiovascular risk where it is most preventable.”"
+    },
+    "offer.clinical_data": {
+     "value": 1.28,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:46+00:00",
+     "source": "https://www.newel.health/",
+     "note": "10 mentions; e.g. “, and real-world data across cardiometabolic disease, Parkinson's, and chronic pain and partners with pharmaceutical companies and healthcare systems to bring Digital Medical Devices safely and credib”"
+    },
+    "offer.operation": {
+     "value": 0.51,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:46+00:00",
+     "source": "https://www.newel.health/",
+     "note": "4 mentions; e.g. “As a certified legal manufacturer of SaMD, we co-develop digital endpoints, companion therapeutics, and patient support programs, taking full regulatory accountability from design control to post-mark”"
+    },
+    "offer.ai": {
+     "value": 5.38,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:46+00:00",
+     "source": "https://www.newel.health/",
+     "note": "42 mentions; e.g. “AI Platform”"
+    },
+    "offer.speed": {
+     "value": 0.64,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:46+00:00",
+     "source": "https://newel.health/about-us",
+     "note": "5 mentions; e.g. “[a person] joined Newel Health as CEO in 2024 and is leading the company through a phase of accelerating growth”"
+    },
+    "regulatory.stated": {
+     "value": [
+      "eu mdr",
+      "fda",
+      "gdpr",
+      "hipaa",
+      "iec 62304",
+      "iso 13485",
+      "iso 14971",
+      "iso 27001",
+      "iso 9001"
+     ],
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:46+00:00",
+     "source": "https://www.newel.health/",
+     "note": "named on the site, a mention and not a certificate; eu mdr: https://www.newel.health/; fda: https://www.newel.health/; gdpr: https://www.newel.health/; hipaa: https://www.newel.health/; iec 62304: https://www.newel.health/; iso 13485: https://www.newel.health/; iso 14971: https://newel.health/hcore; iso 27001: https://www.newel.health/; iso 9001: https://www.newel.health/"
+    },
+    "therapy_areas": {
+     "value": [
+      "cardiometabolic",
+      "neurology",
+      "pain"
+     ],
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:46+00:00",
+     "source": "https://www.newel.health/"
+    },
+    "certificates.linked": {
+     "value": [
+      "https://newel.health/certificates/ISO-13485-Certificate.pdf",
+      "https://newel.health/certificates/ISO-27001-Certificate.pdf",
+      "https://newel.health/certificates/ISO-9001-Certificate.pdf"
+     ],
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:46+00:00",
+     "source": "https://www.newel.health/",
+     "note": "certificate files linked from the site; issuers not yet checked"
+    },
+    "business.certificates": {
+     "value": "ISO 13485, ISO 27001, ISO 9001 certificates published",
+     "origin": "extracted",
+     "captured_at": "2026-12-02T00:00:00+00:00",
+     "source": "https://newel.health/quality-policy",
+     "note": "PDF certificates linked from the site; issuer not yet checked against the body's directory (BRO-209 method); domain site",
+     "source_family": "site-newel"
+    },
+    "business.funding_usd_m": {
+     "value": 2.5,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T00:00:00+00:00",
+     "source": "https://www.businesswire.com/news/home/20230207005801/en/",
+     "note": "2023-02 grant from The Michael J. Fox Foundation; domain press",
+     "source_family": "newel-2023-mjff"
+    },
+    "business.product_certification": {
+     "value": "Amicomed certified under EU MDR as a digital medical device for hypertension",
+     "origin": "extracted",
+     "captured_at": "2026-12-02T00:00:00+00:00",
+     "source": "https://windpress.info/it/press-release/778207/amicomed-by-newel-health-obtains-eu-mdr-certification-as-a-digital-medical-device-for-hypertension-management",
+     "note": "domain press",
+     "source_family": "newel-amicomed-mdr"
+    },
+    "evidence.density": {
+     "value": {
+      "claims": 54,
+      "outcome": 4,
+      "outcome_with_source": 0,
+      "regulatory": 44,
+      "scale": 4,
+      "unsourced_numbers": 9
+     },
+     "origin": "inferred",
+     "captured_at": "2026-12-02T10:01:46+00:00",
+     "lineage": [
+      "claims.json"
+     ]
+    },
+    "corpus.words": {
+     "value": 7805,
+     "origin": "observed",
+     "captured_at": "2026-12-02T10:01:46+00:00",
+     "source": "https://www.newel.health/",
+     "note": "9 pages, boilerplate lines once per site"
+    }
+   },
+   "independent_sources": 3,
+   "segment": "S1"
+  },
+  {
+   "site": "kaiku",
+   "attributes": {
+    "offer.platform": {
+     "value": 0.18,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:40+00:00",
+     "source": "https://www.elekta.com/focus/elekta-one-patient-companion-supports-norwegian-hospitals-quality-improvement-initiative/",
+     "note": "1 mentions; e.g. “data from diagnosis through treatment and follow-up, the platform’s machine”"
+    },
+    "offer.services": {
+     "value": 0.0,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:40+00:00",
+     "source": "https://kaikuhealth.com/",
+     "note": "not stated on the 5 pages read (not found is not absent)"
+    },
+    "offer.consulting": {
+     "value": 0.54,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:40+00:00",
+     "source": "https://kaikuhealth.com/",
+     "note": "3 mentions; e.g. “Elekta Consultancy”"
+    },
+    "offer.devices": {
+     "value": 0.0,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:40+00:00",
+     "source": "https://kaikuhealth.com/",
+     "note": "not stated on the 5 pages read (not found is not absent)"
+    },
+    "offer.dtx_samd": {
+     "value": 0.0,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:40+00:00",
+     "source": "https://kaikuhealth.com/",
+     "note": "not stated on the 5 pages read (not found is not absent)"
+    },
+    "offer.companion": {
+     "value": 0.0,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:40+00:00",
+     "source": "https://kaikuhealth.com/",
+     "note": "not stated on the 5 pages read (not found is not absent)"
+    },
+    "offer.clinical_data": {
+     "value": 0.18,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:40+00:00",
+     "source": "https://www.elekta.com/focus/elekta-one-patient-companion-supports-norwegian-hospitals-quality-improvement-initiative/",
+     "note": "1 mentions; e.g. “team uses the patient engagement ePRO tool as standard follow-up for cancer”"
+    },
+    "offer.operation": {
+     "value": 0.54,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:40+00:00",
+     "source": "https://kaikuhealth.com/",
+     "note": "3 mentions; e.g. “This video is hosted by Vidyard”"
+    },
+    "offer.ai": {
+     "value": 0.9,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:40+00:00",
+     "source": "https://www.elekta.com/focus/elekta-one-patient-companion-supports-norwegian-hospitals-quality-improvement-initiative/",
+     "note": "5 mentions; e.g. “Today, AI and machine learning solutions are harnessing the power of real-time”"
+    },
+    "offer.speed": {
+     "value": 0.36,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:40+00:00",
+     "source": "https://kaikuhealth.com/",
+     "note": "2 mentions; e.g. “Discover the next evolution in MR-guided radiation therapy: faster, more practical workflows designed around your clinical reality.”"
+    },
+    "regulatory.stated": {
+     "value": [
+      "hipaa"
+     ],
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:40+00:00",
+     "source": "https://kaikuhealth.com/",
+     "note": "named on the site, a mention and not a certificate; hipaa: https://www.elekta.com/regulatory-affairs/"
+    },
+    "therapy_areas": {
+     "value": [
+      "mental health",
+      "oncology"
+     ],
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:40+00:00",
+     "source": "https://kaikuhealth.com/"
+    },
+    "certificates.linked": {
+     "value": null,
+     "missing": "not_captured",
+     "origin": "inferred",
+     "captured_at": "2026-12-02T10:47:53+00:00",
+     "note": "no certificate file linked on the pages read"
+    },
+    "business.ownership": {
+     "value": "Elekta (Nasdaq Stockholm: EKTA B), 100% since May 2020",
+     "origin": "extracted",
+     "captured_at": "2026-12-02T00:00:00+00:00",
+     "source": "https://nordiclifescience.org/elekta-acquires-kaiku-health/",
+     "note": "2020-05; domain press",
+     "source_family": "elekta-2020-kaiku"
+    },
+    "evidence.density": {
+     "value": {
+      "claims": 18,
+      "outcome": 0,
+      "outcome_with_source": 0,
+      "regulatory": 16,
+      "scale": 2,
+      "unsourced_numbers": 2
+     },
+     "origin": "inferred",
+     "captured_at": "2026-12-02T10:02:40+00:00",
+     "lineage": [
+      "claims.json"
+     ]
+    },
+    "corpus.words": {
+     "value": 5558,
+     "origin": "observed",
+     "captured_at": "2026-12-02T10:02:40+00:00",
+     "source": "https://kaikuhealth.com/",
+     "note": "5 pages, boilerplate lines once per site"
+    }
+   },
+   "independent_sources": 2,
+   "note": "Acquired by Elekta in May 2020; the domain redirects to elekta.com and the Elekta Kaiku product page returns 404 (2026-12-02). Own copy: none, so no stylometric profile.",
+   "segment": "S2"
+  },
+  {
+   "site": "cambridge",
+   "attributes": {
+    "offer.platform": {
+     "value": 0.77,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:52+00:00",
+     "source": "https://www.cambridgeconsultants.com/",
+     "note": "4 mentions; e.g. “The new platform has been developed by the LEGO Group’s Creative Play Lab team, in collaboration with Cambridge Consultants, the deep tech powerhouse of Capgemini, and manufactured by JABIL”"
+    },
+    "offer.services": {
+     "value": 1.92,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:52+00:00",
+     "source": "https://www.cambridgeconsultants.com/industries/medical-devices/",
+     "note": "10 mentions; e.g. “Our custom”"
+    },
+    "offer.consulting": {
+     "value": 5.76,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:52+00:00",
+     "source": "https://www.cambridgeconsultants.com/",
+     "note": "30 mentions; e.g. “Cambridge Consultants congratulates our long-term client the LEGO Group on the launch of LEGO® SMART Play™, a new play innovation that brings LEGO creations to life like never before”"
+    },
+    "offer.devices": {
+     "value": 2.11,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:52+00:00",
+     "source": "https://www.cambridgeconsultants.com/industries/medical-devices/",
+     "note": "11 mentions; e.g. “We have significant experience in surgical navigation, surgical robotics, digital surgery platforms, and implantable sensors for orthopedic procedures.”"
+    },
+    "offer.dtx_samd": {
+     "value": 0.38,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:52+00:00",
+     "source": "https://www.cambridgeconsultants.com/industries/pharmaceuticals/",
+     "note": "2 mentions; e.g. “Benefits include better engagement with patients, enhanced therapeutic benefits through SaMD (software as a medical device) functionality, and intelligent AI-enabled solutions”"
+    },
+    "offer.companion": {
+     "value": 0.0,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:52+00:00",
+     "source": "https://www.cambridgeconsultants.com/",
+     "note": "not stated on the 5 pages read (not found is not absent)"
+    },
+    "offer.clinical_data": {
+     "value": 0.19,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:52+00:00",
+     "source": "https://www.cambridgeconsultants.com/industries/medical-devices/",
+     "note": "1 mentions; e.g. “We specialize in implant system development, novel sensing, tissue-device interface, closed-loop control therapy, safety-critical software, implant power, communication, data security, artificial inte”"
+    },
+    "offer.operation": {
+     "value": 0.58,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:52+00:00",
+     "source": "https://www.cambridgeconsultants.com/industries/medical-devices/",
+     "note": "3 mentions; e.g. “Our consultants can meet a variety of client and project needs in the highly adaptable space, such as creating a comfortable home environment for a patient, hosting large client teams for observation ”"
+    },
+    "offer.ai": {
+     "value": 4.42,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:52+00:00",
+     "source": "https://www.cambridgeconsultants.com/",
+     "note": "23 mentions; e.g. “AI and data analytics”"
+    },
+    "offer.speed": {
+     "value": 2.3,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:52+00:00",
+     "source": "https://www.cambridgeconsultants.com/industries/medical-devices/",
+     "note": "12 mentions; e.g. “We accelerate integration of break-through sensing technology, AI, algorithms, and connectivity into critical care devices and platforms.”"
+    },
+    "regulatory.stated": {
+     "value": [
+      "fda",
+      "iso 13485",
+      "iso 9001"
+     ],
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:52+00:00",
+     "source": "https://www.cambridgeconsultants.com/",
+     "note": "named on the site, a mention and not a certificate; fda: https://www.cambridgeconsultants.com/industries/medical-devices/; iso 13485: https://www.cambridgeconsultants.com/industries/pharmaceuticals/; iso 9001: https://www.cambridgeconsultants.com/industries/pharmaceuticals/"
+    },
+    "therapy_areas": {
+     "value": [
+      "cardiometabolic",
+      "diabetes",
+      "hearing",
+      "neurology",
+      "oncology",
+      "pain",
+      "respiratory"
+     ],
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:52+00:00",
+     "source": "https://www.cambridgeconsultants.com/"
+    },
+    "certificates.linked": {
+     "value": null,
+     "missing": "not_captured",
+     "origin": "inferred",
+     "captured_at": "2026-12-02T10:47:53+00:00",
+     "note": "no certificate file linked on the pages read"
+    },
+    "business.ownership": {
+     "value": "part of Capgemini Invent (via the Altran acquisition, 2020)",
+     "origin": "extracted",
+     "captured_at": "2026-12-02T00:00:00+00:00",
+     "source": "https://www.cambridgeconsultants.com/about-us/",
+     "note": "domain site",
+     "source_family": "site-cambridge"
+    },
+    "business.headcount": {
+     "value": 800,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T00:00:00+00:00",
+     "source": "https://www.capgemini.com/gb-en/about-us/who-we-are/our-brands/capgemini-invent/",
+     "note": "Capgemini's brand page; another source gives 740 for 2025; comparator >=; domain site",
+     "source_family": "capgemini-brands"
+    },
+    "evidence.density": {
+     "value": {
+      "claims": 15,
+      "outcome": 0,
+      "outcome_with_source": 0,
+      "regulatory": 7,
+      "scale": 3,
+      "unsourced_numbers": 4
+     },
+     "origin": "inferred",
+     "captured_at": "2026-12-02T10:01:52+00:00",
+     "lineage": [
+      "claims.json"
+     ]
+    },
+    "corpus.words": {
+     "value": 5208,
+     "origin": "observed",
+     "captured_at": "2026-12-02T10:01:52+00:00",
+     "source": "https://www.cambridgeconsultants.com/",
+     "note": "5 pages, boilerplate lines once per site"
+    }
+   },
+   "independent_sources": 2,
+   "segment": "S2"
+  },
+  {
+   "site": "sagentia",
+   "attributes": {
+    "offer.platform": {
+     "value": 0.0,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:56+00:00",
+     "source": "https://www.sagentiainnovation.com/",
+     "note": "not stated on the 4 pages read (not found is not absent)"
+    },
+    "offer.services": {
+     "value": 3.01,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:56+00:00",
+     "source": "https://www.sagentiainnovation.com/",
+     "note": "7 mentions; e.g. “With over 30 years’ experience, we work with R&D leaders and their teams to cut through complexity – defining where to compete, which technologies to back, and how to progress product development with”"
+    },
+    "offer.consulting": {
+     "value": 15.46,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:56+00:00",
+     "source": "https://www.sagentiainnovation.com/",
+     "note": "36 mentions; e.g. “Innovation and regulatory consultancy for confident futures”"
+    },
+    "offer.devices": {
+     "value": 0.43,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:56+00:00",
+     "source": "https://www.sagentiainnovation.com/",
+     "note": "1 mentions; e.g. “Sempresto’s smartphone-integrated epinephrine auto-injector wins Red Dot Design Award”"
+    },
+    "offer.dtx_samd": {
+     "value": 0.0,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:56+00:00",
+     "source": "https://www.sagentiainnovation.com/",
+     "note": "not stated on the 4 pages read (not found is not absent)"
+    },
+    "offer.companion": {
+     "value": 0.0,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:56+00:00",
+     "source": "https://www.sagentiainnovation.com/",
+     "note": "not stated on the 4 pages read (not found is not absent)"
+    },
+    "offer.clinical_data": {
+     "value": 0.0,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:56+00:00",
+     "source": "https://www.sagentiainnovation.com/",
+     "note": "not stated on the 4 pages read (not found is not absent)"
+    },
+    "offer.operation": {
+     "value": 0.0,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:56+00:00",
+     "source": "https://www.sagentiainnovation.com/",
+     "note": "not stated on the 4 pages read (not found is not absent)"
+    },
+    "offer.ai": {
+     "value": 0.0,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:56+00:00",
+     "source": "https://www.sagentiainnovation.com/",
+     "note": "not stated on the 4 pages read (not found is not absent)"
+    },
+    "offer.speed": {
+     "value": 3.44,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:56+00:00",
+     "source": "https://www.sagentiainnovation.com/",
+     "note": "8 mentions; e.g. “We combine deep scientific expertise, advanced engineering capability and regulatory discipline to reduce uncertainty, accelerate time to market and protect value.”"
+    },
+    "regulatory.stated": {
+     "value": [
+      "iso 13485"
+     ],
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:56+00:00",
+     "source": "https://www.sagentiainnovation.com/",
+     "note": "named on the site, a mention and not a certificate; iso 13485: https://sagentia.com/medical/"
+    },
+    "therapy_areas": {
+     "value": [],
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:01:56+00:00",
+     "source": "https://www.sagentiainnovation.com/"
+    },
+    "certificates.linked": {
+     "value": null,
+     "missing": "not_captured",
+     "origin": "inferred",
+     "captured_at": "2026-12-02T10:47:53+00:00",
+     "note": "no certificate file linked on the pages read"
+    },
+    "business.ownership": {
+     "value": "the professional services division of Science Group plc (LSE: SAG)",
+     "origin": "extracted",
+     "captured_at": "2026-12-02T00:00:00+00:00",
+     "source": "https://sagentia.com/",
+     "note": "domain site",
+     "source_family": "site-sagentia"
+    },
+    "evidence.density": {
+     "value": {
+      "claims": 10,
+      "outcome": 1,
+      "outcome_with_source": 0,
+      "regulatory": 1,
+      "scale": 6,
+      "unsourced_numbers": 7
+     },
+     "origin": "inferred",
+     "captured_at": "2026-12-02T10:01:56+00:00",
+     "lineage": [
+      "claims.json"
+     ]
+    },
+    "corpus.words": {
+     "value": 2328,
+     "origin": "observed",
+     "captured_at": "2026-12-02T10:01:56+00:00",
+     "source": "https://www.sagentiainnovation.com/",
+     "note": "4 pages, boilerplate lines once per site"
+    }
+   },
+   "independent_sources": 1,
+   "segment": "S2"
+  },
+  {
+   "site": "dataart",
+   "attributes": {
+    "offer.platform": {
+     "value": 6.29,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:02+00:00",
+     "source": "https://www.dataart.com/",
+     "note": "51 mentions; e.g. “The core platform won't scale”"
+    },
+    "offer.services": {
+     "value": 3.33,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:02+00:00",
+     "source": "https://www.dataart.com/",
+     "note": "27 mentions; e.g. “Custom Software Engineering”"
+    },
+    "offer.consulting": {
+     "value": 5.3,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:02+00:00",
+     "source": "https://www.dataart.com/",
+     "note": "43 mentions; e.g. “Data Strategy”"
+    },
+    "offer.devices": {
+     "value": 0.62,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:02+00:00",
+     "source": "https://www.dataart.com/industries/healthcare-and-life-sciences",
+     "note": "5 mentions; e.g. “New FDA Requirements for Connected Medical Devices: How Cybersecurity Impacts Regulatory Approval”"
+    },
+    "offer.dtx_samd": {
+     "value": 3.58,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:02+00:00",
+     "source": "https://www.dataart.com/industries/healthcare-and-life-sciences",
+     "note": "29 mentions; e.g. “Medical Device Software Development”"
+    },
+    "offer.companion": {
+     "value": 0.49,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:02+00:00",
+     "source": "https://www.dataart.com/industries/healthcare-and-life-sciences",
+     "note": "4 mentions; e.g. “Regulatory adherence across”"
+    },
+    "offer.clinical_data": {
+     "value": 1.73,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:02+00:00",
+     "source": "https://www.dataart.com/industries/healthcare-and-life-sciences",
+     "note": "14 mentions; e.g. “Clinical Trials”"
+    },
+    "offer.operation": {
+     "value": 1.11,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:02+00:00",
+     "source": "https://www.dataart.com/",
+     "note": "9 mentions; e.g. “Product and software engineering across the lifecycle, plus managed services that keep systems running.”"
+    },
+    "offer.ai": {
+     "value": 16.27,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:02+00:00",
+     "source": "https://www.dataart.com/",
+     "note": "132 mentions; e.g. “Our data isn't ready for AI”"
+    },
+    "offer.speed": {
+     "value": 5.79,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:02+00:00",
+     "source": "https://www.dataart.com/",
+     "note": "47 mentions; e.g. “Insights take weeks to act on”"
+    },
+    "regulatory.stated": {
+     "value": [
+      "eu mdr",
+      "fda",
+      "gdpr",
+      "hipaa",
+      "iec 62304",
+      "iso 13485",
+      "iso 14971",
+      "iso 27001"
+     ],
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:02+00:00",
+     "source": "https://www.dataart.com/",
+     "note": "named on the site, a mention and not a certificate; eu mdr: https://www.dataart.com/industries/healthcare-and-life-sciences; fda: https://www.dataart.com/industries/healthcare-and-life-sciences; gdpr: https://www.dataart.com/industries/healthcare-and-life-sciences; hipaa: https://www.dataart.com/industries/healthcare-and-life-sciences; iec 62304: https://www.dataart.com/medical-device-software-compliance; iso 13485: https://www.dataart.com/industries/healthcare-and-life-sciences; iso 14971: https://www.dataart.com/medical-device-software-compliance; iso 27001: https://www.dataart.com/industries/healthcare-and-life-sciences"
+    },
+    "therapy_areas": {
+     "value": [
+      "mental health"
+     ],
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:02+00:00",
+     "source": "https://www.dataart.com/"
+    },
+    "certificates.linked": {
+     "value": null,
+     "missing": "not_captured",
+     "origin": "inferred",
+     "captured_at": "2026-12-02T10:47:53+00:00",
+     "note": "no certificate file linked on the pages read"
+    },
+    "business.founded": {
+     "value": 1997,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T00:00:00+00:00",
+     "source": "https://www.businesswire.com/news/home/20220629005385/en",
+     "note": "New York; domain press",
+     "source_family": "dataart-2022-ftv"
+    },
+    "business.headcount": {
+     "value": 6000,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T00:00:00+00:00",
+     "source": "https://www.businesswire.com/news/home/20220629005385/en",
+     "note": "2022; comparator >=; domain press",
+     "source_family": "dataart-2022-ftv"
+    },
+    "business.funding_usd_m": {
+     "value": 75,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T00:00:00+00:00",
+     "source": "https://www.businesswire.com/news/home/20220629005385/en",
+     "note": "2022-06 minority growth investment, FTV Capital; domain press",
+     "source_family": "dataart-2022-ftv"
+    },
+    "evidence.density": {
+     "value": {
+      "claims": 82,
+      "outcome": 4,
+      "outcome_with_source": 0,
+      "regulatory": 68,
+      "scale": 6,
+      "unsourced_numbers": 11
+     },
+     "origin": "inferred",
+     "captured_at": "2026-12-02T10:02:02+00:00",
+     "lineage": [
+      "claims.json"
+     ]
+    },
+    "corpus.words": {
+     "value": 8111,
+     "origin": "observed",
+     "captured_at": "2026-12-02T10:02:02+00:00",
+     "source": "https://www.dataart.com/",
+     "note": "7 pages, boilerplate lines once per site"
+    }
+   },
+   "independent_sources": 2,
+   "segment": "S3"
+  },
+  {
+   "site": "miquido",
+   "attributes": {
+    "offer.platform": {
+     "value": 4.8,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:04+00:00",
+     "source": "https://www.miquido.com/",
+     "note": "13 mentions; e.g. “Cross-Platform Development”"
+    },
+    "offer.services": {
+     "value": 2.59,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:04+00:00",
+     "source": "https://www.miquido.com/",
+     "note": "7 mentions; e.g. “Build your iOS and Android app, then keep it stable through every OS release”"
+    },
+    "offer.consulting": {
+     "value": 3.33,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:04+00:00",
+     "source": "https://www.miquido.com/",
+     "note": "9 mentions; e.g. “Mobile Business Strategy & Design”"
+    },
+    "offer.devices": {
+     "value": 0.74,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:04+00:00",
+     "source": "https://www.miquido.com/industry/healthcare-software-development/",
+     "note": "2 mentions; e.g. “Leveraging our proven architectural frameworks, we develop scalable platforms that integrate easily with EHRs, IoT devices, third-party APIs, and legacy systems”"
+    },
+    "offer.dtx_samd": {
+     "value": 0.0,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:04+00:00",
+     "source": "https://www.miquido.com/",
+     "note": "not stated on the 3 pages read (not found is not absent)"
+    },
+    "offer.companion": {
+     "value": 1.48,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:04+00:00",
+     "source": "https://www.miquido.com/industry/healthcare-software-development/",
+     "note": "4 mentions; e.g. “We design and build patient apps, clinical platforms and integrations for healthcare providers, with GDPR and HIPAA requirements built in from the start.”"
+    },
+    "offer.clinical_data": {
+     "value": 0.0,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:04+00:00",
+     "source": "https://www.miquido.com/",
+     "note": "not stated on the 3 pages read (not found is not absent)"
+    },
+    "offer.operation": {
+     "value": 0.0,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:04+00:00",
+     "source": "https://www.miquido.com/",
+     "note": "not stated on the 3 pages read (not found is not absent)"
+    },
+    "offer.ai": {
+     "value": 12.93,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:04+00:00",
+     "source": "https://www.miquido.com/",
+     "note": "35 mentions; e.g. “Mobile AI Development”"
+    },
+    "offer.speed": {
+     "value": 3.33,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:04+00:00",
+     "source": "https://www.miquido.com/",
+     "note": "9 mentions; e.g. “Engineered by seniors, accelerated by AI.”"
+    },
+    "regulatory.stated": {
+     "value": [
+      "eu mdr",
+      "gdpr",
+      "hipaa",
+      "iso 27001"
+     ],
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:04+00:00",
+     "source": "https://www.miquido.com/",
+     "note": "named on the site, a mention and not a certificate; eu mdr: https://www.miquido.com/industry/healthcare-software-development/; gdpr: https://www.miquido.com/industry/healthcare-software-development/; hipaa: https://www.miquido.com/industry/healthcare-software-development/; iso 27001: https://www.miquido.com/about-us/"
+    },
+    "therapy_areas": {
+     "value": [],
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:04+00:00",
+     "source": "https://www.miquido.com/"
+    },
+    "certificates.linked": {
+     "value": null,
+     "missing": "not_captured",
+     "origin": "inferred",
+     "captured_at": "2026-12-02T10:47:53+00:00",
+     "note": "no certificate file linked on the pages read"
+    },
+    "business.founded": {
+     "value": 2011,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T00:00:00+00:00",
+     "source": "https://builtin.com/company/miquido",
+     "note": "Kraków; domain aggregator",
+     "source_family": "builtin-miquido"
+    },
+    "business.headcount": {
+     "value": 187,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T00:00:00+00:00",
+     "source": "https://builtin.com/company/miquido",
+     "note": "domain aggregator",
+     "source_family": "builtin-miquido"
+    },
+    "evidence.density": {
+     "value": {
+      "claims": 21,
+      "outcome": 1,
+      "outcome_with_source": 0,
+      "regulatory": 13,
+      "scale": 0,
+      "unsourced_numbers": 2
+     },
+     "origin": "inferred",
+     "captured_at": "2026-12-02T10:02:04+00:00",
+     "lineage": [
+      "claims.json"
+     ]
+    },
+    "corpus.words": {
+     "value": 2706,
+     "origin": "observed",
+     "captured_at": "2026-12-02T10:02:04+00:00",
+     "source": "https://www.miquido.com/",
+     "note": "3 pages, boilerplate lines once per site"
+    }
+   },
+   "independent_sources": 3,
+   "conflicts": [
+    {
+     "attribute": "business.headcount",
+     "displayed": 187,
+     "values": [
+      {
+       "value": 187,
+       "origin": "extracted",
+       "captured_at": "2026-12-02T00:00:00+00:00",
+       "source": "https://builtin.com/company/miquido",
+       "note": "domain aggregator",
+       "source_family": "builtin-miquido"
+      },
+      {
+       "value": "50-249",
+       "origin": "extracted",
+       "captured_at": "2026-12-02T00:00:00+00:00",
+       "source": "https://clutch.co/profile/miquido",
+       "note": "domain aggregator",
+       "source_family": "clutch-miquido"
+      }
+     ]
+    }
+   ],
+   "segment": "S2"
+  },
+  {
+   "site": "spyrosoft",
+   "attributes": {
+    "offer.platform": {
+     "value": 0.7,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:07+00:00",
+     "source": "https://spyro-soft.com/case-studies",
+     "note": "2 mentions; e.g. “Building a climate risk intelligence platform”"
+    },
+    "offer.services": {
+     "value": 5.94,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:07+00:00",
+     "source": "https://spyro-soft.com/",
+     "note": "17 mentions; e.g. “EasyCAD for Bespoke Products”"
+    },
+    "offer.consulting": {
+     "value": 9.43,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:07+00:00",
+     "source": "https://spyro-soft.com/",
+     "note": "27 mentions; e.g. “Legal Tech Consulting”"
+    },
+    "offer.devices": {
+     "value": 2.44,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:07+00:00",
+     "source": "https://spyro-soft.com/",
+     "note": "7 mentions; e.g. “IoT”"
+    },
+    "offer.dtx_samd": {
+     "value": 0.7,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:07+00:00",
+     "source": "https://spyro-soft.com/expertise/healthcare-life-sciences",
+     "note": "2 mentions; e.g. “SaMD – Software as a medical device”"
+    },
+    "offer.companion": {
+     "value": 0.35,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:07+00:00",
+     "source": "https://spyro-soft.com/expertise/healthcare-life-sciences",
+     "note": "1 mentions; e.g. “e-therapy management | adherence management | clinical trials”"
+    },
+    "offer.clinical_data": {
+     "value": 1.05,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:07+00:00",
+     "source": "https://spyro-soft.com/expertise/healthcare-life-sciences",
+     "note": "3 mentions; e.g. “diagnostic and monitoring solutions | clinical trials | disease treatment”"
+    },
+    "offer.operation": {
+     "value": 1.4,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:07+00:00",
+     "source": "https://spyro-soft.com/",
+     "note": "4 mentions; e.g. “Managed Services”"
+    },
+    "offer.ai": {
+     "value": 11.52,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:07+00:00",
+     "source": "https://spyro-soft.com/",
+     "note": "33 mentions; e.g. “Artificial Intelligence”"
+    },
+    "offer.speed": {
+     "value": 4.54,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:07+00:00",
+     "source": "https://spyro-soft.com/",
+     "note": "13 mentions; e.g. “We bring our experience with AI to build software faster and smarter across the whole process: planning, coding, testing, deployment, and support.”"
+    },
+    "regulatory.stated": {
+     "value": [
+      "eu mdr",
+      "fda",
+      "iec 62304",
+      "iso 13485",
+      "iso 14971",
+      "iso 27001"
+     ],
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:07+00:00",
+     "source": "https://spyro-soft.com/",
+     "note": "named on the site, a mention and not a certificate; eu mdr: https://spyro-soft.com/expertise/healthcare-life-sciences; fda: https://spyro-soft.com/expertise/healthcare-life-sciences; iec 62304: https://spyro-soft.com/expertise/healthcare-life-sciences; iso 13485: https://spyro-soft.com/expertise/healthcare-life-sciences; iso 14971: https://spyro-soft.com/expertise/healthcare-life-sciences; iso 27001: https://spyro-soft.com/expertise/healthcare-life-sciences"
+    },
+    "therapy_areas": {
+     "value": [],
+     "origin": "extracted",
+     "captured_at": "2026-12-02T10:02:07+00:00",
+     "source": "https://spyro-soft.com/"
+    },
+    "certificates.linked": {
+     "value": null,
+     "missing": "not_captured",
+     "origin": "inferred",
+     "captured_at": "2026-12-02T10:47:53+00:00",
+     "note": "no certificate file linked on the pages read"
+    },
+    "business.founded": {
+     "value": 2016,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T00:00:00+00:00",
+     "source": "https://bitscale.ai/directory/spyrosoft",
+     "note": "Wrocław; listed on the Warsaw Stock Exchange (SPR); domain aggregator",
+     "source_family": "bitscale-spyrosoft"
+    },
+    "business.revenue_pln_m": {
+     "value": 601.3,
+     "origin": "extracted",
+     "captured_at": "2026-12-02T00:00:00+00:00",
+     "source": "https://craft.co/spyrosoft/financials",
+     "note": "2025; aggregator figure; the annual report is the source to cite; domain aggregator",
+     "source_family": "craft-spyrosoft"
+    },
+    "evidence.density": {
+     "value": {
+      "claims": 18,
+      "outcome": 0,
+      "outcome_with_source": 0,
+      "regulatory": 16,
+      "scale": 0,
+      "unsourced_numbers": 0
+     },
+     "origin": "inferred",
+     "captured_at": "2026-12-02T10:02:07+00:00",
+     "lineage": [
+      "claims.json"
+     ]
+    },
+    "corpus.words": {
+     "value": 2864,
+     "origin": "observed",
+     "captured_at": "2026-12-02T10:02:07+00:00",
+     "source": "https://spyro-soft.com/",
+     "note": "3 pages, boilerplate lines once per site"
+    }
+   },
+   "independent_sources": 3,
+   "segment": "S3"
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "study": "tickmill",
+ "lang": "pl",
+ "note": "Home pages only, mandated warning and legal footer removed; one page per firm.",
+ "lexicons": {
+  "promise": "\\b(zysk\\w*|zarab\\w*|bonus\\w*|darmow\\w*|bezpłatn\\w*|0\\s?%|zero|bez prowizji|szybk\\w*|łatw\\w*|najleps\\w*|najniższ\\w*|nagrod\\w*|okazj\\w*)",
+  "risk": "\\b(ryzyk\\w*|strat\\w*|traci\\w*|dźwigni\\w*|złożon\\w*|niebezpiecz\\w*|ostrzeż\\w*)"
+ },
+ "items": [
+  {
+   "firm": "tickmill",
+   "page": "www-tickmill-com-eu-pl--desktop.html",
+   "words": 1307,
+   "promise_per_1000": 10.71,
+   "risk_per_1000": 12.24,
+   "english_share": 0.07,
+   "promise_to_risk": 0.88,
+   "profile": {
+    "address": 2.48,
+    "imperative": 6.62,
+    "promo": 0.0,
+    "reassure": 2.48,
+    "technical": 0.0,
+    "emotion": 1.65,
+    "superlative": 2.48,
+    "community": 11.58,
+    "words": 1209,
+    "sentence_len": 5.71,
+    "word_len": 6.42,
+    "exclaim": 0.0,
+    "caps": 65.34
+   }
+  },
+  {
+   "firm": "xtb",
+   "page": "www-xtb-com-pl--desktop.html",
+   "words": 1417,
+   "promise_per_1000": 13.41,
+   "risk_per_1000": 4.23,
+   "english_share": 0.05,
+   "promise_to_risk": 3.17,
+   "profile": {
+    "address": 5.12,
+    "imperative": 12.43,
+    "promo": 0.0,
+    "reassure": 7.31,
+    "technical": 0.0,
+    "emotion": 2.19,
+    "superlative": 5.85,
+    "community": 2.19,
+    "words": 1368,
+    "sentence_len": 8.19,
+    "word_len": 6.3,
+    "exclaim": 1.46,
+    "caps": 54.09
+   }
+  },
+  {
+   "firm": "cmc",
+   "page": "www-cmcmarkets-com-pl-pl--desktop.html",
+   "words": 2425,
+   "promise_per_1000": 9.9,
+   "risk_per_1000": 6.19,
+   "english_share": 0.03,
+   "promise_to_risk": 1.6,
+   "profile": {
+    "address": 3.63,
+    "imperative": 13.18,
+    "promo": 0.45,
+    "reassure": 3.63,
+    "technical": 2.73,
+    "emotion": 4.09,
+    "superlative": 6.82,
+    "community": 5.45,
+    "words": 2201,
+    "sentence_len": 9.56,
+    "word_len": 6.12,
+    "exclaim": 0.45,
+    "caps": 63.15
+   }
+  },
+  {
+   "firm": "etoro",
+   "page": "www-etoro-com-pl--desktop.html",
+   "words": 1565,
+   "promise_per_1000": 3.19,
+   "risk_per_1000": 8.95,
+   "english_share": 0.1,
+   "promise_to_risk": 0.36,
+   "profile": {
+    "address": 10.74,
+    "imperative": 3.58,
+    "promo": 0.72,
+    "reassure": 7.87,
+    "technical": 0.0,
+    "emotion": 1.43,
+    "superlative": 2.86,
+    "community": 1.43,
+    "words": 1397,
+    "sentence_len": 7.21,
+    "word_len": 6.02,
+    "exclaim": 0.0,
+    "caps": 54.4
+   }
+  }
+ ]
+}

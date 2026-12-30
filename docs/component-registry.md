@@ -6,7 +6,7 @@ that adds or changes a part.
 ## Components
 | Part | File | Use |
 |---|---|---|
-| `LedgerTable` | `src/LedgerTable.tsx` | The ledger. Props: `claims`, `locale`, `study?` (fixes the study, hides its filter), `status?` (`ready`, `loading`, `error`), `onEvent?`. Columns are module-level TanStack Table v9 definitions; headers and cells render from `strings`. |
+| `LedgerTable` | `src/LedgerTable.tsx` | The ledger. Props: `claims`, `locale`, `study?` (fixes the study, hides its filter), `status?` (`ready`, `loading`, `error`), `evidence?` (the file manifest: files become rows of the same table), `evidenceBaseUrl?`, `visibility?` (`private` shows a notice and no data), `onEvent?`. Columns are module-level TanStack Table v9 definitions; headers and cells render from `strings`. |
 | `mount` | `src/mount.tsx` | Renders `LedgerTable` with this bundle's React into a host node; one root per node; reports `mounted` once after commit; returns `unmount`. |
 | `strings` | `src/strings.ts` | Every interface string, `en` and `pl`. Accessible names come from here. |
 | `ledger-format` | `packages/ledger-format/index.ts` | `formatCaptured(iso, locale)`, `formatCount(n, locale)`. Shared through federation at `^2.0.0`. |

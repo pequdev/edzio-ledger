@@ -1,0 +1,150 @@
+{
+ "study": "euro",
+ "note": "Proposed on 19 December 2026 (BRO-312, pequdev/bro#458); for the owner's review; labels revised after R-013 to say no more than their quotes. Each quote is verbatim from the Polish public PDF and states the value; 'text' is the English label shown in the ledger. The export re-checks every quote.",
+ "publication": {
+  "url": "https://pequ.dev/publications/rtv-euro-agd/",
+  "pdf": "gdzie-kupujacy-sie-wahaja.pdf",
+  "lang": "pl"
+ },
+ "reviewed": {
+  "by": "owner",
+  "at": "2026-12-20"
+ },
+ "items": [
+  {
+   "id": "me-revenue",
+   "quote": "Media Expert ma 21,5 mld zł przychodów i rośnie o 17%.",
+   "text": "Media Expert's revenue is PLN 21.5 bn."
+  },
+  {
+   "id": "me-growth",
+   "quote": "Media Expert ma 21,5 mld zł przychodów i rośnie o 17%.",
+   "text": "Media Expert's revenue grows by 17%."
+  },
+  {
+   "id": "euro-revenue",
+   "quote": "Euro ma 10,9 mld zł i traci 2,6%.",
+   "text": "Euro's revenue is PLN 10.9 bn."
+  },
+  {
+   "id": "euro-decline",
+   "quote": "Euro ma 10,9 mld zł i traci 2,6%.",
+   "text": "Euro's revenue falls by 2.6%."
+  },
+  {
+   "id": "euro-app-ratings",
+   "quote": "Aplikacja Euro działa od października 2026. Ma 140 ocen.",
+   "text": "The Euro app, live since October 2026, has 140 ratings."
+  },
+  {
+   "id": "me-app-ratings",
+   "quote": "Ma 140 ocen. Media Expert ma ich 122 992.",
+   "text": "Media Expert's app has 122,992 ratings."
+  },
+  {
+   "id": "post-purchase-loss",
+   "quote": "Po zakupie gubi się 61% symulowanych osób.",
+   "text": "After the purchase, 61% of simulated shoppers get lost (a simulation, not a measurement)."
+  },
+  {
+   "id": "hy1-p",
+   "quote": "HY1 (0.71) — Wybór na liście (filtry, wymiary) to największa bariera dużego AGD.",
+   "text": "Hypothesis HY1, Choosing on the list is the biggest barrier for large appliances: estimated probability 0.71."
+  },
+  {
+   "id": "hy2-p",
+   "quote": "HY2 (0.59) — Po zakupie brakuje samoobsługi (status, termin, reklamacja).",
+   "text": "Hypothesis HY2, Post-purchase self-service is missing: estimated probability 0.59."
+  },
+  {
+   "id": "hy3-p",
+   "quote": "HY3 (0.47) — Cena z kodem budzi nieufność przy koszyku.",
+   "text": "Hypothesis HY3, The code price erodes trust at the cart: estimated probability 0.47."
+  },
+  {
+   "id": "hy4-p",
+   "quote": "HY4 (0.79) — Nowa aplikacja potrzebuje wejść z webu, by zbudować bazę.",
+   "text": "Hypothesis HY4, The new app needs entry points from the web: estimated probability 0.79."
+  },
+  {
+   "id": "o1-ice",
+   "quote": "Szablony dostępne: <main>, nazwy przycisków 8.3 naprawić teraz 99%",
+   "text": "Opportunity 1, Accessible templates: <main>, button names: ICE 8.3 (an estimate)."
+  },
+  {
+   "id": "o1-stability",
+   "quote": "Szablony dostępne: <main>, nazwy przycisków 8.3 naprawić teraz 99%",
+   "text": "Opportunity 1, Accessible templates: <main>, button names: rank stability 99%."
+  },
+  {
+   "id": "o2-ice",
+   "quote": "Blok wymiarów i „czy się zmieści?” na liście dużego AGD 7.3 naprawić teraz 94%",
+   "text": "Opportunity 2, Dimensions block and fit helper on large-appliance lists: ICE 7.3 (an estimate)."
+  },
+  {
+   "id": "o2-stability",
+   "quote": "Blok wymiarów i „czy się zmieści?” na liście dużego AGD 7.3 naprawić teraz 94%",
+   "text": "Opportunity 2, Dimensions block and fit helper on large-appliance lists: rank stability 94%."
+  },
+  {
+   "id": "o3-ice",
+   "quote": "Przejrzysta cena: z kodem i bez, kod w koszyku 6.2 najpierw zweryfikować 80%",
+   "text": "Opportunity 4, Transparent price: with and without the code, code in the cart: ICE 6.2 (an estimate)."
+  },
+  {
+   "id": "o3-stability",
+   "quote": "Przejrzysta cena: z kodem i bez, kod w koszyku 6.2 najpierw zweryfikować 80%",
+   "text": "Opportunity 4, Transparent price: with and without the code, code in the cart: rank stability 80%."
+  },
+  {
+   "id": "o4-ice",
+   "quote": "Spokojniejszy kafelek listy 5.7 najpierw zweryfikować 69%",
+   "text": "Opportunity 5, A calmer list tile: ICE 5.7 (an estimate)."
+  },
+  {
+   "id": "o4-stability",
+   "quote": "Spokojniejszy kafelek listy 5.7 najpierw zweryfikować 69%",
+   "text": "Opportunity 5, A calmer list tile: rank stability 69%."
+  },
+  {
+   "id": "o5-ice",
+   "quote": "Menu: produkty oddzielone od kampanii, etykiety zadaniowe 4.9 najpierw zweryfikować 66%",
+   "text": "Opportunity 8, Menu: products apart from campaigns, task labels: ICE 4.9 (an estimate)."
+  },
+  {
+   "id": "o5-stability",
+   "quote": "Menu: produkty oddzielone od kampanii, etykiety zadaniowe 4.9 najpierw zweryfikować 66%",
+   "text": "Opportunity 8, Menu: products apart from campaigns, task labels: rank stability 66%."
+  },
+  {
+   "id": "o6-ice",
+   "quote": "Aplikacja: kontekstowe wejścia z webu i śledzenie zamówienia 6.3 najpierw zweryfikować 76%",
+   "text": "Opportunity 3, App: contextual entry from the web and order tracking: ICE 6.3 (an estimate)."
+  },
+  {
+   "id": "o6-stability",
+   "quote": "Aplikacja: kontekstowe wejścia z webu i śledzenie zamówienia 6.3 najpierw zweryfikować 76%",
+   "text": "Opportunity 3, App: contextual entry from the web and order tracking: rank stability 76%."
+  },
+  {
+   "id": "o7-ice",
+   "quote": "Samoobsługa po zakupie: status, zmiana terminu, reklamacja 5.0 najpierw zweryfikować 80%",
+   "text": "Opportunity 7, Post-purchase self-service: status, rescheduling, complaints: ICE 5.0 (an estimate)."
+  },
+  {
+   "id": "o7-stability",
+   "quote": "Samoobsługa po zakupie: status, zmiana terminu, reklamacja 5.0 najpierw zweryfikować 80%",
+   "text": "Opportunity 7, Post-purchase self-service: status, rescheduling, complaints: rank stability 80%."
+  },
+  {
+   "id": "o8-ice",
+   "quote": "Głos marki: spokojny duży zakup zamiast krzyku promocji 5.2 najpierw zweryfikować 66%",
+   "text": "Opportunity 6, Brand voice: a calm big purchase instead of shouting promotions: ICE 5.2 (an estimate)."
+  },
+  {
+   "id": "o8-stability",
+   "quote": "Głos marki: spokojny duży zakup zamiast krzyku promocji 5.2 najpierw zweryfikować 66%",
+   "text": "Opportunity 6, Brand voice: a calm big purchase instead of shouting promotions: rank stability 66%."
+  }
+ ]
+}

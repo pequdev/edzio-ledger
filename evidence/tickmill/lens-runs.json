@@ -1,0 +1,237 @@
+{
+ "study": "tickmill",
+ "generated_at": "2026-12-05",
+ "note": "in-session, one model for all six roles: not independent (ACHERON App. D.10)",
+ "items": [
+  {
+   "lens": "casper",
+   "kind": "magi",
+   "config": {
+    "Pi": [
+     0.05,
+     0.98,
+     0.02,
+     0.1,
+     0.05,
+     0.0
+    ],
+    "model": "in-session, one model for all six roles: not independent (ACHERON App. D.10)",
+    "brief": "tools/edzio/src/edzio/lenses/prompts/casper.md"
+   },
+   "snapshot": "data/research/tickmill snapshot sha256:366df571e340… (11 files, 2026-12-05)",
+   "scope": "BRO-234 synthesis: matrix, market, surfaces, peers, literature",
+   "started_at": "2026-12-05",
+   "claims": [
+    {
+     "id": "C1",
+     "target": "cost",
+     "claim": "The total cost of one EUR/USD lot held one night cannot be computed from Tickmill's public pages for either account: the swap has no unit, and the Classic account has no typical spread.",
+     "evidence": [
+      "costs.json: accounts[].unknown",
+      "findings TM-1"
+     ],
+     "confidence": 0.85
+    },
+    {
+     "id": "C2",
+     "target": "warning",
+     "claim": "The warning is present, pinned and high-contrast everywhere, and smaller than the body text on most views; Tickmill's Polish home page sets it at 0.78 of body size.",
+     "evidence": [
+      "disclosure.json",
+      "benchmark.json: items[firm=tickmill]"
+     ],
+     "confidence": 0.9
+    },
+    {
+     "id": "C3",
+     "target": "peers",
+     "claim": "No peer of nine states a EUR/USD swap with its unit on the cost page (8 FAIL, one not read); a typical spread is stated by 2 peers.",
+     "evidence": [
+      "benchmark.json: summary B4, B6"
+     ],
+     "confidence": 0.8
+    }
+   ],
+   "failed_attempts": [],
+   "origin": "inferred"
+  },
+  {
+   "lens": "melchior",
+   "kind": "magi",
+   "config": {
+    "Pi": [
+     0.15,
+     0.85,
+     0.2,
+     0.4,
+     0.25,
+     -0.3
+    ],
+    "model": "in-session, one model for all six roles: not independent (ACHERON App. D.10)",
+    "brief": "tools/edzio/src/edzio/lenses/prompts/melchior.md"
+   },
+   "snapshot": "data/research/tickmill snapshot sha256:366df571e340… (11 files, 2026-12-05)",
+   "scope": "BRO-234 synthesis: matrix, market, surfaces, peers, literature",
+   "started_at": "2026-12-05",
+   "claims": [
+    {
+     "id": "M1",
+     "target": "regulation",
+     "claim": "The warning size is a rule, not taste: ESMA's Annex II asks for a font at least equal to the predominant one, and CySEC carries it; the FCA asks for proportionate size.",
+     "evidence": [
+      "literature: esma-2018-796, esma-opinion-cysec-cfd, fca-cobs-22-5"
+     ],
+     "confidence": 0.85
+    }
+   ],
+   "failed_attempts": [],
+   "origin": "inferred"
+  },
+  {
+   "lens": "balthasar",
+   "kind": "magi",
+   "config": {
+    "Pi": [
+     0.1,
+     0.9,
+     0.1,
+     0.0,
+     0.1,
+     0.0
+    ],
+    "model": "in-session, one model for all six roles: not independent (ACHERON App. D.10)",
+    "brief": "tools/edzio/src/edzio/lenses/prompts/balthasar.md"
+   },
+   "snapshot": "data/research/tickmill snapshot sha256:366df571e340… (11 files, 2026-12-05)",
+   "scope": "BRO-234 synthesis: matrix, market, surfaces, peers, literature",
+   "started_at": "2026-12-05",
+   "claims": [
+    {
+     "id": "B1",
+     "target": "system",
+     "claim": "One shared header failure on every page and the same warning size across entities both say the same thing: Tickmill has one system, so a fix lands once.",
+     "evidence": [
+      "findings TM-4, TM-5, TM-6"
+     ],
+     "confidence": 0.75
+    },
+    {
+     "id": "B2",
+     "target": "voice",
+     "claim": "Tickmill's Polish home copy already leans to risk words (promise-to-risk 0.88), unlike XTB (3.17): cost clarity fits the brand's existing voice.",
+     "evidence": [
+      "copy.json"
+     ],
+     "confidence": 0.6
+    }
+   ],
+   "failed_attempts": [],
+   "origin": "inferred"
+  },
+  {
+   "lens": "samael",
+   "kind": "achiral",
+   "config": {
+    "Pi": [
+     0.85,
+     0.3,
+     0.9,
+     0.95,
+     0.8,
+     0.85
+    ],
+    "model": "in-session, one model for all six roles: not independent (ACHERON App. D.10)",
+    "brief": "tools/edzio/src/edzio/lenses/prompts/samael.md"
+   },
+   "snapshot": "data/research/tickmill snapshot sha256:366df571e340… (11 files, 2026-12-05)",
+   "scope": "BRO-234 synthesis: matrix, market, surfaces, peers, literature",
+   "started_at": "2026-12-05",
+   "claims": [
+    {
+     "id": "S1",
+     "target": "scope",
+     "claim": "Every measure is a signed-out page from Poland on two days; the client area after sign-in, the app and MetaTrader were not seen.",
+     "evidence": [
+      "study scope"
+     ],
+     "confidence": 0.95
+    }
+   ],
+   "failed_attempts": [],
+   "origin": "synthetic"
+  },
+  {
+   "lens": "asmodeus",
+   "kind": "achiral",
+   "config": {
+    "Pi": [
+     0.95,
+     0.2,
+     0.95,
+     0.9,
+     0.95,
+     -0.9
+    ],
+    "model": "in-session, one model for all six roles: not independent (ACHERON App. D.10)",
+    "brief": "tools/edzio/src/edzio/lenses/prompts/asmodeus.md"
+   },
+   "snapshot": "data/research/tickmill snapshot sha256:366df571e340… (11 files, 2026-12-05)",
+   "scope": "BRO-234 synthesis: matrix, market, surfaces, peers, literature",
+   "started_at": "2026-12-05",
+   "claims": [
+    {
+     "id": "A1",
+     "target": "cost",
+     "claim": "Brokers keep swaps in the platform because they change daily; a published example may date faster than it helps.",
+     "evidence": [
+      "TM-1 adversary"
+     ],
+     "confidence": 0.5
+    },
+    {
+     "id": "A2",
+     "target": "warning",
+     "claim": "A bigger warning costs first-screen room on phones, where the offer must fit.",
+     "evidence": [
+      "TM-4 adversary"
+     ],
+     "confidence": 0.5
+    }
+   ],
+   "failed_attempts": [],
+   "origin": "synthetic"
+  },
+  {
+   "lens": "lilith",
+   "kind": "achiral",
+   "config": {
+    "Pi": [
+     0.7,
+     0.1,
+     0.8,
+     1.0,
+     0.9,
+     1.0
+    ],
+    "model": "in-session, one model for all six roles: not independent (ACHERON App. D.10)",
+    "brief": "tools/edzio/src/edzio/lenses/prompts/lilith.md"
+   },
+   "snapshot": "data/research/tickmill snapshot sha256:366df571e340… (11 files, 2026-12-05)",
+   "scope": "BRO-234 synthesis: matrix, market, surfaces, peers, literature",
+   "started_at": "2026-12-05",
+   "claims": [
+    {
+     "id": "L1",
+     "target": "peers",
+     "claim": "Five peers were read in the owner's Chrome on desktop only; their cookie behaviour is UNKNOWN, so consent is compared on four peers only.",
+     "evidence": [
+      "benchmark.json: via"
+     ],
+     "confidence": 0.9
+    }
+   ],
+   "failed_attempts": [],
+   "origin": "synthetic"
+  }
+ ]
+}

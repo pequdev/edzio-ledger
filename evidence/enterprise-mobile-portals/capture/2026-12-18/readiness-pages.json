@@ -1,0 +1,257 @@
+{
+ "date": "2026-12-18T02:26:22.596Z",
+ "providers": {
+  "1GLOBAL": {
+   "start": "https://www.1global.com/enterprise",
+   "pages": [
+    {
+     "url": "https://www.1global.com/privacy-policy",
+     "link": "Privacy Policy",
+     "text": "[2980 words, sha256 4b5b1cbf3171a7e6fbb70ebe8e26849b6ee2418bcf263f1521818fa4e08589dd]"
+    },
+    {
+     "url": "https://www.1global.com/blog/enterprise/esims-zero-touch-apis-transforming-enterprise-cybersecurity",
+     "link": "Business eSIMs: a disruptive enabler\n\nTravel eSIMs are transforming how digital-",
+     "text": "[3556 words, sha256 76c8db5f033c354041e32e3d7188d32e6793f784fd6fbaa86a4b399d1b295321]"
+    },
+    {
+     "url": "https://www.1global.com/compliance",
+     "link": "Compliance & Recording",
+     "text": "[1229 words, sha256 44bcdaa091644a7082cbea451d28b5be84e8658dfdad94c94cc940cebf58a6e1]"
+    },
+    {
+     "url": "https://www.1global.com/legal",
+     "link": "All Legal",
+     "text": "[487 words, sha256 0f12a61d4e240112ad293ec4c0f09288c998f71bfd83dc814dcc1edcbde4268d]"
+    },
+    {
+     "url": "https://www.1global.com/website-terms-and-condition",
+     "link": "Terms & Conditions",
+     "text": "[635 words, sha256 4ff75b3b9ad72170f505b714fc4bd913affa3ac5ccdacec57294fe3a7818fdd2]"
+    },
+    {
+     "url": "https://www.1global.com/legal/accessibility-statement",
+     "link": "Accessibility Statement",
+     "text": "[427 words, sha256 e1ae39430b9ca041bffcc99e85cfe7b6dc86277583b79a41e4c18cecad0c00f4]"
+    },
+    {
+     "url": "https://www.1global.com/imprint",
+     "link": "Imprint",
+     "text": "[195 words, sha256 558c12e816c1aa3d14b7f476a7dab9d57bc4c0049600d19a1bd40bb85c084a25]"
+    },
+    {
+     "url": "https://www.1global.com/legal/complaints-code",
+     "link": "Complaints Code",
+     "text": "[1253 words, sha256 f41dc21f311a01d3f24f022b59a6d2a39014d30b44cba4a54983bb712ec07cf9]"
+    },
+    {
+     "url": "https://www.1global.com/legal/lidl/ireland/complaint-code",
+     "link": "Lidl Connect Complaints Code",
+     "text": "[1442 words, sha256 4fee21670d7a185cac671d7e3b82078b9b35b381ee14842355fa287dc40c4dc2]"
+    },
+    {
+     "url": "https://www.1global.com/legal/lidl/ireland/customer-charter",
+     "link": "Lidl Connect Customer Charter",
+     "text": "[491 words, sha256 49e4be941cfd32597f473a63115f94874e5e4a520b584da8ecd47c0b0032db1e]"
+    },
+    {
+     "url": "https://status.1global.com/",
+     "link": "status page",
+     "text": "[255 words, sha256 18ae7cbc241e0d738e475250d6c82933760f7e794b62dcd9dd72fc587f42ff80]"
+    }
+   ],
+   "skipped": []
+  },
+  "BetterRoaming": {
+   "start": "https://betterroaming.com/enterprise",
+   "pages": [
+    {
+     "url": "https://www.betterroaming.com/legal/",
+     "link": "Legal",
+     "text": "[49 words, sha256 0ac417f73b55fa38474372901d9dbe67431a8e933f9e6908e47e0d0411eabed1]"
+    },
+    {
+     "url": "https://www.betterroaming.com/legal/privacy-policy/",
+     "link": "Data Privacy",
+     "text": "[2844 words, sha256 213991cd846796e06c55ed4e4dd1f428326496bb706343f6b37fca7b8de59078]"
+    },
+    {
+     "url": "https://www.betterroaming.com/imprint/",
+     "link": "Imprint",
+     "text": "[532 words, sha256 79acf250375c6b16b6c859e64fc51c6c01f91abb7468c856b30925933a8199ef]"
+    }
+   ],
+   "skipped": []
+  },
+  "emnify": {
+   "start": "https://www.emnify.com",
+   "pages": [
+    {
+     "url": "https://www.emnify.com/product/security",
+     "link": "Secure your IoT Network",
+     "text": "[1206 words, sha256 f74b0713a567218c4f378fb07825c289595bac482784cbd9771739bf765cf2b9]"
+    },
+    {
+     "url": "https://www.emnify.com/industries/smart-building",
+     "link": "Building automation systems & security",
+     "text": "[988 words, sha256 8589991b9deaba70d6965eed464daef6054ac79c27c8386f1b4359f92ece355f]"
+    },
+    {
+     "url": "https://www.emnify.com/premium-support",
+     "link": "robust support and service level agreement (SLA) options",
+     "text": "[578 words, sha256 3ab3d2b6cd2420f820bf511e7ec19943fda189dbccce4343cf615b5b8092ede0]"
+    },
+    {
+     "url": "https://www.emnify.com/blog/iot-connectivity",
+     "link": "What Is IoT Connectivity: A Comparison Guide",
+     "text": "[4512 words, sha256 2161bec8f94d74d898bb25672994359924c4f967933410730083ae25e0f56d70]"
+    },
+    {
+     "url": "https://www.emnify.com/imprint-disclaimer",
+     "link": "Imprint",
+     "text": "[407 words, sha256 d5ece909c779fbed3483e27b018daee0f73b156ef16bb154b7962aa6384da366]"
+    },
+    {
+     "url": "https://www.emnify.com/privacy-policy",
+     "link": "Privacy Policy",
+     "text": "[4931 words, sha256 632f5cdd57f728fbdbb459424e5a9649380b3e537a1d196cde54fe4095cc868d]"
+    },
+    {
+     "url": "https://status.emnify.com/",
+     "link": "status page",
+     "text": "[147 words, sha256 1096c97c8431d1ba3e05dce91e1f2b88bde819be9b0584575fd270f4801fdc3d]"
+    }
+   ],
+   "skipped": []
+  },
+  "Airalo Partners": {
+   "start": "https://partners.airalo.com",
+   "pages": [
+    {
+     "url": "https://www.airalo.com/more-info/privacy-policy",
+     "link": "Privacy policy",
+     "text": "[4024 words, sha256 cf6c7384fc8c84e8c796c72198b4a04fe705a41504adeed2ba13f065892c876a]"
+    },
+    {
+     "url": "https://www.airalo.com/more-info/terms-conditions",
+     "link": "Terms and conditions",
+     "text": "[37 words, sha256 0b61c4542b1b8bec30f52b58be11dfa39a9d7d00bd7be086c5c3897847a77165]"
+    },
+    {
+     "url": "https://status.airalo.com/",
+     "link": "status page",
+     "text": "[50 words, sha256 cad200a730cbf9ecb95e3502dbaf7d30f730b051612699ec4ece498f830071af]"
+    }
+   ],
+   "skipped": []
+  },
+  "Holafly Business": {
+   "start": "https://esim.holafly.com/business/",
+   "pages": [
+    {
+     "url": "https://esim.holafly.com/terms-and-conditions/",
+     "link": "Terms and Conditions",
+     "text": "[4739 words, sha256 625c2ed3e94dc1cab481f06e26a72fa429029a2f37b55234e1faecf1520e5d51]"
+    },
+    {
+     "url": "https://esim.holafly.com/privacy-policy/",
+     "link": "Privacy Policy",
+     "text": "[4608 words, sha256 dedc6566f27b09acaae70bf13696d144821d5365b729c148428ecc17eaaa6f5a]"
+    },
+    {
+     "url": "https://esim.holafly.com/our-terms-of-use/",
+     "link": "Website Terms of Use",
+     "text": "[1787 words, sha256 518a1fcb7b00f7d07b6e6fdf12aaad9891c93b55882f32796392741b4580def8]"
+    },
+    {
+     "url": "https://status.holafly.com/",
+     "link": "status page",
+     "text": "[289 words, sha256 7e42a58f95e72ee6609ca69430de0ce8e4c4169aa129a51674ef8b83233758c3]"
+    }
+   ],
+   "skipped": []
+  },
+  "Ubigi Business": {
+   "start": "https://www.ubigi.com/business",
+   "pages": [
+    {
+     "url": "https://business.ubigi.com/benefits/reinforce-security/",
+     "link": "Reinforce Security",
+     "text": "[335 words, sha256 8e3c610491e597bbc29976435b3f4ac40288c27414930fb8ced8afbe95d04fe2]"
+    },
+    {
+     "url": "https://www.ubigi.com/conditions/",
+     "link": "Terms & Conditions",
+     "text": "[4430 words, sha256 208713e1daef552d30a2a2c9a0754a499541f0075159f014c9508d8753ed29b7]"
+    },
+    {
+     "url": "https://www.ubigi.com/legal-notice/",
+     "link": "Legal notice",
+     "text": "[345 words, sha256 41c7f0a108870d726d7893d7c3aae89df232100596e4abaf654ac78cc0a2980c]"
+    },
+    {
+     "url": "https://www.ubigi.com/.well-known/security.txt",
+     "link": "security.txt",
+     "text": "Contact: [EMAIL]\r\nPolicy: https://www.ubigi.com/responsible-disclosure-policy/\r\n"
+    }
+   ],
+   "skipped": []
+  },
+  "Vodafone Business": {
+   "start": "https://www.vodafone.com/business",
+   "pages": [
+    {
+     "url": "https://www.vodafone.com/business/products/cybersecurity",
+     "link": "Security",
+     "text": "[657 words, sha256 5099ff0a8fe96f969cf557c11e02ee64adc5f723539f4c0c9f6724cf15f1f74d]"
+    },
+    {
+     "url": "https://www.vodafone.com/business/products/cybersecurity/cybersecurity-for-large-businesses",
+     "link": "Cybersecurity Services for Large Business",
+     "text": "[1022 words, sha256 12d68472b2afc99213f2ac60ede3ffbd33b2b663cee52db6b41afe7e9d51d8aa]"
+    },
+    {
+     "url": "https://www.vodafone.com/business/products/security/unified-device-security-management",
+     "link": "Endpoint Security",
+     "text": "[648 words, sha256 462761f46984d8bb4b1abf90ad9aa5b5da1012f0c279b4fdf0c52d9d993804ca]"
+    },
+    {
+     "url": "https://www.vodafone.com/business/products/security/managed-security-services",
+     "link": "Managed Security",
+     "text": "[725 words, sha256 e9d4954be575c1bccdc6b3a34ce479e564375ae8ce4d43e201dbb761d8ff0f1a]"
+    },
+    {
+     "url": "https://www.vodafone.com/business/products/cybersecurity/network-security",
+     "link": "Managed Firewall",
+     "text": "[809 words, sha256 348f7ca85c59cfa515dfeee5d86d77e0eae40bd723098928984ef68e8c79fbb8]"
+    },
+    {
+     "url": "https://www.vodafone.com/business/products/security/security-threat-and-risk-management",
+     "link": "Security Assessment",
+     "text": "[1004 words, sha256 6a55406e527bb09f0048877ae5ffc1e5cf3f5c0744f2408a2d86fab2c98c1d05]"
+    },
+    {
+     "url": "https://www.vodafone.com/business/the-trust-gap",
+     "link": "Explore the Trust Gap",
+     "text": "LOAD\n75%\nING\nDOWNLOAD FULL REPORT"
+    },
+    {
+     "url": "https://www.vodafone.com/business/customer-terms/code-of-conduct",
+     "link": "Code of conduct",
+     "text": "[235 words, sha256 49450335df12becb6bbd160d516005a252896c2d39c82a8899129b1c69d6150f]"
+    },
+    {
+     "url": "https://www.vodafone.com/business/privacy/privacy-policy",
+     "link": "Cookie policy",
+     "text": "[368 words, sha256 4308f0ded6ec5e47724e366f5315afa069c838fb1f9d3592e6d8e37cba200b71]"
+    },
+    {
+     "url": "https://www.vodafone.com/business/customer-terms/digital-services-act",
+     "link": "Digital Services Act",
+     "text": "[192 words, sha256 b17fafe37c130840bbdef25923b5d6b59bb60d6963acfc40b5fb41791b5d6b89]"
+    }
+   ],
+   "skipped": []
+  }
+ }
+}

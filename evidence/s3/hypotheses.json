@@ -1,0 +1,121 @@
+{
+ "study": "s3",
+ "generated_at": "2026-12-04",
+ "note": "Likelihood ratios are declared judgments; one source family counts once (its strongest ratio).",
+ "items": [
+  {
+   "id": "HY1",
+   "statement": {
+    "en": "Copy and claims rework in medical-legal-regulatory review slows S3's programmes"
+   },
+   "prior_odds": 1.0,
+   "evidence": [
+    {
+     "ref": "claims.json: S3's copy states numbers with no source",
+     "source_family": "site-s3",
+     "likelihood_ratio": 1.3,
+     "basis": "a symptom of copy written without a claims library"
+    },
+    {
+     "ref": "baur-2014, shoemaker-2014: patient copy needs plain-language review",
+     "source_family": "literature",
+     "likelihood_ratio": 1.2,
+     "basis": "general, not S3"
+    }
+   ],
+   "log_odds": 0.7812,
+   "probability": 0.6859,
+   "next_action": "claims-guard dry run on one programme's copy"
+  },
+  {
+   "id": "HY3",
+   "statement": {
+    "en": "Patient apps S3 builds lack a service layer after launch (updates, goals, feedback)"
+   },
+   "prior_odds": 0.8,
+   "evidence": [
+    {
+     "ref": "apps.json: NightBalance iOS last updated 2021-10-19, median 286 days between releases",
+     "source_family": "store",
+     "likelihood_ratio": 2.5,
+     "basis": "listing"
+    },
+    {
+     "ref": "rubric-scores.json: no goal and no explanation of the numbers (MARS M14, M15)",
+     "source_family": "app-screens",
+     "likelihood_ratio": 1.5,
+     "basis": "screenshots"
+    },
+    {
+     "ref": "Asmodeus A2: the cadence may be Philips' decision",
+     "source_family": "adversary",
+     "likelihood_ratio": 0.6,
+     "basis": "counter-argument"
+    }
+   ],
+   "log_odds": 0.5878,
+   "probability": 0.6429,
+   "next_action": "interviews with programme leads on post-launch service"
+  },
+  {
+   "id": "HY4",
+   "statement": {
+    "en": "Unclear device states (pairing, lost, failed) cause use errors in connected-device apps"
+   },
+   "prior_odds": 1.0,
+   "evidence": [
+    {
+     "ref": "rubric-scores.json: NightBalance Z2, a pairing spinner with no failure state",
+     "source_family": "app-screens",
+     "likelihood_ratio": 1.5,
+     "basis": "screenshots"
+    },
+    {
+     "ref": "patterns.json: device states partial in NightBalance and mySugr",
+     "source_family": "app-screens",
+     "likelihood_ratio": 1.3,
+     "basis": "same family: counts once"
+    },
+    {
+     "ref": "zhang-2003, iec-62366-1: unclear system status is a known use-error source",
+     "source_family": "literature",
+     "likelihood_ratio": 1.4,
+     "basis": "general"
+    }
+   ],
+   "log_odds": 0.7419,
+   "probability": 0.6774,
+   "next_action": "glance test of device-state screens"
+  },
+  {
+   "id": "HY5",
+   "statement": {
+    "en": "Buyers stall at the proof step: case studies with no dated outcome"
+   },
+   "prior_odds": 1.0,
+   "evidence": [
+    {
+     "ref": "findings.json: S3-EV-1",
+     "source_family": "site-audit",
+     "likelihood_ratio": 2.0,
+     "basis": "measured on the pages"
+    },
+    {
+     "ref": "journeys.json: the pharma lead completes 42% of simulated walks",
+     "source_family": "simulation",
+     "likelihood_ratio": 1.2,
+     "basis": "a model, not evidence: low weight"
+    },
+    {
+     "ref": "market: no vendor publishes a sourced outcome, so buyers may not expect one",
+     "source_family": "competitors",
+     "likelihood_ratio": 0.8,
+     "basis": "counter-evidence"
+    }
+   ],
+   "log_odds": 0.6523,
+   "probability": 0.6575,
+   "next_action": "interviews with three buyer roles"
+  }
+ ]
+}

@@ -1,0 +1,524 @@
+{
+ "date": "2026-12-15T13:58:20.165Z",
+ "pages": [
+  {
+   "url": "https://www.1global.com/telco-as-a-service/docs/overview/securebydesign",
+   "title": "Secure by Design",
+   "headings": [
+    "Overview",
+    "Secure by Design",
+    "Products",
+    "Use Cases",
+    "Company",
+    "All Legal",
+    "Learn more with AI",
+    "Social media"
+   ],
+   "endpoints": [],
+   "events": [],
+   "words": 220
+  },
+  {
+   "url": "https://www.1global.com/telco-as-a-service/docs/platform/authentication",
+   "title": "Authentication",
+   "headings": [
+    "Platform",
+    "Authentication",
+    "Obtaining and using an access token​",
+    "Example using Postman​",
+    "Example using cURL​",
+    "Refreshing the access token with a refresh token​",
+    "Example using cURL​",
+    "Products",
+    "Use Cases",
+    "Company",
+    "All Legal",
+    "Learn more with AI",
+    "Social media"
+   ],
+   "endpoints": [],
+   "events": [
+    "ACCESS_TOKEN"
+   ],
+   "words": 366
+  },
+  {
+   "url": "https://www.1global.com/telco-as-a-service/docs/platform/environments",
+   "title": "Environments",
+   "headings": [
+    "Platform",
+    "Environments",
+    "Production​",
+    "Pre-Production​",
+    "Products",
+    "Use Cases",
+    "Company",
+    "All Legal",
+    "Learn more with AI",
+    "Social media"
+   ],
+   "endpoints": [],
+   "events": [],
+   "words": 295
+  },
+  {
+   "url": "https://www.1global.com/telco-as-a-service/docs/platform/capping",
+   "title": "Resource Capping",
+   "headings": [
+    "Platform",
+    "Resource Capping",
+    "Production​",
+    "Pre-Production​",
+    "Products",
+    "Use Cases",
+    "Company",
+    "All Legal",
+    "Learn more with AI",
+    "Social media"
+   ],
+   "endpoints": [],
+   "events": [],
+   "words": 201
+  },
+  {
+   "url": "https://www.1global.com/telco-as-a-service/docs/platform/formats",
+   "title": "Conventions",
+   "headings": [
+    "Platform",
+    "Conventions",
+    "Headers​",
+    "Metadata​",
+    "Dates​",
+    "Errors​",
+    "Products",
+    "Use Cases",
+    "Company",
+    "All Legal",
+    "Learn more with AI",
+    "Social media"
+   ],
+   "endpoints": [],
+   "events": [
+    "ERROR_TYPE",
+    "INVALID_HTTP_MESSAGE",
+    "INVALID_REQUEST_PARAMS",
+    "UNAUTHORISED",
+    "ACCESS_DENIED",
+    "UNACCEPTABLE",
+    "REQUESTS",
+    "INTERNAL_ERROR"
+   ],
+   "words": 443
+  },
+  {
+   "url": "https://www.1global.com/telco-as-a-service/docs/overview/getstarted",
+   "title": "Getting Started",
+   "headings": [
+    "Overview",
+    "Getting Started",
+    "Get Your Credentials​",
+    "First steps...​",
+    "Get your first eSIM​",
+    "Products",
+    "Use Cases",
+    "Company",
+    "All Legal",
+    "Learn more with AI",
+    "Social media"
+   ],
+   "endpoints": [],
+   "events": [],
+   "words": 222
+  },
+  {
+   "url": "https://www.1global.com/telco-as-a-service/docs/overview/terminology",
+   "title": "Terminology",
+   "headings": [
+    "Overview",
+    "Terminology",
+    "Embedded SIMs (eSIM)​",
+    "Physical SIMs (pSIM)​",
+    "Products​",
+    "Subscriptions​",
+    "Orders​",
+    "Products",
+    "Use Cases",
+    "Company",
+    "All Legal",
+    "Learn more with AI",
+    "Social media"
+   ],
+   "endpoints": [],
+   "events": [],
+   "words": 417
+  },
+  {
+   "url": "https://www.1global.com/telco-as-a-service/docs/overview/connectarchitecture",
+   "title": "High-Level Architecture",
+   "headings": [
+    "Overview",
+    "High-Level Architecture",
+    "Products",
+    "Use Cases",
+    "Company",
+    "All Legal",
+    "Learn more with AI",
+    "Social media"
+   ],
+   "endpoints": [],
+   "events": [],
+   "words": 149
+  },
+  {
+   "url": "https://www.1global.com/telco-as-a-service/docs",
+   "title": "Documents",
+   "headings": [
+    "1. Overview",
+    "2. Platform",
+    "3. Recipes",
+    "Products",
+    "Use Cases",
+    "Company",
+    "All Legal",
+    "Learn more with AI",
+    "Social media"
+   ],
+   "endpoints": [],
+   "events": [],
+   "words": 279
+  },
+  {
+   "url": "https://www.1global.com/telco-as-a-service/docs/overview/whatisconnect",
+   "title": "What is connect",
+   "headings": [
+    "Overview",
+    "What is Connect?",
+    "Use-cases​",
+    "Data plans​",
+    "Products",
+    "Use Cases",
+    "Company",
+    "All Legal",
+    "Learn more with AI",
+    "Social media"
+   ],
+   "endpoints": [],
+   "events": [],
+   "words": 328
+  },
+  {
+   "url": "https://www.1global.com/telco-as-a-service/docs/recipes/product-catalogue",
+   "title": "Product Catalogue",
+   "headings": [
+    "Recipes",
+    "Product Catalogue",
+    "Example Request​",
+    "Example Response​",
+    "Products",
+    "Use Cases",
+    "Company",
+    "All Legal",
+    "Learn more with AI",
+    "Social media"
+   ],
+   "endpoints": [],
+   "events": [
+    "ACCESS_TOKEN",
+    "GLOBAL",
+    "BASE_URL"
+   ],
+   "words": 278
+  },
+  {
+   "url": "https://www.1global.com/telco-as-a-service/docs/recipes/top-up-an-esim-profile",
+   "title": "Top up an eSIM profile",
+   "headings": [
+    "Recipes",
+    "Top up an eSIM profile",
+    "1. Placing the Order​",
+    "Example Request​",
+    "Example Response​",
+    "2. Checking the Order status​",
+    "Example Request​",
+    "Example Response​",
+    "3. Installing the eSIM​",
+    "Products",
+    "Use Cases",
+    "Company",
+    "All Legal",
+    "Learn more with AI",
+    "Social media"
+   ],
+   "endpoints": [],
+   "events": [
+    "ACCESS_TOKEN",
+    "TOPUP",
+    "ACCEPTED",
+    "BASE_URL",
+    "COMPLETED"
+   ],
+   "words": 520
+  },
+  {
+   "url": "https://www.1global.com/telco-as-a-service/docs/recipes/top-up-a-psim",
+   "title": "Top up a pSIM",
+   "headings": [
+    "Recipes",
+    "Top up a pSIM",
+    "1. Placing the Order​",
+    "2. Checking the Order status​",
+    "Products",
+    "Use Cases",
+    "Company",
+    "All Legal",
+    "Learn more with AI",
+    "Social media"
+   ],
+   "endpoints": [],
+   "events": [
+    "ACCESS_TOKEN",
+    "TOPUP",
+    "ACCEPTED",
+    "BASE_URL",
+    "COMPLETED"
+   ],
+   "words": 456
+  },
+  {
+   "url": "https://www.1global.com/telco-as-a-service/docs/recipes/esim-profile-lifecycle",
+   "title": "eSIM Profile Lifecycle",
+   "headings": [
+    "Recipes",
+    "eSIM Profile Lifecycle",
+    "Example Request​",
+    "Example Response​",
+    "Example Response (Unavailable)​",
+    "Products",
+    "Use Cases",
+    "Company",
+    "All Legal",
+    "Learn more with AI",
+    "Social media"
+   ],
+   "endpoints": [],
+   "events": [
+    "ICCID",
+    "ACCESS_TOKEN",
+    "ZYXZZ",
+    "BASE_URL",
+    "ZYXFC",
+    "ZLXZZ",
+    "ZYXZM"
+   ],
+   "words": 295
+  },
+  {
+   "url": "https://www.1global.com/telco-as-a-service/docs/recipes/subscription-lifecycle",
+   "title": "Subscription Lifecycle",
+   "headings": [
+    "Recipes",
+    "Subscription Lifecycle",
+    "Example Request​",
+    "Example Response​",
+    "Products",
+    "Use Cases",
+    "Company",
+    "All Legal",
+    "Learn more with AI",
+    "Social media"
+   ],
+   "endpoints": [],
+   "events": [
+    "PENDING",
+    "PENDING_USAGE",
+    "ACTIVE",
+    "DEPLETED",
+    "EXPIRED",
+    "ACCESS_TOKEN",
+    "BASE_URL"
+   ],
+   "words": 274
+  },
+  {
+   "url": "https://www.1global.com/telco-as-a-service/docs/recipes/order-lifecycle",
+   "title": "Order Lifecycle",
+   "headings": [
+    "Recipes",
+    "Order Lifecycle",
+    "Products",
+    "Use Cases",
+    "Company",
+    "All Legal",
+    "Learn more with AI",
+    "Social media"
+   ],
+   "endpoints": [],
+   "events": [
+    "ACCEPTED",
+    "FULFILLING",
+    "COMPLETED",
+    "FAILED",
+    "ACCESS_TOKEN",
+    "BASE_URL",
+    "FDSAA"
+   ],
+   "words": 227
+  },
+  {
+   "url": "https://www.1global.com/telco-as-a-service/docs/recipes/check-usage",
+   "title": "Check Usage",
+   "headings": [
+    "Recipes",
+    "Check Usage",
+    "Example Request​",
+    "Example Response​",
+    "Products",
+    "Use Cases",
+    "Company",
+    "All Legal",
+    "Learn more with AI",
+    "Social media"
+   ],
+   "endpoints": [],
+   "events": [
+    "ACCESS_TOKEN",
+    "ACTIVE"
+   ],
+   "words": 238
+  },
+  {
+   "url": "https://www.1global.com/telco-as-a-service/docs/recipes/activating-a-new-psim",
+   "title": "Activating a new pSIM",
+   "headings": [
+    "Recipes",
+    "Activating a new pSIM",
+    "1. Placing the Order​",
+    "2. Checking the Order status​",
+    "Products",
+    "Use Cases",
+    "Company",
+    "All Legal",
+    "Learn more with AI",
+    "Social media"
+   ],
+   "endpoints": [],
+   "events": [
+    "ACCESS_TOKEN",
+    "ACTIVATION",
+    "ACCEPTED",
+    "BASE_URL",
+    "COMPLETED"
+   ],
+   "words": 459
+  },
+  {
+   "url": "https://www.1global.com/telco-as-a-service/docs/recipes/subscriptions-reports",
+   "title": "Subscriptions Reports",
+   "headings": [
+    "Recipes",
+    "Subscriptions Reports",
+    "Available Filters​",
+    "Example Request​",
+    "Example Response​",
+    "Products",
+    "Use Cases",
+    "Company",
+    "All Legal",
+    "Learn more with AI",
+    "Social media"
+   ],
+   "endpoints": [],
+   "events": [
+    "ACCESS_TOKEN",
+    "ACTIVE"
+   ],
+   "words": 269
+  },
+  {
+   "url": "https://www.1global.com/telco-as-a-service/docs/recipes/notifications",
+   "title": "Notifications",
+   "headings": [
+    "Recipes",
+    "Notifications",
+    "Available Notifications​",
+    "Usage Threshold Payload Example​",
+    "Subscription End Payload Example​",
+    "Download Progress Payload Example​",
+    "Products",
+    "Use Cases",
+    "Company",
+    "All Legal",
+    "Learn more with AI",
+    "Social media"
+   ],
+   "endpoints": [],
+   "events": [
+    "SUBSCRITPION_END",
+    "USAGE_THRESHOLD",
+    "DOWNLOAD_PROGRESS",
+    "SUBSCRIPTION_END",
+    "BPP_INSTALLATION",
+    "SUCCESS",
+    "ACCESS_TOKEN",
+    "DELETE"
+   ],
+   "words": 441
+  },
+  {
+   "url": "https://www.1global.com/telco-as-a-service/docs/recipes/cancelling-an-order",
+   "title": "Cancelling an Order",
+   "headings": [
+    "Recipes",
+    "Cancelling an Order",
+    "Example Request​",
+    "Example Response​",
+    "Products",
+    "Use Cases",
+    "Company",
+    "All Legal",
+    "Learn more with AI",
+    "Social media"
+   ],
+   "endpoints": [],
+   "events": [
+    "DELETE",
+    "ACCESS_TOKEN"
+   ],
+   "words": 250
+  },
+  {
+   "url": "https://www.1global.com/telco-as-a-service/docs/recipes/getting-a-new-esim",
+   "title": "Getting a new eSIM",
+   "headings": [
+    "Recipes",
+    "Getting a new eSIM",
+    "1. Placing the Order​",
+    "Example Response​",
+    "2. Checking the Order status​",
+    "3. Installing the eSIM​",
+    "QRCode​",
+    "QRCode Image​",
+    "Build it yourself​",
+    "Push Install (iOS only)​",
+    "Products",
+    "Use Cases",
+    "Company",
+    "All Legal",
+    "Learn more with AI",
+    "Social media"
+   ],
+   "endpoints": [],
+   "events": [
+    "ACCESS_TOKEN",
+    "ACTIVATION",
+    "ACCEPTED",
+    "BASE_URL",
+    "COMPLETED",
+    "FDSAA",
+    "SMDP_URL",
+    "MATCHINGID"
+   ],
+   "words": 751
+  }
+ ]
+}

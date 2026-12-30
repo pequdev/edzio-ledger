@@ -1,0 +1,92 @@
+{
+ "study": "s3",
+ "generated_at": "2026-12-02T10:38:59+00:00",
+ "items": [
+  {
+   "subject": "s3",
+   "background": [
+    "Every experience count describes the same thing: S3's work in medical devices and digital health.",
+    "A page states its count as of the date it was seen (Wayback snapshot or this capture).",
+    "An exact count (“20 years”) is read as ± 1 year; “over n” as a lower bound."
+   ],
+   "feasible": false,
+   "conflicts": [
+    {
+     "ids": [
+      "P2022",
+      "P2026"
+     ],
+     "constraints": [
+      {
+       "id": "P2022",
+       "kind": "bound",
+       "var": "S",
+       "lo": 2001.0,
+       "hi": 2003.0,
+       "note": "Platform page, Wayback 2022: “20 years”"
+      },
+      {
+       "id": "P2026",
+       "kind": "bound",
+       "var": "S",
+       "lo": 2005.0,
+       "hi": 2007.0,
+       "note": "Platform page, 2026: “20 years” (unchanged since 2022)"
+      }
+     ]
+    }
+   ],
+   "precision_gaps": [
+    {
+     "var": "S",
+     "ids": [
+      "P2022",
+      "M2026"
+     ],
+     "a": [
+      2001.0,
+      2003.0
+     ],
+     "b": [
+      null,
+      2006
+     ]
+    },
+    {
+     "var": "S",
+     "ids": [
+      "P2026",
+      "M2026"
+     ],
+     "a": [
+      2005.0,
+      2007.0
+     ],
+     "b": [
+      null,
+      2006
+     ]
+    },
+    {
+     "var": "staff@2026",
+     "ids": [
+      "J2026",
+      "A2026"
+     ],
+     "a": [
+      250,
+      null
+     ],
+     "b": [
+      300,
+      null
+     ]
+    }
+   ],
+   "minimality_verified": true,
+   "searched_up_to": 4,
+   "note": "",
+   "scope": "A consistency report lists statements that cannot all be true under W. It is not evidence of dishonesty (ACHERON § 10.8)."
+  }
+ ]
+}

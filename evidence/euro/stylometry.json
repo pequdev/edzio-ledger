@@ -1,0 +1,393 @@
+{
+ "study": "euro",
+ "generated_at": "2026-12-01",
+ "features": {
+  "address": "\\b(ty|ciebie|cię|ci|tobie|twój|twoja|twoje|twoich|twoim|sobie|wasz\\w*|państw\\w*)\\b",
+  "imperative": "\\b(kup|kupuj|sprawdź|zamów|odbierz|zyskaj|wybierz|dołącz|odkryj|zobacz|pobierz|skorzystaj|oszczędzaj|zapisz|weź|poznaj|przejdź|znajdź|porównaj|zarejestruj)\\b",
+  "promo": "\\b(promocj\\w*|rabat\\w*|taniej|tanio|gratis|okazj\\w*|wyprzedaż\\w*|obniżk\\w*|black friday|kod\\w*|cashback|super ?cen\\w*|hit\\w*|rata?\\w* 0)\\b|-\\s?\\d{1,2}\\s?%",
+  "reassure": "\\b(dostaw\\w*|darmow\\w*|zwrot\\w*|gwarancj\\w*|bezpieczn\\w*|montaż\\w*|wniesieni\\w*|instalacj\\w*|serwis\\w*|ochron\\w*|pewn\\w*|spokoj\\w*|bez obaw)\\b",
+  "technical": "\\b\\d+([,.]\\d+)?\\s?(kg|cm|mm|gb|tb|hz|w|kw|kwh|db|obr/min|cali|mpx|mah|ghz)\\b|\\b(inverter|inwerter\\w*|procesor\\w*|ram|ssd|oled|qled|4k|8k|wi-?fi|bluetooth)\\b",
+  "emotion": "\\b(wyjątkow\\w*|niesamowit\\w*|najlepsz\\w*|idealn\\w*|perfekcyjn\\w*|wymarzon\\w*|ulubion\\w*|kocha\\w*|radość|magi\\w*|świąteczn\\w*|prezent\\w*|inspir\\w*)\\b",
+  "superlative": "\\bnaj\\w{3,}",
+  "community": "\\b(opini\\w*|recenzj\\w*|ocen\\w*|klienci|klientów|polecan\\w*|bestseller\\w*)\\b"
+ },
+ "note": "Home and one category page per shop (washing machines; laptops for x-kom and Komputronik). Euro and OleOle! read in Chrome; Media Expert, x-kom, Neonet from server HTML; the rest rendered headless. Profiles describe copy, never people; Black Friday week inflates promotion everywhere.",
+ "items": [
+  {
+   "site": "euro",
+   "pages": [
+    "home",
+    "category"
+   ],
+   "words": 6246,
+   "rates": {
+    "address": 7.84,
+    "imperative": 20.01,
+    "promo": 37.31,
+    "reassure": 16.01,
+    "technical": 22.41,
+    "emotion": 4.32,
+    "superlative": 13.13,
+    "community": 8.64,
+    "sentence_len": 4.95,
+    "word_len": 5.16,
+    "exclaim": 18.89,
+    "caps": 152.09
+   },
+   "z": {
+    "address": 0.49,
+    "imperative": 1.5,
+    "promo": 1.27,
+    "reassure": -0.16,
+    "technical": -0.6,
+    "emotion": -0.27,
+    "superlative": 0.14,
+    "community": 0.88,
+    "sentence_len": 0.01,
+    "word_len": -0.71,
+    "exclaim": 2.18,
+    "caps": 2.49
+   },
+   "voice": {
+    "archetype": "promotional",
+    "pl": "głośna promocja: rabaty, wykrzyknienia i wersaliki — rozmowa: zwroty do klienta i tryb rozkazujący",
+    "en": "loud promotion: discounts, exclamations and capitals; conversation: direct address and imperatives"
+   },
+   "provenance": {
+    "origin": "extracted",
+    "source": "chrome",
+    "captured_at": "2026-12-01T08:10:04+00:00",
+    "tool": "research/stylometry.py; euro/05_stylometry.py"
+   }
+  },
+  {
+   "site": "komputronik",
+   "pages": [
+    "home",
+    "category"
+   ],
+   "words": 12104,
+   "rates": {
+    "address": 0.99,
+    "imperative": 12.23,
+    "promo": 10.99,
+    "reassure": 6.53,
+    "technical": 48.49,
+    "emotion": 2.64,
+    "superlative": 4.38,
+    "community": 3.22,
+    "sentence_len": 4.58,
+    "word_len": 6.01,
+    "exclaim": 4.71,
+    "caps": 55.6
+   },
+   "z": {
+    "address": -1.33,
+    "imperative": 0.01,
+    "promo": -0.89,
+    "reassure": -1.47,
+    "technical": 1.07,
+    "emotion": -0.7,
+    "superlative": -0.96,
+    "community": -0.85,
+    "sentence_len": -1.01,
+    "word_len": 1.02,
+    "exclaim": -0.14,
+    "caps": -0.12
+   },
+   "voice": {
+    "archetype": "technical",
+    "pl": "specyfikacja: liczby, jednostki, parametry",
+    "en": "specification: numbers, units, parameters"
+   },
+   "provenance": {
+    "origin": "extracted",
+    "source": "headless (rendered)",
+    "captured_at": "2026-12-01T08:10:04+00:00",
+    "tool": "research/stylometry.py; euro/05_stylometry.py"
+   }
+  },
+  {
+   "site": "mediaexpert",
+   "pages": [
+    "home",
+    "category"
+   ],
+   "words": 7014,
+   "rates": {
+    "address": 1.42,
+    "imperative": 6.42,
+    "promo": 33.5,
+    "reassure": 26.37,
+    "technical": 12.69,
+    "emotion": 6.56,
+    "superlative": 8.98,
+    "community": 2.14,
+    "sentence_len": 4.76,
+    "word_len": 5.7,
+    "exclaim": 1.28,
+    "caps": 38.78
+   },
+   "z": {
+    "address": -1.21,
+    "imperative": -1.1,
+    "promo": 0.96,
+    "reassure": 1.28,
+    "technical": -1.22,
+    "emotion": 0.29,
+    "superlative": -0.38,
+    "community": -1.19,
+    "sentence_len": -0.51,
+    "word_len": 0.39,
+    "exclaim": -0.7,
+    "caps": -0.58
+   },
+   "voice": {
+    "archetype": "reassuring",
+    "pl": "uspokajanie: dostawa, zwroty, montaż, gwarancja — głośna promocja: rabaty, wykrzyknienia i wersaliki",
+    "en": "reassurance: delivery, returns, installation, warranty; loud promotion: discounts, exclamations and capitals"
+   },
+   "provenance": {
+    "origin": "extracted",
+    "source": "http (server HTML)",
+    "captured_at": "2026-12-01T08:10:04+00:00",
+    "tool": "research/stylometry.py; euro/05_stylometry.py"
+   }
+  },
+  {
+   "site": "mediamarkt",
+   "pages": [
+    "home",
+    "category"
+   ],
+   "words": 9285,
+   "rates": {
+    "address": 3.23,
+    "imperative": 11.74,
+    "promo": 13.14,
+    "reassure": 10.23,
+    "technical": 14.32,
+    "emotion": 14.97,
+    "superlative": 3.88,
+    "community": 4.31,
+    "sentence_len": 4.67,
+    "word_len": 6.11,
+    "exclaim": 5.38,
+    "caps": 30.8
+   },
+   "z": {
+    "address": -0.73,
+    "imperative": -0.08,
+    "promo": -0.72,
+    "reassure": -0.96,
+    "technical": -1.12,
+    "emotion": 2.4,
+    "superlative": -1.02,
+    "community": -0.5,
+    "sentence_len": -0.76,
+    "word_len": 1.23,
+    "exclaim": -0.03,
+    "caps": -0.8
+   },
+   "voice": {
+    "archetype": "aspirational",
+    "pl": "aspiracja: emocje i superlatywy",
+    "en": "aspiration: emotion and superlatives"
+   },
+   "provenance": {
+    "origin": "extracted",
+    "source": "headless (rendered)",
+    "captured_at": "2026-12-01T08:10:04+00:00",
+    "tool": "research/stylometry.py; euro/05_stylometry.py"
+   }
+  },
+  {
+   "site": "morele",
+   "pages": [
+    "home",
+    "category"
+   ],
+   "words": 10793,
+   "rates": {
+    "address": 5.47,
+    "imperative": 3.05,
+    "promo": 3.8,
+    "reassure": 10.01,
+    "technical": 36.97,
+    "emotion": 1.76,
+    "superlative": 3.61,
+    "community": 11.67,
+    "sentence_len": 4.64,
+    "word_len": 6.08,
+    "exclaim": 2.5,
+    "caps": 33.63
+   },
+   "z": {
+    "address": -0.14,
+    "imperative": -1.75,
+    "promo": -1.49,
+    "reassure": -0.99,
+    "technical": 0.33,
+    "emotion": -0.92,
+    "superlative": -1.06,
+    "community": 1.85,
+    "sentence_len": -0.85,
+    "word_len": 1.17,
+    "exclaim": -0.5,
+    "caps": -0.72
+   },
+   "voice": {
+    "archetype": "social-proof",
+    "pl": "dowód społeczny: opinie i oceny",
+    "en": "social proof: reviews and ratings"
+   },
+   "provenance": {
+    "origin": "extracted",
+    "source": "headless (rendered)",
+    "captured_at": "2026-12-01T08:10:04+00:00",
+    "tool": "research/stylometry.py; euro/05_stylometry.py"
+   }
+  },
+  {
+   "site": "neonet",
+   "pages": [
+    "home",
+    "category"
+   ],
+   "words": 6331,
+   "rates": {
+    "address": 12.48,
+    "imperative": 12.47,
+    "promo": 36.33,
+    "reassure": 25.59,
+    "technical": 25.75,
+    "emotion": 3.63,
+    "superlative": 24.95,
+    "community": 4.74,
+    "sentence_len": 5.71,
+    "word_len": 5.15,
+    "exclaim": 0.32,
+    "caps": 42.02
+   },
+   "z": {
+    "address": 1.72,
+    "imperative": 0.06,
+    "promo": 1.19,
+    "reassure": 1.17,
+    "technical": -0.39,
+    "emotion": -0.45,
+    "superlative": 1.62,
+    "community": -0.36,
+    "sentence_len": 2.12,
+    "word_len": -0.73,
+    "exclaim": -0.86,
+    "caps": -0.49
+   },
+   "voice": {
+    "archetype": "conversational",
+    "pl": "rozmowa: zwroty do klienta i tryb rozkazujący — aspiracja: emocje i superlatywy",
+    "en": "conversation: direct address and imperatives; aspiration: emotion and superlatives"
+   },
+   "provenance": {
+    "origin": "extracted",
+    "source": "http (server HTML)",
+    "captured_at": "2026-12-01T08:10:04+00:00",
+    "tool": "research/stylometry.py; euro/05_stylometry.py"
+   }
+  },
+  {
+   "site": "oleole",
+   "pages": [
+    "home",
+    "category"
+   ],
+   "words": 5445,
+   "rates": {
+    "address": 6.79,
+    "imperative": 18.37,
+    "promo": 13.96,
+    "reassure": 23.88,
+    "technical": 32.87,
+    "emotion": 2.76,
+    "superlative": 13.96,
+    "community": 8.63,
+    "sentence_len": 5.29,
+    "word_len": 5.03,
+    "exclaim": 11.39,
+    "caps": 67.59
+   },
+   "z": {
+    "address": 0.21,
+    "imperative": 1.19,
+    "promo": -0.65,
+    "reassure": 0.93,
+    "technical": 0.07,
+    "emotion": -0.67,
+    "superlative": 0.24,
+    "community": 0.88,
+    "sentence_len": 0.96,
+    "word_len": -0.97,
+    "exclaim": 0.95,
+    "caps": 0.2
+   },
+   "voice": {
+    "archetype": "conversational",
+    "pl": "rozmowa: zwroty do klienta i tryb rozkazujący — głośna promocja: rabaty, wykrzyknienia i wersaliki",
+    "en": "conversation: direct address and imperatives; loud promotion: discounts, exclamations and capitals"
+   },
+   "provenance": {
+    "origin": "extracted",
+    "source": "chrome",
+    "captured_at": "2026-12-01T08:10:04+00:00",
+    "tool": "research/stylometry.py; euro/05_stylometry.py"
+   }
+  },
+  {
+   "site": "xkom",
+   "pages": [
+    "home",
+    "category"
+   ],
+   "words": 7070,
+   "rates": {
+    "address": 9.76,
+    "imperative": 13.15,
+    "promo": 25.74,
+    "reassure": 18.67,
+    "technical": 60.96,
+    "emotion": 6.65,
+    "superlative": 23.48,
+    "community": 3.68,
+    "sentence_len": 4.96,
+    "word_len": 4.82,
+    "exclaim": 0.0,
+    "caps": 61.1
+   },
+   "z": {
+    "address": 1.0,
+    "imperative": 0.19,
+    "promo": 0.32,
+    "reassure": 0.21,
+    "technical": 1.87,
+    "emotion": 0.31,
+    "superlative": 1.43,
+    "community": -0.7,
+    "sentence_len": 0.04,
+    "word_len": -1.4,
+    "exclaim": -0.91,
+    "caps": 0.02
+   },
+   "voice": {
+    "archetype": "technical",
+    "pl": "specyfikacja: liczby, jednostki, parametry — aspiracja: emocje i superlatywy",
+    "en": "specification: numbers, units, parameters; aspiration: emotion and superlatives"
+   },
+   "provenance": {
+    "origin": "extracted",
+    "source": "http (server HTML)",
+    "captured_at": "2026-12-01T08:10:04+00:00",
+    "tool": "research/stylometry.py; euro/05_stylometry.py"
+   }
+  }
+ ]
+}

@@ -1,0 +1,2114 @@
+{
+ "study": "zalando",
+ "generated_at": "2026-12-04T12:00:00Z",
+ "items": [
+  {
+   "id": "Z01",
+   "subject": "zeos",
+   "predicate": "markets",
+   "value": 23,
+   "unit": "markets",
+   "comparator": "=",
+   "claim_type": "scale",
+   "quote": "offering more than 160 localized delivery and return options across 23 European markets",
+   "source": {
+    "url": "https://corporate.zalando.com/en/technology/productizing-zalandos-capabilities-introducing-zeos",
+    "family": "corp-2023-zeos",
+    "domain": "site"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2023-10-16T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://corporate.zalando.com/en/technology/productizing-zalandos-capabilities-introducing-zeos"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "Z02",
+   "subject": "zeos",
+   "predicate": "warehouses",
+   "value": 12,
+   "unit": "warehouses",
+   "comparator": "=",
+   "claim_type": "scale",
+   "quote": "Zalando’s network of 12 warehouses",
+   "source": {
+    "url": "https://corporate.zalando.com/en/technology/productizing-zalandos-capabilities-introducing-zeos",
+    "family": "corp-2023-zeos",
+    "domain": "site"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2023-10-16T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://corporate.zalando.com/en/technology/productizing-zalandos-capabilities-introducing-zeos"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "Z03",
+   "subject": "zeos",
+   "predicate": "carriers",
+   "value": 40,
+   "unit": "carriers",
+   "comparator": ">=",
+   "claim_type": "scale",
+   "quote": "a pool of over 40 carriers",
+   "source": {
+    "url": "https://corporate.zalando.com/en/technology/productizing-zalandos-capabilities-introducing-zeos",
+    "family": "corp-2023-zeos",
+    "domain": "site"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2023-10-16T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://corporate.zalando.com/en/technology/productizing-zalandos-capabilities-introducing-zeos"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "Z04",
+   "subject": "zalando-logistics-solutions",
+   "predicate": "partners",
+   "value": 1000,
+   "unit": "partners",
+   "comparator": ">=",
+   "claim_type": "scale",
+   "quote": "over 1,000 partners are already using the Logistics Solutions",
+   "source": {
+    "url": "https://corporate.zalando.com/en/technology/productizing-zalandos-capabilities-introducing-zeos",
+    "family": "corp-2023-zeos",
+    "domain": "site"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2023-10-16T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://corporate.zalando.com/en/technology/productizing-zalandos-capabilities-introducing-zeos"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "Z05",
+   "subject": "zalando-logistics-solutions",
+   "predicate": "partner_items_since_2017",
+   "value": 380000000,
+   "unit": "items",
+   "comparator": "~",
+   "claim_type": "scale",
+   "quote": "almost 380 million partner items since launching the services in 2017",
+   "source": {
+    "url": "https://corporate.zalando.com/en/technology/productizing-zalandos-capabilities-introducing-zeos",
+    "family": "corp-2023-zeos",
+    "domain": "site"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2023-10-16T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://corporate.zalando.com/en/technology/productizing-zalandos-capabilities-introducing-zeos"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "Z06",
+   "subject": "zeos",
+   "predicate": "staff",
+   "value": 350,
+   "unit": "people",
+   "comparator": "~",
+   "claim_type": "scale",
+   "quote": "Around 350 people work for ZEOS in Berlin and in Stockholm",
+   "source": {
+    "url": "https://zeos.eu/our-story",
+    "family": "zeos-site",
+    "domain": "site"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-03T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://zeos.eu/our-story"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "Z07",
+   "subject": "zeos",
+   "predicate": "markets",
+   "value": 24,
+   "unit": "markets",
+   "comparator": "=",
+   "claim_type": "scale",
+   "quote": "ZEOS now being available in 24 markets",
+   "source": {
+    "url": "https://corporate.zalando.com/en/technology/zalandos-strategy-action-evolution-our-b2b-growth-engine",
+    "family": "corp-2025-b2b",
+    "domain": "site"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2025-12-09T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://corporate.zalando.com/en/technology/zalandos-strategy-action-evolution-our-b2b-growth-engine"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "Z08",
+   "subject": "zeos",
+   "predicate": "sales_channels",
+   "value": 18,
+   "unit": "channels",
+   "comparator": "=",
+   "claim_type": "scale",
+   "quote": "serve a comprehensive 18 sales channels",
+   "source": {
+    "url": "https://corporate.zalando.com/en/technology/zalandos-strategy-action-evolution-our-b2b-growth-engine",
+    "family": "corp-2025-b2b",
+    "domain": "site"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2025-12-09T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://corporate.zalando.com/en/technology/zalandos-strategy-action-evolution-our-b2b-growth-engine"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "Z09",
+   "subject": "zeos-fulfilment",
+   "predicate": "live_merchants",
+   "value": 60,
+   "unit": "merchants",
+   "comparator": ">=",
+   "claim_type": "scale",
+   "quote": "We have grown our live merchant base to over 60",
+   "source": {
+    "url": "https://corporate.zalando.com/en/technology/zalandos-strategy-action-evolution-our-b2b-growth-engine",
+    "family": "corp-2025-b2b",
+    "domain": "site"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2025-12-09T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://corporate.zalando.com/en/technology/zalandos-strategy-action-evolution-our-b2b-growth-engine"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "Z10",
+   "subject": "zeos",
+   "predicate": "markets",
+   "value": 27,
+   "unit": "markets",
+   "comparator": "=",
+   "claim_type": "scale",
+   "quote": "multichannel operations seamlessly across 27 markets, 28+ marketplaces",
+   "source": {
+    "url": "https://zeos.eu/",
+    "family": "zeos-site",
+    "domain": "site"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-03T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://zeos.eu/"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "Z11",
+   "subject": "zeos",
+   "predicate": "marketplaces",
+   "value": 28,
+   "unit": "marketplaces",
+   "comparator": ">=",
+   "claim_type": "scale",
+   "quote": "28+ marketplaces",
+   "source": {
+    "url": "https://zeos.eu/",
+    "family": "zeos-site",
+    "domain": "site"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-03T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://zeos.eu/"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "Z12",
+   "subject": "zeos",
+   "predicate": "markets",
+   "value": 28,
+   "unit": "markets",
+   "comparator": "=",
+   "claim_type": "scale",
+   "quote": "ZEOS connects you to millions of fashion & lifestyle lovers across 28 European markets",
+   "source": {
+    "url": "https://zeos.eu/fulfilment",
+    "family": "zeos-site",
+    "domain": "site"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-03T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://zeos.eu/fulfilment"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "Z13",
+   "subject": "zeos",
+   "predicate": "marketplaces",
+   "value": 30,
+   "unit": "marketplaces",
+   "comparator": ">=",
+   "claim_type": "scale",
+   "quote": "Scale across 30+ marketplaces",
+   "source": {
+    "url": "https://zeos.eu/fulfilment",
+    "family": "zeos-site",
+    "domain": "site"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-03T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://zeos.eu/fulfilment"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "Z14",
+   "subject": "zeos-fulfilment-for-zalando",
+   "predicate": "markets",
+   "value": 27,
+   "unit": "markets",
+   "comparator": "=",
+   "claim_type": "scale",
+   "quote": "Reach 27 European markets - including Switzerland and soon Norway",
+   "source": {
+    "url": "https://zeos.eu/fulfilment-for-zalando",
+    "family": "zeos-site",
+    "domain": "site"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-03T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://zeos.eu/fulfilment-for-zalando"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "Z15",
+   "subject": "zalando",
+   "predicate": "markets",
+   "value": 29,
+   "unit": "markets",
+   "comparator": "=",
+   "claim_type": "scale",
+   "quote": "Reach 29 Zalando markets with one simple setup",
+   "source": {
+    "url": "https://zeos.eu/fulfilment-for-zalando",
+    "family": "zeos-site",
+    "domain": "site"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-03T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://zeos.eu/fulfilment-for-zalando"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "Z16",
+   "subject": "zeos",
+   "predicate": "fulfilment_centres",
+   "value": 14,
+   "unit": "centres",
+   "comparator": "=",
+   "claim_type": "scale",
+   "quote": "14 fulfilment centres",
+   "source": {
+    "url": "https://zeos.eu/our-story",
+    "family": "zeos-site",
+    "domain": "site"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-03T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://zeos.eu/our-story"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "Z17",
+   "subject": "zeos",
+   "predicate": "return_centres",
+   "value": 20,
+   "unit": "centres",
+   "comparator": "=",
+   "claim_type": "scale",
+   "quote": "20 return centers",
+   "source": {
+    "url": "https://zeos.eu/our-story",
+    "family": "zeos-site",
+    "domain": "site"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-03T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://zeos.eu/our-story"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "Z18",
+   "subject": "zeos",
+   "predicate": "return_centres",
+   "value": 20,
+   "unit": "centres",
+   "comparator": "~",
+   "claim_type": "scale",
+   "quote": "~20 return and refurbishment centres across Europe",
+   "source": {
+    "url": "https://zeos.eu/fulfilment",
+    "family": "zeos-site",
+    "domain": "site"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-03T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://zeos.eu/fulfilment"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "Z19",
+   "subject": "zeos",
+   "predicate": "carriers",
+   "value": 40,
+   "unit": "carriers",
+   "comparator": "~",
+   "claim_type": "scale",
+   "quote": "~40 last-mile carriers",
+   "source": {
+    "url": "https://zeos.eu/ecosystem",
+    "family": "zeos-site",
+    "domain": "site"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-03T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://zeos.eu/ecosystem"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "Z20",
+   "subject": "zeos-returns",
+   "predicate": "markets",
+   "value": 14,
+   "unit": "markets",
+   "comparator": "=",
+   "claim_type": "scale",
+   "quote": "ZEOS Returns works across 14 European markets",
+   "source": {
+    "url": "https://zeos.eu/returns",
+    "family": "zeos-site",
+    "domain": "site"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-03T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://zeos.eu/returns"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "Z21",
+   "subject": "zeos-returns",
+   "predicate": "reimbursement_median_days",
+   "value": 5,
+   "unit": "days",
+   "comparator": "=",
+   "claim_type": "scale",
+   "quote": "5 days median",
+   "source": {
+    "url": "https://zeos.eu/returns",
+    "family": "zeos-site",
+    "domain": "site"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-03T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://zeos.eu/returns"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "Z22",
+   "subject": "zeos-fulfilment-for-zalando",
+   "predicate": "logistics_cost_cut",
+   "value": 20,
+   "unit": "%",
+   "comparator": "<=",
+   "claim_type": "scale",
+   "quote": "Cut logistics costs by up to 20% with one box solution",
+   "source": {
+    "url": "https://zeos.eu/fulfilment-for-zalando",
+    "family": "zeos-site",
+    "domain": "site"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-03T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://zeos.eu/fulfilment-for-zalando"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "Z23",
+   "subject": "zeos-fulfilment-for-zalando",
+   "predicate": "consolidated_outbound_share",
+   "value": 40,
+   "unit": "%",
+   "comparator": "~",
+   "claim_type": "scale",
+   "quote": "Around 40% of outbound shipments are consolidated each year",
+   "source": {
+    "url": "https://zeos.eu/fulfilment-for-zalando",
+    "family": "zeos-site",
+    "domain": "site"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-03T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://zeos.eu/fulfilment-for-zalando"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "Z24",
+   "subject": "zeos",
+   "predicate": "eu_reach_16h_driving",
+   "value": 90,
+   "unit": "% of EU customers",
+   "comparator": "=",
+   "claim_type": "scale",
+   "quote": "reach 90% of EU customers in less than 16 hours of driving time",
+   "source": {
+    "url": "https://zeos.eu/fulfilment",
+    "family": "zeos-site",
+    "domain": "site"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-03T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://zeos.eu/fulfilment"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "Z25",
+   "subject": "zeos-content-services",
+   "predicate": "production_time",
+   "value": "6-8 weeks to four days",
+   "unit": null,
+   "comparator": "=",
+   "claim_type": "statement",
+   "quote": "AI cuts (e)PDP production from 6-8 weeks to just four days",
+   "source": {
+    "url": "https://zeos.eu/content-services",
+    "family": "zeos-site",
+    "domain": "site"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-03T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://zeos.eu/content-services"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "Z26",
+   "subject": "zeos-content-services",
+   "predicate": "ai_face_swap",
+   "value": true,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": "statement",
+   "quote": "AI Face Swap seamlessly replaces model faces while preserving all other original details",
+   "source": {
+    "url": "https://zeos.eu/content-services",
+    "family": "zeos-site",
+    "domain": "site"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-03T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://zeos.eu/content-services"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "Z27",
+   "subject": "zeos-replenishment-engine",
+   "predicate": "data_users",
+   "value": 60000000,
+   "unit": "users",
+   "comparator": ">=",
+   "claim_type": "scale",
+   "quote": "live data from over 60M+ users across the Zalando marketplace",
+   "source": {
+    "url": "https://zeos.eu/replenishment-engine",
+    "family": "zeos-site",
+    "domain": "site"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-03T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://zeos.eu/replenishment-engine"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "Z28",
+   "subject": "zeos-one",
+   "predicate": "functions",
+   "value": "articles, stock, orders, fulfilment and returns",
+   "unit": null,
+   "comparator": "=",
+   "claim_type": "statement",
+   "quote": "ZEOS One lets you handle articles, stock, orders, fulfilment and returns all in one place",
+   "source": {
+    "url": "https://zeos.eu/zeos-one",
+    "family": "zeos-site",
+    "domain": "site"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-03T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://zeos.eu/zeos-one"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "Z29",
+   "subject": "zeos-one",
+   "predicate": "developer_portal",
+   "value": true,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": "statement",
+   "quote": "The ZEOS Developer Portal makes getting started simple",
+   "source": {
+    "url": "https://zeos.eu/zeos-one",
+    "family": "zeos-site",
+    "domain": "site"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-03T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://zeos.eu/zeos-one"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "Z30",
+   "subject": "tradebyte",
+   "predicate": "marketplaces",
+   "value": 90,
+   "unit": "marketplaces",
+   "comparator": ">=",
+   "claim_type": "scale",
+   "quote": "connecting you to 90+ marketplaces across Europe",
+   "source": {
+    "url": "https://zeos.eu/ecosystem",
+    "family": "zeos-site",
+    "domain": "site"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-03T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://zeos.eu/ecosystem"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "Z31",
+   "subject": "zeos",
+   "predicate": "certification",
+   "value": "SOC 2 Type II",
+   "unit": null,
+   "comparator": "=",
+   "claim_type": "statement",
+   "quote": "SOC 2 Type II certified",
+   "source": {
+    "url": "https://zeos.eu/our-story",
+    "family": "zeos-site",
+    "domain": "site"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-03T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://zeos.eu/our-story"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "Z32",
+   "subject": "zeos",
+   "predicate": "founded",
+   "value": 2023,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": "statement",
+   "quote": "established in 2023",
+   "source": {
+    "url": "https://zeos.eu/our-story",
+    "family": "zeos-site",
+    "domain": "site"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-03T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://zeos.eu/our-story"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "G01",
+   "subject": "b2b-operating-system",
+   "predicate": "merchants",
+   "value": 1200,
+   "unit": "merchants",
+   "comparator": ">=",
+   "claim_type": "scale",
+   "quote": "now serves over 1,200 merchants and enables around 11 billion euros in GMV",
+   "source": {
+    "url": "https://corporate.zalando.com/en/investor-relations/zalando-full-year-2025-results",
+    "family": "corp-2026-fy25",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-03-11T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://corporate.zalando.com/en/investor-relations/zalando-full-year-2025-results"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "G02",
+   "subject": "b2b-operating-system",
+   "predicate": "gmv",
+   "value": 11000000000,
+   "unit": "EUR",
+   "comparator": "~",
+   "claim_type": "scale",
+   "quote": "enables around 11 billion euros in GMV",
+   "source": {
+    "url": "https://corporate.zalando.com/en/investor-relations/zalando-full-year-2025-results",
+    "family": "corp-2026-fy25",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-03-11T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://corporate.zalando.com/en/investor-relations/zalando-full-year-2025-results"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "G03",
+   "subject": "zalando",
+   "predicate": "active_customers",
+   "value": 63000000,
+   "unit": "customers",
+   "comparator": ">=",
+   "claim_type": "scale",
+   "quote": "more than 63 million active customers with more than 7,000 brands across 29 markets",
+   "source": {
+    "url": "https://corporate.zalando.com/en/investor-relations/zalando-full-year-2025-results",
+    "family": "corp-2026-fy25",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-03-11T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://corporate.zalando.com/en/investor-relations/zalando-full-year-2025-results"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "G04",
+   "subject": "zalando",
+   "predicate": "customers",
+   "value": 60000000,
+   "unit": "customers",
+   "comparator": ">=",
+   "claim_type": "scale",
+   "quote": "we connect more than 60 million customers",
+   "source": {
+    "url": "https://corporate.zalando.com/en/company/were-all-win-our-thoughts-zalandos-next-chapter",
+    "family": "corp-2025-letter",
+    "domain": "site"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2025-12-18T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://corporate.zalando.com/en/company/were-all-win-our-thoughts-zalandos-next-chapter"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "G05",
+   "subject": "zalando",
+   "predicate": "shoppers_per_year",
+   "value": 50000000,
+   "unit": "people",
+   "comparator": "=",
+   "claim_type": "scale",
+   "quote": "50 million people come to shop fashion and lifestyle each year",
+   "source": {
+    "url": "https://corporate.zalando.com/en/about-us/holistic-strategy-connected-fashion-world",
+    "family": "corp-strategy",
+    "domain": "site"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-03T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://corporate.zalando.com/en/about-us/holistic-strategy-connected-fashion-world"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "G07",
+   "subject": "zalando",
+   "predicate": "years_of_capability",
+   "value": 17,
+   "unit": "years",
+   "comparator": "=",
+   "claim_type": "scale",
+   "quote": "Over the past 17 years",
+   "source": {
+    "url": "https://corporate.zalando.com/en/company/were-all-win-our-thoughts-zalandos-next-chapter",
+    "family": "corp-2025-letter",
+    "domain": "site"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2025-12-18T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://corporate.zalando.com/en/company/were-all-win-our-thoughts-zalandos-next-chapter"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "G08",
+   "subject": "zalando",
+   "predicate": "adjusted_ebit_guidance_2026",
+   "value": "660 million and 740 million euros",
+   "unit": null,
+   "comparator": "=",
+   "claim_type": "statement",
+   "quote": "between 660 million and 740 million euros",
+   "source": {
+    "url": "https://corporate.zalando.com/en/investor-relations/zalando-full-year-2025-results",
+    "family": "corp-2026-fy25",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-03-11T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://corporate.zalando.com/en/investor-relations/zalando-full-year-2025-results"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "G09",
+   "subject": "zalando",
+   "predicate": "apps",
+   "value": "Zalando, ABOUT YOU, Lounge by Zalando",
+   "unit": null,
+   "comparator": "=",
+   "claim_type": "statement",
+   "quote": "the brand-led flagship Zalando app, the trend-focused ABOUT YOU app, and the deal-driven Lounge by Zalando app",
+   "source": {
+    "url": "https://corporate.zalando.com/en/investor-relations/zalando-full-year-2025-results",
+    "family": "corp-2026-fy25",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-03-11T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://corporate.zalando.com/en/investor-relations/zalando-full-year-2025-results"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "G10",
+   "subject": "zeos-one",
+   "predicate": "kind",
+   "value": "all-in-one merchant portal",
+   "unit": null,
+   "comparator": "=",
+   "claim_type": "statement",
+   "quote": "This all-in-one merchant portal is the control panel",
+   "source": {
+    "url": "https://corporate.zalando.com/en/technology/zalandos-strategy-action-evolution-our-b2b-growth-engine",
+    "family": "corp-2025-b2b",
+    "domain": "site"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2025-12-09T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://corporate.zalando.com/en/technology/zalandos-strategy-action-evolution-our-b2b-growth-engine"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "G11",
+   "subject": "zeos-replenishment-engine",
+   "predicate": "kind",
+   "value": "first digital ZEOS Logistics product",
+   "unit": null,
+   "comparator": "=",
+   "claim_type": "statement",
+   "quote": "the Replenishment Engine, our first digital ZEOS Logistics product",
+   "source": {
+    "url": "https://corporate.zalando.com/en/technology/zalandos-strategy-action-evolution-our-b2b-growth-engine",
+    "family": "corp-2025-b2b",
+    "domain": "site"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2025-12-09T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://corporate.zalando.com/en/technology/zalandos-strategy-action-evolution-our-b2b-growth-engine"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "G12",
+   "subject": "zalando",
+   "predicate": "synergy_target",
+   "value": "100 million euros run-rate in 2028, one year earlier",
+   "unit": null,
+   "comparator": "=",
+   "claim_type": "statement",
+   "quote": "100 million euros run-rate in 2028, one year earlier than initially planned",
+   "source": {
+    "url": "https://corporate.zalando.com/en/investor-relations/zalando-full-year-2025-results",
+    "family": "corp-2026-fy25",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-03-11T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://corporate.zalando.com/en/investor-relations/zalando-full-year-2025-results"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "D01",
+   "subject": "zds",
+   "predicate": "web_adoption",
+   "value": "close to 100%",
+   "unit": null,
+   "comparator": "~",
+   "claim_type": "statement",
+   "quote": "the adoption rate is close to 100%",
+   "source": {
+    "url": "https://engineering.zalando.com/posts/2022/07/an-introduction-to-the-zalando-design-system.html",
+    "family": "zds-eng-2022",
+    "domain": "blog"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2022-06-30T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://engineering.zalando.com/posts/2022/07/an-introduction-to-the-zalando-design-system.html"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "D02",
+   "subject": "zds",
+   "predicate": "pain_ownership",
+   "value": "common components lack a clear owner",
+   "unit": null,
+   "comparator": "=",
+   "claim_type": "statement",
+   "quote": "Finding the right owner for specific common components like product cards, carousels, banners, etc. is extremely difficult",
+   "source": {
+    "url": "https://engineering.zalando.com/posts/2022/07/an-introduction-to-the-zalando-design-system.html",
+    "family": "zds-eng-2022",
+    "domain": "blog"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2022-06-30T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://engineering.zalando.com/posts/2022/07/an-introduction-to-the-zalando-design-system.html"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "D03",
+   "subject": "zds",
+   "predicate": "pain_release_coupling",
+   "value": "library and app versions in separate pipelines",
+   "unit": null,
+   "comparator": "=",
+   "claim_type": "statement",
+   "quote": "a new version of the component library and a new version of the live customer-facing application are handled by different pipelines",
+   "source": {
+    "url": "https://engineering.zalando.com/posts/2022/07/an-introduction-to-the-zalando-design-system.html",
+    "family": "zds-eng-2022",
+    "domain": "blog"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2022-06-30T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://engineering.zalando.com/posts/2022/07/an-introduction-to-the-zalando-design-system.html"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "D04",
+   "subject": "zds",
+   "predicate": "ownership_tool",
+   "value": "GitHub code owners per organism",
+   "unit": null,
+   "comparator": "=",
+   "claim_type": "statement",
+   "quote": "Using GitHub code owners, different teams own specific organisms",
+   "source": {
+    "url": "https://engineering.zalando.com/posts/2022/07/an-introduction-to-the-zalando-design-system.html",
+    "family": "zds-eng-2022",
+    "domain": "blog"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2022-06-30T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://engineering.zalando.com/posts/2022/07/an-introduction-to-the-zalando-design-system.html"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "D05",
+   "subject": "zds",
+   "predicate": "token_tooling",
+   "value": "Style Dictionary, TOML",
+   "unit": null,
+   "comparator": "=",
+   "claim_type": "statement",
+   "quote": "We use Style Dictionary as a framework",
+   "source": {
+    "url": "https://engineering.zalando.com/posts/2024/05/theming-the-zalando-design-system.html",
+    "family": "zds-eng-2024",
+    "domain": "blog"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2024-04-30T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://engineering.zalando.com/posts/2024/05/theming-the-zalando-design-system.html"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "D06",
+   "subject": "zds",
+   "predicate": "nested_themes",
+   "value": false,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": "statement",
+   "quote": "multiple themes nested inside each other on the same page would not be possible",
+   "source": {
+    "url": "https://engineering.zalando.com/posts/2024/05/theming-the-zalando-design-system.html",
+    "family": "zds-eng-2024",
+    "domain": "blog"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2024-04-30T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://engineering.zalando.com/posts/2024/05/theming-the-zalando-design-system.html"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "D07",
+   "subject": "zds",
+   "predicate": "dark_mode",
+   "value": "open question",
+   "unit": null,
+   "comparator": "=",
+   "claim_type": "statement",
+   "quote": "Additional considerations will have to be made in order to proceed towards native dark mode",
+   "source": {
+    "url": "https://engineering.zalando.com/posts/2024/05/theming-the-zalando-design-system.html",
+    "family": "zds-eng-2024",
+    "domain": "blog"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2024-04-30T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://engineering.zalando.com/posts/2024/05/theming-the-zalando-design-system.html"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "D08",
+   "subject": "zds",
+   "predicate": "governance_open",
+   "value": "number of themes, ownership, baseline identity",
+   "unit": null,
+   "comparator": "=",
+   "claim_type": "statement",
+   "quote": "How many themes may we need? How different can they look? Who can/should own and create them?",
+   "source": {
+    "url": "https://engineering.zalando.com/posts/2024/05/theming-the-zalando-design-system.html",
+    "family": "zds-eng-2024",
+    "domain": "blog"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2024-04-30T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://engineering.zalando.com/posts/2024/05/theming-the-zalando-design-system.html"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "D09",
+   "subject": "zds",
+   "predicate": "teams_supported",
+   "value": 50,
+   "unit": "teams",
+   "comparator": ">=",
+   "claim_type": "scale",
+   "quote": "supports over 50 teams",
+   "source": {
+    "url": "https://medium.com/zalando-design/how-design-tool-innovation-helped-us-navigate-complex-design-system-updates-c170221a3cd9",
+    "family": "zds-medium-2023",
+    "domain": "blog"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2023-01-10T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://medium.com/zalando-design/how-design-tool-innovation-helped-us-navigate-complex-design-system-updates-c170221a3cd9"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "D10",
+   "subject": "zds",
+   "predicate": "components",
+   "value": 200,
+   "unit": "components",
+   "comparator": ">=",
+   "claim_type": "scale",
+   "quote": "more than 200 components and 70 styles",
+   "source": {
+    "url": "https://medium.com/zalando-design/how-design-tool-innovation-helped-us-navigate-complex-design-system-updates-c170221a3cd9",
+    "family": "zds-medium-2023",
+    "domain": "blog"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2023-01-10T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://medium.com/zalando-design/how-design-tool-innovation-helped-us-navigate-complex-design-system-updates-c170221a3cd9"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "D11",
+   "subject": "zds",
+   "predicate": "product_card_components",
+   "value": 10,
+   "unit": "components",
+   "comparator": "=",
+   "claim_type": "scale",
+   "quote": "we have ten product card components in our library",
+   "source": {
+    "url": "https://medium.com/zalando-design/how-design-tool-innovation-helped-us-navigate-complex-design-system-updates-c170221a3cd9",
+    "family": "zds-medium-2023",
+    "domain": "blog"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2023-01-10T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://medium.com/zalando-design/how-design-tool-innovation-helped-us-navigate-complex-design-system-updates-c170221a3cd9"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "D12",
+   "subject": "zds",
+   "predicate": "surveys",
+   "value": "planned",
+   "unit": null,
+   "comparator": "=",
+   "claim_type": "statement",
+   "quote": "we want to further establish it with regular surveys",
+   "source": {
+    "url": "https://medium.com/zalando-design/how-design-tool-innovation-helped-us-navigate-complex-design-system-updates-c170221a3cd9",
+    "family": "zds-medium-2023",
+    "domain": "blog"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2023-01-10T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://medium.com/zalando-design/how-design-tool-innovation-helped-us-navigate-complex-design-system-updates-c170221a3cd9"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "D13",
+   "subject": "zds",
+   "predicate": "contribution_weights",
+   "value": "light, medium, heavy",
+   "unit": null,
+   "comparator": "=",
+   "claim_type": "statement",
+   "quote": "we group contributions into three main use cases",
+   "source": {
+    "url": "https://medium.com/zalando-design/zalandos-design-system-contribution-model-73ab36f8591e",
+    "family": "zds-medium-2020",
+    "domain": "blog"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2020-01-30T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://medium.com/zalando-design/zalandos-design-system-contribution-model-73ab36f8591e"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "D14",
+   "subject": "zds",
+   "predicate": "open_house",
+   "value": "three times a week, 30 minutes",
+   "unit": null,
+   "comparator": "=",
+   "claim_type": "statement",
+   "quote": "open office hours three times a week",
+   "source": {
+    "url": "https://medium.com/zalando-design/zalandos-design-system-contribution-model-73ab36f8591e",
+    "family": "zds-medium-2020",
+    "domain": "blog"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2020-01-30T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://medium.com/zalando-design/zalandos-design-system-contribution-model-73ab36f8591e"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "D15",
+   "subject": "zds",
+   "predicate": "tokens",
+   "value": "semantic only, a few component tokens",
+   "unit": null,
+   "comparator": "=",
+   "claim_type": "statement",
+   "quote": "We ditched the idea of primitive or global tokens in favour of a purely semantic approach",
+   "source": {
+    "url": "https://medium.com/zalando-design/bringing-more-character-to-the-zalando-design-system-with-theming-e69e18359c39",
+    "family": "zds-medium-2024",
+    "domain": "blog"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2024-05-23T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://medium.com/zalando-design/bringing-more-character-to-the-zalando-design-system-with-theming-e69e18359c39"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "D16",
+   "subject": "zds",
+   "predicate": "themes",
+   "value": "Base and Designer",
+   "unit": null,
+   "comparator": "=",
+   "claim_type": "statement",
+   "quote": "our two initial themes (Base and Designer)",
+   "source": {
+    "url": "https://medium.com/zalando-design/bringing-more-character-to-the-zalando-design-system-with-theming-e69e18359c39",
+    "family": "zds-medium-2024",
+    "domain": "blog"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2024-05-23T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://medium.com/zalando-design/bringing-more-character-to-the-zalando-design-system-with-theming-e69e18359c39"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "D17",
+   "subject": "zds",
+   "predicate": "community",
+   "value": 200,
+   "unit": "people",
+   "comparator": ">=",
+   "claim_type": "scale",
+   "quote": "our over 200-strong product design community",
+   "source": {
+    "url": "https://medium.com/zalando-design/bringing-more-character-to-the-zalando-design-system-with-theming-e69e18359c39",
+    "family": "zds-medium-2024",
+    "domain": "blog"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2024-05-23T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://medium.com/zalando-design/bringing-more-character-to-the-zalando-design-system-with-theming-e69e18359c39"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "D19",
+   "subject": "zds",
+   "predicate": "theme_bottleneck_risk",
+   "value": true,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": "statement",
+   "quote": "would turn our design system team into a bottleneck",
+   "source": {
+    "url": "https://medium.com/zalando-design/bringing-more-character-to-the-zalando-design-system-with-theming-e69e18359c39",
+    "family": "zds-medium-2024",
+    "domain": "blog"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2024-05-23T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://medium.com/zalando-design/bringing-more-character-to-the-zalando-design-system-with-theming-e69e18359c39"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "D20",
+   "subject": "zds",
+   "predicate": "next",
+   "value": "motion",
+   "unit": null,
+   "comparator": "=",
+   "claim_type": "statement",
+   "quote": "motion capabilities will also be available for the wider Zalando experience",
+   "source": {
+    "url": "https://medium.com/zalando-design/bringing-more-character-to-the-zalando-design-system-with-theming-e69e18359c39",
+    "family": "zds-medium-2024",
+    "domain": "blog"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2024-05-23T10:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "https://medium.com/zalando-design/bringing-more-character-to-the-zalando-design-system-with-theming-e69e18359c39"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "study": "fan-commerce",
+ "subject": "edition 2 after review 6, with the Polish figures",
+ "generated_at": "2026-12-26",
+ "model": "claude-opus-5-6, one model in six roles, in one session, no subagents: not independent",
+ "note": "Tested again on the saved pages: text quotes, player, sold-out pages, phone button, shelf counts, doubtful codes. Not tested again: click counts, accessibility counts, pictures. Rulings by the model, applied locally; two are left to the owner.",
+ "items": [
+  {
+   "id": "E3-1",
+   "lens": "melchior",
+   "view": "language",
+   "severity": "P2",
+   "outcome": "upheld",
+   "claim": "\"Lets a visitor hear the record\" says too much. City Slang's page has a Spotify player with one track, and nobody opened it to see which.",
+   "ruling": "\"Has a player\" in the text, the drawing and both languages."
+  },
+  {
+   "id": "E3-2",
+   "lens": "casper",
+   "view": "evidence",
+   "severity": "P2",
+   "outcome": "upheld",
+   "claim": "\"Between four and eight\" sounds firm, but ten codes carry a written doubt.",
+   "ruling": "Computed and said in the limits: between three and eight, depending on how the doubts fall."
+  },
+  {
+   "id": "E3-3",
+   "lens": "lilith",
+   "view": "adversary: omission",
+   "severity": "P2",
+   "outcome": "upheld",
+   "claim": "Of the five sold-out items four are merchandise and one is a record. The page didn't say so.",
+   "ruling": "Said, with the T-shirt named."
+  },
+  {
+   "id": "E3-4",
+   "lens": "asmodeus",
+   "view": "adversary: shortcut",
+   "severity": "P2",
+   "outcome": "upheld",
+   "claim": "A Polish page with English drawings leaves out readers who don't read English.",
+   "ruling": "Four Polish figures from the same script; a drawn word without a Polish text stops it, and digits must match."
+  },
+  {
+   "id": "E3-5",
+   "lens": "melchior",
+   "view": "language",
+   "severity": "P3",
+   "outcome": "upheld",
+   "claim": "Polish: \"przerwa\" means a pause, \"jakieś drzwi\" is loose, \"stream\" was left in English.",
+   "ruling": "\"zmiana\", \"serwis streamingowy\", \"streaming\"."
+  },
+  {
+   "id": "E3-6",
+   "lens": "casper",
+   "view": "evidence",
+   "severity": "P3",
+   "outcome": "kept",
+   "claim": "Do the text quotes still stand?",
+   "ruling": "Every quote was searched again in the visible text of its page: none is missing. 12 picture readings can't be checked this way."
+  },
+  {
+   "id": "E3-7",
+   "lens": "samael",
+   "view": "adversary: motive",
+   "severity": "P3",
+   "outcome": "kept",
+   "claim": "Weverse's phone page may have the button the script missed.",
+   "ruling": "Its phone page has only \"Purchase\"; \"Add to Cart\" is on the desktop page. The note is right."
+  },
+  {
+   "id": "E3-8",
+   "lens": "balthasar",
+   "view": "ethics",
+   "severity": "P1",
+   "outcome": "open",
+   "claim": "The Universal sentence speaks for the owner: \"The study is my own, and Universal didn't order it.\"",
+   "ruling": "The sentence is confirmed by the owner on 26 Dec 2026 (\"Yes, it's true\"). The choice to mention the application stays open."
+  },
+  {
+   "id": "E3-9",
+   "lens": "lilith",
+   "view": "adversary: omission",
+   "severity": "P2",
+   "outcome": "open",
+   "claim": "The Polish drawings and texts are a model's draft and no Polish reader has checked them.",
+   "ruling": "The owner reads them before the push."
+  }
+ ]
+}

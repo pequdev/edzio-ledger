@@ -1,0 +1,66 @@
+{
+ "study": "euro",
+ "generated_at": "2026-12-01",
+ "items": [
+  {
+   "id": "euro",
+   "name": "RTV EURO AGD",
+   "url": "https://www.euro.com.pl/",
+   "role": "subject"
+  },
+  {
+   "id": "oleole",
+   "name": "OleOle!",
+   "url": "https://www.oleole.pl/",
+   "role": "sister"
+  },
+  {
+   "id": "mediaexpert",
+   "name": "Media Expert",
+   "url": "https://www.mediaexpert.pl/",
+   "role": "competitor"
+  },
+  {
+   "id": "mediamarkt",
+   "name": "MediaMarkt",
+   "url": "https://mediamarkt.pl/",
+   "role": "competitor"
+  },
+  {
+   "id": "neonet",
+   "name": "Neonet",
+   "url": "https://www.neonet.pl/",
+   "role": "competitor"
+  },
+  {
+   "id": "xkom",
+   "name": "x-kom",
+   "url": "https://www.x-kom.pl/",
+   "role": "competitor"
+  },
+  {
+   "id": "komputronik",
+   "name": "Komputronik",
+   "url": "https://www.komputronik.pl/",
+   "role": "competitor"
+  },
+  {
+   "id": "morele",
+   "name": "Morele",
+   "url": "https://www.morele.net/",
+   "role": "competitor"
+  },
+  {
+   "id": "allegro",
+   "name": "Allegro",
+   "url": "https://allegro.pl/",
+   "role": "competitor"
+  },
+  {
+   "id": "amazon",
+   "name": "Amazon.pl",
+   "url": "https://www.amazon.pl/",
+   "role": "competitor"
+  }
+ ]
+}

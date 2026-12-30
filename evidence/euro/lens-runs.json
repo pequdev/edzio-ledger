@@ -1,0 +1,307 @@
+{
+ "study": "euro",
+ "generated_at": "2026-12-01",
+ "note": "in-session, one model for all six roles: not independent",
+ "items": [
+  {
+   "lens": "casper",
+   "kind": "magi",
+   "config": {
+    "Pi": [
+     0.05,
+     0.98,
+     0.02,
+     0.1,
+     0.05,
+     0.0
+    ],
+    "model": "in-session, one model for all six roles: not independent",
+    "brief": "tools/edzio/src/edzio/lenses/prompts/casper.md"
+   },
+   "snapshot": "data/research/euro/competitors.json (2026-12-01)",
+   "scope": "BRO-201 competitor matrix",
+   "started_at": "2026-12-01",
+   "claims": [
+    {
+     "id": "C1",
+     "target": "revenue",
+     "claim": "Media Expert ma około dwa razy większe przychody niż RTV EURO AGD (21,5 wobec 10,9 mld zł) i rośnie (+17,1%), a Euro-net spada (−2,7%). Okresy obrotowe się różnią.",
+     "evidence": [
+      "competitors.json: revenue_pln_bn, revenue_growth"
+     ],
+     "confidence": 0.8
+    },
+    {
+     "id": "C2",
+     "target": "app",
+     "claim": "Aplikacja RTV EURO AGD jest nowa (Google Play 22.10.2026, App Store 27.10.2026): 140 ocen łącznie. Media Expert: 122 992 ocen i średnia 4,8–4,9; x-kom: 61 549.",
+     "evidence": [
+      "competitors.json: app_*"
+     ],
+     "confidence": 0.9
+    },
+    {
+     "id": "C3",
+     "target": "speed",
+     "claim": "Brak danych terenowych CrUX: limit bezkluczowego API PageSpeed wyczerpany. Porównanie Core Web Vitals pozostaje otwarte.",
+     "evidence": [
+      "tmp/out/research/euro/field/"
+     ],
+     "confidence": 1.0
+    },
+    {
+     "id": "C4",
+     "target": "market",
+     "claim": "MediaMarkt (−11,4%, 81 sklepów) i Neonet (restrukturyzacja, 0,55 mld zł) oddają rynek, który rośnie o około 7% nominalnie.",
+     "evidence": [
+      "competitors.json",
+      "competitors-sources.yaml: market"
+     ],
+     "confidence": 0.7
+    }
+   ],
+   "failed_attempts": [],
+   "origin": "inferred"
+  },
+  {
+   "lens": "melchior",
+   "kind": "magi",
+   "config": {
+    "Pi": [
+     0.15,
+     0.85,
+     0.2,
+     0.4,
+     0.25,
+     -0.3
+    ],
+    "model": "in-session, one model for all six roles: not independent",
+    "brief": "tools/edzio/src/edzio/lenses/prompts/melchior.md"
+   },
+   "snapshot": "data/research/euro/competitors.json (2026-12-01)",
+   "scope": "BRO-201 competitor matrix",
+   "started_at": "2026-12-01",
+   "claims": [
+    {
+     "id": "M1",
+     "target": "euro home",
+     "claim": "Strona główna Euro mówi językiem obniżania ryzyka dużego zakupu: raty 0%, płatności odroczone, wniesienie, instalacja, odbiór zużytego sprzętu, ochrona sprzętu.",
+     "evidence": [
+      "home_services: euro"
+     ],
+     "confidence": 0.7
+    },
+    {
+     "id": "M2",
+     "target": "claim",
+     "claim": "\"Prawdziwe raty 0%\" sugeruje kontrast z ratami pozornie darmowymi. Obietnica wymaga jasnego kosztu całkowitego; test D2 na karcie produktu przeszedł.",
+     "evidence": [
+      "tmp/out/research/euro/chrome/invariants.json"
+     ],
+     "confidence": 0.6
+    },
+    {
+     "id": "M3",
+     "target": "positioning",
+     "claim": "Media Expert pokazuje marketplace i dostawę następnego dnia; MediaMarkt klub, czat i paczkomaty. Euro nie pokazuje marketplace ani programu lojalnościowego.",
+     "evidence": [
+      "home_services"
+     ],
+     "confidence": 0.5
+    }
+   ],
+   "failed_attempts": [],
+   "origin": "inferred"
+  },
+  {
+   "lens": "balthasar",
+   "kind": "magi",
+   "config": {
+    "Pi": [
+     0.1,
+     0.9,
+     0.1,
+     0.0,
+     0.1,
+     0.0
+    ],
+    "model": "in-session, one model for all six roles: not independent",
+    "brief": "tools/edzio/src/edzio/lenses/prompts/balthasar.md"
+   },
+   "snapshot": "data/research/euro/competitors.json (2026-12-01)",
+   "scope": "BRO-201 competitor matrix",
+   "started_at": "2026-12-01",
+   "claims": [
+    {
+     "id": "B1",
+     "target": "method",
+     "claim": "Brak flagi na stronie głównej nie znaczy braku usługi: Euro ma \"nextday\" = 0, a karta produktu obiecuje dostawę jutro.",
+     "evidence": [
+      "home_services: euro",
+      "chrome/www-euro-com-pl-pralki-bosch-wan2827npl--desktop.json"
+     ],
+     "confidence": 0.9,
+     "question": "Które usługi sprawdzić na kartach produktu u każdego konkurenta, zanim matryca trafi do raportu?"
+    },
+    {
+     "id": "B2",
+     "target": "app",
+     "claim": "Kluczowe pytanie: jaką rolę ma nowa aplikacja wobec mobilnego webu i sklepu (lojalność, powtarzalne zakupy, w sklepie)?",
+     "evidence": [
+      "C2"
+     ],
+     "confidence": 0.7,
+     "question": "Jaki jest cel aplikacji w pierwszych 6 miesiącach i jak go mierzycie?"
+    },
+    {
+     "id": "B3",
+     "target": "brands",
+     "claim": "Dwie marki (euro.com.pl i oleole.pl) mają prawie ten sam profil usług na stronie głównej; różnica segmentów jest niejawna.",
+     "evidence": [
+      "segments: euro+oleole+mediaexpert"
+     ],
+     "confidence": 0.6,
+     "question": "Do kogo mówi OleOle!, a do kogo RTV EURO AGD?"
+    },
+    {
+     "id": "B4",
+     "target": "logistics",
+     "claim": "Paczkomaty pokazuje tylko MediaMarkt. Dla dużego AGD to nieistotne, dla małej elektroniki i akcesoriów istotne: trzeba rozdzielić kategorie.",
+     "evidence": [
+      "home_services: lockers"
+     ],
+     "confidence": 0.6
+    }
+   ],
+   "failed_attempts": [],
+   "origin": "inferred"
+  },
+  {
+   "lens": "asmodeus",
+   "kind": "achiral",
+   "config": {
+    "Pi": [
+     0.95,
+     0.2,
+     0.95,
+     0.9,
+     0.95,
+     -0.9
+    ],
+    "model": "in-session, one model for all six roles: not independent",
+    "brief": "tools/edzio/src/edzio/lenses/prompts/asmodeus.md"
+   },
+   "snapshot": "data/research/euro/competitors.json (2026-12-01)",
+   "scope": "BRO-201 competitor matrix",
+   "started_at": "2026-12-01",
+   "claims": [
+    {
+     "id": "A1",
+     "target": "C2",
+     "claim": "Mała liczba ocen to wiek aplikacji (5 tygodni), nie porażka. Liczba ocen nie mierzy użycia.",
+     "outcome": "unresolved",
+     "question": "Jak wyglądają instalacje i aktywni użytkownicy aplikacji względem planu?"
+    },
+    {
+     "id": "A2",
+     "target": "C1",
+     "claim": "Spadek przychodów przy wzroście zysku operacyjnego (84,5 → 90,4 mln zł) to świadomy wybór marży zamiast wolumenu, nie utrata pozycji.",
+     "outcome": "upheld",
+     "question": "Czy transformacja stawia na marżę i usługi zamiast na skalę?"
+    },
+    {
+     "id": "A3",
+     "target": "M3",
+     "claim": "Brak marketplace na euro.com.pl może być decyzją o kontroli jakości i serwisu, nie luką.",
+     "outcome": "unresolved"
+    }
+   ],
+   "failed_attempts": [],
+   "origin": "synthetic"
+  },
+  {
+   "lens": "lilith",
+   "kind": "achiral",
+   "config": {
+    "Pi": [
+     0.7,
+     0.1,
+     0.8,
+     1.0,
+     0.9,
+     1.0
+    ],
+    "model": "in-session, one model for all six roles: not independent",
+    "brief": "tools/edzio/src/edzio/lenses/prompts/lilith.md"
+   },
+   "snapshot": "data/research/euro/competitors.json (2026-12-01)",
+   "scope": "BRO-201 competitor matrix",
+   "started_at": "2026-12-01",
+   "claims": [
+    {
+     "id": "L1",
+     "target": "features",
+     "claim": "Cztery cechy są u wszystkich czytelnych sklepów (raty 0%, ochrona sprzętu, outlet, oferta dla firm), więc nie różnicują i wypadają z segmentacji.",
+     "outcome": "merged"
+    },
+    {
+     "id": "L2",
+     "target": "sources",
+     "claim": "Liczby sklepów Euro i Media Expert pochodzą z jednego raportu (APPLiA 2025, przedruki w prasie): jedna rodzina źródeł.",
+     "outcome": "merged"
+    },
+    {
+     "id": "L3",
+     "target": "sources",
+     "claim": "Znajomość marek (Gemius 2025) cytują admonkey.pl i Arvato: jedna rodzina, nie dwa potwierdzenia.",
+     "outcome": "merged"
+    }
+   ],
+   "failed_attempts": [
+    "Szukałem dublowania przychodów x-kom w dwóch źródłach: jest tylko agregator KRS, bez drugiego potwierdzenia."
+   ],
+   "origin": "synthetic"
+  },
+  {
+   "lens": "samael",
+   "kind": "achiral",
+   "config": {
+    "Pi": [
+     0.85,
+     0.3,
+     0.9,
+     0.95,
+     0.8,
+     0.85
+    ],
+    "model": "in-session, one model for all six roles: not independent",
+    "brief": "tools/edzio/src/edzio/lenses/prompts/samael.md"
+   },
+   "snapshot": "data/research/euro/competitors.json (2026-12-01)",
+   "scope": "BRO-201 competitor matrix",
+   "started_at": "2026-12-01",
+   "claims": [
+    {
+     "id": "S1",
+     "target": "home_services",
+     "claim": "Strony główne zbierano w tygodniu Black Friday: banery kampanii mogą dodawać lub ukrywać wzmianki (np. AI, raty).",
+     "outcome": "unresolved"
+    },
+    {
+     "id": "S2",
+     "target": "coverage",
+     "claim": "Blokady x-kom, Morele i Allegro to artefakt VPN po stronie badającego: po jego wyłączeniu wszystkie trzy strony wczytały się normalnie. Pokrycie matrycy jest pełne, poza marketplace'ami, których strona główna nie opisuje usług.",
+     "outcome": "refuted"
+    },
+    {
+     "id": "S3",
+     "target": "revenue",
+     "claim": "Okresy obrotowe różnią się (kwiecień–marzec, październik–wrzesień, rok kalendarzowy): porównanie przychodów jest przybliżone.",
+     "outcome": "upheld"
+    }
+   ],
+   "failed_attempts": [],
+   "origin": "synthetic"
+  }
+ ]
+}

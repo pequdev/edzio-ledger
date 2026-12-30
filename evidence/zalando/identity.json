@@ -1,0 +1,217 @@
+{
+ "study": "zalando",
+ "generated_at": "2026-12-04T12:00:00Z",
+ "nodes": [
+  {
+   "id": "zalando-se",
+   "name": "Zalando SE",
+   "kind": "organisation",
+   "sites": [
+    "zalando",
+    "corporate"
+   ]
+  },
+  {
+   "id": "zeos",
+   "name": "ZEOS",
+   "kind": "brand",
+   "sites": [
+    "zeos"
+   ]
+  },
+  {
+   "id": "zalando-logistics-solutions",
+   "name": "Zalando Logistics Solutions",
+   "kind": "product",
+   "sites": []
+  },
+  {
+   "id": "zeos-fulfilment-for-zalando",
+   "name": "ZEOS Fulfilment for Zalando",
+   "kind": "product",
+   "sites": []
+  },
+  {
+   "id": "about-you",
+   "name": "ABOUT YOU",
+   "kind": "organisation",
+   "sites": [
+    "aboutyou"
+   ]
+  },
+  {
+   "id": "scayle",
+   "name": "SCAYLE",
+   "kind": "organisation",
+   "sites": [
+    "scayle"
+   ]
+  },
+  {
+   "id": "tradebyte",
+   "name": "Tradebyte",
+   "kind": "organisation",
+   "sites": [
+    "tradebyte"
+   ]
+  },
+  {
+   "id": "zeos-capital",
+   "name": "ZEOS Capital",
+   "kind": "brand",
+   "sites": []
+  },
+  {
+   "id": "lounge",
+   "name": "Lounge by Zalando",
+   "kind": "brand",
+   "sites": [
+    "lounge"
+   ]
+  }
+ ],
+ "links": [
+  {
+   "id": "I1",
+   "source": "zeos",
+   "target": "zalando-se",
+   "relation": "division_of",
+   "valid_from": "2023-10-16T10:00:00Z",
+   "valid_to": "unbounded",
+   "evidence_for": [
+    {
+     "url": "https://corporate.zalando.com/en/technology/productizing-zalandos-capabilities-introducing-zeos",
+     "family": "corp-2023-zeos",
+     "domain": "site"
+    },
+    {
+     "url": "https://zeos.eu/our-story",
+     "family": "zeos-site",
+     "domain": "site",
+     "note": "an independently operating unit"
+    }
+   ],
+   "evidence_against": [],
+   "alternatives": [
+    "a separate subsidiary company (the pages say 'unit'; no register entry checked)"
+   ],
+   "note": "",
+   "support": "support_for",
+   "meaning": "a unit or brand inside the other"
+  },
+  {
+   "id": "I2",
+   "source": "zalando-logistics-solutions",
+   "target": "zeos-fulfilment-for-zalando",
+   "relation": "renamed_to",
+   "valid_from": null,
+   "valid_to": "unbounded",
+   "evidence_for": [
+    {
+     "url": "https://zeos.eu/fulfilment-for-zalando",
+     "family": "zeos-site",
+     "domain": "site",
+     "note": "the same service for partners selling on Zalando"
+    }
+   ],
+   "evidence_against": [],
+   "alternatives": [
+    "two offers side by side: the 2023 launch says the Logistics Solutions 'remain unchanged'"
+   ],
+   "note": "No page states the rename; the overlay keeps both names.",
+   "support": "support_for",
+   "meaning": "the same organisation under a new name"
+  },
+  {
+   "id": "I3",
+   "source": "about-you",
+   "target": "zalando-se",
+   "relation": "acquired_by",
+   "valid_from": "2025-07-10T10:00:00Z",
+   "valid_to": "unbounded",
+   "evidence_for": [
+    {
+     "url": "https://corporate.zalando.com/en/investor-relations/zalando-full-year-2025-results",
+     "family": "corp-2026-fy25",
+     "domain": "filing"
+    }
+   ],
+   "evidence_against": [],
+   "alternatives": [
+    "majority control only (the press reports 91.45% of shares; not checked at a register)"
+   ],
+   "note": "",
+   "support": "support_for",
+   "meaning": "a separate organisation now owned by the other"
+  },
+  {
+   "id": "I4",
+   "source": "scayle",
+   "target": "about-you",
+   "relation": "division_of",
+   "valid_from": null,
+   "valid_to": "unbounded",
+   "evidence_for": [
+    {
+     "url": "https://corporate.zalando.com/en/technology/zalandos-strategy-action-evolution-our-b2b-growth-engine",
+     "family": "corp-2025-b2b",
+     "domain": "site",
+     "note": "ABOUT YOU's subsidiary"
+    }
+   ],
+   "evidence_against": [],
+   "alternatives": [
+    "a product of ABOUT YOU rather than a company (the page says subsidiary)"
+   ],
+   "note": "",
+   "support": "support_for",
+   "meaning": "a unit or brand inside the other"
+  },
+  {
+   "id": "I5",
+   "source": "tradebyte",
+   "target": "zalando-se",
+   "relation": "division_of",
+   "valid_from": null,
+   "valid_to": "unbounded",
+   "evidence_for": [
+    {
+     "url": "https://zeos.eu/our-story",
+     "family": "zeos-site",
+     "domain": "site",
+     "note": "ZEOS, Tradebyte and SCAYLE are part of the Zalando Group"
+    }
+   ],
+   "evidence_against": [],
+   "alternatives": [
+    "acquired company with its own brand (date not on the pages read)"
+   ],
+   "note": "",
+   "support": "support_for",
+   "meaning": "a unit or brand inside the other"
+  },
+  {
+   "id": "I6",
+   "source": "zeos-capital",
+   "target": "zalando-se",
+   "relation": "product_of",
+   "valid_from": null,
+   "valid_to": "unbounded",
+   "evidence_for": [
+    {
+     "url": "https://zeos.eu/zeos-capital",
+     "family": "zeos-site",
+     "domain": "site",
+     "note": "a brand operated by Zalando SE, acting as referrer"
+    }
+   ],
+   "evidence_against": [],
+   "alternatives": [
+    "a lending product of a partner bank branded by ZEOS"
+   ],
+   "note": "",
+   "support": "support_for",
+   "meaning": "a product sold by the other"
+  }
+ ]
+}

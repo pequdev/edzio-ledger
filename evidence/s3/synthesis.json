@@ -1,0 +1,129 @@
+{
+ "study": "s3",
+ "generated_at": "2026-12-04",
+ "snapshot": {
+  "digest": "sha256:adce7b4e48308c22da49fc12982d11d970a9808ac1aaf0948ad11653f4ab05d3",
+  "files": {
+   "apps.json": "sha256:353818ff57d9be93ef5e40326e9e93f38798666b639f12cfd5e3202ba31a4605",
+   "calibration.json": "sha256:f0ea20f0a5efd59673709527145d099b99bbd531888e56c1b4d5406a9841196d",
+   "claims.json": "sha256:a1a3ac8a6b2dd658fa50ba96a2708b4e41738a314364138a80614738c346e918",
+   "competitors.json": "sha256:1ee9f4c59511f34505e874758d09fd0d190745e3329d653a3ed8e214c6c594db",
+   "consistency.json": "sha256:8c359ed0a8e820e7dd64a6a243c5f3b3236610280e3af0dfc62718d060966166",
+   "findings.json": "sha256:0fec7dddbc2da11f2c6cf7e300c11b808ed2518c54e6a897833d185b19ac68ba",
+   "history.json": "sha256:c61ce7c0a9cbfe05f0826d8f5d4276da3fb4ab1a12a7b63e42ce68078bd90082",
+   "ia.json": "sha256:9328fad43eb0aed49c3b3c092ae81095c321c4ce34eae65c3dda8ab3b92fea4f",
+   "identity.json": "sha256:b561379af721dc3c2431f70c6da1a680f6ea959c94e7c79df573a3a09c12f5fb",
+   "journeys.json": "sha256:511fbf863d5e1084b682954af8812e34941c9f8e166490683cf142cc3e370b00",
+   "literature.json": "sha256:004cee2abfa55b7125e856437972ba7511bbeb9e873e3b6f1797309fe720934d",
+   "patterns.json": "sha256:a3bddd515c8fb48f87f441e03cdfff54c1222053666a3f7c8ccca55eb7c88f63",
+   "personas.json": "sha256:06245b1479e53544b357734df1cf6c276946ba7c2487d7357217b8e15306aded",
+   "predictions.json": "sha256:5fd1d72071b71b700af41fe7bc3212529a3436b71fba20c695c56d0e33823fad",
+   "rubric-scores.json": "sha256:8e4e8ce48d927864c24876d357e37a57f883812ee098ba610acc6241f7705e1e",
+   "sites.json": "sha256:62fb8780f2dcd395a5928d0d964ab838c9b3d513a3462e0b0f6f36bbe07f6710",
+   "stylometry.json": "sha256:8e7d19728c897e462e06d6c5ba6bf74f2ccfe5f067b403ae10c1250c5720b8c9"
+  }
+ },
+ "decalogue": [
+  {
+   "id": "D1",
+   "invariant": "Temporal causality",
+   "check": "Schedules, reminders and dose times are feasible across time zones and travel",
+   "benchmark": "UNKNOWN in all four apps: a store page cannot show a time-zone change"
+  },
+  {
+   "id": "D2",
+   "invariant": "Quantity conservation",
+   "check": "Doses, units and counts agree across screens, exports and notifications",
+   "benchmark": "UNKNOWN in all four apps: needs the logbook and an export side by side"
+  },
+  {
+   "id": "D3",
+   "invariant": "Chain of custody",
+   "check": "Each patient-reported value keeps its source (manual, device, clinician)",
+   "benchmark": "not rated on public screens; mySugr shows meters, not their values' source"
+  },
+  {
+   "id": "D4",
+   "invariant": "Identity uniqueness",
+   "check": "One patient, one device, one caregiver per role; pairing and shared phones are explicit states",
+   "benchmark": "PASS for NightBalance (pairing is its own screen); Medisafe's caregiver role, two lenses PASS"
+  },
+  {
+   "id": "D5",
+   "invariant": "Dwell feasibility",
+   "check": "Flows fit the time a person in that state has: a night alarm, a clinic visit, a flare",
+   "benchmark": "not rated on public screens"
+  },
+  {
+   "id": "D6",
+   "invariant": "Equilibrium",
+   "check": "Totals and summaries equal their parts (adherence %, weekly counts)",
+   "benchmark": "not rated; NightBalance's week view shows averages with no target"
+  },
+  {
+   "id": "D7",
+   "invariant": "Non-demolition provenance",
+   "check": "Edits append, never overwrite; design decisions link to the DHF entry",
+   "benchmark": "not visible from outside: a practice for the design team (roadmap R3)"
+  },
+  {
+   "id": "D8",
+   "invariant": "Regulatory compliance",
+   "check": "Intended use, IFU, labelling, the UDI and the accessibility statement are reachable",
+   "benchmark": "FAIL for NightBalance by one lens (no IFU in the listing, no iOS update since 2021); mySugr, one lens PASS"
+  },
+  {
+   "id": "D9",
+   "invariant": "Data protection",
+   "check": "Consent precedes collection; data is minimised in notifications and lock screens",
+   "benchmark": "FAIL for Medisafe by one lens: a missed dose goes to a friend by text, the consent step not shown"
+  },
+  {
+   "id": "D10",
+   "invariant": "Interface-cut accounting",
+   "check": "What AI or automation decided is shown as such, with a human override and a log",
+   "benchmark": "UNKNOWN for mySugr's insulin dose recommendation: the override and log are not on public screens"
+  }
+ ],
+ "decisions": [
+  {
+   "id": "DR2",
+   "decision": "Public pages only; no account, no app install, no form sent",
+   "why": "consent and terms; § 10.8"
+  },
+  {
+   "id": "DR3",
+   "decision": "Lens votes are one model: one source family, α reported only when a double-coded sample exists",
+   "why": "App. D.10"
+  },
+  {
+   "id": "DR4",
+   "decision": "The Decalogue is offered as a practice for S3's products, not a verdict on them",
+   "why": "most verdicts UNKNOWN"
+  },
+  {
+   "id": "DR6",
+   "decision": "NightBalance is named as S3-built because S3's own case study names it",
+   "why": "survivorship of sources"
+  },
+  {
+   "id": "DR7",
+   "decision": "Roadmap ranked by EIG per first test with λ_cost 0.05, then sequenced by dependency",
+   "why": "§ 4.1.4"
+  },
+  {
+   "id": "DR9",
+   "decision": "No person-level data: roles, never people",
+   "why": "§ 10.8"
+  }
+ ],
+ "caveats": [
+  "Public listings and pages from one day (2 December 2026) and one store country (GB).",
+  "The lenses and adversaries are one model: their agreement is not independent corroboration.",
+  "The claim extractor is calibrated on synthetic sentences only; the double-coded real sample (BRO-211) is open.",
+  "Simulated personas and journeys are hypotheses with judged inputs, not measurements.",
+  "Certificates were not checked against the bodies' registers (BRO-209 V2); gated PDFs were not read (V4).",
+  "No app was used hands-on: most Design Decalogue verdicts stay UNKNOWN by design (§ 11.3).",
+  "Likelihood ratios, test accuracies and costs in the ranking are declared judgments; the sensitivity says which of them matter."
+ ]
+}

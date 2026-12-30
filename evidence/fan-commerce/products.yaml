@@ -1,0 +1,56 @@
+# The frozen products (BRO-339), from the first script read on 25 Dec 2026, seen from Poland. Rule: study.yaml rules.
+# A card that names neither vinyl nor CD can't be picked by the rule: Bravado's first card (a "Premium-Box") and
+# Monkeytown's first two (no format on the card) are passed over. This reading was made at the freeze of products.
+seen_at: "2026-12-25"
+stores:
+  dg:
+    artist: "Leonard Bernstein, Wiener Philharmoniker"
+    music: "https://store.deutschegrammophon.com/de-en/collections/musik/products/leonard-bernstein-wiener-philharmoniker-beethoven-9-sinfonien-127205"
+    other: "https://store.deutschegrammophon.com/en-en/collections/merch/products/max-richter-while-the-flood-rages-121982"
+    sold_out: "https://store.deutschegrammophon.com/en-en/collections/merch/products/deutsche-grammophon-dg-cap-119019"
+    counts: {music: [0, 36], other: [1, 26]}
+  bravado:
+    artist: "Celo & Abdi"
+    music: "https://www.bravado.de/collections/vinyls-cds/products/celo-abdi-idealista-127358"
+    other: "https://www.bravado.de/collections/bekleidung/products/feuerschwanz-metfest-2026-127558"
+    sold_out: none seen
+    counts: {music: [0, 36], other: [0, 35]}
+  monkeytown:
+    artist: "Modeselektor"
+    music: "https://monkeytownrecords.com/shop/modeselektor-classics-vol01-lp/"
+    other: "https://monkeytownrecords.com/shop/mdslktr-t-shirt-black/"   # turned out sold out in every size; the list didn't say so
+    sold_out: "https://monkeytownrecords.com/shop/mdslktr-t-shirt-black/"
+    counts: {music: [0, 12], other: [0, 12]}       # counted from the saved page; the script's card finder missed /shop/
+  cityslang:
+    artist: "Lambchop"
+    music: "https://shop.cityslang.com/collections/vinyl/products/showtunes-ltd-orange-yolk-lp"
+    other: "https://shop.cityslang.com/collections/merchandise/products/city-slang-kaput-t-shirt"
+    sold_out: "https://shop.cityslang.com/collections/vinyl/products/dog-roses-ltd-signed-lp"
+    counts: {music: [16, 50], other: [7, 17]}
+  rammstein:
+    artist: "Rammstein"
+    music: "https://shop.rammstein.de/de/catalog/rammstein-live-in-mexico-city-4-lp-coloured-edition.html"
+    other: "https://shop.rammstein.de/de/catalog/t-shirt-vamos-mi-amor.html"
+    sold_out: "https://shop.rammstein.de/de/catalog/t-shirt-limc.html"
+    counts: {music: [0, 18], other: [2, 57]}       # the script's first card on each page is the breadcrumb, left out
+  aerzte:
+    artist: "Die Ärzte"
+    music: none seen                                # the shop's Media page lists 0 products
+    other: "https://dieaerzte.shop/products/ganseblumchen-hoodie"
+    sold_out: none seen
+    counts: {music: [0, 0], other: [0, 16]}
+  hosen: {artist: "Die Toten Hosen", note: "refused the script (403): operator lane, not looked at yet"}
+  weverse:
+    artist: "BTS"                                   # the first artist whose products the home page lists
+    music: "https://shop.weverse.io/en/shop/USD/artists/2/sales/75122"
+    other: not read
+    sold_out: "https://shop.weverse.io/en/shop/USD/artists/2/sales/66006"
+    counts: {music: [3, 12]}                        # Album tab, first page, read in Chrome
+    walk: "home, artist, (Album tab, same page), product: 2 steps, walked by Claude; the script had no artist page"
+sold_out_offers:                # what the sold-out page offers a fan
+  dg: nothing
+  monkeytown: nothing
+  cityslang: nothing
+  rammstein: waiting_list       # "E-Mail, wenn verfügbar"
+  weverse: nothing
+listen_on_product_page: {cityslang: "Spotify player", others: none seen}

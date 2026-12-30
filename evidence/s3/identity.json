@@ -1,0 +1,385 @@
+{
+ "study": "s3",
+ "generated_at": "2026-12-02T00:00:00+00:00",
+ "note": "Identity hypotheses as an overlay (§ 9.6.1): nodes are never merged.",
+ "nodes": [
+  {
+   "id": "medopad",
+   "name": "Medopad",
+   "kind": "organisation",
+   "sites": []
+  },
+  {
+   "id": "huma",
+   "name": "Huma",
+   "kind": "organisation",
+   "sites": [
+    "huma"
+   ]
+  },
+  {
+   "id": "voluntis",
+   "name": "Voluntis",
+   "kind": "organisation",
+   "sites": []
+  },
+  {
+   "id": "aptar-digital-health",
+   "name": "Aptar Digital Health",
+   "kind": "brand",
+   "sites": [
+    "aptar"
+   ]
+  },
+  {
+   "id": "aptargroup",
+   "name": "AptarGroup",
+   "kind": "organisation",
+   "sites": []
+  },
+  {
+   "id": "kaiku-health",
+   "name": "Kaiku Health",
+   "kind": "organisation",
+   "sites": [
+    "kaiku"
+   ]
+  },
+  {
+   "id": "elekta",
+   "name": "Elekta",
+   "kind": "organisation",
+   "sites": []
+  },
+  {
+   "id": "elekta-one-patient-companion",
+   "name": "Elekta ONE Patient Companion",
+   "kind": "product",
+   "sites": []
+  },
+  {
+   "id": "s3-connected-health",
+   "name": "S3 Connected Health",
+   "kind": "brand",
+   "sites": [
+    "s3"
+   ]
+  },
+  {
+   "id": "s3-group",
+   "name": "S3 Group",
+   "kind": "organisation",
+   "sites": []
+  },
+  {
+   "id": "s3-semiconductors",
+   "name": "S3 Semiconductors",
+   "kind": "organisation",
+   "sites": []
+  },
+  {
+   "id": "adesto",
+   "name": "Adesto Technologies",
+   "kind": "organisation",
+   "sites": []
+  },
+  {
+   "id": "cambridge-consultants",
+   "name": "Cambridge Consultants",
+   "kind": "organisation",
+   "sites": [
+    "cambridge"
+   ]
+  },
+  {
+   "id": "capgemini",
+   "name": "Capgemini",
+   "kind": "organisation",
+   "sites": []
+  },
+  {
+   "id": "sagentia",
+   "name": "Sagentia",
+   "kind": "brand",
+   "sites": [
+    "sagentia"
+   ]
+  },
+  {
+   "id": "science-group",
+   "name": "Science Group plc",
+   "kind": "organisation",
+   "sites": []
+  }
+ ],
+ "links": [
+  {
+   "id": "I1",
+   "source": "medopad",
+   "target": "huma",
+   "relation": "renamed_to",
+   "valid_from": "2020-04-14T10:00:00Z",
+   "valid_to": "unbounded",
+   "evidence_for": [
+    {
+     "url": "https://techcrunch.com/2020/04/15/medopad-rebrands-as-huma-acquires-biobeats-and-tlt-to-expand-its-biomarker-platform",
+     "family": "techcrunch-2020-huma",
+     "domain": "press"
+    },
+    {
+     "url": "https://www.digitalhealth.net/2020/04/medopad-rebrands-huma/",
+     "family": "digitalhealth-2020-huma",
+     "domain": "press"
+    }
+   ],
+   "evidence_against": [],
+   "alternatives": [
+    "a new company that bought Medopad's assets"
+   ],
+   "note": "medopad.com no longer answers (2026-12-02)",
+   "support": "support_for",
+   "meaning": "the same organisation under a new name"
+  },
+  {
+   "id": "I2",
+   "source": "voluntis",
+   "target": "aptargroup",
+   "relation": "acquired_by",
+   "valid_from": "2021-08-31T10:00:00Z",
+   "valid_to": "unbounded",
+   "evidence_for": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/896622/000089662222000006/atr-20211231.htm",
+     "family": "sec-aptar-10k-2021",
+     "domain": "filing"
+    }
+   ],
+   "evidence_against": [],
+   "alternatives": [
+    "a minority stake only (true for September 2021, superseded by the Q4 squeeze-out)"
+   ],
+   "note": "",
+   "support": "support_for",
+   "meaning": "a separate organisation now owned by the other"
+  },
+  {
+   "id": "I3",
+   "source": "voluntis",
+   "target": "aptar-digital-health",
+   "relation": "renamed_to",
+   "valid_from": null,
+   "valid_to": "unbounded",
+   "evidence_for": [
+    {
+     "url": "https://aptardigitalhealth.com/about-us/a-division-of-aptar-pharma/",
+     "family": "site-aptar",
+     "domain": "site",
+     "note": "In 2021, Aptar Pharma acquired Voluntis"
+    },
+    {
+     "url": "https://www.voluntis.com/",
+     "family": "site-voluntis-redirect",
+     "domain": "site",
+     "note": "redirects to aptardigitalhealth.com"
+    }
+   ],
+   "evidence_against": [],
+   "alternatives": [
+    "Voluntis folded into a wider Aptar division that also holds other digital assets",
+    "a brand over several acquired companies"
+   ],
+   "note": "the rename date is not stated; the 2021 10-K still says Voluntis",
+   "support": "support_for",
+   "meaning": "the same organisation under a new name"
+  },
+  {
+   "id": "I4",
+   "source": "aptar-digital-health",
+   "target": "aptargroup",
+   "relation": "division_of",
+   "valid_from": null,
+   "valid_to": "unbounded",
+   "evidence_for": [
+    {
+     "url": "https://aptardigitalhealth.com/about-us/a-division-of-aptar-pharma/",
+     "family": "site-aptar",
+     "domain": "site"
+    }
+   ],
+   "evidence_against": [],
+   "alternatives": [
+    "a separate legal entity owned by Aptar"
+   ],
+   "note": "",
+   "support": "support_for",
+   "meaning": "a unit or brand inside the other"
+  },
+  {
+   "id": "I5",
+   "source": "kaiku-health",
+   "target": "elekta",
+   "relation": "acquired_by",
+   "valid_from": "2020-05-14T10:00:00Z",
+   "valid_to": "unbounded",
+   "evidence_for": [
+    {
+     "url": "https://nordiclifescience.org/elekta-acquires-kaiku-health/",
+     "family": "elekta-2020-kaiku",
+     "domain": "press"
+    },
+    {
+     "url": "https://www.mobihealthnews.com/news/cancer-focused-elekta-snaps-digital-oncology-startup-kaiku-health",
+     "family": "mobihealthnews-2020-kaiku",
+     "domain": "press"
+    }
+   ],
+   "evidence_against": [],
+   "alternatives": [
+    "a partnership or licence"
+   ],
+   "note": "",
+   "support": "support_for",
+   "meaning": "a separate organisation now owned by the other"
+  },
+  {
+   "id": "I6",
+   "source": "elekta-one-patient-companion",
+   "target": "kaiku-health",
+   "relation": "product_of",
+   "valid_from": null,
+   "valid_to": "unbounded",
+   "evidence_for": [
+    {
+     "url": "https://www.elekta.com/focus/elekta-one-patient-companion-supports-norwegian-hospitals-quality-improvement-initiative/",
+     "family": "site-elekta",
+     "domain": "site",
+     "note": "formerly known as Kaiku Health; powered by Kaiku Health"
+    }
+   ],
+   "evidence_against": [],
+   "alternatives": [
+    "a new Elekta product reusing the Kaiku name for continuity"
+   ],
+   "note": "kaikuhealth.com redirects to elekta.com and the Elekta Kaiku product page returns 404 (2026-12-02)",
+   "support": "support_for",
+   "meaning": "a product sold by the other"
+  },
+  {
+   "id": "I7",
+   "source": "s3-connected-health",
+   "target": "s3-group",
+   "relation": "division_of",
+   "valid_from": null,
+   "valid_to": "unbounded",
+   "evidence_for": [
+    {
+     "url": "https://www.s3connectedhealth.com/",
+     "family": "site-s3",
+     "domain": "site"
+    }
+   ],
+   "evidence_against": [],
+   "alternatives": [
+    "the whole of S3 Group after the 2018 sale, under a market-facing name"
+   ],
+   "note": "after the semiconductor sale S3 Group is described as a connected-health company: both readings fit",
+   "support": "support_for",
+   "meaning": "a unit or brand inside the other"
+  },
+  {
+   "id": "I8",
+   "source": "s3-semiconductors",
+   "target": "adesto",
+   "relation": "acquired_by",
+   "valid_from": "2018-04-30T10:00:00Z",
+   "valid_to": "unbounded",
+   "evidence_for": [
+    {
+     "url": "https://www.irishtimes.com/business/technology/s3-group-to-sell-semiconductor-unit-to-us-based-adesto-1.3490340",
+     "family": "irishtimes-2018-s3",
+     "domain": "press"
+    },
+    {
+     "url": "https://fora.ie/s3-semiconductors-4003880-May2018/",
+     "family": "fora-2018-s3",
+     "domain": "press"
+    }
+   ],
+   "evidence_against": [],
+   "alternatives": [
+    "an asset sale without the S3 name"
+   ],
+   "note": "",
+   "support": "support_for",
+   "meaning": "a separate organisation now owned by the other"
+  },
+  {
+   "id": "I9",
+   "source": "s3-semiconductors",
+   "target": "s3-group",
+   "relation": "spun_out_of",
+   "valid_from": "2018-04-30T10:00:00Z",
+   "valid_to": "unbounded",
+   "evidence_for": [
+    {
+     "url": "https://fora.ie/s3-semiconductors-4003880-May2018/",
+     "family": "fora-2018-s3",
+     "domain": "press"
+    }
+   ],
+   "evidence_against": [],
+   "alternatives": [
+    "still a unit of S3 Group under licence"
+   ],
+   "note": "",
+   "support": "support_for",
+   "meaning": "a separate organisation that left the other"
+  },
+  {
+   "id": "I10",
+   "source": "cambridge-consultants",
+   "target": "capgemini",
+   "relation": "division_of",
+   "valid_from": "2020-03-31T10:00:00Z",
+   "valid_to": "unbounded",
+   "evidence_for": [
+    {
+     "url": "https://www.cambridgeconsultants.com/about-us/",
+     "family": "site-cambridge",
+     "domain": "site",
+     "note": "the deep tech powerhouse of Capgemini"
+    }
+   ],
+   "evidence_against": [],
+   "alternatives": [
+    "an independent consultancy in a partnership with Capgemini"
+   ],
+   "note": "",
+   "support": "support_for",
+   "meaning": "a unit or brand inside the other"
+  },
+  {
+   "id": "I11",
+   "source": "sagentia",
+   "target": "science-group",
+   "relation": "division_of",
+   "valid_from": null,
+   "valid_to": "unbounded",
+   "evidence_for": [
+    {
+     "url": "https://sagentia.com/",
+     "family": "site-sagentia",
+     "domain": "site",
+     "note": "the professional services division of Science Group plc"
+    }
+   ],
+   "evidence_against": [],
+   "alternatives": [
+    "Sagentia Innovation (sagentiainnovation.com) and Sagentia as two different units"
+   ],
+   "note": "both sagentiainnovation.com and sagentia.com answer; the study reads sagentia.com",
+   "support": "support_for",
+   "meaning": "a unit or brand inside the other"
+  }
+ ]
+}

@@ -1,0 +1,343 @@
+{
+ "study": "1global",
+ "generated_at": "2026-12-18",
+ "features": {
+  "we": "\\b(we|our|ours|us)\\b",
+  "you": "\\b(you|your|yours)\\b",
+  "imperative": "^(discover|learn|find|get|book|request|contact|download|explore|join|see|read|talk|start|watch)\\b|\\b(find out|get in touch|learn more|read more|book a demo|request a demo)\\b",
+  "hedge": "\\b(may|might|can help|could|potentially|aims? to|designed to|helps?)\\b",
+  "superlative": "\\b(leading|best|unique|unrivall?ed|world[- ]class|state[- ]of[- ]the[- ]art|cutting[- ]edge|innovative|seamless\\w*|end[- ]to[- ]end|trusted)\\b",
+  "scale": "\\b\\d[\\d,.]*\\+?\\s?(million|thousand|countries|programs?|programmes?|projects?|professionals|employees|people|years|clients|partners|therapy areas|patients)\\b",
+  "outcome_num": "\\b\\d+([.,]\\d+)?\\s?(%|percent|x|fold)\\s+(\\w+\\s){0,3}(improv\\w*|reduc\\w*|increas\\w*|higher|lower|better|fewer|adherence|engagement|retention|outcomes?)\\b",
+  "technical": "\\b(esims?|apis?|sdk|network|5g|4g|lte|roaming|mvno|mno|iccid|sm-dp\\+?|provisioning|coverage|operators?)\\b",
+  "cost": "\\b(cost\\w*|price\\w*|pricing|sav(e|es|ing|ings)|invoic\\w*|billing|bills?|fees?|budget\\w*|spend\\w*)\\b",
+  "control": "\\b(control\\w*|manag\\w*|visibility|dashboards?|portal|real[- ]time|insights?|reports?|analytics|self[- ]service)\\b",
+  "security": "\\b(secur\\w*|complian\\w*|gdpr|encrypt\\w*|sso|permissions?|privacy|iso ?27001)\\b",
+  "travel": "\\b(travel\\w*|trips?|destinations?|abroad|holidays?|tourists?|countries)\\b"
+ },
+ "note": "Each provider's business page and up to 4 linked feature, pricing or integration pages, read on 15 Dec 2026. Profiles describe published copy, never people. Audiences differ (IoT, partners, travel, enterprise).",
+ "items": [
+  {
+   "site": "1GLOBAL",
+   "words": 3136,
+   "rates": {
+    "we": 23.6,
+    "you": 26.15,
+    "imperative": 17.22,
+    "hedge": 1.28,
+    "superlative": 7.02,
+    "scale": 10.2,
+    "outcome_num": 0.0,
+    "technical": 41.77,
+    "cost": 7.02,
+    "control": 7.97,
+    "security": 10.2,
+    "travel": 15.62,
+    "sentence_len": 10.19,
+    "word_len": 5.74
+   },
+   "z": {
+    "we": 1.03,
+    "you": -0.637,
+    "imperative": 1.018,
+    "hedge": -0.87,
+    "superlative": 1.504,
+    "scale": 2.423,
+    "outcome_num": -0.408,
+    "technical": 1.693,
+    "cost": -0.542,
+    "control": -0.648,
+    "security": -0.044,
+    "travel": 0.465,
+    "sentence_len": 0.48,
+    "word_len": 0.621
+   },
+   "voice": {
+    "archetype": "technical",
+    "en": "infrastructure: network, eSIM, API and coverage"
+   },
+   "provenance": {
+    "origin": "extracted",
+    "source": "public business pages read in Chrome (01_capabilities.mjs)",
+    "captured_at": "2026-12-18T01:35:26+00:00",
+    "tool": "edzio.text.stylometry (telecom pack, zscores); tools/edzio/studies/1global/04_stylometry.py"
+   }
+  },
+  {
+   "site": "BetterRoaming",
+   "words": 2283,
+   "rates": {
+    "we": 13.58,
+    "you": 35.48,
+    "imperative": 6.13,
+    "hedge": 2.19,
+    "superlative": 2.63,
+    "scale": 1.31,
+    "outcome_num": 0.0,
+    "technical": 10.51,
+    "cost": 18.4,
+    "control": 1.31,
+    "security": 3.07,
+    "travel": 2.63,
+    "sentence_len": 11.01,
+    "word_len": 5.04
+   },
+   "z": {
+    "we": -0.661,
+    "you": 0.784,
+    "imperative": -2.044,
+    "hedge": -0.439,
+    "superlative": -1.202,
+    "scale": -0.243,
+    "outcome_num": -0.408,
+    "technical": -0.97,
+    "cost": 1.389,
+    "control": -1.377,
+    "security": -0.886,
+    "travel": -0.695,
+    "sentence_len": 0.997,
+    "word_len": -1.536
+   },
+   "voice": {
+    "archetype": "cost",
+    "en": "cost: prices, savings, one invoice"
+   },
+   "provenance": {
+    "origin": "extracted",
+    "source": "public business pages read in Chrome (01_capabilities.mjs)",
+    "captured_at": "2026-12-18T01:35:26+00:00",
+    "tool": "edzio.text.stylometry (telecom pack, zscores); tools/edzio/studies/1global/04_stylometry.py"
+   }
+  },
+  {
+   "site": "emnify",
+   "words": 5383,
+   "rates": {
+    "we": 20.62,
+    "you": 32.88,
+    "imperative": 12.45,
+    "hedge": 1.67,
+    "superlative": 2.97,
+    "scale": 1.49,
+    "outcome_num": 0.19,
+    "technical": 19.51,
+    "cost": 5.57,
+    "control": 27.49,
+    "security": 5.02,
+    "travel": 2.6,
+    "sentence_len": 8.88,
+    "word_len": 5.63
+   },
+   "z": {
+    "we": 0.527,
+    "you": 0.388,
+    "imperative": -0.299,
+    "hedge": -0.686,
+    "superlative": -0.993,
+    "scale": -0.189,
+    "outcome_num": 2.449,
+    "technical": -0.203,
+    "cost": -0.788,
+    "control": 1.489,
+    "security": -0.655,
+    "travel": -0.698,
+    "sentence_len": -0.347,
+    "word_len": 0.282
+   },
+   "voice": {
+    "archetype": "control",
+    "en": "control: portal, dashboards, real-time insight"
+   },
+   "provenance": {
+    "origin": "extracted",
+    "source": "public business pages read in Chrome (01_capabilities.mjs)",
+    "captured_at": "2026-12-18T01:35:26+00:00",
+    "tool": "edzio.text.stylometry (telecom pack, zscores); tools/edzio/studies/1global/04_stylometry.py"
+   }
+  },
+  {
+   "site": "Airalo Partners",
+   "words": 2099,
+   "rates": {
+    "we": 23.82,
+    "you": 34.78,
+    "imperative": 16.67,
+    "hedge": 6.19,
+    "superlative": 5.72,
+    "scale": 0.95,
+    "outcome_num": 0.0,
+    "technical": 33.83,
+    "cost": 9.05,
+    "control": 10.48,
+    "security": 22.87,
+    "travel": 9.53,
+    "sentence_len": 10.59,
+    "word_len": 5.75
+   },
+   "z": {
+    "we": 1.067,
+    "you": 0.677,
+    "imperative": 0.866,
+    "hedge": 1.454,
+    "superlative": 0.703,
+    "scale": -0.351,
+    "outcome_num": -0.408,
+    "technical": 1.017,
+    "cost": -0.198,
+    "control": -0.373,
+    "security": 1.452,
+    "travel": -0.079,
+    "sentence_len": 0.732,
+    "word_len": 0.652
+   },
+   "voice": {
+    "archetype": "security",
+    "en": "security and compliance"
+   },
+   "provenance": {
+    "origin": "extracted",
+    "source": "public business pages read in Chrome (01_capabilities.mjs)",
+    "captured_at": "2026-12-18T01:35:26+00:00",
+    "tool": "edzio.text.stylometry (telecom pack, zscores); tools/edzio/studies/1global/04_stylometry.py"
+   }
+  },
+  {
+   "site": "Holafly Business",
+   "words": 3453,
+   "rates": {
+    "we": 6.08,
+    "you": 26.06,
+    "imperative": 16.51,
+    "hedge": 0.58,
+    "superlative": 3.48,
+    "scale": 0.58,
+    "outcome_num": 0.0,
+    "technical": 25.77,
+    "cost": 10.14,
+    "control": 8.98,
+    "security": 2.9,
+    "travel": 35.33,
+    "sentence_len": 8.52,
+    "word_len": 5.03
+   },
+   "z": {
+    "we": -1.926,
+    "you": -0.651,
+    "imperative": 0.822,
+    "hedge": -1.202,
+    "superlative": -0.678,
+    "scale": -0.462,
+    "outcome_num": -0.408,
+    "technical": 0.33,
+    "cost": -0.013,
+    "control": -0.537,
+    "security": -0.906,
+    "travel": 2.226,
+    "sentence_len": -0.574,
+    "word_len": -1.567
+   },
+   "voice": {
+    "archetype": "travel",
+    "en": "travel: destinations and trips"
+   },
+   "provenance": {
+    "origin": "extracted",
+    "source": "public business pages read in Chrome (01_capabilities.mjs)",
+    "captured_at": "2026-12-18T01:35:26+00:00",
+    "tool": "edzio.text.stylometry (telecom pack, zscores); tools/edzio/studies/1global/04_stylometry.py"
+   }
+  },
+  {
+   "site": "Ubigi Business",
+   "words": 2564,
+   "rates": {
+    "we": 14.82,
+    "you": 18.33,
+    "imperative": 14.04,
+    "hedge": 3.9,
+    "superlative": 3.9,
+    "scale": 0.0,
+    "outcome_num": 0.0,
+    "technical": 15.21,
+    "cost": 19.11,
+    "control": 14.04,
+    "security": 5.85,
+    "travel": 6.24,
+    "sentence_len": 6.18,
+    "word_len": 5.72
+   },
+   "z": {
+    "we": -0.452,
+    "you": -1.828,
+    "imperative": 0.14,
+    "hedge": 0.37,
+    "superlative": -0.419,
+    "scale": -0.636,
+    "outcome_num": -0.408,
+    "technical": -0.569,
+    "cost": 1.509,
+    "control": 0.017,
+    "security": -0.557,
+    "travel": -0.373,
+    "sentence_len": -2.051,
+    "word_len": 0.559
+   },
+   "voice": {
+    "archetype": "cost",
+    "en": "cost: prices, savings, one invoice"
+   },
+   "provenance": {
+    "origin": "extracted",
+    "source": "public business pages read in Chrome (01_capabilities.mjs)",
+    "captured_at": "2026-12-18T01:35:26+00:00",
+    "tool": "edzio.text.stylometry (telecom pack, zscores); tools/edzio/studies/1global/04_stylometry.py"
+   }
+  },
+  {
+   "site": "Vodafone Business",
+   "words": 3156,
+   "rates": {
+    "we": 19.96,
+    "you": 38.66,
+    "imperative": 11.72,
+    "hedge": 6.02,
+    "superlative": 6.34,
+    "scale": 0.32,
+    "outcome_num": 0.0,
+    "technical": 6.65,
+    "cost": 2.22,
+    "control": 26.93,
+    "security": 24.08,
+    "travel": 0.95,
+    "sentence_len": 10.64,
+    "word_len": 5.86
+   },
+   "z": {
+    "we": 0.416,
+    "you": 1.268,
+    "imperative": -0.501,
+    "hedge": 1.373,
+    "superlative": 1.085,
+    "scale": -0.54,
+    "outcome_num": -0.408,
+    "technical": -1.298,
+    "cost": -1.357,
+    "control": 1.428,
+    "security": 1.595,
+    "travel": -0.845,
+    "sentence_len": 0.764,
+    "word_len": 0.991
+   },
+   "voice": {
+    "archetype": "security",
+    "en": "security and compliance"
+   },
+   "provenance": {
+    "origin": "extracted",
+    "source": "public business pages read in Chrome (01_capabilities.mjs)",
+    "captured_at": "2026-12-18T01:35:26+00:00",
+    "tool": "edzio.text.stylometry (telecom pack, zscores); tools/edzio/studies/1global/04_stylometry.py"
+   }
+  }
+ ]
+}

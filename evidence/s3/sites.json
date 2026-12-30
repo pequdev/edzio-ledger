@@ -1,0 +1,79 @@
+{
+ "study": "s3",
+ "generated_at": "2026-12-02T10:38:59+00:00",
+ "items": [
+  {
+   "id": "s3",
+   "name": "S3 Connected Health",
+   "url": "https://www.s3connectedhealth.com/",
+   "role": "subject"
+  },
+  {
+   "id": "brightinsight",
+   "name": "BrightInsight",
+   "url": "https://brightinsight.com/",
+   "role": "competitor"
+  },
+  {
+   "id": "huma",
+   "name": "Huma",
+   "url": "https://www.huma.com/",
+   "role": "competitor"
+  },
+  {
+   "id": "aptar",
+   "name": "Aptar Digital Health",
+   "url": "https://www.aptardigitalhealth.com/",
+   "role": "competitor"
+  },
+  {
+   "id": "medisafe",
+   "name": "Medisafe",
+   "url": "https://www.medisafe.com/",
+   "role": "competitor"
+  },
+  {
+   "id": "newel",
+   "name": "Newel Health",
+   "url": "https://www.newel.health/",
+   "role": "competitor"
+  },
+  {
+   "id": "kaiku",
+   "name": "Kaiku Health",
+   "url": "https://kaikuhealth.com/",
+   "role": "competitor",
+   "why": "Acquired by Elekta in May 2020; the domain redirects to elekta.com and the Elekta Kaiku product page returns 404 (2026-12-02). Own copy: none, so no stylometric profile."
+  },
+  {
+   "id": "cambridge",
+   "name": "Cambridge Consultants",
+   "url": "https://www.cambridgeconsultants.com/",
+   "role": "competitor"
+  },
+  {
+   "id": "sagentia",
+   "name": "Sagentia",
+   "url": "https://www.sagentiainnovation.com/",
+   "role": "competitor"
+  },
+  {
+   "id": "dataart",
+   "name": "DataArt",
+   "url": "https://www.dataart.com/",
+   "role": "competitor"
+  },
+  {
+   "id": "miquido",
+   "name": "Miquido",
+   "url": "https://www.miquido.com/",
+   "role": "competitor"
+  },
+  {
+   "id": "spyrosoft",
+   "name": "Spyrosoft",
+   "url": "https://spyro-soft.com/",
+   "role": "competitor"
+  }
+ ]
+}

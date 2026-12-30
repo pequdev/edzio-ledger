@@ -1,0 +1,226 @@
+{
+ "study": "federation",
+ "note": "Approved by the owner on 12 December 2026 (BRO-267, #394): the 48 candidates as proposed. Each quote is verbatim from the public PDF and states the value; 'text' is a plain label where the quote is a table row. The export re-checks every quote.",
+ "publication": {
+  "url": "https://pequ.dev/publications/when-a-remote-fails/",
+  "pdf": "when-a-remote-fails.pdf"
+ },
+ "reviewed": {
+  "by": "owner",
+  "at": "2026-12-12"
+ },
+ "items": [
+  {
+   "id": "corpus-items",
+   "quote": "Part 1 reads 6,212 public issues and discussions from 9 Module Federation and micro-frontend repositories and labels each with a ten-class failure codebook."
+  },
+  {
+   "id": "corpus-repos",
+   "quote": "Part 1 reads 6,212 public issues and discussions from 9 Module Federation and micro-frontend repositories and labels each with a ten-class failure codebook."
+  },
+  {
+   "id": "corpus-issues",
+   "quote": "The corpus holds 5,479 issues and 733 discussions; the published data keeps no authors and no text."
+  },
+  {
+   "id": "corpus-discussions",
+   "quote": "The corpus holds 5,479 issues and 733 discussions; the published data keeps no authors and no text."
+  },
+  {
+   "id": "class-not-a-failure",
+   "quote": "Each item has one primary class from a frozen codebook, or not-a-failure (1,828) or UNKNOWN (251)."
+  },
+  {
+   "id": "class-UNKNOWN",
+   "quote": "Each item has one primary class from a frozen codebook, or not-a-failure (1,828) or UNKNOWN (251)."
+  },
+  {
+   "id": "failure-reports",
+   "quote": "Shares below are of the 4,133 failure reports."
+  },
+  {
+   "id": "top2-share",
+   "quote": "Developer workflow (C10) and build interop (C7) together make 63.9% of the failure reports."
+  },
+  {
+   "id": "agree-share",
+   "quote": "A second reading of a 15.0% sample, 925 items stratified by repository, gives a Cohen's kappa of 0.794 (83.5% raw agreement) against a floor of […] [26 words]"
+  },
+  {
+   "id": "agree-units",
+   "quote": "A second reading of a 15.0% sample, 925 items stratified by repository, gives a Cohen's kappa of 0.794 (83.5% raw agreement) against a floor of […] [26 words]"
+  },
+  {
+   "id": "agree-kappa",
+   "quote": "A second reading of a 15.0% sample, 925 items stratified by repository, gives a Cohen's kappa of 0.794 (83.5% raw agreement) against a floor of […] [26 words]"
+  },
+  {
+   "id": "agree-raw",
+   "quote": "A second reading of a 15.0% sample, 925 items stratified by repository, gives a Cohen's kappa of 0.794 (83.5% raw agreement) against a floor of […] [26 words]"
+  },
+  {
+   "id": "agree-floor",
+   "quote": "A second reading of a 15.0% sample, 925 items stratified by repository, gives a Cohen's kappa of 0.794 (83.5% raw agreement) against a floor of […] [26 words]"
+  },
+  {
+   "id": "agree-c6",
+   "quote": "One class is weak: C6, a runtime error inside a remote, reaches a kappa of 0.327 on 15 items."
+  },
+  {
+   "id": "agree-c6-units",
+   "quote": "One class is weak: C6, a runtime error inside a remote, reaches a kappa of 0.327 on 15 items."
+  },
+  {
+   "id": "runs-n",
+   "quote": "Part 2 injects the runtime classes into a public testbed: 11 fault variants against four host patterns at two widths, 5 runs per cell, 440 […] [28 words]"
+  },
+  {
+   "id": "variants-n",
+   "quote": "Part 2 injects the runtime classes into a public testbed: 11 fault variants against four host patterns at two widths, 5 runs per cell, 440 […] [28 words]"
+  },
+  {
+   "id": "per-cell",
+   "quote": "Part 2 injects the runtime classes into a public testbed: 11 fault variants against four host patterns at two widths, 5 runs per cell, 440 […] [28 words]"
+  },
+  {
+   "id": "budget-s",
+   "quote": "A cell passes when the host stays up, the slot shows something usable within 5 s and nothing is thrown outside the boundary."
+  },
+  {
+   "id": "P0-FAIL",
+   "quote": "Without a guard, and with an error boundary alone, 12 of 22 cells fail."
+  },
+  {
+   "id": "P1-FAIL",
+   "quote": "Without a guard, and with an error boundary alone, 12 of 22 cells fail."
+  },
+  {
+   "id": "P2-PASS",
+   "quote": "P0 and P1 fail 12 cells each, and P2 and P3 pass all 22."
+  },
+  {
+   "id": "P3-PASS",
+   "quote": "P0 and P1 fail 12 cells each, and P2 and P3 pass all 22."
+  },
+  {
+   "id": "P0-checks",
+   "quote": "Ten checks, the Federation Resilience Decalogue, separate the patterns: 0, 2, 7 and 9 of 10 hold."
+  },
+  {
+   "id": "P1-checks",
+   "quote": "Ten checks, the Federation Resilience Decalogue, separate the patterns: 0, 2, 7 and 9 of 10 hold."
+  },
+  {
+   "id": "P2-checks",
+   "quote": "Ten checks, the Federation Resilience Decalogue, separate the patterns: 0, 2, 7 and 9 of 10 hold."
+  },
+  {
+   "id": "P3-checks",
+   "quote": "Ten checks, the Federation Resilience Decalogue, separate the patterns: 0, 2, 7 and 9 of 10 hold."
+  },
+  {
+   "id": "runbook-n",
+   "quote": "The production signals end in 8 alerts, one per failure reason."
+  },
+  {
+   "id": "class-C10",
+   "quote": "C10 Tooling and developer experience 1,485 35.9%",
+   "text": "C10 (Tooling and developer experience): 1,485 failure reports."
+  },
+  {
+   "id": "share-C10",
+   "quote": "C10 Tooling and developer experience 1,485 35.9%",
+   "text": "C10 (Tooling and developer experience): 35.9% of the failure reports."
+  },
+  {
+   "id": "class-C7",
+   "quote": "C7 Build and bundler interop 1,157 28.0%",
+   "text": "C7 (Build and bundler interop): 1,157 failure reports."
+  },
+  {
+   "id": "share-C7",
+   "quote": "C7 Build and bundler interop 1,157 28.0%",
+   "text": "C7 (Build and bundler interop): 28.0% of the failure reports."
+  },
+  {
+   "id": "class-C3",
+   "quote": "C3 Shared singleton skew 678 16.4%",
+   "text": "C3 (Shared singleton skew): 678 failure reports."
+  },
+  {
+   "id": "share-C3",
+   "quote": "C3 Shared singleton skew 678 16.4%",
+   "text": "C3 (Shared singleton skew): 16.4% of the failure reports."
+  },
+  {
+   "id": "class-C1",
+   "quote": "C1 Remote unavailable 288 7.0%",
+   "text": "C1 (Remote unavailable): 288 failure reports."
+  },
+  {
+   "id": "share-C1",
+   "quote": "C1 Remote unavailable 288 7.0%",
+   "text": "C1 (Remote unavailable): 7.0% of the failure reports."
+  },
+  {
+   "id": "class-C8",
+   "quote": "C8 Routing and state across boundaries 153 3.7%",
+   "text": "C8 (Routing and state across boundaries): 153 failure reports."
+  },
+  {
+   "id": "share-C8",
+   "quote": "C8 Routing and state across boundaries 153 3.7%",
+   "text": "C8 (Routing and state across boundaries): 3.7% of the failure reports."
+  },
+  {
+   "id": "class-C9",
+   "quote": "C9 Performance 128 3.1%",
+   "text": "C9 (Performance): 128 failure reports."
+  },
+  {
+   "id": "share-C9",
+   "quote": "C9 Performance 128 3.1%",
+   "text": "C9 (Performance): 3.1% of the failure reports."
+  },
+  {
+   "id": "class-C2",
+   "quote": "C2 Stale chunk after deploy 81 2.0%",
+   "text": "C2 (Stale chunk after deploy): 81 failure reports."
+  },
+  {
+   "id": "share-C2",
+   "quote": "C2 Stale chunk after deploy 81 2.0%",
+   "text": "C2 (Stale chunk after deploy): 2.0% of the failure reports."
+  },
+  {
+   "id": "class-C5",
+   "quote": "C5 Style and design-system skew 76 1.8%",
+   "text": "C5 (Style and design-system skew): 76 failure reports."
+  },
+  {
+   "id": "share-C5",
+   "quote": "C5 Style and design-system skew 76 1.8%",
+   "text": "C5 (Style and design-system skew): 1.8% of the failure reports."
+  },
+  {
+   "id": "class-C6",
+   "quote": "C6 Runtime error inside a remote 52 1.3%",
+   "text": "C6 (Runtime error inside a remote): 52 failure reports."
+  },
+  {
+   "id": "share-C6",
+   "quote": "C6 Runtime error inside a remote 52 1.3%",
+   "text": "C6 (Runtime error inside a remote): 1.3% of the failure reports."
+  },
+  {
+   "id": "class-C4",
+   "quote": "C4 Contract drift 35 0.9%",
+   "text": "C4 (Contract drift): 35 failure reports."
+  },
+  {
+   "id": "share-C4",
+   "quote": "C4 Contract drift 35 0.9%",
+   "text": "C4 (Contract drift): 0.9% of the failure reports."
+  }
+ ]
+}

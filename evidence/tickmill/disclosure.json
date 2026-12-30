@@ -1,0 +1,1885 @@
+{
+ "study": "tickmill",
+ "checks": [
+  "present",
+  "loss_figure",
+  "first_screen",
+  "size",
+  "contrast"
+ ],
+ "items": [
+  {
+   "url": "https://www.tickmill.com/eu",
+   "final_url": "https://www.tickmill.com/eu",
+   "group": "eu-en",
+   "viewport": "desktop",
+   "measured_at": "2026-12-04T20:41:29+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "PASS",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "74",
+    "top": 17,
+    "pinned": "sticky",
+    "font_size": 14,
+    "body_font_size": 12,
+    "size_ratio": 1.17,
+    "contrast": 16.42,
+    "contrast_needed": 4.5,
+    "viewport_height": 900,
+    "hits": 2,
+    "text": "CFDs are complex instruments and come with a high risk of losing money rapidly due to leverage. 74% of retail investor accounts lose money when […] [54 words]"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/eu/trading/accounts-overview",
+   "final_url": "https://www.tickmill.com/eu/trading/accounts-overview",
+   "group": "eu-en",
+   "viewport": "desktop",
+   "measured_at": "2026-12-04T20:41:38+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "FAIL",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "74",
+    "top": 17,
+    "pinned": "sticky",
+    "font_size": 14,
+    "body_font_size": 18,
+    "size_ratio": 0.78,
+    "contrast": 16.42,
+    "contrast_needed": 4.5,
+    "viewport_height": 900,
+    "hits": 2,
+    "text": "CFDs are complex instruments and come with a high risk of losing money rapidly due to leverage. 74% of retail investor accounts lose money when […] [54 words]"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/eu/conditions/spreads-swaps",
+   "final_url": "https://www.tickmill.com/eu/conditions/spreads-swaps",
+   "group": "eu-en",
+   "viewport": "desktop",
+   "measured_at": "2026-12-04T20:41:45+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "PASS",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "74",
+    "top": 17,
+    "pinned": "sticky",
+    "font_size": 14,
+    "body_font_size": 12,
+    "size_ratio": 1.17,
+    "contrast": 16.42,
+    "contrast_needed": 4.5,
+    "viewport_height": 900,
+    "hits": 2,
+    "text": "CFDs are complex instruments and come with a high risk of losing money rapidly due to leverage. 74% of retail investor accounts lose money when […] [54 words]"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/eu/conditions/trading-costs-fees",
+   "final_url": "https://www.tickmill.com/eu/conditions/trading-costs-fees",
+   "group": "eu-en",
+   "viewport": "desktop",
+   "measured_at": "2026-12-04T20:41:52+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "FAIL",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "74",
+    "top": 8,
+    "pinned": "sticky",
+    "font_size": 14,
+    "body_font_size": 15.7488,
+    "size_ratio": 0.89,
+    "contrast": 15.48,
+    "contrast_needed": 4.5,
+    "viewport_height": 900,
+    "hits": 2,
+    "text": "CFDs are complex instruments and come with a high risk of losing money rapidly due to leverage. 74% of retail investor accounts lose money when […] [54 words]"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/eu/instruments/forex",
+   "final_url": "https://www.tickmill.com/eu/instruments/forex",
+   "group": "eu-en",
+   "viewport": "desktop",
+   "measured_at": "2026-12-04T20:41:59+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "FAIL",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "74",
+    "top": 17,
+    "pinned": "sticky",
+    "font_size": 14,
+    "body_font_size": 18,
+    "size_ratio": 0.78,
+    "contrast": 16.42,
+    "contrast_needed": 4.5,
+    "viewport_height": 900,
+    "hits": 2,
+    "text": "CFDs are complex instruments and come with a high risk of losing money rapidly due to leverage. 74% of retail investor accounts lose money when […] [54 words]"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/eu/trading-platforms/mobile-app",
+   "final_url": "https://www.tickmill.com/eu/trading-platforms/mobile-app",
+   "group": "eu-en",
+   "viewport": "desktop",
+   "measured_at": "2026-12-04T20:42:06+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "FAIL",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "74",
+    "top": 17,
+    "pinned": "sticky",
+    "font_size": 14,
+    "body_font_size": 18,
+    "size_ratio": 0.78,
+    "contrast": 16.42,
+    "contrast_needed": 4.5,
+    "viewport_height": 900,
+    "hits": 2,
+    "text": "CFDs are complex instruments and come with a high risk of losing money rapidly due to leverage. 74% of retail investor accounts lose money when […] [54 words]"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/eu/tools/forex-calculators",
+   "final_url": "https://www.tickmill.com/eu/tools/forex-calculators",
+   "group": "eu-en",
+   "viewport": "desktop",
+   "measured_at": "2026-12-04T20:42:13+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "PASS",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "74",
+    "top": 8,
+    "pinned": "sticky",
+    "font_size": 14,
+    "body_font_size": 12,
+    "size_ratio": 1.17,
+    "contrast": 15.48,
+    "contrast_needed": 4.5,
+    "viewport_height": 900,
+    "hits": 2,
+    "text": "CFDs are complex instruments and come with a high risk of losing money rapidly due to leverage. 74% of retail investor accounts lose money when […] [54 words]"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/eu/safety-of-funds",
+   "final_url": "https://www.tickmill.com/eu/safety-of-funds",
+   "group": "eu-en",
+   "viewport": "desktop",
+   "measured_at": "2026-12-04T20:42:20+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "FAIL",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "74",
+    "top": 17,
+    "pinned": "sticky",
+    "font_size": 14,
+    "body_font_size": 18,
+    "size_ratio": 0.78,
+    "contrast": 16.42,
+    "contrast_needed": 4.5,
+    "viewport_height": 900,
+    "hits": 2,
+    "text": "CFDs are complex instruments and come with a high risk of losing money rapidly due to leverage. 74% of retail investor accounts lose money when […] [54 words]"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/eu/about/legal-documents",
+   "final_url": "https://www.tickmill.com/eu/about/legal-documents",
+   "group": "eu-en",
+   "viewport": "desktop",
+   "measured_at": "2026-12-04T20:42:27+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "PASS",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "74",
+    "top": 17,
+    "pinned": "sticky",
+    "font_size": 14,
+    "body_font_size": 12,
+    "size_ratio": 1.17,
+    "contrast": 16.42,
+    "contrast_needed": 4.5,
+    "viewport_height": 900,
+    "hits": 2,
+    "text": "CFDs are complex instruments and come with a high risk of losing money rapidly due to leverage. 74% of retail investor accounts lose money when […] [54 words]"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/eu/spot-quoted-futures",
+   "final_url": "https://www.tickmill.com/eu/spot-quoted-futures",
+   "group": "eu-en",
+   "viewport": "desktop",
+   "measured_at": "2026-12-04T20:42:33+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "FAIL",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "74",
+    "top": 17,
+    "pinned": "sticky",
+    "font_size": 14,
+    "body_font_size": 18,
+    "size_ratio": 0.78,
+    "contrast": 16.42,
+    "contrast_needed": 4.5,
+    "viewport_height": 900,
+    "hits": 2,
+    "text": "CFDs are complex instruments and come with a high risk of losing money rapidly due to leverage. 74% of retail investor accounts lose money when […] [54 words]"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/eu/tools/economic-calendar",
+   "final_url": "https://www.tickmill.com/eu/tools/economic-calendar",
+   "group": "eu-en",
+   "viewport": "desktop",
+   "measured_at": "2026-12-04T20:42:41+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "PASS",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "74",
+    "top": 8,
+    "pinned": "sticky",
+    "font_size": 14,
+    "body_font_size": 12,
+    "size_ratio": 1.17,
+    "contrast": 15.48,
+    "contrast_needed": 4.5,
+    "viewport_height": 900,
+    "hits": 2,
+    "text": "CFDs are complex instruments and come with a high risk of losing money rapidly due to leverage. 74% of retail investor accounts lose money when […] [54 words]"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/eu/pl",
+   "final_url": "https://www.tickmill.com/eu/pl",
+   "group": "eu-pl",
+   "viewport": "desktop",
+   "measured_at": "2026-12-04T20:42:49+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "pl",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "FAIL",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "74",
+    "top": 17,
+    "pinned": "sticky",
+    "font_size": 14,
+    "body_font_size": 18,
+    "size_ratio": 0.78,
+    "contrast": 16.42,
+    "contrast_needed": 4.5,
+    "viewport_height": 900,
+    "hits": 2,
+    "text": "Kontrakty CFD są instrumentami złożonymi i wiążą się z wysokim ryzykiem szybkiej utraty pieniędzy z powodu dźwigni finansowej. 74% kont inwestorów detalicznych traci pieniądze podczas […] [49 words]"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/eu/pl/trading/accounts-overview",
+   "final_url": "https://www.tickmill.com/eu/pl/trading/accounts-overview",
+   "group": "eu-pl",
+   "viewport": "desktop",
+   "measured_at": "2026-12-04T20:42:56+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "pl",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "FAIL",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "74",
+    "top": 17,
+    "pinned": "sticky",
+    "font_size": 14,
+    "body_font_size": 18,
+    "size_ratio": 0.78,
+    "contrast": 16.42,
+    "contrast_needed": 4.5,
+    "viewport_height": 900,
+    "hits": 2,
+    "text": "Kontrakty CFD są instrumentami złożonymi i wiążą się z wysokim ryzykiem szybkiej utraty pieniędzy z powodu dźwigni finansowej. 74% kont inwestorów detalicznych traci pieniądze podczas […] [49 words]"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/eu/pl/conditions/spreads-swaps",
+   "final_url": "https://www.tickmill.com/eu/pl/conditions/spreads-swaps",
+   "group": "eu-pl",
+   "viewport": "desktop",
+   "measured_at": "2026-12-04T20:43:03+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "pl",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "FAIL",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "74",
+    "top": 17,
+    "pinned": "sticky",
+    "font_size": 14,
+    "body_font_size": 18,
+    "size_ratio": 0.78,
+    "contrast": 16.42,
+    "contrast_needed": 4.5,
+    "viewport_height": 900,
+    "hits": 2,
+    "text": "Kontrakty CFD są instrumentami złożonymi i wiążą się z wysokim ryzykiem szybkiej utraty pieniędzy z powodu dźwigni finansowej. 74% kont inwestorów detalicznych traci pieniądze podczas […] [49 words]"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/eu/pl/conditions/trading-costs-fees",
+   "final_url": "https://www.tickmill.com/eu/pl/conditions/trading-costs-fees",
+   "group": "eu-pl",
+   "viewport": "desktop",
+   "measured_at": "2026-12-04T20:43:10+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "pl",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "FAIL",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "74",
+    "top": 8,
+    "pinned": "sticky",
+    "font_size": 14,
+    "body_font_size": 15.7488,
+    "size_ratio": 0.89,
+    "contrast": 15.48,
+    "contrast_needed": 4.5,
+    "viewport_height": 900,
+    "hits": 2,
+    "text": "Kontrakty CFD są instrumentami złożonymi i wiążą się z wysokim ryzykiem szybkiej utraty pieniędzy z powodu dźwigni finansowej. 74% kont inwestorów detalicznych traci pieniądze podczas […] [49 words]"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/eu/de",
+   "final_url": "https://www.tickmill.com/eu/de",
+   "group": "eu-de",
+   "viewport": "desktop",
+   "measured_at": "2026-12-04T20:43:17+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "de",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "FAIL",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "74",
+    "top": 17,
+    "pinned": "sticky",
+    "font_size": 14,
+    "body_font_size": 18,
+    "size_ratio": 0.78,
+    "contrast": 16.42,
+    "contrast_needed": 4.5,
+    "viewport_height": 900,
+    "hits": 2,
+    "text": "CFDs sind komplexe Instrumente und bergen aufgrund der Hebelwirkung ein hohes Risiko, schnell Geld zu verlieren. 74% der Privatanlegerkonten verlieren Geld beim Handel mit CFDs […] [52 words]"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/eu/de/conditions/spreads-swaps",
+   "final_url": "https://www.tickmill.com/eu/de/conditions/spreads-swaps",
+   "group": "eu-de",
+   "viewport": "desktop",
+   "measured_at": "2026-12-04T20:43:24+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "de",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "FAIL",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "74",
+    "top": 17,
+    "pinned": "sticky",
+    "font_size": 14,
+    "body_font_size": 18,
+    "size_ratio": 0.78,
+    "contrast": 16.42,
+    "contrast_needed": 4.5,
+    "viewport_height": 900,
+    "hits": 2,
+    "text": "CFDs sind komplexe Instrumente und bergen aufgrund der Hebelwirkung ein hohes Risiko, schnell Geld zu verlieren. 74% der Privatanlegerkonten verlieren Geld beim Handel mit CFDs […] [52 words]"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/eu/ar",
+   "final_url": "https://www.tickmill.com/eu/ar",
+   "group": "eu-ar",
+   "viewport": "desktop",
+   "measured_at": "2026-12-04T20:43:31+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "ar",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "PASS",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "74",
+    "top": 17,
+    "pinned": "sticky",
+    "font_size": 14,
+    "body_font_size": 12,
+    "size_ratio": 1.17,
+    "contrast": 16.42,
+    "contrast_needed": 4.5,
+    "viewport_height": 900,
+    "hits": 2,
+    "text": "إن عقود الفروقات (CFDs) هي أدوات مالية مركبة تنطوي على مخاطر مرتفعة قد تؤدي إلى خسارة الأموال بسرعة بسبب الرافعة المالية. تتعرض 74% من حسابات […] [62 words]"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/uk",
+   "final_url": "https://www.tickmill.com/uk",
+   "group": "uk-en",
+   "viewport": "desktop",
+   "measured_at": "2026-12-04T20:43:38+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "FAIL",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "68",
+    "top": 17,
+    "pinned": "sticky",
+    "font_size": 14,
+    "body_font_size": 18,
+    "size_ratio": 0.78,
+    "contrast": 16.42,
+    "contrast_needed": 4.5,
+    "viewport_height": 900,
+    "hits": 2,
+    "text": "68% of retail investor accounts lose money when trading CFDs with Tickmill UK Ltd"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/uk/trading/accounts-overview",
+   "final_url": "https://www.tickmill.com/uk/trading/accounts-overview",
+   "group": "uk-en",
+   "viewport": "desktop",
+   "measured_at": "2026-12-04T20:43:46+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "FAIL",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "68",
+    "top": 17,
+    "pinned": "sticky",
+    "font_size": 14,
+    "body_font_size": 18,
+    "size_ratio": 0.78,
+    "contrast": 16.42,
+    "contrast_needed": 4.5,
+    "viewport_height": 900,
+    "hits": 2,
+    "text": "68% of retail investor accounts lose money when trading CFDs with Tickmill UK Ltd"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/uk/conditions/spreads-swaps",
+   "final_url": "https://www.tickmill.com/uk/conditions/spreads-swaps",
+   "group": "uk-en",
+   "viewport": "desktop",
+   "measured_at": "2026-12-04T20:43:54+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "FAIL",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "68",
+    "top": 17,
+    "pinned": "sticky",
+    "font_size": 14,
+    "body_font_size": 18,
+    "size_ratio": 0.78,
+    "contrast": 16.42,
+    "contrast_needed": 4.5,
+    "viewport_height": 900,
+    "hits": 2,
+    "text": "68% of retail investor accounts lose money when trading CFDs with Tickmill UK Ltd"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/uk/conditions/trading-costs-fees",
+   "final_url": "https://www.tickmill.com/uk/conditions/trading-costs-fees",
+   "group": "uk-en",
+   "viewport": "desktop",
+   "measured_at": "2026-12-04T20:44:02+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "FAIL",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "68",
+    "top": 17,
+    "pinned": "sticky",
+    "font_size": 14,
+    "body_font_size": 15.7488,
+    "size_ratio": 0.89,
+    "contrast": 15.48,
+    "contrast_needed": 4.5,
+    "viewport_height": 900,
+    "hits": 2,
+    "text": "68% of retail investor accounts lose money when trading CFDs with Tickmill UK Ltd"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/uk/instruments/forex",
+   "final_url": "https://www.tickmill.com/uk/instruments/forex",
+   "group": "uk-en",
+   "viewport": "desktop",
+   "measured_at": "2026-12-04T20:44:10+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "FAIL",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "68",
+    "top": 17,
+    "pinned": "sticky",
+    "font_size": 14,
+    "body_font_size": 18,
+    "size_ratio": 0.78,
+    "contrast": 16.42,
+    "contrast_needed": 4.5,
+    "viewport_height": 900,
+    "hits": 2,
+    "text": "68% of retail investor accounts lose money when trading CFDs with Tickmill UK Ltd"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/uk/trading-platforms/mobile-app",
+   "final_url": "https://www.tickmill.com/uk/trading-platforms/mobile-app",
+   "group": "uk-en",
+   "viewport": "desktop",
+   "measured_at": "2026-12-04T20:44:17+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "FAIL",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "68",
+    "top": 17,
+    "pinned": "sticky",
+    "font_size": 14,
+    "body_font_size": 18,
+    "size_ratio": 0.78,
+    "contrast": 16.42,
+    "contrast_needed": 4.5,
+    "viewport_height": 900,
+    "hits": 2,
+    "text": "68% of retail investor accounts lose money when trading CFDs with Tickmill UK Ltd"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/uk/tools/forex-calculators",
+   "final_url": "https://www.tickmill.com/uk/tools/forex-calculators",
+   "group": "uk-en",
+   "viewport": "desktop",
+   "measured_at": "2026-12-04T20:44:25+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "PASS",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "68",
+    "top": 17,
+    "pinned": "sticky",
+    "font_size": 14,
+    "body_font_size": 13.896,
+    "size_ratio": 1.01,
+    "contrast": 15.48,
+    "contrast_needed": 4.5,
+    "viewport_height": 900,
+    "hits": 2,
+    "text": "68% of retail investor accounts lose money when trading CFDs with Tickmill UK Ltd"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/uk/safety-of-funds",
+   "final_url": "https://www.tickmill.com/uk/safety-of-funds",
+   "group": "uk-en",
+   "viewport": "desktop",
+   "measured_at": "2026-12-04T20:44:32+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "FAIL",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "68",
+    "top": 17,
+    "pinned": "sticky",
+    "font_size": 14,
+    "body_font_size": 18,
+    "size_ratio": 0.78,
+    "contrast": 16.42,
+    "contrast_needed": 4.5,
+    "viewport_height": 900,
+    "hits": 2,
+    "text": "68% of retail investor accounts lose money when trading CFDs with Tickmill UK Ltd"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/uk/about/legal-documents",
+   "final_url": "https://www.tickmill.com/uk/about/legal-documents",
+   "group": "uk-en",
+   "viewport": "desktop",
+   "measured_at": "2026-12-04T20:44:40+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "PASS",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "68",
+    "top": 17,
+    "pinned": "sticky",
+    "font_size": 14,
+    "body_font_size": 12,
+    "size_ratio": 1.17,
+    "contrast": 16.42,
+    "contrast_needed": 4.5,
+    "viewport_height": 900,
+    "hits": 2,
+    "text": "68% of retail investor accounts lose money when trading CFDs with Tickmill UK Ltd"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/uk/about/vulnerable-clients",
+   "final_url": "https://www.tickmill.com/uk/about/vulnerable-clients",
+   "group": "uk-en",
+   "viewport": "desktop",
+   "measured_at": "2026-12-04T20:44:48+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "PASS",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "68",
+    "top": 17,
+    "pinned": "sticky",
+    "font_size": 14,
+    "body_font_size": 12,
+    "size_ratio": 1.17,
+    "contrast": 15.48,
+    "contrast_needed": 4.5,
+    "viewport_height": 900,
+    "hits": 2,
+    "text": "68% of retail investor accounts lose money when trading CFDs with Tickmill UK Ltd"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/uk/futures",
+   "final_url": "https://www.tickmill.com/uk/futures",
+   "group": "uk-en",
+   "viewport": "desktop",
+   "measured_at": "2026-12-04T20:44:56+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "FAIL",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "68",
+    "top": 17,
+    "pinned": "sticky",
+    "font_size": 14,
+    "body_font_size": 15.7488,
+    "size_ratio": 0.89,
+    "contrast": 15.48,
+    "contrast_needed": 4.5,
+    "viewport_height": 900,
+    "hits": 2,
+    "text": "68% of retail investor accounts lose money when trading CFDs with Tickmill UK Ltd"
+   }
+  },
+  {
+   "url": "https://my.tickmill.com/",
+   "final_url": "https://my.tickmill.com/pl/login",
+   "group": "client",
+   "viewport": "desktop",
+   "measured_at": "2026-12-04T20:45:03+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "pl",
+   "checks": {
+    "present": "FAIL",
+    "loss_figure": "UNKNOWN",
+    "first_screen": "UNKNOWN",
+    "size": "UNKNOWN",
+    "contrast": "UNKNOWN"
+   },
+   "values": {
+    "hits": 0
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/eu",
+   "final_url": "https://www.tickmill.com/eu",
+   "group": "eu-en",
+   "viewport": "mobile",
+   "measured_at": "2026-12-04T20:45:13+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "PASS",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "74",
+    "top": 81,
+    "pinned": "sticky",
+    "font_size": 12,
+    "body_font_size": 12,
+    "size_ratio": 1.0,
+    "contrast": 16.42,
+    "contrast_needed": 4.5,
+    "viewport_height": 812,
+    "hits": 2,
+    "text": "CFDs are complex instruments and come with a high risk of losing money rapidly due to leverage. 74% of retail investor accounts lose money when […] [54 words]"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/eu/trading/accounts-overview",
+   "final_url": "https://www.tickmill.com/eu/trading/accounts-overview",
+   "group": "eu-en",
+   "viewport": "mobile",
+   "measured_at": "2026-12-04T20:45:21+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "FAIL",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "74",
+    "top": 81,
+    "pinned": "sticky",
+    "font_size": 12,
+    "body_font_size": 18,
+    "size_ratio": 0.67,
+    "contrast": 16.42,
+    "contrast_needed": 4.5,
+    "viewport_height": 812,
+    "hits": 2,
+    "text": "CFDs are complex instruments and come with a high risk of losing money rapidly due to leverage. 74% of retail investor accounts lose money when […] [54 words]"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/eu/conditions/spreads-swaps",
+   "final_url": "https://www.tickmill.com/eu/conditions/spreads-swaps",
+   "group": "eu-en",
+   "viewport": "mobile",
+   "measured_at": "2026-12-04T20:45:28+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "PASS",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "74",
+    "top": 81,
+    "pinned": "sticky",
+    "font_size": 12,
+    "body_font_size": 12,
+    "size_ratio": 1.0,
+    "contrast": 16.42,
+    "contrast_needed": 4.5,
+    "viewport_height": 812,
+    "hits": 2,
+    "text": "CFDs are complex instruments and come with a high risk of losing money rapidly due to leverage. 74% of retail investor accounts lose money when […] [54 words]"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/eu/conditions/trading-costs-fees",
+   "final_url": "https://www.tickmill.com/eu/conditions/trading-costs-fees",
+   "group": "eu-en",
+   "viewport": "mobile",
+   "measured_at": "2026-12-04T20:45:35+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "FAIL",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "74",
+    "top": 72,
+    "pinned": "sticky",
+    "font_size": 12,
+    "body_font_size": 15.7488,
+    "size_ratio": 0.76,
+    "contrast": 15.48,
+    "contrast_needed": 4.5,
+    "viewport_height": 812,
+    "hits": 2,
+    "text": "CFDs are complex instruments and come with a high risk of losing money rapidly due to leverage. 74% of retail investor accounts lose money when […] [54 words]"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/eu/instruments/forex",
+   "final_url": "https://www.tickmill.com/eu/instruments/forex",
+   "group": "eu-en",
+   "viewport": "mobile",
+   "measured_at": "2026-12-04T20:45:42+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "FAIL",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "74",
+    "top": 81,
+    "pinned": "sticky",
+    "font_size": 12,
+    "body_font_size": 18,
+    "size_ratio": 0.67,
+    "contrast": 16.42,
+    "contrast_needed": 4.5,
+    "viewport_height": 812,
+    "hits": 2,
+    "text": "CFDs are complex instruments and come with a high risk of losing money rapidly due to leverage. 74% of retail investor accounts lose money when […] [54 words]"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/eu/trading-platforms/mobile-app",
+   "final_url": "https://www.tickmill.com/eu/trading-platforms/mobile-app",
+   "group": "eu-en",
+   "viewport": "mobile",
+   "measured_at": "2026-12-04T20:45:49+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "FAIL",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "74",
+    "top": 81,
+    "pinned": "sticky",
+    "font_size": 12,
+    "body_font_size": 18,
+    "size_ratio": 0.67,
+    "contrast": 16.42,
+    "contrast_needed": 4.5,
+    "viewport_height": 812,
+    "hits": 2,
+    "text": "CFDs are complex instruments and come with a high risk of losing money rapidly due to leverage. 74% of retail investor accounts lose money when […] [54 words]"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/eu/tools/forex-calculators",
+   "final_url": "https://www.tickmill.com/eu/tools/forex-calculators",
+   "group": "eu-en",
+   "viewport": "mobile",
+   "measured_at": "2026-12-04T20:45:57+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "PASS",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "74",
+    "top": 72,
+    "pinned": "sticky",
+    "font_size": 12,
+    "body_font_size": 12,
+    "size_ratio": 1.0,
+    "contrast": 15.48,
+    "contrast_needed": 4.5,
+    "viewport_height": 812,
+    "hits": 2,
+    "text": "CFDs are complex instruments and come with a high risk of losing money rapidly due to leverage. 74% of retail investor accounts lose money when […] [54 words]"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/eu/safety-of-funds",
+   "final_url": "https://www.tickmill.com/eu/safety-of-funds",
+   "group": "eu-en",
+   "viewport": "mobile",
+   "measured_at": "2026-12-04T20:46:05+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "FAIL",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "74",
+    "top": 81,
+    "pinned": "sticky",
+    "font_size": 12,
+    "body_font_size": 18,
+    "size_ratio": 0.67,
+    "contrast": 16.42,
+    "contrast_needed": 4.5,
+    "viewport_height": 812,
+    "hits": 2,
+    "text": "CFDs are complex instruments and come with a high risk of losing money rapidly due to leverage. 74% of retail investor accounts lose money when […] [54 words]"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/eu/about/legal-documents",
+   "final_url": "https://www.tickmill.com/eu/about/legal-documents",
+   "group": "eu-en",
+   "viewport": "mobile",
+   "measured_at": "2026-12-04T20:46:13+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "PASS",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "74",
+    "top": 81,
+    "pinned": "sticky",
+    "font_size": 12,
+    "body_font_size": 12,
+    "size_ratio": 1.0,
+    "contrast": 16.42,
+    "contrast_needed": 4.5,
+    "viewport_height": 812,
+    "hits": 2,
+    "text": "CFDs are complex instruments and come with a high risk of losing money rapidly due to leverage. 74% of retail investor accounts lose money when […] [54 words]"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/eu/spot-quoted-futures",
+   "final_url": "https://www.tickmill.com/eu/spot-quoted-futures",
+   "group": "eu-en",
+   "viewport": "mobile",
+   "measured_at": "2026-12-04T20:46:21+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "FAIL",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "74",
+    "top": 81,
+    "pinned": "sticky",
+    "font_size": 12,
+    "body_font_size": 18,
+    "size_ratio": 0.67,
+    "contrast": 16.42,
+    "contrast_needed": 4.5,
+    "viewport_height": 812,
+    "hits": 2,
+    "text": "CFDs are complex instruments and come with a high risk of losing money rapidly due to leverage. 74% of retail investor accounts lose money when […] [54 words]"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/eu/tools/economic-calendar",
+   "final_url": "https://www.tickmill.com/eu/tools/economic-calendar",
+   "group": "eu-en",
+   "viewport": "mobile",
+   "measured_at": "2026-12-04T20:46:29+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "PASS",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "74",
+    "top": 72,
+    "pinned": "sticky",
+    "font_size": 12,
+    "body_font_size": 12,
+    "size_ratio": 1.0,
+    "contrast": 15.48,
+    "contrast_needed": 4.5,
+    "viewport_height": 845,
+    "hits": 2,
+    "text": "CFDs are complex instruments and come with a high risk of losing money rapidly due to leverage. 74% of retail investor accounts lose money when […] [54 words]"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/eu/pl",
+   "final_url": "https://www.tickmill.com/eu/pl",
+   "group": "eu-pl",
+   "viewport": "mobile",
+   "measured_at": "2026-12-04T20:46:44+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "pl",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "FAIL",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "74",
+    "top": 81,
+    "pinned": "sticky",
+    "font_size": 12,
+    "body_font_size": 18,
+    "size_ratio": 0.67,
+    "contrast": 16.42,
+    "contrast_needed": 4.5,
+    "viewport_height": 812,
+    "hits": 2,
+    "text": "Kontrakty CFD są instrumentami złożonymi i wiążą się z wysokim ryzykiem szybkiej utraty pieniędzy z powodu dźwigni finansowej. 74% kont inwestorów detalicznych traci pieniądze podczas […] [49 words]"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/eu/pl/trading/accounts-overview",
+   "final_url": "https://www.tickmill.com/eu/pl/trading/accounts-overview",
+   "group": "eu-pl",
+   "viewport": "mobile",
+   "measured_at": "2026-12-04T20:46:51+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "pl",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "FAIL",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "74",
+    "top": 81,
+    "pinned": "sticky",
+    "font_size": 12,
+    "body_font_size": 18,
+    "size_ratio": 0.67,
+    "contrast": 16.42,
+    "contrast_needed": 4.5,
+    "viewport_height": 812,
+    "hits": 2,
+    "text": "Kontrakty CFD są instrumentami złożonymi i wiążą się z wysokim ryzykiem szybkiej utraty pieniędzy z powodu dźwigni finansowej. 74% kont inwestorów detalicznych traci pieniądze podczas […] [49 words]"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/eu/pl/conditions/spreads-swaps",
+   "final_url": "https://www.tickmill.com/eu/pl/conditions/spreads-swaps",
+   "group": "eu-pl",
+   "viewport": "mobile",
+   "measured_at": "2026-12-04T20:46:58+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "pl",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "PASS",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "74",
+    "top": 81,
+    "pinned": "sticky",
+    "font_size": 12,
+    "body_font_size": 12,
+    "size_ratio": 1.0,
+    "contrast": 16.42,
+    "contrast_needed": 4.5,
+    "viewport_height": 812,
+    "hits": 2,
+    "text": "Kontrakty CFD są instrumentami złożonymi i wiążą się z wysokim ryzykiem szybkiej utraty pieniędzy z powodu dźwigni finansowej. 74% kont inwestorów detalicznych traci pieniądze podczas […] [49 words]"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/eu/pl/conditions/trading-costs-fees",
+   "final_url": "https://www.tickmill.com/eu/pl/conditions/trading-costs-fees",
+   "group": "eu-pl",
+   "viewport": "mobile",
+   "measured_at": "2026-12-04T20:47:05+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "pl",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "FAIL",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "74",
+    "top": 72,
+    "pinned": "sticky",
+    "font_size": 12,
+    "body_font_size": 15.7488,
+    "size_ratio": 0.76,
+    "contrast": 15.48,
+    "contrast_needed": 4.5,
+    "viewport_height": 812,
+    "hits": 2,
+    "text": "Kontrakty CFD są instrumentami złożonymi i wiążą się z wysokim ryzykiem szybkiej utraty pieniędzy z powodu dźwigni finansowej. 74% kont inwestorów detalicznych traci pieniądze podczas […] [49 words]"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/eu/de",
+   "final_url": "https://www.tickmill.com/eu/de",
+   "group": "eu-de",
+   "viewport": "mobile",
+   "measured_at": "2026-12-04T20:47:12+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "de",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "FAIL",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "74",
+    "top": 93,
+    "pinned": "sticky",
+    "font_size": 12,
+    "body_font_size": 18,
+    "size_ratio": 0.67,
+    "contrast": 16.42,
+    "contrast_needed": 4.5,
+    "viewport_height": 812,
+    "hits": 2,
+    "text": "CFDs sind komplexe Instrumente und bergen aufgrund der Hebelwirkung ein hohes Risiko, schnell Geld zu verlieren. 74% der Privatanlegerkonten verlieren Geld beim Handel mit CFDs […] [52 words]"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/eu/de/conditions/spreads-swaps",
+   "final_url": "https://www.tickmill.com/eu/de/conditions/spreads-swaps",
+   "group": "eu-de",
+   "viewport": "mobile",
+   "measured_at": "2026-12-04T20:47:19+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "de",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "FAIL",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "74",
+    "top": 93,
+    "pinned": "sticky",
+    "font_size": 12,
+    "body_font_size": 18,
+    "size_ratio": 0.67,
+    "contrast": 16.42,
+    "contrast_needed": 4.5,
+    "viewport_height": 812,
+    "hits": 2,
+    "text": "CFDs sind komplexe Instrumente und bergen aufgrund der Hebelwirkung ein hohes Risiko, schnell Geld zu verlieren. 74% der Privatanlegerkonten verlieren Geld beim Handel mit CFDs […] [52 words]"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/eu/ar",
+   "final_url": "https://www.tickmill.com/eu/ar",
+   "group": "eu-ar",
+   "viewport": "mobile",
+   "measured_at": "2026-12-04T20:47:26+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "ar",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "PASS",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "74",
+    "top": 81,
+    "pinned": "sticky",
+    "font_size": 12,
+    "body_font_size": 12,
+    "size_ratio": 1.0,
+    "contrast": 16.42,
+    "contrast_needed": 4.5,
+    "viewport_height": 858,
+    "hits": 2,
+    "text": "إن عقود الفروقات (CFDs) هي أدوات مالية مركبة تنطوي على مخاطر مرتفعة قد تؤدي إلى خسارة الأموال بسرعة بسبب الرافعة المالية. تتعرض 74% من حسابات […] [62 words]"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/uk",
+   "final_url": "https://www.tickmill.com/uk",
+   "group": "uk-en",
+   "viewport": "mobile",
+   "measured_at": "2026-12-04T20:47:33+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "FAIL",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "68",
+    "top": 96,
+    "pinned": "sticky",
+    "font_size": 12,
+    "body_font_size": 18,
+    "size_ratio": 0.67,
+    "contrast": 16.42,
+    "contrast_needed": 4.5,
+    "viewport_height": 812,
+    "hits": 2,
+    "text": "68% of retail investor accounts lose money when trading CFDs with Tickmill UK Ltd"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/uk/trading/accounts-overview",
+   "final_url": "https://www.tickmill.com/uk/trading/accounts-overview",
+   "group": "uk-en",
+   "viewport": "mobile",
+   "measured_at": "2026-12-04T20:47:41+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "FAIL",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "68",
+    "top": 96,
+    "pinned": "sticky",
+    "font_size": 12,
+    "body_font_size": 18,
+    "size_ratio": 0.67,
+    "contrast": 16.42,
+    "contrast_needed": 4.5,
+    "viewport_height": 812,
+    "hits": 2,
+    "text": "68% of retail investor accounts lose money when trading CFDs with Tickmill UK Ltd"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/uk/conditions/spreads-swaps",
+   "final_url": "https://www.tickmill.com/uk/conditions/spreads-swaps",
+   "group": "uk-en",
+   "viewport": "mobile",
+   "measured_at": "2026-12-04T20:47:49+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "PASS",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "68",
+    "top": 96,
+    "pinned": "sticky",
+    "font_size": 12,
+    "body_font_size": 12,
+    "size_ratio": 1.0,
+    "contrast": 16.42,
+    "contrast_needed": 4.5,
+    "viewport_height": 812,
+    "hits": 2,
+    "text": "68% of retail investor accounts lose money when trading CFDs with Tickmill UK Ltd"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/uk/conditions/trading-costs-fees",
+   "final_url": "https://www.tickmill.com/uk/conditions/trading-costs-fees",
+   "group": "uk-en",
+   "viewport": "mobile",
+   "measured_at": "2026-12-04T20:47:56+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "FAIL",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "68",
+    "top": 96,
+    "pinned": "sticky",
+    "font_size": 12,
+    "body_font_size": 15.7488,
+    "size_ratio": 0.76,
+    "contrast": 15.48,
+    "contrast_needed": 4.5,
+    "viewport_height": 812,
+    "hits": 2,
+    "text": "68% of retail investor accounts lose money when trading CFDs with Tickmill UK Ltd"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/uk/instruments/forex",
+   "final_url": "https://www.tickmill.com/uk/instruments/forex",
+   "group": "uk-en",
+   "viewport": "mobile",
+   "measured_at": "2026-12-04T20:48:04+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "FAIL",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "68",
+    "top": 96,
+    "pinned": "sticky",
+    "font_size": 12,
+    "body_font_size": 18,
+    "size_ratio": 0.67,
+    "contrast": 16.42,
+    "contrast_needed": 4.5,
+    "viewport_height": 812,
+    "hits": 2,
+    "text": "68% of retail investor accounts lose money when trading CFDs with Tickmill UK Ltd"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/uk/trading-platforms/mobile-app",
+   "final_url": "https://www.tickmill.com/uk/trading-platforms/mobile-app",
+   "group": "uk-en",
+   "viewport": "mobile",
+   "measured_at": "2026-12-04T20:48:11+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "FAIL",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "68",
+    "top": 96,
+    "pinned": "sticky",
+    "font_size": 12,
+    "body_font_size": 18,
+    "size_ratio": 0.67,
+    "contrast": 16.42,
+    "contrast_needed": 4.5,
+    "viewport_height": 812,
+    "hits": 2,
+    "text": "68% of retail investor accounts lose money when trading CFDs with Tickmill UK Ltd"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/uk/tools/forex-calculators",
+   "final_url": "https://www.tickmill.com/uk/tools/forex-calculators",
+   "group": "uk-en",
+   "viewport": "mobile",
+   "measured_at": "2026-12-04T20:48:19+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "FAIL",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "68",
+    "top": 96,
+    "pinned": "sticky",
+    "font_size": 12,
+    "body_font_size": 13.896,
+    "size_ratio": 0.86,
+    "contrast": 15.48,
+    "contrast_needed": 4.5,
+    "viewport_height": 812,
+    "hits": 2,
+    "text": "68% of retail investor accounts lose money when trading CFDs with Tickmill UK Ltd"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/uk/safety-of-funds",
+   "final_url": "https://www.tickmill.com/uk/safety-of-funds",
+   "group": "uk-en",
+   "viewport": "mobile",
+   "measured_at": "2026-12-04T20:48:28+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "FAIL",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "68",
+    "top": 96,
+    "pinned": "sticky",
+    "font_size": 12,
+    "body_font_size": 18,
+    "size_ratio": 0.67,
+    "contrast": 16.42,
+    "contrast_needed": 4.5,
+    "viewport_height": 812,
+    "hits": 2,
+    "text": "68% of retail investor accounts lose money when trading CFDs with Tickmill UK Ltd"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/uk/about/legal-documents",
+   "final_url": "https://www.tickmill.com/uk/about/legal-documents",
+   "group": "uk-en",
+   "viewport": "mobile",
+   "measured_at": "2026-12-04T20:48:36+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "PASS",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "68",
+    "top": 96,
+    "pinned": "sticky",
+    "font_size": 12,
+    "body_font_size": 12,
+    "size_ratio": 1.0,
+    "contrast": 16.42,
+    "contrast_needed": 4.5,
+    "viewport_height": 812,
+    "hits": 2,
+    "text": "68% of retail investor accounts lose money when trading CFDs with Tickmill UK Ltd"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/uk/about/vulnerable-clients",
+   "final_url": "https://www.tickmill.com/uk/about/vulnerable-clients",
+   "group": "uk-en",
+   "viewport": "mobile",
+   "measured_at": "2026-12-04T20:48:43+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "PASS",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "68",
+    "top": 96,
+    "pinned": "sticky",
+    "font_size": 12,
+    "body_font_size": 12,
+    "size_ratio": 1.0,
+    "contrast": 15.48,
+    "contrast_needed": 4.5,
+    "viewport_height": 812,
+    "hits": 2,
+    "text": "68% of retail investor accounts lose money when trading CFDs with Tickmill UK Ltd"
+   }
+  },
+  {
+   "url": "https://www.tickmill.com/uk/futures",
+   "final_url": "https://www.tickmill.com/uk/futures",
+   "group": "uk-en",
+   "viewport": "mobile",
+   "measured_at": "2026-12-04T20:48:52+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "en",
+   "checks": {
+    "present": "PASS",
+    "loss_figure": "PASS",
+    "first_screen": "PASS",
+    "size": "FAIL",
+    "contrast": "PASS"
+   },
+   "values": {
+    "loss": "68",
+    "top": 96,
+    "pinned": "sticky",
+    "font_size": 12,
+    "body_font_size": 15.7488,
+    "size_ratio": 0.76,
+    "contrast": 15.48,
+    "contrast_needed": 4.5,
+    "viewport_height": 812,
+    "hits": 2,
+    "text": "68% of retail investor accounts lose money when trading CFDs with Tickmill UK Ltd"
+   }
+  },
+  {
+   "url": "https://my.tickmill.com/",
+   "final_url": "https://my.tickmill.com/pl/login",
+   "group": "client",
+   "viewport": "mobile",
+   "measured_at": "2026-12-04T20:48:59+00:00",
+   "status": 200,
+   "skipped": null,
+   "error": null,
+   "lang": "pl",
+   "checks": {
+    "present": "FAIL",
+    "loss_figure": "UNKNOWN",
+    "first_screen": "UNKNOWN",
+    "size": "UNKNOWN",
+    "contrast": "UNKNOWN"
+   },
+   "values": {
+    "hits": 0
+   }
+  }
+ ],
+ "summary": {
+  "present": {
+   "PASS": 58,
+   "FAIL": 2
+  },
+  "loss_figure": {
+   "PASS": 58,
+   "UNKNOWN": 2
+  },
+  "first_screen": {
+   "PASS": 58,
+   "UNKNOWN": 2
+  },
+  "size": {
+   "PASS": 19,
+   "FAIL": 39,
+   "UNKNOWN": 2
+  },
+  "contrast": {
+   "PASS": 58,
+   "UNKNOWN": 2
+  }
+ },
+ "loss_figures": [
+  [
+   "eu",
+   "74"
+  ],
+  [
+   "uk",
+   "68"
+  ]
+ ]
+}
