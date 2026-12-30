@@ -1,5 +1,5 @@
 // scripts/consumers.mjs: both consumers in the installed Chrome (BRO-240). Serves dist/ and dist-shell/, then for the
-// React 19 shell and the plain host, at 1440 and 375 wide, in English and Polish: all 43 published claims render (37
+// React 19 shell and the plain host, at 1440 and 375 wide, in English and Polish: all 49 published claims render (43
 // rows, one per wording), no
 // sideways scroll, rows are a table at 1440 and cards at 375, and axe (WCAG 2.2 AA, colour contrast included) finds
 // nothing. The shell also proves the skew: it offers ledger-format 1.4.0, the remote refuses it and uses its own 2.x.
@@ -10,9 +10,9 @@ import { chromium } from 'playwright-core';
 import { serve } from './serve.mjs';
 
 const PORT = Number(process.env.CONSUMERS_PORT ?? 3012);
-const CLAIMS = 43;
-const ROWS = 37; // claims sharing a sentence show as one row
-const TICKMILL_ROWS = 15;
+const CLAIMS = 49;
+const ROWS = 43; // claims sharing a sentence show as one row
+const TICKMILL_ROWS = 19;
 const OUT = 'out/consumers';
 const axeSource = await readFile('node_modules/axe-core/axe.min.js', 'utf8');
 

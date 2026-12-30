@@ -1,13 +1,13 @@
 {
   "study": "s3",
-  "generated_at": "2026-12-06T21:23:14+00:00",
+  "generated_at": "2026-12-30T08:41:41+00:00",
   "publication": {
     "url": "https://pequ.dev/publications/s3-connected-health/",
     "pdf": "connected-health-from-the-outside.pdf"
   },
   "reviewed": {
     "by": "owner",
-    "at": "2026-12-06"
+    "at": "2026-12-30"
   },
   "items": [
     {
@@ -581,6 +581,28 @@
           "path": "items[page=home].snapshots",
           "sha256": "1e0dee0fcc94f6db97e9bd3d8b754affec7bcf49321351ffb1366fb5c2585c6e",
           "count": 10
+        }
+      ]
+    },
+    {
+      "id": "s3:s3-regimes",
+      "study": "s3",
+      "check": "s3",
+      "claim": "S3 names 9 regulatory regimes, as many as anyone.",
+      "quote": "The market S3 names 9 regulatory regimes, as many as anyone.",
+      "value": 9,
+      "unit": "regimes",
+      "source": {
+        "url": "https://pequ.dev/publications/s3-connected-health/",
+        "captured": "2026-12-04T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "competitors.json",
+          "path": "items[site=s3].attributes.regulatory․stated.value",
+          "sha256": "673e6b18b3f82a655bba89a65464704c669b18beda5b3f78733c5fe09608a126",
+          "count": 9
         }
       ]
     }
