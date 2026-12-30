@@ -1,0 +1,215 @@
+{
+ "study": "s3",
+ "generated_at": "2026-12-04",
+ "manifest": "sha256:adce7b4e48308c22da49fc12982d11d970a9808ac1aaf0948ad11653f4ab05d3",
+ "note": "ICE inputs are judgments on 1–10. EII from the linked findings' lens votes (ordinal); for app-based items, from the votes of their worst rubric item. O6 is parked: Asmodeus A3 (upheld) says saying less about AI in regulated copy is a deliberate risk choice. Rank stability = share of 1,000 perturbed runs in which the rank moved by one place or less.",
+ "items": [
+  {
+   "id": "O1",
+   "title": {
+    "en": "Accessibility baseline, link texts and an accessibility statement on the site"
+   },
+   "theme": "accessibility",
+   "findings": [
+    "S3-A11Y-1",
+    "S3-A11Y-2",
+    "S3-A11Y-3",
+    "S3-A11Y-4"
+   ],
+   "hypothesis": "Fixing templates removes most critical and serious axe failures",
+   "metric": "critical and serious axe nodes per template",
+   "method": "axe in CI at 1440 and 375, before and after",
+   "ice": 7.96,
+   "eii": {
+    "value": 0.0,
+    "components": {
+     "d": 0.0,
+     "j": 0.0
+    },
+    "flags": []
+   },
+   "lane": "fix_now",
+   "rank": 1,
+   "rank_stability": 0.957
+  },
+  {
+   "id": "O2",
+   "title": {
+    "en": "One dated, sourced outcome on each case study"
+   },
+   "theme": "proof",
+   "findings": [
+    "S3-EV-1",
+    "S3-CON-1"
+   ],
+   "hypothesis": "A dated, sourced number moves a pharma lead from 'proof' to 'contact'",
+   "metric": "case-study to contact rate",
+   "method": "interviews with three buyer roles; a test of one rewritten case study",
+   "ice": 6.08,
+   "eii": {
+    "value": 0.0,
+    "components": {
+     "d": 0.0,
+     "j": 0.0
+    },
+    "flags": []
+   },
+   "lane": "validate_first",
+   "rank": 6,
+   "rank_stability": 0.555
+  },
+  {
+   "id": "O3",
+   "title": {
+    "en": "State Affinial's intended purpose and class; link the certificates; fix 'ISO 60601-1'"
+   },
+   "theme": "regulatory",
+   "findings": [
+    "S3-REG-1",
+    "S3-REG-2"
+   ],
+   "hypothesis": "A regulatory reader finishes due diligence without a call",
+   "metric": "RA/QA questions per lead",
+   "method": "review with S3's RA/QA lead",
+   "ice": 6.95,
+   "eii": {
+    "value": 0.2357,
+    "components": {
+     "d": 0.2357,
+     "j": 0.201
+    },
+    "flags": []
+   },
+   "lane": "validate_first",
+   "rank": 2,
+   "rank_stability": 0.712
+  },
+  {
+   "id": "O4",
+   "title": {
+    "en": "Contact paths per buyer role: a scoping call for pharma, a partner and a press path"
+   },
+   "theme": "conversion",
+   "findings": [
+    "S3-CTA-1"
+   ],
+   "hypothesis": "Role-specific paths raise qualified contacts",
+   "metric": "qualified contacts per month",
+   "method": "A/B test of the contact page",
+   "ice": 6.21,
+   "eii": {
+    "value": 0.0,
+    "components": {
+     "d": 0.0,
+     "j": 0.0
+    },
+    "flags": []
+   },
+   "lane": "validate_first",
+   "rank": 5,
+   "rank_stability": 0.527
+  },
+  {
+   "id": "O5",
+   "title": {
+    "en": "Menu group headers as headings, not dead links"
+   },
+   "theme": "navigation",
+   "findings": [
+    "S3-IA-1"
+   ],
+   "hypothesis": "Fewer dead clicks and no empty links for screen readers",
+   "metric": "dead clicks in the menu",
+   "method": "click map before and after",
+   "ice": 6.6,
+   "eii": {
+    "value": 0.2357,
+    "components": {
+     "d": 0.2357,
+     "j": 0.201
+    },
+    "flags": []
+   },
+   "lane": "validate_first",
+   "rank": 3,
+   "rank_stability": 0.626
+  },
+  {
+   "id": "O6",
+   "title": {
+    "en": "Say how S3 uses AI in delivery, within what regulated copy may claim"
+   },
+   "theme": "positioning",
+   "findings": [
+    "competitors.json: offer.ai",
+    "lens-runs.json: C4, A3"
+   ],
+   "hypothesis": "Buyers who lead with AI find S3 on their shortlist",
+   "metric": "share of inbound leads that ask about AI",
+   "method": "message test with two buyer roles",
+   "ice": 5.52,
+   "eii": {
+    "value": 0.2357,
+    "components": {
+     "d": 0.2357,
+     "j": 0.201
+    },
+    "flags": []
+   },
+   "lane": "park",
+   "rank": 8,
+   "rank_stability": 0.674
+  },
+  {
+   "id": "O7",
+   "title": {
+    "en": "NightBalance: lost and failed device states, a weekly goal, an update path"
+   },
+   "theme": "product",
+   "findings": [
+    "apps.json: nightbalance",
+    "rubric-scores.json: nightbalance zhang Z2, mars M14 M15"
+   ],
+   "hypothesis": "Clear device states and a goal cut support contacts and drop-off",
+   "metric": "support contacts per active patient",
+   "method": "glance test of state screens; interviews with the client",
+   "ice": 5.85,
+   "eii": {
+    "value": 0.2357,
+    "components": {
+     "d": 0.2357,
+     "j": 0.201
+    },
+    "flags": []
+   },
+   "lane": "validate_first",
+   "rank": 7,
+   "rank_stability": 0.645
+  },
+  {
+   "id": "O8",
+   "title": {
+    "en": "Hands-on Decalogue checks of one client app: time, doses, AI decisions"
+   },
+   "theme": "product",
+   "findings": [
+    "rubric-scores.json: design-decalogue"
+   ],
+   "hypothesis": "A hands-on session turns most UNKNOWN verdicts into PASS or FAIL",
+   "metric": "share of D1–D10 with a verdict",
+   "method": "expert review under NDA with the client's consent",
+   "ice": 6.32,
+   "eii": {
+    "value": 0.2357,
+    "components": {
+     "d": 0.2357,
+     "j": 0.201
+    },
+    "flags": []
+   },
+   "lane": "validate_first",
+   "rank": 4,
+   "rank_stability": 0.55
+  }
+ ]
+}

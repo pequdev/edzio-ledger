@@ -1,0 +1,924 @@
+{
+ "study": "zalando",
+ "generated_at": "2026-12-04",
+ "items": [
+  {
+   "id": "matrix-rows",
+   "subject": "matrix",
+   "predicate": "rows",
+   "value": 46,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/reference-matrix.json:items"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "matrix-cases",
+   "subject": "matrix",
+   "predicate": "cases",
+   "value": 16,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/reference-matrix.json:items"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "ledger-claims",
+   "subject": "ledger",
+   "predicate": "claims",
+   "value": 64,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/claims.json:items"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "findings-n",
+   "subject": "findings",
+   "predicate": "count",
+   "value": 7,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/findings.json:items"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "lit-n",
+   "subject": "literature",
+   "predicate": "entries",
+   "value": 23,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/literature.json:items"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "zeos-markets-2023",
+   "subject": "zeos",
+   "predicate": "markets",
+   "value": 23,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/claims.json:items[id=Z01].value"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "zeos-markets-2025",
+   "subject": "zeos",
+   "predicate": "markets",
+   "value": 24,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/claims.json:items[id=Z07].value"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "zeos-markets-home",
+   "subject": "zeos",
+   "predicate": "markets",
+   "value": 27,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/claims.json:items[id=Z10].value"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "zeos-markets-fulfil",
+   "subject": "zeos",
+   "predicate": "markets",
+   "value": 28,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/claims.json:items[id=Z12].value"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "zeos-channels-2025",
+   "subject": "zeos",
+   "predicate": "channels",
+   "value": 18,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/claims.json:items[id=Z08].value"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "zeos-staff",
+   "subject": "zeos",
+   "predicate": "staff",
+   "value": 350,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/claims.json:items[id=Z06].value"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "b2b-merchants",
+   "subject": "b2b",
+   "predicate": "merchants",
+   "value": 1200,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/claims.json:items[id=G01].value"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "b2b-gmv-bn",
+   "subject": "b2b",
+   "predicate": "gmv",
+   "value": 11,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/claims.json:items[id=G02].value"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "fulfil-merchants",
+   "subject": "zeos",
+   "predicate": "merchants",
+   "value": 60,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/claims.json:items[id=Z09].value"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "content-time",
+   "subject": "zeos-content",
+   "predicate": "time",
+   "value": "6-8 weeks to four days",
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/claims.json:items[id=Z25].value"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "zds-components",
+   "subject": "zds",
+   "predicate": "components",
+   "value": "more than 200 components and 70 styles",
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/claims.json:items[id=D10].quote"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "zds-teams",
+   "subject": "zds",
+   "predicate": "teams",
+   "value": 50,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/claims.json:items[id=D09].value"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "zds-cards",
+   "subject": "zds",
+   "predicate": "cards",
+   "value": 10,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/claims.json:items[id=D11].value"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "zds-community",
+   "subject": "zds",
+   "predicate": "community",
+   "value": 200,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/claims.json:items[id=D17].value"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "ad-community",
+   "subject": "zalando",
+   "predicate": "community",
+   "value": 100,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/claims.json:items[id=D18].value"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "root-custom",
+   "subject": "zalando.de",
+   "predicate": "custom properties",
+   "value": 360,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/tokens.json:surfaces[id=www-zalando-de-mobile].architecture.custom"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "root-deprecated",
+   "subject": "zalando.de",
+   "predicate": "deprecated",
+   "value": 18,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/tokens.json:surfaces[id=www-zalando-de-mobile].architecture.deprecated"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "root-component",
+   "subject": "zalando.de",
+   "predicate": "component tokens",
+   "value": 35,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/tokens.json:surfaces[id=www-zalando-de-mobile].architecture.component"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "radii",
+   "subject": "zalando.de",
+   "predicate": "pill radii",
+   "value": "Two radius values serve the pill shape on zalando.de: 9984px and 9999px (29 and 8 visible elements at 1440).",
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/tokens.json:observations[id=O2].text"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "o1",
+   "subject": "zalando.de",
+   "predicate": "colour tokens",
+   "value": "zalando.de at 1440 (en.zalando.de, signed out): 360 custom properties at the root, 37 --color-* semantic tokens, 35 --component-* tokens and 18 --deprecated-color-* tokens; headless Chrome got HTTP 403 at 1440 and was not worked around.",
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/tokens.json:observations[id=O1].text"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "zeos-axe",
+   "subject": "zeos.eu",
+   "predicate": "axe",
+   "value": 7,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/tokens.json:surfaces[id=zeos-eu-desktop].axe.by_impact.critical"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "zeos-axe-serious",
+   "subject": "zeos.eu",
+   "predicate": "axe",
+   "value": 10,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-04T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/tokens.json:surfaces[id=zeos-eu-desktop].axe.by_impact.serious"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  }
+ ]
+}

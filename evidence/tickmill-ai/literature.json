@@ -1,0 +1,460 @@
+{
+ "study": "tickmill-ai",
+ "generated_at": "2026-12-08T12:00:00Z",
+ "note": "Scaffold 2026-12-08 (BRO-248). Entries carried from the Tickmill register keep their checks; new journal entries have Crossref metadata checked, abstracts to read; normative entries to verify at the official page in BRO-250. To-verify entries are never cited.",
+ "grades": {
+  "A": "meta-analysis, or a large randomised field experiment",
+  "B": "preregistered or replicated experiments, or a large observational study with a strong design",
+  "C": "a single experiment, a correlational or development study, or a review without new data",
+  "WP": "working paper, not yet peer-reviewed",
+  "N": "normative: a standard, law or regulator's guidance; states a requirement, not evidence of effect",
+  "P": "practice: an expert method, book or industry survey without a published method",
+  "M": "the owner's own method (ACHERON); never cited as evidence"
+ },
+ "statuses": {
+  "record": "the bibliographic record and abstract (or the official page) were read and match",
+  "catalogue": "a paywalled standard checked at its catalogue page (scope, edition), not the full text",
+  "secondary": "part of the entry rests on a secondary source; the caveat says which part",
+  "to-verify": "not yet checked; cannot be cited in the report"
+ },
+ "items": [
+  {
+   "id": "esma-2018-796",
+   "practice": "Show the firm's own retail-loss percentage in a prominent warning, at least the predominant font size, updated quarterly over the last 12 months",
+   "source": {
+    "authors": "European Securities and Markets Authority",
+    "year": 2018,
+    "title": "Decision (EU) 2018/796 to temporarily restrict contracts for differences in the Union in accordance with Article 40 of Regulation (EU) No 600/2014",
+    "venue": "Official Journal of the European Union L 136",
+    "url": "https://eur-lex.europa.eu/eli/dec/2018/796/oj/eng"
+   },
+   "kind": "normative",
+   "grade": "N",
+   "grade_reason": "The EU measure that set the CFD risk warning; temporary, then carried into national measures.",
+   "finding": "Annex II, Section A(1): the warning in a layout ensuring its prominence, in a font size at least equal to the predominant font size, in the language of the communication. Recital (130): the percentage of retail accounts that lost money over the last 12 months, updated quarterly. National analyses found 74–89% of retail accounts typically lose money.",
+   "rubrics": [
+    "trading-decalogue"
+   ],
+   "status": "record",
+   "checked_at": "2026-12-05",
+   "checked_via": [
+    "https://eur-lex.europa.eu/eli/dec/2018/796/oj/eng",
+    "https://www.esma.europa.eu/press-news/esma-news/esma-agrees-prohibit-binary-options-and-restrict-cfds-protect-retail-investors"
+   ]
+  },
+  {
+   "id": "fca-cobs-22-5",
+   "practice": "In the UK: a prominent warning in its own border, statically fixed at the top of the screen while scrolling, on every linked page; font size proportionate, on a neutral background",
+   "source": {
+    "authors": "Financial Conduct Authority",
+    "year": 2019,
+    "title": "COBS 22.5 Restrictions on the retail marketing, distribution and sale of contracts for differences and similar speculative investments",
+    "venue": "FCA Handbook",
+    "url": "https://handbook.fca.org.uk/handbook/cobs22/cobs22s5"
+   },
+   "kind": "normative",
+   "grade": "N",
+   "grade_reason": "Binding rules (R) and guidance (G) for Tickmill UK Ltd.",
+   "finding": "COBS 22.5.8R: prominent; within its own border with bold and unbold text; on a website or app statically fixed and visible at the top of the screen even when scrolling; on each linked webpage. COBS 22.5.9G: font size proportionate to the material, on a neutral background.",
+   "rubrics": [
+    "trading-decalogue"
+   ],
+   "status": "record",
+   "checked_at": "2026-12-05",
+   "checked_via": [
+    "https://handbook.fca.org.uk/handbook/cobs22/cobs22s5"
+   ]
+  },
+  {
+   "id": "fca-ps22-9",
+   "practice": "Consumer Duty: firms must support consumer understanding and avoid foreseeable harm",
+   "source": {
+    "authors": "Financial Conduct Authority",
+    "year": 2022,
+    "title": "PS22/9 A new Consumer Duty",
+    "venue": "FCA Policy Statement",
+    "url": "https://www.fca.org.uk/publication/policy/ps22-9.pdf"
+   },
+   "kind": "normative",
+   "grade": "N",
+   "grade_reason": "Binding for Tickmill UK Ltd since 31 July 2023.",
+   "finding": "Sets the consumer-understanding outcome and the duty to avoid foreseeable harm, which cost presentation and support routes are judged against.",
+   "status": "record",
+   "checked_at": "2026-12-05",
+   "checked_via": [
+    "https://www.fca.org.uk/publication/policy/ps22-9.pdf"
+   ],
+   "caveats": [
+    "Retrieved; the outcome names are cited, not specific paragraphs."
+   ]
+  },
+  {
+   "id": "barber-odean-2000",
+   "practice": "Individual investors who trade most earn least",
+   "source": {
+    "authors": "Barber BM, Odean T",
+    "year": 2000,
+    "title": "Trading is hazardous to your wealth: The common stock investment performance of individual investors",
+    "venue": "The Journal of Finance 55(2), 773–806",
+    "doi": "10.1111/0022-1082.00226",
+    "url": "https://doi.org/10.1111/0022-1082.00226"
+   },
+   "kind": "empirical",
+   "grade": "A",
+   "grade_reason": "Large brokerage panel, replicated widely.",
+   "finding": "Households that traded most underperformed the market and those that traded least; overconfidence explains the turnover.",
+   "status": "record",
+   "checked_at": "2026-12-05",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1111/0022-1082.00226"
+   ]
+  },
+  {
+   "id": "odean-1998",
+   "practice": "Investors hold losers and sell winners (the disposition effect)",
+   "source": {
+    "authors": "Odean T",
+    "year": 1998,
+    "title": "Are investors reluctant to realize their losses?",
+    "venue": "The Journal of Finance 53(5), 1775–1798",
+    "doi": "10.1111/0022-1082.00072",
+    "url": "https://doi.org/10.1111/0022-1082.00072"
+   },
+   "kind": "empirical",
+   "grade": "A",
+   "grade_reason": "Large account-level dataset; one of the field's most replicated results.",
+   "finding": "Individual investors realise gains more readily than losses.",
+   "status": "record",
+   "checked_at": "2026-12-05",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1111/0022-1082.00072"
+   ]
+  },
+  {
+   "id": "heimer-simsek-2019",
+   "practice": "Leverage limits on retail forex reduce trading volume and losses",
+   "source": {
+    "authors": "Heimer R, Simsek A",
+    "year": 2019,
+    "title": "Should retail investors' leverage be limited?",
+    "venue": "Journal of Financial Economics 132(3), 1–21",
+    "doi": "10.1016/j.jfineco.2018.10.017",
+    "url": "https://doi.org/10.1016/j.jfineco.2018.10.017"
+   },
+   "kind": "empirical",
+   "grade": "A",
+   "grade_reason": "A natural experiment (the 2010 US leverage cap on retail forex) with a comparison group, in a top finance journal.",
+   "finding": "The US cap on retail forex leverage reduced trading volume and improved investors' returns, with brokers' revenue falling.",
+   "status": "record",
+   "checked_at": "2026-12-05",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1016/j.jfineco.2018.10.017"
+   ],
+   "caveats": [
+    "Abstract and metadata read; the effect sizes are not quoted."
+   ]
+  },
+  {
+   "id": "barber-et-al-2022",
+   "practice": "App design that draws attention concentrates retail buying, and the herding loses money",
+   "source": {
+    "authors": "Barber BM, Huang X, Odean T, Schwarz C",
+    "year": 2022,
+    "title": "Attention-induced trading and returns: Evidence from Robinhood users",
+    "venue": "The Journal of Finance 77(6), 3141–3190",
+    "doi": "10.1111/jofi.13183",
+    "url": "https://doi.org/10.1111/jofi.13183"
+   },
+   "kind": "empirical",
+   "grade": "A",
+   "grade_reason": "Large dataset of app users, top journal.",
+   "finding": "Robinhood users herded into attention-grabbing stocks more than other investors, and those herding episodes were followed by negative returns.",
+   "status": "record",
+   "checked_at": "2026-12-05",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1111/jofi.13183"
+   ]
+  },
+  {
+   "id": "lee-see-2004",
+   "practice": "Design for appropriate reliance, not maximum trust: show what the automation can and cannot do",
+   "source": {
+    "authors": "Lee, J. D.; See, K. A.",
+    "year": 2004,
+    "title": "Trust in Automation: Designing for Appropriate Reliance",
+    "venue": "Human Factors 46(1)",
+    "url": "https://doi.org/10.1518/hfes.46.1.50_30392"
+   },
+   "kind": "review",
+   "grade": "C",
+   "grade_reason": "Review without new data; the field's reference model of trust calibration.",
+   "finding": "Reviews trust from several perspectives and how context, automation characteristics and cognitive processes affect the appropriateness of trust: the aim is calibrated reliance, not more trust.",
+   "status": "record",
+   "checked_at": "2026-12-08",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1518/hfes.46.1.50_30392",
+    "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1518/hfes.46.1.50_30392"
+   ],
+   "caveats": [
+    "Abstract read (Crossref or Semantic Scholar); full text not read."
+   ]
+  },
+  {
+   "id": "parasuraman-sheridan-wickens-2000",
+   "practice": "Set the level of automation per stage: information, analysis, decision, action",
+   "source": {
+    "authors": "Parasuraman, R.; Sheridan, T. B.; Wickens, C. D.",
+    "year": 2000,
+    "title": "A model for types and levels of human interaction with automation",
+    "venue": "IEEE Transactions on Systems, Man, and Cybernetics, Part A 30(3)",
+    "url": "https://doi.org/10.1109/3468.844354"
+   },
+   "kind": "review",
+   "grade": "C",
+   "grade_reason": "Conceptual model, no new data.",
+   "finding": "Types and levels of automation apply separately to four functions: information acquisition, information analysis, decision and action selection, action implementation.",
+   "status": "record",
+   "checked_at": "2026-12-08",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1109/3468.844354",
+    "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1109/3468.844354"
+   ],
+   "caveats": [
+    "Abstract read (Crossref or Semantic Scholar); full text not read."
+   ]
+  },
+  {
+   "id": "parasuraman-riley-1997",
+   "practice": "Plan for misuse (over-reliance) and disuse (abandonment after errors)",
+   "source": {
+    "authors": "Parasuraman, R.; Riley, V.",
+    "year": 1997,
+    "title": "Humans and Automation: Use, Misuse, Disuse, Abuse",
+    "venue": "Human Factors 39(2)",
+    "url": "https://doi.org/10.1518/001872097778543886"
+   },
+   "kind": "review",
+   "grade": "C",
+   "grade_reason": "Review without new data.",
+   "finding": "Use, misuse (over-reliance), disuse (neglect) and abuse of automation; trust, workload and risk influence use.",
+   "status": "record",
+   "checked_at": "2026-12-08",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1518/001872097778543886"
+   ],
+   "caveats": [
+    "Abstract read (Crossref or Semantic Scholar); full text not read."
+   ]
+  },
+  {
+   "id": "dietvorst-2015",
+   "practice": "Expect trust to drop sharply after the first visible error",
+   "source": {
+    "authors": "Dietvorst, B. J.; Simmons, J. P.; Massey, C.",
+    "year": 2015,
+    "title": "Algorithm aversion: People erroneously avoid algorithms after seeing them err",
+    "venue": "Journal of Experimental Psychology: General 144(1)",
+    "url": "https://doi.org/10.1037/xge0000033"
+   },
+   "kind": "empirical",
+   "grade": "B",
+   "grade_reason": "Several experiments in one paper.",
+   "finding": "People avoid algorithmic forecasters after seeing them err, even when the algorithm outperforms a human forecaster.",
+   "status": "record",
+   "checked_at": "2026-12-08",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1037/xge0000033",
+    "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1037/xge0000033"
+   ],
+   "caveats": [
+    "Abstract read (Crossref or Semantic Scholar); full text not read."
+   ]
+  },
+  {
+   "id": "dietvorst-2018",
+   "practice": "Give the client a real, small lever over the algorithm",
+   "source": {
+    "authors": "Dietvorst, B. J.; Simmons, J. P.; Massey, C.",
+    "year": 2018,
+    "title": "Overcoming Algorithm Aversion: People Will Use Imperfect Algorithms If They Can (Even Slightly) Modify Them",
+    "venue": "Management Science 64(3)",
+    "url": "https://doi.org/10.1287/mnsc.2016.2643"
+   },
+   "kind": "empirical",
+   "grade": "B",
+   "grade_reason": "Several experiments in one paper.",
+   "finding": "Three incentivized forecasting studies: people use an imperfect algorithm more when they can modify its forecasts, even slightly.",
+   "status": "record",
+   "checked_at": "2026-12-08",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1287/mnsc.2016.2643"
+   ],
+   "caveats": [
+    "Abstract read (Crossref or Semantic Scholar); full text not read."
+   ]
+  },
+  {
+   "id": "shefrin-statman-1985",
+   "practice": "Pain point: holding losers and cutting winners",
+   "source": {
+    "authors": "Shefrin, H.; Statman, M.",
+    "year": 1985,
+    "title": "The Disposition to Sell Winners Too Early and Ride Losers Too Long: Theory and Evidence",
+    "venue": "The Journal of Finance 40(3)",
+    "url": "https://doi.org/10.1111/j.1540-6261.1985.tb05002.x"
+   },
+   "kind": "empirical",
+   "grade": "C",
+   "grade_reason": "Theory with observational evidence.",
+   "finding": "Places aversion to realising losses in a framework of a disposition to sell winners too early and ride losers too long, with evidence.",
+   "status": "record",
+   "checked_at": "2026-12-08",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1111/j.1540-6261.1985.tb05002.x"
+   ],
+   "caveats": [
+    "Abstract read (Crossref or Semantic Scholar); full text not read."
+   ]
+  },
+  {
+   "id": "amershi-2019",
+   "practice": "Make clear what the system can do, how well, and support efficient correction and dismissal",
+   "source": {
+    "authors": "Amershi, S.; Weld, D.; Vorvoreanu, M.; Fourney, A.; et al.",
+    "year": 2019,
+    "title": "Guidelines for Human-AI Interaction",
+    "venue": "CHI 2019",
+    "url": "https://doi.org/10.1145/3290605.3300233"
+   },
+   "kind": "empirical",
+   "grade": "C",
+   "grade_reason": "Guidelines with a user evaluation.",
+   "finding": "Proposes 18 generally applicable design guidelines for human-AI interaction, validated with practitioners.",
+   "status": "record",
+   "checked_at": "2026-12-08",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1145/3290605.3300233",
+    "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1145/3290605.3300233"
+   ],
+   "caveats": [
+    "Abstract read (Crossref or Semantic Scholar); full text not read."
+   ]
+  },
+  {
+   "id": "bansal-2021",
+   "practice": "Explanations can raise acceptance of wrong advice: explain to calibrate, not to persuade",
+   "source": {
+    "authors": "Bansal, G.; Wu, T.; Zhou, J.; Fok, R.; et al.",
+    "year": 2021,
+    "title": "Does the Whole Exceed its Parts? The Effect of AI Explanations on Complementary Team Performance",
+    "venue": "CHI 2021",
+    "url": "https://doi.org/10.1145/3411764.3445717"
+   },
+   "kind": "empirical",
+   "grade": "C",
+   "grade_reason": "Experiments in one paper.",
+   "finding": "Mixed-method user studies on three datasets: explanations did not improve team performance; they increased the chance that people accept the AI's recommendation regardless of its correctness.",
+   "status": "record",
+   "checked_at": "2026-12-08",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1145/3411764.3445717",
+    "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1145/3411764.3445717"
+   ],
+   "caveats": [
+    "Abstract read (Crossref or Semantic Scholar); full text not read."
+   ]
+  },
+  {
+   "id": "eu-ai-act-2024-1689",
+   "practice": "Transparency and human oversight duties for AI systems",
+   "source": {
+    "authors": "European Parliament and Council",
+    "year": 2024,
+    "title": "Regulation (EU) 2024/1689 (Artificial Intelligence Act)",
+    "venue": "Official Journal of the European Union",
+    "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+   },
+   "kind": "normative",
+   "grade": "N",
+   "grade_reason": "Binding law or regulator's statement.",
+   "finding": "Art. 14(4)(d)–(e): people assigned oversight of a high-risk system must be able to decide not to use it, to 'disregard, override or reverse' its output, and to interrupt it through 'a stop button or a similar procedure' that halts it in a safe state; 14(4)(b) names automation bias. Art. 50(1): people must be informed they are interacting with an AI system unless obvious. Annex III point 5 lists creditworthiness and credit scoring (5(b)) and life and health insurance pricing, but no trading or investment use.",
+   "status": "record",
+   "checked_at": "2026-12-08",
+   "checked_via": [
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689"
+   ],
+   "caveats": [
+    "Read in the researcher's Chrome (the automated fetch returned an empty page). Whether a trading assistant is high-risk is an interpretation for legal review; on Annex III as read it is not listed, so Art. 14 is used as a design standard, Art. 50(1) as a duty."
+   ]
+  },
+  {
+   "id": "mifid-ii-art-25",
+   "practice": "When an assistant decides, the firm may be giving portfolio management or advice: suitability applies",
+   "source": {
+    "authors": "European Parliament and Council",
+    "year": 2014,
+    "title": "Directive 2014/65/EU (MiFID II), Article 25: assessment of suitability and appropriateness",
+    "venue": "Official Journal of the European Union",
+    "url": "https://eur-lex.europa.eu/eli/dir/2014/65/oj"
+   },
+   "kind": "normative",
+   "grade": "N",
+   "grade_reason": "Binding law or regulator's statement.",
+   "finding": "Art. 4(1)(8): portfolio management means managing portfolios under client mandates 'on a discretionary client-by-client basis'. Art. 25(2): for investment advice or portfolio management the firm obtains the client's knowledge and experience, financial situation 'including his ability to bear losses', and objectives 'including his risk tolerance'. Art. 25(3): other services need only the appropriateness information (knowledge and experience).",
+   "status": "record",
+   "checked_at": "2026-12-08",
+   "checked_via": [
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32014L0065"
+   ],
+   "caveats": [
+    "Read in the researcher's Chrome. Whether an assistant acting within client-set limits is discretionary portfolio management is an interpretation for Tickmill's compliance team."
+   ]
+  },
+  {
+   "id": "mifid-ii-dr-2017-565",
+   "practice": "Suitability and appropriateness procedures",
+   "source": {
+    "authors": "European Commission",
+    "year": 2017,
+    "title": "Delegated Regulation (EU) 2017/565, Articles 54–56",
+    "venue": "Official Journal of the European Union",
+    "url": "https://eur-lex.europa.eu/eli/reg_del/2017/565/oj"
+   },
+   "kind": "normative",
+   "grade": "N",
+   "grade_reason": "Binding law or regulator's statement.",
+   "finding": "To read in BRO-250.",
+   "status": "to-verify",
+   "checked_at": "2026-12-08",
+   "checked_via": [
+    "https://eur-lex.europa.eu/eli/reg_del/2017/565/oj"
+   ],
+   "caveats": [
+    "Not read; R1 rests on the Directive's Article 25 itself."
+   ]
+  },
+  {
+   "id": "esma-ai-statement-2024",
+   "practice": "Firms stay responsible for AI decisions; client information and organisational duties apply",
+   "source": {
+    "authors": "European Securities and Markets Authority",
+    "year": 2024,
+    "title": "Public Statement on the use of Artificial Intelligence (AI) in the provision of retail investment services (ESMA35-335435667-5924, 30 May 2024)",
+    "venue": "ESMA",
+    "url": "https://www.esma.europa.eu/sites/default/files/2024-05/ESMA35-335435667-5924__Public_Statement_on_AI_and_investment_services.pdf"
+   },
+   "kind": "normative",
+   "grade": "N",
+   "grade_reason": "Binding law or regulator's statement.",
+   "finding": "Firms' decisions 'remain the responsibility of management bodies', whether taken by people or AI tools; names over-reliance by firms and clients as a risk ('neglecting the importance of human judgment'), with algorithmic bias, data quality and lack of transparency; applies existing MiFID II duties, including clients' best interests.",
+   "status": "record",
+   "checked_at": "2026-12-08",
+   "checked_via": [
+    "https://www.esma.europa.eu/sites/default/files/2024-05/ESMA35-335435667-5924__Public_Statement_on_AI_and_investment_services.pdf"
+   ],
+   "caveats": [
+    "PDF text extracted locally; read in part (the passages quoted)."
+   ]
+  }
+ ]
+}

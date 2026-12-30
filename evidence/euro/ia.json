@@ -1,0 +1,503 @@
+{
+ "study": "euro",
+ "generated_at": "2026-12-01",
+ "note": "Trees from breadcrumbs of sampled category pages, or from URL paths where the sitemap is hierarchical. Euro's own category pages refuse plain HTTP: its tree comes from the menu captured in Chrome (bridge) when available.",
+ "items": [
+  {
+   "site": "euro",
+   "metrics": {
+    "category_urls_in_sitemap": 846,
+    "pages_read": 0,
+    "tree_source": "menu (Chrome, flyout digest)",
+    "breadcrumb_depth": {},
+    "top_level": [],
+    "reference_paths": {
+     "telewizory": null,
+     "pralki": null,
+     "laptopy": null,
+     "smartfony": null,
+     "male-agd-kuchenne": null
+    },
+    "labels": 0,
+    "menu": {
+     "top_level": 18,
+     "top_level_product": 14,
+     "top_level_merchandising": [
+      "Black Friday Weeks",
+      "Nasze Marki",
+      "Nowości i sezon",
+      "Outlet"
+     ],
+     "flyout_links": 1243,
+     "largest_flyout": [
+      "AGD małe",
+      126
+     ],
+     "repeated_headings": [
+      "Akcesoria AGD",
+      "Okapy",
+      "Sprzątanie",
+      "Zlewozmywaki"
+     ]
+    }
+   },
+   "provenance": {
+    "origin": "extracted",
+    "source": "tmp/out/research/euro/crawl/euro/",
+    "captured_at": "2026-12-01T07:22:21+00:00",
+    "tool": "research/crawl.py + euro/02_ia.py"
+   },
+   "facets": {
+    "pralki": {
+     "euro": {
+      "groups": 34,
+      "decision_positions": {
+       "Głębokość": 7,
+       "Szerokość": 8,
+       "Wysokość": 9,
+       "Pojemność": 10,
+       "Cena": 1,
+       "Klasa energetyczna": 11,
+       "Poziom hałasu": 24
+      },
+      "products": 377,
+      "show_more_links": 9
+     },
+     "oleole": {
+      "groups": 37,
+      "decision_positions": {
+       "Głębokość": 6,
+       "Szerokość": 7,
+       "Wysokość": 8,
+       "Pojemność": 9,
+       "Cena": 1,
+       "Klasa energetyczna": 10,
+       "Poziom hałasu": 23
+      },
+      "products": 371,
+      "show_more_links": null
+     },
+     "mediaexpert": {
+      "groups": 30,
+      "decision_positions": {
+       "Głębokość": 9,
+       "Szerokość": 10,
+       "Wysokość": 11,
+       "Pojemność": 12,
+       "Cena": 1,
+       "Klasa energetyczna": null,
+       "Poziom hałasu": 20
+      },
+      "products": null,
+      "show_more_links": null
+     },
+     "morele": {
+      "groups": 20,
+      "decision_positions": {
+       "Głębokość": 8,
+       "Szerokość": 7,
+       "Wysokość": 6,
+       "Pojemność": 9,
+       "Cena": null,
+       "Klasa energetyczna": null,
+       "Poziom hałasu": 11
+      },
+      "products": null,
+      "show_more_links": null
+     },
+     "neonet": {
+      "missing": "not_captured: filter panel not recognised by the heuristic"
+     },
+     "euro_vs_oleole_renamed": [
+      [
+       "Sposób załadunku",
+       "Typ załadunku"
+      ],
+      [
+       "Kolor",
+       "Kolor urządzenia"
+      ],
+      [
+       "Maksymalna prędkość wirowania",
+       "Maksymalne obroty wirowania"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "site": "oleole",
+   "metrics": {
+    "category_urls_in_sitemap": 807,
+    "pages_read": 0,
+    "tree_source": "breadcrumbs (sample)",
+    "breadcrumb_depth": {},
+    "top_level": [],
+    "reference_paths": {
+     "telewizory": null,
+     "pralki": null,
+     "laptopy": null,
+     "smartfony": null,
+     "male-agd-kuchenne": null
+    },
+    "labels": 0
+   },
+   "provenance": {
+    "origin": "extracted",
+    "source": "tmp/out/research/euro/crawl/oleole/",
+    "captured_at": "2026-12-01T07:22:21+00:00",
+    "tool": "research/crawl.py + euro/02_ia.py"
+   }
+  },
+  {
+   "site": "mediaexpert",
+   "metrics": {
+    "category_urls_in_sitemap": 3155,
+    "pages_read": 60,
+    "tree_source": "url paths (full sitemap)",
+    "breadcrumb_depth": {
+     "1": 1,
+     "2": 8,
+     "3": 51
+    },
+    "top_level": [
+     "agd male",
+     "dom i ogrod",
+     "dom",
+     "sport i rekreacja",
+     "komputery i tablety",
+     "supermarket",
+     "telewizory i rtv",
+     "zabawki",
+     "moda",
+     "motoryzacja",
+     "rowery",
+     "gaming",
+     "foto i kamery",
+     "budownictwo",
+     "zdrowie i uroda"
+    ],
+    "nodes": 3159,
+    "max_depth": 3,
+    "breadth_by_level": {
+     "1": 21,
+     "2": 335,
+     "3": 2803
+    },
+    "leaves": 2919,
+    "mean_fan_out": 13.11,
+    "max_fan_out": 84,
+    "duplicate_labels": 48,
+    "reference_paths": {
+     "telewizory": null,
+     "pralki": [
+      "AGD",
+      "Pralki i suszarki",
+      "Pralki"
+     ],
+     "laptopy": null,
+     "smartfony": null,
+     "male-agd-kuchenne": null
+    },
+    "labels": 116
+   },
+   "provenance": {
+    "origin": "extracted",
+    "source": "tmp/out/research/euro/crawl/mediaexpert/",
+    "captured_at": "2026-12-01T07:22:22+00:00",
+    "tool": "research/crawl.py + euro/02_ia.py"
+   }
+  },
+  {
+   "site": "mediamarkt",
+   "metrics": {
+    "category_urls_in_sitemap": null,
+    "pages_read": 0,
+    "tree_source": "breadcrumbs (sample)",
+    "breadcrumb_depth": {},
+    "top_level": [],
+    "reference_paths": {
+     "telewizory": null,
+     "pralki": null,
+     "laptopy": null,
+     "smartfony": null,
+     "male-agd-kuchenne": null
+    },
+    "labels": 0,
+    "note": "not crawled"
+   },
+   "provenance": {
+    "origin": "extracted",
+    "source": "tmp/out/research/euro/crawl/mediamarkt/",
+    "captured_at": "2026-12-01T07:22:22+00:00",
+    "tool": "research/crawl.py + euro/02_ia.py"
+   }
+  },
+  {
+   "site": "neonet",
+   "metrics": {
+    "category_urls_in_sitemap": 600,
+    "pages_read": 60,
+    "tree_source": "breadcrumbs (sample)",
+    "breadcrumb_depth": {
+     "2": 16,
+     "3": 44
+    },
+    "top_level": [
+     "Duże AGD",
+     "Zdrowie i Uroda",
+     "Laptopy i Komputery",
+     "AGD do zabudowy",
+     "Małe AGD",
+     "Dom i ogród",
+     "Smartfony i Lifestyle",
+     "Zabawki i LEGO®",
+     "TV i Audio",
+     "Gaming",
+     "Hobby i Studio"
+    ],
+    "nodes": 103,
+    "max_depth": 3,
+    "breadth_by_level": {
+     "1": 11,
+     "2": 48,
+     "3": 44
+    },
+    "leaves": 58,
+    "mean_fan_out": 2.24,
+    "max_fan_out": 11,
+    "duplicate_labels": 3,
+    "reference_paths": {
+     "telewizory": [
+      "TV i Audio",
+      "Telewizory"
+     ],
+     "pralki": null,
+     "laptopy": [
+      "Laptopy i Komputery",
+      "Laptopy i akcesoria",
+      "Laptopy"
+     ],
+     "smartfony": [
+      "Smartfony i Lifestyle",
+      "Słuchawki do smartfonów"
+     ],
+     "male-agd-kuchenne": [
+      "Duże AGD",
+      "Pozostałe wyposażenie kuchni",
+      "Baterie kuchenne"
+     ]
+    },
+    "labels": 100
+   },
+   "provenance": {
+    "origin": "extracted",
+    "source": "tmp/out/research/euro/crawl/neonet/",
+    "captured_at": "2026-12-01T07:22:22+00:00",
+    "tool": "research/crawl.py + euro/02_ia.py"
+   }
+  },
+  {
+   "site": "xkom",
+   "metrics": {
+    "category_urls_in_sitemap": 1039,
+    "pages_read": 60,
+    "tree_source": "breadcrumbs (sample)",
+    "breadcrumb_depth": {
+     "2": 8,
+     "3": 52
+    },
+    "top_level": [
+     "Akcesoria",
+     "Urządzenia peryferyjne",
+     "Gaming i streaming",
+     "Smarthome i lifestyle",
+     "TV i audio",
+     "Laptopy i komputery",
+     "Smartfony i smartwatche",
+     "Podzespoły komputerowe"
+    ],
+    "nodes": 101,
+    "max_depth": 3,
+    "breadth_by_level": {
+     "1": 8,
+     "2": 41,
+     "3": 52
+    },
+    "leaves": 57,
+    "mean_fan_out": 2.24,
+    "max_fan_out": 11,
+    "duplicate_labels": 8,
+    "reference_paths": {
+     "telewizory": [
+      "TV i audio",
+      "Telewizory",
+      "Telewizory 32\" i mniejsze"
+     ],
+     "pralki": null,
+     "laptopy": [
+      "Akcesoria",
+      "Akcesoria do laptopów",
+      "Etui na laptopy"
+     ],
+     "smartfony": [
+      "Akcesoria",
+      "Akcesoria GSM",
+      "Etui i obudowy na smartfony"
+     ],
+     "male-agd-kuchenne": null
+    },
+    "labels": 93
+   },
+   "provenance": {
+    "origin": "extracted",
+    "source": "tmp/out/research/euro/crawl/xkom/",
+    "captured_at": "2026-12-01T07:22:22+00:00",
+    "tool": "research/crawl.py + euro/02_ia.py"
+   }
+  },
+  {
+   "site": "komputronik",
+   "metrics": {
+    "category_urls_in_sitemap": null,
+    "pages_read": 0,
+    "tree_source": "breadcrumbs (sample)",
+    "breadcrumb_depth": {},
+    "top_level": [],
+    "reference_paths": {
+     "telewizory": null,
+     "pralki": null,
+     "laptopy": null,
+     "smartfony": null,
+     "male-agd-kuchenne": null
+    },
+    "labels": 0,
+    "note": "not crawled"
+   },
+   "provenance": {
+    "origin": "extracted",
+    "source": "tmp/out/research/euro/crawl/komputronik/",
+    "captured_at": "2026-12-01T07:22:22+00:00",
+    "tool": "research/crawl.py + euro/02_ia.py"
+   }
+  },
+  {
+   "site": "morele",
+   "metrics": {
+    "category_urls_in_sitemap": 1000,
+    "pages_read": 60,
+    "tree_source": "breadcrumbs (sample)",
+    "breadcrumb_depth": {
+     "3": 57,
+     "4": 3
+    },
+    "top_level": [
+     "Dom i ogród",
+     "Komputery",
+     "Sport i turystyka",
+     "Smartfony i smartwatche",
+     "Telewizory i audio",
+     "Laptopy",
+     "Zabawki i dziecko",
+     "Małe AGD",
+     "AGD",
+     "Biuro i firma",
+     "Podzespoły komputerowe",
+     "Supermarket"
+    ],
+    "nodes": 117,
+    "max_depth": 4,
+    "breadth_by_level": {
+     "1": 12,
+     "2": 43,
+     "3": 59,
+     "4": 3
+    },
+    "leaves": 60,
+    "mean_fan_out": 2.02,
+    "max_fan_out": 12,
+    "duplicate_labels": 4,
+    "reference_paths": {
+     "telewizory": [
+      "Telewizory i audio",
+      "Akcesoria RTV",
+      "Anteny RTV"
+     ],
+     "pralki": [
+      "AGD",
+      "AGD wolnostojące",
+      "Pralki"
+     ],
+     "laptopy": [
+      "Laptopy",
+      "Akcesoria do laptopów",
+      "Lampki USB"
+     ],
+     "smartfony": [
+      "Smartfony i smartwatche",
+      "Akcesoria do smartfonów",
+      "Lokalizatory"
+     ],
+     "male-agd-kuchenne": null
+    },
+    "labels": 113
+   },
+   "provenance": {
+    "origin": "extracted",
+    "source": "tmp/out/research/euro/crawl/morele/",
+    "captured_at": "2026-12-01T07:22:22+00:00",
+    "tool": "research/crawl.py + euro/02_ia.py"
+   }
+  },
+  {
+   "site": "allegro",
+   "metrics": {
+    "category_urls_in_sitemap": null,
+    "pages_read": 0,
+    "tree_source": "breadcrumbs (sample)",
+    "breadcrumb_depth": {},
+    "top_level": [],
+    "reference_paths": {
+     "telewizory": null,
+     "pralki": null,
+     "laptopy": null,
+     "smartfony": null,
+     "male-agd-kuchenne": null
+    },
+    "labels": 0,
+    "note": "not crawled"
+   },
+   "provenance": {
+    "origin": "extracted",
+    "source": "tmp/out/research/euro/crawl/allegro/",
+    "captured_at": "2026-12-01T07:22:22+00:00",
+    "tool": "research/crawl.py + euro/02_ia.py"
+   }
+  },
+  {
+   "site": "amazon",
+   "metrics": {
+    "category_urls_in_sitemap": null,
+    "pages_read": 0,
+    "tree_source": "breadcrumbs (sample)",
+    "breadcrumb_depth": {},
+    "top_level": [],
+    "reference_paths": {
+     "telewizory": null,
+     "pralki": null,
+     "laptopy": null,
+     "smartfony": null,
+     "male-agd-kuchenne": null
+    },
+    "labels": 0,
+    "note": "not crawled"
+   },
+   "provenance": {
+    "origin": "extracted",
+    "source": "tmp/out/research/euro/crawl/amazon/",
+    "captured_at": "2026-12-01T07:22:22+00:00",
+    "tool": "research/crawl.py + euro/02_ia.py"
+   }
+  }
+ ]
+}

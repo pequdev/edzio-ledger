@@ -1,0 +1,151 @@
+{
+ "study": "tickmill",
+ "generated_at": "2026-12-05",
+ "note": "Likelihood ratios are declared judgments; one source family counts once (its strongest ratio).",
+ "items": [
+  {
+   "id": "HT1",
+   "statement": {
+    "en": "Cost clarity is a gap the whole peer set leaves open, so a worked total would set Tickmill apart"
+   },
+   "prior_odds": 1.0,
+   "evidence": [
+    {
+     "ref": "benchmark.json B6: no peer states a swap with its unit",
+     "source_family": "site-capture",
+     "likelihood_ratio": 2.0,
+     "basis": "observed on ten firms"
+    },
+    {
+     "ref": "benchmark.json B4: three of nine peers state a typical spread",
+     "source_family": "site-capture",
+     "likelihood_ratio": 1.3,
+     "basis": "same family: counts once"
+    },
+    {
+     "ref": "eToro states every cost is shown on the order before confirmation",
+     "source_family": "site-capture",
+     "likelihood_ratio": 0.9,
+     "basis": "a peer may close it inside the app"
+    },
+    {
+     "ref": "Asmodeus A1: swaps change daily",
+     "source_family": "adversary",
+     "likelihood_ratio": 0.8,
+     "basis": "counter-argument"
+    }
+   ],
+   "log_odds": 0.47,
+   "probability": 0.6154,
+   "next_action": "five-trader test: work out one lot's overnight cost on Tickmill and two peers, time and errors"
+  },
+  {
+   "id": "HT2",
+   "statement": {
+    "en": "The site runs on one shared system, so component fixes clear every entity and language at once"
+   },
+   "prior_odds": 1.0,
+   "evidence": [
+    {
+     "ref": "findings TM-5: the #mobile-drawer failure on every page of both entities",
+     "source_family": "site-capture",
+     "likelihood_ratio": 2.2,
+     "basis": "observed"
+    },
+    {
+     "ref": "tokens.json: /uk shares the /eu palette",
+     "source_family": "site-capture",
+     "likelihood_ratio": 1.5,
+     "basis": "same family: counts once"
+    },
+    {
+     "ref": "findings TM-6: a second build on 16 captures",
+     "source_family": "site-capture",
+     "likelihood_ratio": 0.8,
+     "basis": "a second build means some fixes land twice"
+    }
+   ],
+   "log_odds": 0.7885,
+   "probability": 0.6875,
+   "next_action": "trace the header failure and the warning bar to their components in the code"
+  },
+  {
+   "id": "HT3",
+   "statement": {
+    "en": "The warning size gap comes from one token choice, not from page templates"
+   },
+   "prior_odds": 1.0,
+   "evidence": [
+    {
+     "ref": "disclosure.json: the same small size on both builds and both entities",
+     "source_family": "site-capture",
+     "likelihood_ratio": 1.8,
+     "basis": "observed"
+    },
+    {
+     "ref": "Asmodeus A2: the size may be a deliberate trade for the first screen",
+     "source_family": "adversary",
+     "likelihood_ratio": 0.8,
+     "basis": "intent is not visible"
+    }
+   ],
+   "log_odds": 0.3646,
+   "probability": 0.5902,
+   "next_action": "find where the bar's font size is set; count the pages that read it"
+  },
+  {
+   "id": "HT4",
+   "statement": {
+    "en": "The client area is built apart from the public site (another team, stack or vendor)"
+   },
+   "prior_odds": 1.0,
+   "evidence": [
+    {
+     "ref": "tokens.json: the client area shares 0.115 of the site's palette",
+     "source_family": "site-capture",
+     "likelihood_ratio": 2.0,
+     "basis": "observed"
+    },
+    {
+     "ref": "findings TM-2: the client entry shows the Seychelles entity's legal text",
+     "source_family": "site-capture",
+     "likelihood_ratio": 1.5,
+     "basis": "observed"
+    }
+   ],
+   "log_odds": 0.6931,
+   "probability": 0.6667,
+   "next_action": "ask who builds my.tickmill.com and on what; compare its components with the site's"
+  },
+  {
+   "id": "HT5",
+   "statement": {
+    "en": "Entity scope is decided per page by hand, not by data: group facts leak into entity pages"
+   },
+   "prior_odds": 1.0,
+   "evidence": [
+    {
+     "ref": "market.json C7–C9: UK and global protections on the EU home page",
+     "source_family": "site-capture",
+     "likelihood_ratio": 2.0,
+     "basis": "observed"
+    },
+    {
+     "ref": "findings TM-9: one regulated sentence worded two ways",
+     "source_family": "site-capture",
+     "likelihood_ratio": 1.2,
+     "basis": "same family: counts once"
+    },
+    {
+     "ref": "Samael: a shared component not yet scoped",
+     "source_family": "adversary",
+     "likelihood_ratio": 0.9,
+     "basis": "same mechanism, different cause"
+    }
+   ],
+   "log_odds": 0.5878,
+   "probability": 0.6429,
+   "next_action": "list every trust and licence string by entity and page"
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "study": "1global",
+ "waves": [
+  "2026-12-15",
+  "2026-12-18"
+ ],
+ "providers": [
+  {
+   "provider": "1GLOBAL",
+   "pages_added": [],
+   "pages_gone": [],
+   "text_changed": 0.0,
+   "keyword_found": [],
+   "keyword_lost": []
+  },
+  {
+   "provider": "Airalo Partners",
+   "pages_added": [],
+   "pages_gone": [],
+   "text_changed": 0.0,
+   "keyword_found": [],
+   "keyword_lost": []
+  },
+  {
+   "provider": "BetterRoaming",
+   "pages_added": [],
+   "pages_gone": [],
+   "text_changed": 0.0,
+   "keyword_found": [],
+   "keyword_lost": []
+  },
+  {
+   "provider": "Holafly Business",
+   "pages_added": [],
+   "pages_gone": [],
+   "text_changed": 0.017,
+   "keyword_found": [],
+   "keyword_lost": []
+  },
+  {
+   "provider": "Ubigi Business",
+   "pages_added": [],
+   "pages_gone": [],
+   "text_changed": 0.0,
+   "keyword_found": [],
+   "keyword_lost": []
+  },
+  {
+   "provider": "Vodafone Business",
+   "pages_added": [],
+   "pages_gone": [],
+   "text_changed": 0.0,
+   "keyword_found": [],
+   "keyword_lost": []
+  },
+  {
+   "provider": "emnify",
+   "pages_added": [],
+   "pages_gone": [],
+   "text_changed": 0.0,
+   "keyword_found": [],
+   "keyword_lost": []
+  }
+ ],
+ "api": {
+  "pages": [
+   22,
+   22
+  ],
+  "pages_added": [],
+  "pages_gone": [],
+  "events_added": [],
+  "events_gone": []
+ },
+ "pages": [
+  {
+   "route": "/product-releases/b2b-portal/enterprise-portal-preview",
+   "width": 375,
+   "status": [
+    200,
+    403
+   ],
+   "description_changed": false,
+   "serious_rules": [
+    [
+     "color-contrast"
+    ],
+    [
+     "color-contrast"
+    ]
+   ]
+  },
+  {
+   "route": "/product-releases/b2b-portal/enterprise-portal-preview",
+   "width": 1440,
+   "status": [
+    403,
+    200
+   ],
+   "description_changed": false,
+   "serious_rules": [
+    [
+     "color-contrast",
+     "target-size"
+    ],
+    [
+     "color-contrast",
+     "target-size"
+    ]
+   ]
+  }
+ ],
+ "release_notes_changed": 0.0,
+ "note": "Keyword changes are leads, not findings: each is checked against its quote before it is claimed."
+}

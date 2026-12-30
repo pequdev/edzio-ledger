@@ -1,0 +1,394 @@
+{
+ "study": "s3",
+ "generated_at": "2026-12-02T10:38:59+00:00",
+ "note": "S3's menu from the HubSpot depth classes on the home page; links and readability over the 18 captured pages (desktop); axe over both viewports.",
+ "items": [
+  {
+   "site": "s3",
+   "metrics": {
+    "menu": {
+     "nodes": 22,
+     "max_depth": 2,
+     "breadth_by_level": {
+      "1": 8,
+      "2": 14
+     },
+     "leaves": 19,
+     "mean_fan_out": 5.5,
+     "max_fan_out": 8,
+     "duplicate_labels": 0,
+     "duplicates": {},
+     "dead_parents": [
+      "For Pharma > Digital health solutions",
+      "For Pharma > Digital health consultancy",
+      "For Medtech > Solution areas"
+     ],
+     "unlabelled": [
+      "Resources > (no label)"
+     ],
+     "top_level": [
+      "For Pharma",
+      "For Medtech",
+      "Platform",
+      "About Us",
+      "Resources",
+      "Blog",
+      "Events",
+      "Careers"
+     ]
+    },
+    "generic_link_text": {
+     "find out more": 8,
+     "read more": 71,
+     "view content": 261
+    },
+    "generic_links_without_target": [
+     "/disease-management-solutions",
+     "/disease-management-solutions",
+     "/disease-management-solutions",
+     "/disease-management-solutions",
+     "/hospital-at-home-solutions-for-connected-medical-equipment",
+     "/hospital-at-home-solutions-for-connected-medical-equipment",
+     "/hospital-at-home-solutions-for-connected-medical-equipment",
+     "/hospital-at-home-solutions-for-connected-medical-equipment"
+    ],
+    "orphans_in_capture": [],
+    "accessibility_statement_linked": false,
+    "readability": {
+     "/": {
+      "words": 2448,
+      "sentence_len": 10.03,
+      "long_words_share": 0.431,
+      "flesch_reading_ease": 3.05,
+      "fk_grade": 22.55,
+      "smog": 21.97
+     },
+     "/about-us-digital-health-connected-health": {
+      "words": 8886,
+      "sentence_len": 8.8,
+      "long_words_share": 0.403,
+      "flesch_reading_ease": 20.03,
+      "fk_grade": 17.75,
+      "smog": 19.1
+     },
+     "/careers": {
+      "words": 771,
+      "sentence_len": 11.86,
+      "long_words_share": 0.31,
+      "flesch_reading_ease": 31.14,
+      "fk_grade": 15.13,
+      "smog": 16.89
+     },
+     "/case-study-tracksma": {
+      "words": 1362,
+      "sentence_len": 17.02,
+      "long_words_share": 0.3979,
+      "flesch_reading_ease": 24.82,
+      "fk_grade": 16.1,
+      "smog": 17.4
+     },
+     "/chronic-disease-management": {
+      "words": 642,
+      "sentence_len": 11.26,
+      "long_words_share": 0.4953,
+      "flesch_reading_ease": -2.91,
+      "fk_grade": 24.3,
+      "smog": 23.25
+     },
+     "/connected-medical-devices-and-digital-health-solutions": {
+      "words": 1488,
+      "sentence_len": 3.82,
+      "long_words_share": 0.5349,
+      "flesch_reading_ease": -156.22,
+      "fk_grade": 76.89,
+      "smog": 50.74
+     },
+     "/contact-us": {
+      "words": 239,
+      "sentence_len": 4.69,
+      "long_words_share": 0.3431,
+      "flesch_reading_ease": 31.65,
+      "fk_grade": 13.73,
+      "smog": 15.47
+     },
+     "/digital-companions": {
+      "words": 410,
+      "sentence_len": 8.72,
+      "long_words_share": 0.5244,
+      "flesch_reading_ease": -24.08,
+      "fk_grade": 31.17,
+      "smog": 27.37
+     },
+     "/digital-health-consultancy": {
+      "words": 991,
+      "sentence_len": 7.13,
+      "long_words_share": 0.4339,
+      "flesch_reading_ease": 5.85,
+      "fk_grade": 20.93,
+      "smog": 21.26
+     },
+     "/digital-health-platform": {
+      "words": 949,
+      "sentence_len": 7.14,
+      "long_words_share": 0.509,
+      "flesch_reading_ease": -29.33,
+      "fk_grade": 30.53,
+      "smog": 28.36
+     },
+     "/digital-therapeutics-dtx": {
+      "words": 414,
+      "sentence_len": 9,
+      "long_words_share": 0.5,
+      "flesch_reading_ease": -7.66,
+      "fk_grade": 24.61,
+      "smog": 23.96
+     },
+     "/disease-management-solutions": {
+      "words": 1290,
+      "sentence_len": 9.42,
+      "long_words_share": 0.4256,
+      "flesch_reading_ease": 5.85,
+      "fk_grade": 20.9,
+      "smog": 21.43
+     },
+     "/hospital-at-home-solutions-for-connected-medical-equipment": {
+      "words": 886,
+      "sentence_len": 10.42,
+      "long_words_share": 0.4684,
+      "flesch_reading_ease": -4.45,
+      "fk_grade": 22.68,
+      "smog": 23.12
+     },
+     "/pharma-digital-health": {
+      "words": 1182,
+      "sentence_len": 4.16,
+      "long_words_share": 0.4721,
+      "flesch_reading_ease": -21.99,
+      "fk_grade": 30.49,
+      "smog": 27.21
+     },
+     "/regulatory-compliance": {
+      "words": 310,
+      "sentence_len": 10,
+      "long_words_share": 0.471,
+      "flesch_reading_ease": -75.98,
+      "fk_grade": 50.44,
+      "smog": 38.96
+     },
+     "/resources": {
+      "words": 744,
+      "sentence_len": 4.38,
+      "long_words_share": 0.4919,
+      "flesch_reading_ease": -221.74,
+      "fk_grade": 106.46,
+      "smog": 55.38
+     },
+     "/resources/case-studies": {
+      "words": 288,
+      "sentence_len": 3.06,
+      "long_words_share": 0.4861,
+      "flesch_reading_ease": -57.16,
+      "fk_grade": 45.08,
+      "smog": 33.36
+     },
+     "/s3-group": {
+      "words": 374,
+      "sentence_len": 13.36,
+      "long_words_share": 0.3449,
+      "flesch_reading_ease": 33.09,
+      "fk_grade": 13.39,
+      "smog": 15.58
+     }
+    },
+    "axe": {
+     "region": {
+      "impact": "moderate",
+      "pages": 18,
+      "nodes": 962,
+      "viewports": [
+       "desktop",
+       "mobile"
+      ]
+     },
+     "target-size": {
+      "impact": "serious",
+      "pages": 18,
+      "nodes": 252,
+      "viewports": [
+       "mobile"
+      ]
+     },
+     "button-name": {
+      "impact": "critical",
+      "pages": 7,
+      "nodes": 155,
+      "viewports": [
+       "desktop",
+       "mobile"
+      ]
+     },
+     "image-alt": {
+      "impact": "critical",
+      "pages": 5,
+      "nodes": 155,
+      "viewports": [
+       "desktop",
+       "mobile"
+      ]
+     },
+     "link-name": {
+      "impact": "serious",
+      "pages": 18,
+      "nodes": 104,
+      "viewports": [
+       "desktop",
+       "mobile"
+      ]
+     },
+     "listitem": {
+      "impact": "serious",
+      "pages": 18,
+      "nodes": 60,
+      "viewports": [
+       "desktop",
+       "mobile"
+      ]
+     },
+     "aria-required-children": {
+      "impact": "critical",
+      "pages": 18,
+      "nodes": 57,
+      "viewports": [
+       "desktop",
+       "mobile"
+      ]
+     },
+     "color-contrast": {
+      "impact": "serious",
+      "pages": 11,
+      "nodes": 53,
+      "viewports": [
+       "desktop",
+       "mobile"
+      ]
+     },
+     "aria-allowed-role": {
+      "impact": "minor",
+      "pages": 8,
+      "nodes": 40,
+      "viewports": [
+       "desktop",
+       "mobile"
+      ]
+     },
+     "presentation-role-conflict": {
+      "impact": "minor",
+      "pages": 8,
+      "nodes": 40,
+      "viewports": [
+       "desktop",
+       "mobile"
+      ]
+     },
+     "landmark-unique": {
+      "impact": "moderate",
+      "pages": 18,
+      "nodes": 36,
+      "viewports": [
+       "desktop",
+       "mobile"
+      ]
+     },
+     "landmark-one-main": {
+      "impact": "moderate",
+      "pages": 18,
+      "nodes": 27,
+      "viewports": [
+       "desktop",
+       "mobile"
+      ]
+     },
+     "heading-order": {
+      "impact": "moderate",
+      "pages": 9,
+      "nodes": 15,
+      "viewports": [
+       "desktop",
+       "mobile"
+      ]
+     },
+     "list": {
+      "impact": "serious",
+      "pages": 1,
+      "nodes": 4,
+      "viewports": [
+       "desktop",
+       "mobile"
+      ]
+     },
+     "empty-heading": {
+      "impact": "minor",
+      "pages": 1,
+      "nodes": 2,
+      "viewports": [
+       "desktop",
+       "mobile"
+      ]
+     },
+     "aria-input-field-name": {
+      "impact": "serious",
+      "pages": 1,
+      "nodes": 2,
+      "viewports": [
+       "desktop",
+       "mobile"
+      ]
+     },
+     "page-has-heading-one": {
+      "impact": "moderate",
+      "pages": 1,
+      "nodes": 2,
+      "viewports": [
+       "desktop",
+       "mobile"
+      ]
+     },
+     "scrollable-region-focusable": {
+      "impact": "serious",
+      "pages": 1,
+      "nodes": 1,
+      "viewports": [
+       "mobile"
+      ]
+     }
+    },
+    "pages": [
+     "/",
+     "/about-us-digital-health-connected-health",
+     "/careers",
+     "/case-study-tracksma",
+     "/chronic-disease-management",
+     "/connected-medical-devices-and-digital-health-solutions",
+     "/contact-us",
+     "/digital-companions",
+     "/digital-health-consultancy",
+     "/digital-health-platform",
+     "/digital-therapeutics-dtx",
+     "/disease-management-solutions",
+     "/hospital-at-home-solutions-for-connected-medical-equipment",
+     "/pharma-digital-health",
+     "/regulatory-compliance",
+     "/resources",
+     "/resources/case-studies",
+     "/s3-group"
+    ]
+   },
+   "provenance": {
+    "origin": "observed",
+    "source": "tmp/out/research/s3/chrome/",
+    "captured_at": "2026-12-02T10:38:59+00:00",
+    "tool": "s3/06_surface.py"
+   }
+  }
+ ]
+}

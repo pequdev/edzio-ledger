@@ -1,0 +1,183 @@
+{
+ "study": "zalando",
+ "generated_at": "2026-12-04T12:00:00Z",
+ "items": [
+  {
+   "subject": "zalando",
+   "background": [
+    "A count stated on a page in the present tense speaks for the day the page was seen, unless the page carries a date.",
+    "'N+' and 'over N' are lower bounds; '~N' and 'around N' allow 10%; a bare N is exact.",
+    "Claims about different measures (markets served by ZEOS, Zalando markets, Returns markets; active customers, customers, shoppers per year) are different variables.",
+    "Two pages of one site seen on one day describe one state of the business."
+   ],
+   "constraints": 9,
+   "feasible": true,
+   "conflicts": [],
+   "precision_gaps": [
+    {
+     "var": "zalando.years",
+     "ids": [
+      "G06",
+      "G07"
+     ],
+     "a": [
+      16.0,
+      null
+     ],
+     "b": [
+      17.0,
+      17.0
+     ]
+    },
+    {
+     "var": "zalando.design_community",
+     "ids": [
+      "D17",
+      "D18"
+     ],
+     "a": [
+      200.0,
+      null
+     ],
+     "b": [
+      100.0,
+      null
+     ]
+    }
+   ],
+   "minimality_verified": true,
+   "searched_up_to": 4,
+   "note": "",
+   "scope": "A consistency report lists statements that cannot all be true under W. It is not evidence of dishonesty (ACHERON § 10.8)."
+  },
+  {
+   "subject": "zeos",
+   "background": [
+    "A count stated on a page in the present tense speaks for the day the page was seen, unless the page carries a date.",
+    "'N+' and 'over N' are lower bounds; '~N' and 'around N' allow 10%; a bare N is exact.",
+    "Claims about different measures (markets served by ZEOS, Zalando markets, Returns markets; active customers, customers, shoppers per year) are different variables.",
+    "Two pages of one site seen on one day describe one state of the business."
+   ],
+   "constraints": 14,
+   "feasible": false,
+   "conflicts": [
+    {
+     "ids": [
+      "Z10",
+      "Z12"
+     ],
+     "constraints": [
+      {
+       "id": "Z10",
+       "kind": "bound",
+       "var": "zeos.markets@2026-12",
+       "lo": 27.0,
+       "hi": 27.0,
+       "note": "multichannel operations seamlessly across 27 markets, 28+ marketplaces (https://zeos.eu/)"
+      },
+      {
+       "id": "Z12",
+       "kind": "bound",
+       "var": "zeos.markets@2026-12",
+       "lo": 28.0,
+       "hi": 28.0,
+       "note": "ZEOS connects you to millions of fashion & lifestyle lovers across 28 European markets (https://zeos.eu/fulfilment)"
+      }
+     ]
+    },
+    {
+     "ids": [
+      "Z12",
+      "Z14"
+     ],
+     "constraints": [
+      {
+       "id": "Z12",
+       "kind": "bound",
+       "var": "zeos.markets@2026-12",
+       "lo": 28.0,
+       "hi": 28.0,
+       "note": "ZEOS connects you to millions of fashion & lifestyle lovers across 28 European markets (https://zeos.eu/fulfilment)"
+      },
+      {
+       "id": "Z14",
+       "kind": "bound",
+       "var": "zeos.markets@2026-12",
+       "lo": 27.0,
+       "hi": 27.0,
+       "note": "Reach 27 European markets - including Switzerland and soon Norway (https://zeos.eu/fulfilment-for-zalando)"
+      }
+     ]
+    }
+   ],
+   "precision_gaps": [
+    {
+     "var": "zeos.carriers",
+     "ids": [
+      "Z03",
+      "Z19"
+     ],
+     "a": [
+      40.0,
+      null
+     ],
+     "b": [
+      36.0,
+      44.0
+     ]
+    },
+    {
+     "var": "zeos.marketplaces@2026-12",
+     "ids": [
+      "Z11",
+      "Z13"
+     ],
+     "a": [
+      28.0,
+      null
+     ],
+     "b": [
+      30.0,
+      null
+     ]
+    },
+    {
+     "var": "zeos.return_centres",
+     "ids": [
+      "Z17",
+      "Z18"
+     ],
+     "a": [
+      20.0,
+      20.0
+     ],
+     "b": [
+      18.0,
+      22.0
+     ]
+    }
+   ],
+   "minimality_verified": true,
+   "searched_up_to": 4,
+   "note": "",
+   "scope": "A consistency report lists statements that cannot all be true under W. It is not evidence of dishonesty (ACHERON § 10.8)."
+  },
+  {
+   "subject": "zls",
+   "background": [
+    "A count stated on a page in the present tense speaks for the day the page was seen, unless the page carries a date.",
+    "'N+' and 'over N' are lower bounds; '~N' and 'around N' allow 10%; a bare N is exact.",
+    "Claims about different measures (markets served by ZEOS, Zalando markets, Returns markets; active customers, customers, shoppers per year) are different variables.",
+    "Two pages of one site seen on one day describe one state of the business."
+   ],
+   "constraints": 1,
+   "feasible": true,
+   "conflicts": [],
+   "precision_gaps": [],
+   "minimality_verified": true,
+   "searched_up_to": 4,
+   "note": "",
+   "scope": "A consistency report lists statements that cannot all be true under W. It is not evidence of dishonesty (ACHERON § 10.8)."
+  }
+ ]
+}

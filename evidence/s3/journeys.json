@@ -1,0 +1,507 @@
+{
+ "study": "s3",
+ "generated_at": "2026-12-02T10:38:59+00:00",
+ "note": "Stimuli 0–10 are judgments grounded in the findings each step cites; simulated, labelled synthetic. Most simulated drops are time-budget stops: the testable prediction is how long each answer takes to find, step by step (time on task in the first moderated sessions).",
+ "items": [
+  {
+   "id": "evaluate-partner",
+   "name": {
+    "en": "A pharma brand lead shortlists a digital health partner"
+   },
+   "personas": [
+    "pharma-brand-lead"
+   ],
+   "channel": [
+    "desktop",
+    "linkedin"
+   ],
+   "steps": [
+    {
+     "id": "s1",
+     "stage": "orientation",
+     "action": {
+      "en": "Home: who S3 is for, what it has done"
+     },
+     "url": "/",
+     "stimulus": {
+      "complexity": 5,
+      "jargon": 5,
+      "effort": 3,
+      "trust_cues": 5,
+      "appeal": 6,
+      "time_min": 2
+     },
+     "barriers": [
+      "S3-IA-1"
+     ],
+     "opportunities": []
+    },
+    {
+     "id": "s2",
+     "stage": "fit",
+     "action": {
+      "en": "For Pharma and its solution pages"
+     },
+     "url": "/pharma-digital-health",
+     "stimulus": {
+      "complexity": 5,
+      "jargon": 6,
+      "effort": 4,
+      "trust_cues": 5,
+      "reassurance": 4,
+      "appeal": 6,
+      "time_min": 4
+     },
+     "barriers": [],
+     "opportunities": []
+    },
+    {
+     "id": "s3",
+     "stage": "proof",
+     "action": {
+      "en": "Case studies: therapy area, client, result"
+     },
+     "url": "/resources/case-studies",
+     "stimulus": {
+      "complexity": 4,
+      "jargon": 4,
+      "effort": 5,
+      "trust_cues": 4,
+      "reassurance": 3,
+      "appeal": 5,
+      "time_min": 6
+     },
+     "barriers": [
+      "S3-EV-1",
+      "S3-A11Y-1"
+     ],
+     "opportunities": [
+      "one measured, sourced result per case study"
+     ],
+     "business_view": {
+      "en": "client confidentiality limits what can be published"
+     }
+    },
+    {
+     "id": "s4",
+     "stage": "contact",
+     "action": {
+      "en": "Contact: one form for every buyer"
+     },
+     "url": "/contact-us",
+     "stimulus": {
+      "complexity": 3,
+      "jargon": 2,
+      "effort": 5,
+      "trust_cues": 4,
+      "reassurance": 3,
+      "appeal": 3,
+      "time_min": 3
+     },
+     "barriers": [
+      "S3-CTA-1"
+     ],
+     "opportunities": [
+      "a scoping call offered on the pharma pages"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "device-programme",
+   "name": {
+    "en": "A medtech PM checks fit for a connected-device programme"
+   },
+   "personas": [
+    "medtech-pm"
+   ],
+   "channel": [
+    "desktop"
+   ],
+   "steps": [
+    {
+     "id": "s1",
+     "stage": "orientation",
+     "action": {
+      "en": "For Medtech"
+     },
+     "url": "/connected-medical-devices-and-digital-health-solutions",
+     "stimulus": {
+      "complexity": 5,
+      "jargon": 5,
+      "effort": 3,
+      "trust_cues": 6,
+      "appeal": 6,
+      "time_min": 3
+     },
+     "barriers": [
+      "S3-IA-1"
+     ],
+     "opportunities": []
+    },
+    {
+     "id": "s2",
+     "stage": "platform",
+     "action": {
+      "en": "Affinial: what it is and what a solution inherits"
+     },
+     "url": "/digital-health-platform",
+     "stimulus": {
+      "complexity": 7,
+      "jargon": 7,
+      "effort": 5,
+      "trust_cues": 5,
+      "reassurance": 3,
+      "appeal": 6,
+      "time_min": 6
+     },
+     "barriers": [
+      "S3-REG-2",
+      "S3-CON-1"
+     ],
+     "opportunities": [
+      "device status, class and inherited documentation stated"
+     ]
+    },
+    {
+     "id": "s3",
+     "stage": "proof",
+     "action": {
+      "en": "Device case study (Cochlear, NightBalance)"
+     },
+     "url": "/resources/case-studies",
+     "stimulus": {
+      "complexity": 4,
+      "jargon": 5,
+      "effort": 4,
+      "trust_cues": 6,
+      "reassurance": 4,
+      "appeal": 6,
+      "time_min": 5
+     },
+     "barriers": [
+      "S3-EV-1"
+     ],
+     "opportunities": []
+    },
+    {
+     "id": "s4",
+     "stage": "contact",
+     "action": {
+      "en": "Contact: named medtech director, one form"
+     },
+     "url": "/contact-us",
+     "stimulus": {
+      "complexity": 3,
+      "jargon": 2,
+      "effort": 4,
+      "trust_cues": 5,
+      "reassurance": 4,
+      "appeal": 4,
+      "time_min": 3
+     },
+     "barriers": [
+      "S3-CTA-1"
+     ],
+     "opportunities": []
+    }
+   ]
+  },
+  {
+   "id": "due-diligence",
+   "name": {
+    "en": "RA/QA and procurement check certifications and the quality system"
+   },
+   "personas": [
+    "ra-qa-lead",
+    "procurement-itsec"
+   ],
+   "channel": [
+    "desktop"
+   ],
+   "steps": [
+    {
+     "id": "s1",
+     "stage": "find",
+     "action": {
+      "en": "Find the compliance page (footer and menu)"
+     },
+     "url": "/",
+     "stimulus": {
+      "complexity": 4,
+      "jargon": 3,
+      "effort": 5,
+      "trust_cues": 4,
+      "appeal": 3,
+      "time_min": 2
+     },
+     "barriers": [],
+     "opportunities": []
+    },
+    {
+     "id": "s2",
+     "stage": "certificates",
+     "action": {
+      "en": "Regulatory compliance: standards, bodies, numbers"
+     },
+     "url": "/regulatory-compliance",
+     "stimulus": {
+      "complexity": 6,
+      "jargon": 8,
+      "effort": 4,
+      "trust_cues": 3,
+      "reassurance": 3,
+      "appeal": 3,
+      "time_min": 4
+     },
+     "barriers": [
+      "S3-REG-1"
+     ],
+     "opportunities": [
+      "held or applied, body, number, scope and expiry per standard"
+     ],
+     "business_view": {
+      "en": "certificate details may be shared under NDA"
+     }
+    },
+    {
+     "id": "s3",
+     "stage": "platform",
+     "action": {
+      "en": "Affinial device status"
+     },
+     "url": "/digital-health-platform",
+     "stimulus": {
+      "complexity": 7,
+      "jargon": 8,
+      "effort": 4,
+      "trust_cues": 4,
+      "reassurance": 3,
+      "appeal": 3,
+      "time_min": 4
+     },
+     "barriers": [
+      "S3-REG-2"
+     ],
+     "opportunities": []
+    },
+    {
+     "id": "s4",
+     "stage": "accessibility",
+     "action": {
+      "en": "Accessibility statement and security answers"
+     },
+     "url": "(footer)",
+     "stimulus": {
+      "complexity": 5,
+      "jargon": 5,
+      "effort": 6,
+      "trust_cues": 2,
+      "reassurance": 2,
+      "appeal": 2,
+      "time_min": 4
+     },
+     "barriers": [
+      "S3-A11Y-4",
+      "S3-A11Y-2"
+     ],
+     "opportunities": [
+      "a statement and a trust page linked from the footer"
+     ]
+    }
+   ]
+  }
+ ],
+ "translation": {
+  "rungs": [
+   "outcome",
+   "analogy",
+   "name",
+   "mechanism"
+  ],
+  "concepts": {
+   "SaMD": [
+    3,
+    6,
+    7,
+    8
+   ],
+   "DTx": [
+    3,
+    5,
+    6,
+    8
+   ],
+   "Affinial": [
+    4,
+    7,
+    8,
+    8
+   ],
+   "digital companion": [
+    2,
+    3,
+    4,
+    6
+   ]
+  },
+  "by_persona": {
+   "pharma-brand-lead": {
+    "SaMD": {
+     "fluency": [
+      8.7,
+      7.5,
+      6.2,
+      6.6
+     ],
+     "deepest_fluent_rung": "mechanism"
+    },
+    "DTx": {
+     "fluency": [
+      8.7,
+      7.9,
+      6.8,
+      6.6
+     ],
+     "deepest_fluent_rung": "mechanism"
+    },
+    "Affinial": {
+     "fluency": [
+      8.3,
+      7.1,
+      5.7,
+      6.6
+     ],
+     "deepest_fluent_rung": "mechanism"
+    },
+    "digital companion": {
+     "fluency": [
+      9.2,
+      8.7,
+      7.8,
+      7.5
+     ],
+     "deepest_fluent_rung": "mechanism"
+    }
+   },
+   "medtech-pm": {
+    "SaMD": {
+     "fluency": [
+      9.1,
+      8.2,
+      7.9,
+      7.6
+     ],
+     "deepest_fluent_rung": "mechanism"
+    },
+    "DTx": {
+     "fluency": [
+      9.1,
+      8.5,
+      8.2,
+      7.6
+     ],
+     "deepest_fluent_rung": "mechanism"
+    },
+    "Affinial": {
+     "fluency": [
+      8.8,
+      7.9,
+      7.6,
+      7.6
+     ],
+     "deepest_fluent_rung": "mechanism"
+    },
+    "digital companion": {
+     "fluency": [
+      9.4,
+      9.1,
+      8.8,
+      8.2
+     ],
+     "deepest_fluent_rung": "mechanism"
+    }
+   },
+   "ra-qa-lead": {
+    "SaMD": {
+     "fluency": [
+      8.7,
+      7.5,
+      9.2,
+      9.0
+     ],
+     "deepest_fluent_rung": "mechanism"
+    },
+    "DTx": {
+     "fluency": [
+      8.7,
+      7.9,
+      9.3,
+      9.0
+     ],
+     "deepest_fluent_rung": "mechanism"
+    },
+    "Affinial": {
+     "fluency": [
+      8.3,
+      7.1,
+      9.0,
+      9.0
+     ],
+     "deepest_fluent_rung": "mechanism"
+    },
+    "digital companion": {
+     "fluency": [
+      9.2,
+      8.7,
+      9.5,
+      9.3
+     ],
+     "deepest_fluent_rung": "mechanism"
+    }
+   },
+   "procurement-itsec": {
+    "SaMD": {
+     "fluency": [
+      9.1,
+      8.2,
+      6.2,
+      4.7
+     ],
+     "deepest_fluent_rung": "name"
+    },
+    "DTx": {
+     "fluency": [
+      9.1,
+      8.5,
+      6.8,
+      4.7
+     ],
+     "deepest_fluent_rung": "name"
+    },
+    "Affinial": {
+     "fluency": [
+      8.8,
+      7.9,
+      5.7,
+      4.7
+     ],
+     "deepest_fluent_rung": "analogy"
+    },
+    "digital companion": {
+     "fluency": [
+      9.4,
+      9.1,
+      7.8,
+      6.0
+     ],
+     "deepest_fluent_rung": "mechanism"
+    }
+   }
+  }
+ },
+ "frozen": {
+  "digest": "sha256:2cac08af3bcce68c0cc2857239c5d3477c07df356faa2f4b1b00b6e8f5109e24",
+  "file": "data/research/s3/predictions.json"
+ }
+}

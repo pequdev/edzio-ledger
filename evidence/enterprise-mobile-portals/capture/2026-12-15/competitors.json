@@ -1,0 +1,387 @@
+{
+ "date": "2026-12-15T14:00:01.773Z",
+ "providers": {
+  "1GLOBAL": {
+   "pages": [
+    {
+     "url": "https://www.1global.com/enterprise",
+     "chars": 6399
+    },
+    {
+     "url": "https://www.1global.com/data-roaming-enterprise",
+     "chars": 5122
+    },
+    {
+     "url": "https://www.1global.com/plans-enterprise",
+     "chars": 4251
+    },
+    {
+     "url": "https://www.1global.com/telco-as-a-service",
+     "chars": 6341
+    }
+   ],
+   "capabilities": {
+    "Self-service portal / dashboard": {
+     "url": "https://www.1global.com/enterprise",
+     "quote": "Honor 400 Pro Honor 2026 eSIM and physical SIM iPhone Air Apple 2025 eSIM and physical SIM iPad (11th gen) Apple 2025 eSIM only + […] [40 words]"
+    },
+    "Usage and spend alerts": null,
+    "Invoices / one invoice": null,
+    "Orders: SIM swap, suspend": {
+     "url": "https://www.1global.com/telco-as-a-service",
+     "quote": "Core Network Infrastructure Full MVNO Links to all Telcos Telco Licenses Entitlement server 600+ roaming agreements SMDP+ Compliance to local laws API & Full Tech […] [38 words]"
+    },
+    "User roles / permissions": null,
+    "Single sign-on (SSO)": null,
+    "MDM: Jamf": {
+     "url": "https://www.1global.com/enterprise",
+     "quote": "Jamf Zero Touch Devices and eSIMs deployed automatically, and at scale using Zero Touch integration together with our MDM solutions partner, Jamf Pro with the […] [32 words]"
+    },
+    "MDM: Microsoft Intune": {
+     "url": "https://www.1global.com/enterprise",
+     "quote": "Mobile Device Management (MDM) EID Preload Advanced upload of Embedded Identity Document (EID), with full subscriber information preloaded, then pushed to each device (eSIM) using […] [34 words]"
+    },
+    "API for customers": {
+     "url": "https://www.1global.com/enterprise",
+     "quote": "Products Global Connectivity IoT Connectivity Enterprise Connectivity Embedded Telco & API Remote SIM Provisioning M2M RSP Consumer RSP Entitlement Server Compliance & Recording Use Cases […] [31 words]"
+    },
+    "Reports and analytics": null,
+    "Zero-touch eSIM provisioning": {
+     "url": "https://www.1global.com/enterprise",
+     "quote": "Get a free demo today 1GLOBAL's mobile plans offer a variety of eSIM integration methods 1GLOBAL supports multiple eSIM integration methods for enterprise customers (employee […] [34 words]"
+    },
+    "Pooled / shared data": {
+     "url": "https://www.1global.com/data-roaming-enterprise",
+     "quote": "The solution is an eSIM-enabled 1GLOBAL SmartEnterprise shared Data Plan."
+    },
+    "Public pricing": {
+     "url": "https://www.1global.com/data-roaming-enterprise",
+     "quote": "Europe 500 GB per month 35 countries Suitable for 200 employees* Request plan 1000 GB per month 35 countries Suitable for 400 employees* Request plan […] [42 words]"
+    },
+    "Trial or pilot": null
+   }
+  },
+  "BetterRoaming": {
+   "pages": [
+    {
+     "url": "https://www.betterroaming.com/enterprise/",
+     "chars": 3084
+    },
+    {
+     "url": "https://www.betterroaming.com/watches/apple-watch-family-how-it-works/",
+     "chars": 8300
+    },
+    {
+     "url": "https://www.betterroaming.com/destinations-pricing/",
+     "chars": 3308
+    }
+   ],
+   "capabilities": {
+    "Self-service portal / dashboard": null,
+    "Usage and spend alerts": null,
+    "Invoices / one invoice": {
+     "url": "https://www.betterroaming.com/enterprise/",
+     "quote": "Streamlined Data Management & Global Invoicing BetterRoamingᵀᴹ helps to streamline data management procedures by creating one global data pool for all employees, thereby increasing efficiency […] [31 words]"
+    },
+    "Orders: SIM swap, suspend": null,
+    "User roles / permissions": null,
+    "Single sign-on (SSO)": null,
+    "MDM: Jamf": {
+     "url": "https://www.betterroaming.com/enterprise/",
+     "quote": "That’s why we developed an eSIM solution that seamlessly integrates with existing device management platforms like Intune and JAMF to provide a convenient and efficient […] [28 words]"
+    },
+    "MDM: Microsoft Intune": {
+     "url": "https://www.betterroaming.com/enterprise/",
+     "quote": "That’s why we developed an eSIM solution that seamlessly integrates with existing device management platforms like Intune and JAMF to provide a convenient and efficient […] [28 words]"
+    },
+    "API for customers": null,
+    "Reports and analytics": null,
+    "Zero-touch eSIM provisioning": null,
+    "Pooled / shared data": {
+     "url": "https://www.betterroaming.com/enterprise/",
+     "quote": "Streamlined Data Management & Global Invoicing BetterRoamingᵀᴹ helps to streamline data management procedures by creating one global data pool for all employees, thereby increasing efficiency […] [31 words]"
+    },
+    "Public pricing": null,
+    "Trial or pilot": {
+     "url": "https://www.betterroaming.com/watches/apple-watch-family-how-it-works/",
+     "quote": "When you’re on the website, select either a monthly or an annual plan, fill in your details, and book your plan (including an initial 7-day […] [27 words]"
+    }
+   }
+  },
+  "emnify": {
+   "pages": [
+    {
+     "url": "https://www.emnify.com/",
+     "chars": 7278
+    },
+    {
+     "url": "https://www.emnify.com/iot-supernetwork/iot-cloud-integration",
+     "chars": 6831
+    },
+    {
+     "url": "https://www.emnify.com/portal-walk-through",
+     "chars": 3973
+    },
+    {
+     "url": "https://www.emnify.com/industries/fleet-management",
+     "chars": 10146
+    },
+    {
+     "url": "https://www.emnify.com/plans-and-packages",
+     "chars": 8877
+    }
+   ],
+   "capabilities": {
+    "Self-service portal / dashboard": {
+     "url": "https://www.emnify.com/",
+     "quote": "32 Bootstrap Connectivity Secure your IoT Network Get real-time insights Easily integrate your IT stack Optimize your coverage emnify's Product in a nutshell emnify's SIMs […] [38 words]"
+    },
+    "Usage and spend alerts": {
+     "url": "https://www.emnify.com/iot-supernetwork/iot-cloud-integration",
+     "quote": "Manage uptime and costs via alerts Data Streamer enables you to monitor and setup alerts for everything from network connection failures to data limits so […] [35 words]"
+    },
+    "Invoices / one invoice": null,
+    "Orders: SIM swap, suspend": {
+     "url": "https://www.emnify.com/iot-supernetwork/iot-cloud-integration",
+     "quote": "View In-Situ's case study What our G2 reviewers say about our integrations The API, Support and information available are great for automating activation & deactivation […] [27 words]"
+    },
+    "User roles / permissions": null,
+    "Single sign-on (SSO)": {
+     "url": "https://www.emnify.com/plans-and-packages",
+     "quote": "Discover our satellite plans 03 Available platform features Features Standard Breakout Regions 7 standard locations (Ireland,Germany, Switzerland, US, Canada, Brazil, Singapore) Integrations Rest-API Cloud Connectors […] [27 words]"
+    },
+    "MDM: Jamf": null,
+    "MDM: Microsoft Intune": null,
+    "API for customers": {
+     "url": "https://www.emnify.com/iot-supernetwork/iot-cloud-integration",
+     "quote": "Scroll down Control your IoT connectivity, integrate SuperNetwork management into your own applications Everything that is available in the SuperNetwork connectivity management portal is available […] [34 words]"
+    },
+    "Reports and analytics": {
+     "url": "https://www.emnify.com/",
+     "quote": "32 Bootstrap Connectivity Secure your IoT Network Get real-time insights Easily integrate your IT stack Optimize your coverage emnify's Product in a nutshell emnify's SIMs […] [38 words]"
+    },
+    "Zero-touch eSIM provisioning": {
+     "url": "https://www.emnify.com/",
+     "quote": "Airlines 1700 1800 + 'zero-touch' consumer eSIMs deployed to their iPad fleet Fleet Management 1000 120000 + GPS trackers and dash cameras equipped with emnify […] [37 words]"
+    },
+    "Pooled / shared data": {
+     "url": "https://www.emnify.com/industries/fleet-management",
+     "quote": "emnify allows you to save costs by offering: A pay-per-use and custom volume model so you do not spend on unused data Pooling of data […] [42 words]"
+    },
+    "Public pricing": {
+     "url": "https://www.emnify.com/plans-and-packages",
+     "quote": "Low data usage Perfect for low-data devices like sensors or basic tracking Data range: 1 MB to 50 MB per month Often used for: trackers, […] [28 words]"
+    },
+    "Trial or pilot": {
+     "url": "https://www.emnify.com/",
+     "quote": "32 Bootstrap Connectivity Secure your IoT Network Get real-time insights Easily integrate your IT stack Optimize your coverage emnify's Product in a nutshell emnify's SIMs […] [38 words]"
+    }
+   }
+  },
+  "Airalo Partners": {
+   "pages": [
+    {
+     "url": "https://partners.airalo.com/",
+     "chars": 3576
+    },
+    {
+     "url": "https://partners.airalo.com/solutions/integrations",
+     "chars": 3801
+    },
+    {
+     "url": "https://partners.airalo.com/industries/enterprise",
+     "chars": 3922
+    },
+    {
+     "url": "https://partners.airalo.com/solutions/resellers",
+     "chars": 3476
+    }
+   ],
+   "capabilities": {
+    "Self-service portal / dashboard": {
+     "url": "https://partners.airalo.com/",
+     "quote": "How can my business integrate Airalo Partners' eSIM solutions? What industries can benefit from partnering with Airalo? How secure is the data handled by Airalo […] [37 words]"
+    },
+    "Usage and spend alerts": null,
+    "Invoices / one invoice": {
+     "url": "https://partners.airalo.com/industries/enterprise",
+     "quote": "Simplified billing Track all eSIM purchases in one place with a consolidated monthly invoice, or sync card payments with your expense system."
+    },
+    "Orders: SIM swap, suspend": null,
+    "User roles / permissions": null,
+    "Single sign-on (SSO)": {
+     "url": "https://partners.airalo.com/",
+     "quote": "Security commitment We continuously enhance our security framework, providing enterprise-grade features like SSO and conducting regular audits and assessments to uphold the highest standards of […] [27 words]"
+    },
+    "MDM: Jamf": null,
+    "MDM: Microsoft Intune": null,
+    "API for customers": {
+     "url": "https://partners.airalo.com/solutions/integrations",
+     "quote": "Home Industries Solutions Sign in Contact sales Get started eSIM integration made easy Discover flexible API, SDK, and eCommerce solutions to integrate eSIMs into your […] [30 words]"
+    },
+    "Reports and analytics": {
+     "url": "https://partners.airalo.com/industries/enterprise",
+     "quote": "Branch organization Create HQ and multi-level branch structures and cost centers to gain full reporting and billing visibility across all business units."
+    },
+    "Zero-touch eSIM provisioning": null,
+    "Pooled / shared data": null,
+    "Public pricing": null,
+    "Trial or pilot": null
+   }
+  },
+  "Holafly Business": {
+   "pages": [
+    {
+     "url": "https://esim.holafly.com/business/",
+     "chars": 5050
+    },
+    {
+     "url": "https://esim.holafly.com/plans/",
+     "chars": 5069
+    },
+    {
+     "url": "https://esim.holafly.com/business/what-is-a-destination-management-company/",
+     "chars": 8501
+    },
+    {
+     "url": "https://esim.holafly.com/data-plans/holafly-esim-discount-code/",
+     "chars": 3365
+    }
+   ],
+   "capabilities": {
+    "Self-service portal / dashboard": {
+     "url": "https://esim.holafly.com/business/what-is-a-destination-management-company/",
+     "quote": "You also get access to our centralized management platform, the Holafly Business Center, where you can manage individual eSIMs, invoices, and data usage."
+    },
+    "Usage and spend alerts": {
+     "url": "https://esim.holafly.com/plans/",
+     "quote": "95PLN/month Billed monthly Get Ultra Plan details View legal terms and conditions Compare plans Choose the best for you Light The essentials POPULAR Unlimited No […] [35 words]"
+    },
+    "Invoices / one invoice": {
+     "url": "https://esim.holafly.com/business/what-is-a-destination-management-company/",
+     "quote": "You also get access to our centralized management platform, the Holafly Business Center, where you can manage individual eSIMs, invoices, and data usage."
+    },
+    "Orders: SIM swap, suspend": null,
+    "User roles / permissions": null,
+    "Single sign-on (SSO)": null,
+    "MDM: Jamf": null,
+    "MDM: Microsoft Intune": null,
+    "API for customers": null,
+    "Reports and analytics": {
+     "url": "https://esim.holafly.com/business/",
+     "quote": "Read more What is an expense report? (Definition, types, and template) By Max Woolf What it includes, what it's used for, the main types, and […] [30 words]"
+    },
+    "Zero-touch eSIM provisioning": null,
+    "Pooled / shared data": null,
+    "Public pricing": {
+     "url": "https://esim.holafly.com/business/",
+     "quote": "Read more What is a duty-free allowance? Limits and how it works By Max Woolf The US $800 limit, what counts toward it, and allowances […] [28 words]"
+    },
+    "Trial or pilot": null
+   }
+  },
+  "Ubigi Business": {
+   "pages": [
+    {
+     "url": "https://business.ubigi.com/",
+     "chars": 2311
+    },
+    {
+     "url": "https://business.ubigi.com/pricing/",
+     "chars": 2978
+    },
+    {
+     "url": "https://business.ubigi.com/u4b-enterprise-connectivity/",
+     "chars": 9682
+    },
+    {
+     "url": "https://business.ubigi.com/why-choose-ubigi/",
+     "chars": 3497
+    }
+   ],
+   "capabilities": {
+    "Self-service portal / dashboard": {
+     "url": "https://business.ubigi.com/",
+     "quote": "Cellular connectivity for all your company devices: SMARTPHONES iOS, Android & Windows TABLETS & ruggedized devices HOTSPOTS & Wi‑Fi routers PCs Always connected REQUEST FOR […] [36 words]"
+    },
+    "Usage and spend alerts": {
+     "url": "https://business.ubigi.com/u4b-enterprise-connectivity/",
+     "quote": "Benefit from centralized management, full cost control, and 4G/5G coverage in over 200 destinations."
+    },
+    "Invoices / one invoice": {
+     "url": "https://business.ubigi.com/pricing/",
+     "quote": "Traveling elsewhere? CONTACT US! Japan USA UK France South Korea Ivory Coast China KSA India Brazil FAQs about pricing How can businesses control employee spending […] [40 words]"
+    },
+    "Orders: SIM swap, suspend": {
+     "url": "https://business.ubigi.com/u4b-enterprise-connectivity/",
+     "quote": "Pay-as-you-go or prepaid plans A flexible, commitment-free solution that adapts to your needs and usage patterns Ideal for roaming Your employees keep their main line […] [34 words]"
+    },
+    "User roles / permissions": null,
+    "Single sign-on (SSO)": null,
+    "MDM: Jamf": null,
+    "MDM: Microsoft Intune": null,
+    "API for customers": null,
+    "Reports and analytics": {
+     "url": "https://business.ubigi.com/why-choose-ubigi/",
+     "quote": "Know more A single invoice for the whole world No matter where your employees go, we got you covered No more expense reports The company […] [31 words]"
+    },
+    "Zero-touch eSIM provisioning": {
+     "url": "https://business.ubigi.com/why-choose-ubigi/",
+     "quote": "All you need to manage eSIM profiles Generate QR codes and URLs to send via email, enabling employees to easily download and install the eSIM […] [29 words]"
+    },
+    "Pooled / shared data": null,
+    "Public pricing": null,
+    "Trial or pilot": null
+   }
+  },
+  "Vodafone Business": {
+   "pages": [
+    {
+     "url": "https://www.vodafone.com/business",
+     "chars": 3565
+    },
+    {
+     "url": "https://www.vodafone.com/business/products/security/unified-device-security-management",
+     "chars": 4467
+    },
+    {
+     "url": "https://www.vodafone.com/business/products/security/security-threat-and-risk-management",
+     "chars": 7150
+    },
+    {
+     "url": "https://www.vodafone.com/business/products/iot-connectivity/iot-global-and-local-sims/iot-platform",
+     "chars": 2551
+    },
+    {
+     "url": "https://www.vodafone.com/business/solutions/by-business-type/large-multinational-business",
+     "chars": 4714
+    }
+   ],
+   "capabilities": {
+    "Self-service portal / dashboard": {
+     "url": "https://www.vodafone.com/business/products/security/unified-device-security-management",
+     "quote": "Full visibility and control You’ll have one customised dashboard to track and manage all your devices in real time, for full visibility and control over […] [27 words]"
+    },
+    "Usage and spend alerts": null,
+    "Invoices / one invoice": null,
+    "Orders: SIM swap, suspend": null,
+    "User roles / permissions": null,
+    "Single sign-on (SSO)": null,
+    "MDM: Jamf": null,
+    "MDM: Microsoft Intune": null,
+    "API for customers": null,
+    "Reports and analytics": {
+     "url": "https://www.vodafone.com/business",
+     "quote": "com Vodafone Business Vodafone in your country Products Solutions News & Insights About Contact us Your account options Vodafone Business Shrinking the Trust Gap How […] [37 words]"
+    },
+    "Zero-touch eSIM provisioning": {
+     "url": "https://www.vodafone.com/business/products/security/unified-device-security-management",
+     "quote": "Vodafone Business Unified Device Security Vodafone Business Unified Device Security Manage and protect your company assets Vodafone Secure Device Manager (VSDM) See, manage and protect […] [33 words]"
+    },
+    "Pooled / shared data": null,
+    "Public pricing": null,
+    "Trial or pilot": null
+   }
+  }
+ }
+}

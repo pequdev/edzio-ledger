@@ -1,0 +1,584 @@
+{
+ "study": "s3",
+ "generated_at": "2026-12-02T10:38:59+00:00",
+ "note": "Findings on S3's public pages (BRO-209). Severity is the mean of three lens votes from one model (not independent). “void:” items record what the site does not say (§ 13.1).",
+ "items": [
+  {
+   "id": "S3-IA-1",
+   "title": {
+    "en": "Menu group headers look like links and go nowhere"
+   },
+   "site": "s3",
+   "page": "/ (menu)",
+   "viewport": "desktop",
+   "template": "navigation",
+   "heuristics": [
+    "H4",
+    "H1"
+   ],
+   "severity": 2,
+   "effort": "S",
+   "evidence": [
+    {
+     "note": "3 `javascript:;` parents: For Pharma > Digital health solutions; For Pharma > Digital health consultancy; For Medtech > Solution areas; 1 unlabelled item(s): Resources > (no label)"
+    }
+   ],
+   "recommendation": {
+    "en": "Render the group headers as headings, not links, and remove the unlabelled item under Resources."
+   },
+   "hypothesis": {
+    "en": "Fewer dead clicks in the menu; screen readers stop announcing an empty link."
+   },
+   "mechanisms": [],
+   "votes": {
+    "casper": 2,
+    "melchior": 2,
+    "balthasar": 1
+   },
+   "divergence": 0.5794,
+   "eii": {
+    "value": 0.2357,
+    "components": {
+     "d": 0.2357,
+     "j": 0.201
+    },
+    "flags": []
+   },
+   "state": "active",
+   "adversary": [
+    {
+     "by": "samael",
+     "claim": "HubSpot may style these as plain text, so sighted users never try them.",
+     "outcome": "unresolved"
+    }
+   ],
+   "provenance": {
+    "origin": "inferred",
+    "source": "tmp/out/research/s3/chrome/",
+    "captured_at": "2026-12-02T10:38:59+00:00",
+    "tool": "s3/06_surface.py; lens votes in-session (not independent)"
+   }
+  },
+  {
+   "id": "S3-A11Y-1",
+   "title": {
+    "en": "“Read More” 71 times: links that say nothing out of context"
+   },
+   "site": "s3",
+   "page": "/ and resources",
+   "viewport": "desktop",
+   "template": "cards",
+   "heuristics": [
+    "H6"
+   ],
+   "checklist": [
+    "WCAG 2.4.4"
+   ],
+   "severity": 3,
+   "effort": "S",
+   "evidence": [
+    {
+     "note": "generic link texts: {'find out more': 8, 'read more': 71, 'view content': 261}; without a target on: /disease-management-solutions, /hospital-at-home-solutions-for-connected-medical-equipment"
+    }
+   ],
+   "recommendation": {
+    "en": "Name each link after its destination (“TrackSMA case study”) or label the card; give the link without a target one, or remove it."
+   },
+   "hypothesis": {
+    "en": "Screen-reader users can choose a case study from the links list; search engines read the anchor."
+   },
+   "mechanisms": [],
+   "votes": {
+    "casper": 3,
+    "melchior": 2,
+    "balthasar": 3
+   },
+   "divergence": 0.5794,
+   "eii": {
+    "value": 0.2357,
+    "components": {
+     "d": 0.2357,
+     "j": 0.201
+    },
+    "flags": []
+   },
+   "state": "nominal",
+   "adversary": [
+    {
+     "by": "asmodeus",
+     "claim": "Identical “Read More” buttons keep the grid tidy.",
+     "outcome": "refuted"
+    }
+   ],
+   "provenance": {
+    "origin": "inferred",
+    "source": "tmp/out/research/s3/chrome/",
+    "captured_at": "2026-12-02T10:38:59+00:00",
+    "tool": "s3/06_surface.py; lens votes in-session (not independent)"
+   }
+  },
+  {
+   "id": "S3-A11Y-2",
+   "title": {
+    "en": "Accessibility baseline: critical and serious axe failures on every template"
+   },
+   "site": "s3",
+   "page": "all captured pages",
+   "viewport": "both",
+   "template": "global",
+   "heuristics": [
+    "H4"
+   ],
+   "checklist": [
+    "WCAG 2.2 AA",
+    "EAA"
+   ],
+   "severity": 3,
+   "effort": "M",
+   "evidence": [
+    {
+     "note": "target-size (serious): 252 nodes on 18 pages; button-name (critical): 155 nodes on 7 pages; image-alt (critical): 155 nodes on 5 pages; link-name (serious): 104 nodes on 18 pages; listitem (serious): 60 nodes on 18 pages; aria-required-children (critical): 57 nodes on 18 pages"
+    }
+   ],
+   "recommendation": {
+    "en": "Fix the shared templates first (menu buttons, carousel images, list markup), then the mobile target sizes; add axe to the release checklist."
+   },
+   "hypothesis": {
+    "en": "Most failures sit in shared header, footer and card templates, so a few template fixes clear most nodes."
+   },
+   "mechanisms": [],
+   "votes": {
+    "casper": 3,
+    "melchior": 3,
+    "balthasar": 3
+   },
+   "divergence": 0.0,
+   "eii": {
+    "value": 0.0,
+    "components": {
+     "d": 0.0,
+     "j": 0.0
+    },
+    "flags": []
+   },
+   "state": "nominal",
+   "adversary": [
+    {
+     "by": "lilith",
+     "claim": "Node counts repeat the same template on every page.",
+     "outcome": "merged"
+    }
+   ],
+   "provenance": {
+    "origin": "observed",
+    "source": "tmp/out/research/s3/chrome/",
+    "captured_at": "2026-12-02T10:38:59+00:00",
+    "tool": "axe-core via edzio capture/browser.py"
+   }
+  },
+  {
+   "id": "S3-A11Y-3",
+   "title": {
+    "en": "Mobile: tap targets too small on every page"
+   },
+   "site": "s3",
+   "page": "all captured pages",
+   "viewport": "mobile",
+   "template": "global",
+   "heuristics": [
+    "H7"
+   ],
+   "checklist": [
+    "WCAG 2.5.8"
+   ],
+   "severity": 2,
+   "effort": "S",
+   "evidence": [
+    {
+     "note": "target-size: 252 nodes on 18 mobile pages"
+    }
+   ],
+   "recommendation": {
+    "en": "Give links and controls at least 24 × 24 CSS px with spacing, starting with the footer and menu."
+   },
+   "hypothesis": {
+    "en": "Fewer mis-taps on phones; the WCAG 2.2 criterion passes."
+   },
+   "mechanisms": [],
+   "votes": {
+    "casper": 2,
+    "melchior": 3,
+    "balthasar": 2
+   },
+   "divergence": 0.5794,
+   "eii": {
+    "value": 0.2357,
+    "components": {
+     "d": 0.2357,
+     "j": 0.201
+    },
+    "flags": []
+   },
+   "state": "nominal",
+   "adversary": [],
+   "provenance": {
+    "origin": "inferred",
+    "source": "tmp/out/research/s3/chrome/",
+    "captured_at": "2026-12-02T10:38:59+00:00",
+    "tool": "s3/06_surface.py; lens votes in-session (not independent)"
+   }
+  },
+  {
+   "id": "S3-A11Y-4",
+   "title": {
+    "en": "No accessibility statement"
+   },
+   "site": "s3",
+   "page": "footer",
+   "viewport": "desktop",
+   "template": "global",
+   "heuristics": [
+    "H10"
+   ],
+   "checklist": [
+    "V6",
+    "void:accessibility statement",
+    "EAA"
+   ],
+   "severity": 2,
+   "effort": "S",
+   "evidence": [
+    {
+     "note": "no link containing “accessib” on any of 18 pages"
+    }
+   ],
+   "recommendation": {
+    "en": "Publish a statement (standard, known gaps, contact, date of the last audit) and link it from the footer."
+   },
+   "hypothesis": {
+    "en": "Procurement and IT-security reviewers find the answer without asking sales."
+   },
+   "mechanisms": [],
+   "votes": {
+    "casper": 2,
+    "melchior": 2,
+    "balthasar": 2
+   },
+   "divergence": 0.0,
+   "eii": {
+    "value": 0.0,
+    "components": {
+     "d": 0.0,
+     "j": 0.0
+    },
+    "flags": []
+   },
+   "state": "nominal",
+   "adversary": [],
+   "provenance": {
+    "origin": "inferred",
+    "source": "tmp/out/research/s3/chrome/",
+    "captured_at": "2026-12-02T10:38:59+00:00",
+    "tool": "s3/06_surface.py; lens votes in-session (not independent)"
+   }
+  },
+  {
+   "id": "S3-REG-1",
+   "title": {
+    "en": "The compliance page lists standards without certificates, and one is misnamed"
+   },
+   "site": "s3",
+   "page": "/regulatory-compliance",
+   "viewport": "desktop",
+   "template": "content",
+   "heuristics": [
+    "H2",
+    "H4"
+   ],
+   "checklist": [
+    "V2",
+    "void:certificate numbers and bodies"
+   ],
+   "severity": 2,
+   "effort": "S",
+   "evidence": [
+    {
+     "screenshot": "tmp/out/research/s3/chrome/www-s3connectedhealth-com-regulatory-compliance--desktop.png",
+     "note": "standards listed with no body, number or scope; “ISO 60601-1” is IEC 60601-1"
+    }
+   ],
+   "recommendation": {
+    "en": "For each standard say held (body, certificate number, scope, expiry) or applied in client work; correct IEC 60601-1."
+   },
+   "hypothesis": {
+    "en": "An RA/QA reviewer can finish the first due-diligence pass on the site."
+   },
+   "mechanisms": [],
+   "votes": {
+    "casper": 2,
+    "melchior": 3,
+    "balthasar": 2
+   },
+   "divergence": 0.5794,
+   "eii": {
+    "value": 0.2357,
+    "components": {
+     "d": 0.2357,
+     "j": 0.201
+    },
+    "flags": []
+   },
+   "state": "active",
+   "adversary": [
+    {
+     "by": "asmodeus",
+     "claim": "Certificate details go to prospects under NDA.",
+     "outcome": "unresolved"
+    }
+   ],
+   "provenance": {
+    "origin": "inferred",
+    "source": "tmp/out/research/s3/chrome/",
+    "captured_at": "2026-12-02T10:38:59+00:00",
+    "tool": "s3/06_surface.py; lens votes in-session (not independent)"
+   }
+  },
+  {
+   "id": "S3-REG-2",
+   "title": {
+    "en": "Affinial is “developed as a medical device” with no class or intended purpose"
+   },
+   "site": "s3",
+   "page": "/digital-health-platform",
+   "viewport": "desktop",
+   "template": "product",
+   "heuristics": [
+    "H2",
+    "H10"
+   ],
+   "checklist": [
+    "V9",
+    "void:device class and intended purpose"
+   ],
+   "severity": 3,
+   "effort": "S",
+   "evidence": [
+    {
+     "screenshot": "tmp/out/research/s3/chrome/www-s3connectedhealth-com-digital-health-platform--desktop.png",
+     "note": "standards named; class, intended purpose and markets not stated"
+    }
+   ],
+   "recommendation": {
+    "en": "State what Affinial is (device or not, class, markets) and what client solutions inherit from it."
+   },
+   "hypothesis": {
+    "en": "Fewer early RA questions; a medtech PM can judge fit before the first call."
+   },
+   "mechanisms": [],
+   "votes": {
+    "casper": 2,
+    "melchior": 3,
+    "balthasar": 3
+   },
+   "divergence": 0.5794,
+   "eii": {
+    "value": 0.2357,
+    "components": {
+     "d": 0.2357,
+     "j": 0.201
+    },
+    "flags": []
+   },
+   "state": "active",
+   "adversary": [
+    {
+     "by": "samael",
+     "claim": "The platform may not be a device itself; the sentence may mean the process only.",
+     "outcome": "unresolved"
+    }
+   ],
+   "provenance": {
+    "origin": "inferred",
+    "source": "tmp/out/research/s3/chrome/",
+    "captured_at": "2026-12-02T10:38:59+00:00",
+    "tool": "s3/06_surface.py; lens votes in-session (not independent)"
+   }
+  },
+  {
+   "id": "S3-EV-1",
+   "title": {
+    "en": "Case studies show no outcome numbers and no publication date"
+   },
+   "site": "s3",
+   "page": "/case-study-tracksma",
+   "viewport": "desktop",
+   "template": "case study",
+   "heuristics": [
+    "H1",
+    "H10"
+   ],
+   "checklist": [
+    "V3",
+    "V8",
+    "void:outcome numbers",
+    "void:case-study dates"
+   ],
+   "severity": 3,
+   "effort": "M",
+   "evidence": [
+    {
+     "screenshot": "tmp/out/research/s3/chrome/www-s3connectedhealth-com-case-study-tracksma--desktop.png",
+     "note": "TrackSMA: launch years (2018, 2021) and benefits in words; no measured result, no date of writing"
+    }
+   ],
+   "recommendation": {
+    "en": "Give each case study a date, the client's permission line, and one measured result with its source; mark where results are confidential."
+   },
+   "hypothesis": {
+    "en": "Buyers comparing partners can weigh S3's evidence; no competitor publishes sourced outcomes yet (BRO-208)."
+   },
+   "mechanisms": [],
+   "votes": {
+    "casper": 3,
+    "melchior": 3,
+    "balthasar": 2
+   },
+   "divergence": 0.5794,
+   "eii": {
+    "value": 0.2357,
+    "components": {
+     "d": 0.2357,
+     "j": 0.201
+    },
+    "flags": []
+   },
+   "state": "active",
+   "adversary": [
+    {
+     "by": "asmodeus",
+     "claim": "Client contracts may forbid publishing outcomes.",
+     "outcome": "unresolved"
+    }
+   ],
+   "provenance": {
+    "origin": "inferred",
+    "source": "tmp/out/research/s3/chrome/",
+    "captured_at": "2026-12-02T10:38:59+00:00",
+    "tool": "s3/06_surface.py; lens votes in-session (not independent)"
+   }
+  },
+  {
+   "id": "S3-CON-1",
+   "title": {
+    "en": "The experience count on the platform page has not moved since 2022"
+   },
+   "site": "s3",
+   "page": "/digital-health-platform",
+   "viewport": "desktop",
+   "template": "product",
+   "heuristics": [
+    "H4"
+   ],
+   "checklist": [
+    "V1"
+   ],
+   "severity": 1,
+   "effort": "S",
+   "evidence": [
+    {
+     "note": "Platform page, Wayback 2022: “20 years”; Platform page, 2026: “20 years” (unchanged since 2022); For Medtech page: “20+ years experience in medical devices and digital health”",
+     "invariant": "D1"
+    }
+   ],
+   "recommendation": {
+    "en": "Count from a year (“since 2002”) instead of a number of years, or update the counts together."
+   },
+   "hypothesis": {
+    "en": "No reader meets two ages of the same company."
+   },
+   "mechanisms": [],
+   "votes": {
+    "casper": 1,
+    "melchior": 2,
+    "balthasar": 1
+   },
+   "divergence": 0.5794,
+   "eii": {
+    "value": 0.2357,
+    "components": {
+     "d": 0.2357,
+     "j": 0.201
+    },
+    "flags": []
+   },
+   "state": "active",
+   "adversary": [],
+   "provenance": {
+    "origin": "inferred",
+    "source": "tmp/out/research/s3/chrome/",
+    "captured_at": "2026-12-02T10:38:59+00:00",
+    "tool": "s3/06_surface.py; lens votes in-session (not independent)"
+   }
+  },
+  {
+   "id": "S3-CTA-1",
+   "title": {
+    "en": "One generic form for every buyer; no path for partners or press"
+   },
+   "site": "s3",
+   "page": "/contact-us",
+   "viewport": "desktop",
+   "template": "contact",
+   "heuristics": [
+    "H7",
+    "H3"
+   ],
+   "checklist": [
+    "V7"
+   ],
+   "severity": 2,
+   "effort": "S",
+   "evidence": [
+    {
+     "screenshot": "tmp/out/research/s3/chrome/www-s3connectedhealth-com-contact-us--desktop.png",
+     "note": "paths: pharma yes, medtech yes, partner no, press no, candidate yes; calls to action -1.4 sd against the market (stylometry)"
+    }
+   ],
+   "recommendation": {
+    "en": "Offer one next step per role on the pharma, medtech and platform pages (a demo, a scoping call, a regulatory Q&A) and add partner and press paths."
+   },
+   "hypothesis": {
+    "en": "More qualified contacts from the pages buyers already read."
+   },
+   "mechanisms": [],
+   "votes": {
+    "casper": 2,
+    "melchior": 2,
+    "balthasar": 2
+   },
+   "divergence": 0.0,
+   "eii": {
+    "value": 0.0,
+    "components": {
+     "d": 0.0,
+     "j": 0.0
+    },
+    "flags": []
+   },
+   "state": "active",
+   "adversary": [
+    {
+     "by": "asmodeus",
+     "claim": "A single form keeps routing simple for a small sales team.",
+     "outcome": "unresolved"
+    }
+   ],
+   "provenance": {
+    "origin": "inferred",
+    "source": "tmp/out/research/s3/chrome/",
+    "captured_at": "2026-12-02T10:38:59+00:00",
+    "tool": "s3/06_surface.py; lens votes in-session (not independent)"
+   }
+  }
+ ]
+}

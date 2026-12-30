@@ -1,0 +1,320 @@
+{
+ "study": "piernikowski-method",
+ "generated_at": "2026-12-24",
+ "model": "sonnet, one model in six roles: not independent",
+ "snapshot": "2026-12-24: bro d5f634f, bro-data 71e7bac, edzio 60c1f22",
+ "note": "Review of pull requests (R-024, BRO-310). Proposals for the owner.",
+ "items": [
+  {
+   "lens": "casper",
+   "kind": "magi",
+   "Pi": [
+    0.05,
+    0.98,
+    0.02,
+    0.1,
+    0.05,
+    0.0
+   ],
+   "findings": [
+    {
+     "id": "F1",
+     "item": "draft.md ch. 4 'The same criteria, method by method', third bullet; draft-pl.md 'Dowody efektu są skąpe także tutaj'",
+     "finding": "The evidence counts do not add up to 30. The bullet says only online experiments reach 3 on C1. It then says seven methods have a study or a review, and the other 22 rest on practice, a standard or their author's text. If the seven include online experiments, the remainder is 23. If they do not, eight methods have a study and the total is 30. As written, 7 + 22 = 29. The log says R-023 ran 30 checks and all passed, and this check did not catch it. The bullet appears in both languages.",
+     "fix": "Recount from corpus/methods-single.json. Then say 'online experiments plus six more have a study or review; the other 23 …' or give the correct figures, in both languages. Add a sum check to R-023.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "F2",
+     "item": "draft.md ch. 6 'Why spreading uncertainty evenly did worse' and its table; draft-pl.md 'Dlaczego równe rozkładanie wypadło gorzej'",
+     "finding": "The text says four more runs on the same seed explain the result, and that even routing does worse 'only when' a role has both low capacity and many kinds. The table shows one seed per cell, with no spread. Even routing is worse in one row only (0.83 vs 0.78, a gap of 0.05). In the other three rows it is better or equal. Two of those gaps are 0.01 and 0.02 (1.08 vs 1.09, 0.89 vs 0.91). Those gaps cannot be told apart from noise on this evidence. 'Only when' and 'explain' are stronger than a single-seed, one-factor-at-a-time table can support. The closing disclaimer about one synthetic team helps, but the lead sentences still read as an explanation.",
+     "fix": "Change 'explain' to 'are consistent with'. Say the 0.01–0.02 gaps are within what one seed can show. Either run several seeds and report the spread, or state that the ordering is untested for variance.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "F3",
+     "item": "draft.md ch. 10 'Four design tools beside it'; draft-pl.md 'Cztery narzędzia projektowe obok'",
+     "finding": "The sentence 'Two of the four put out HTML that a checker can read' treats Axure as settled. Its only source is a 2017 vendor blog, which the limits note says is not verified for version 11. ProtoPie has 'No page found', so it is unknown rather than a 'no'. The comparison with a prototype built from the product's own components is stated without a source. The heading says 'four tools beside it', but the table has Figma as one of the four, so only three are new. The log and the edition header say three.",
+     "fix": "Reword to 'Two of the three new tools are documented to produce HTML (Axure's claim rests on a 2017 blog; ProtoPie unknown)'. Mark the product-components comparison as the author's reading. Change the heading to 'Three more design tools beside Figma'.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "F4",
+     "item": "draft.md ch. 3 'The same checks on the tickets' (last paragraph); D-047 log entry 'Second read'",
+     "finding": "Chapter 3 says 'A second model rejected four verdicts'. This sits next to 'one model reading' and may be taken as an independent check. The log says the 38-fact second read was done by 'the same model'. The draft does not say whether the second model in chapter 3 is the same model or another. The edition header and rules say all reviews are same-model. Ch. 5 also calls its second read 'a model that saw the pages and not the scores'.",
+     "fix": "State in chapter 3 and chapter 5 whether the second reader is the same model with a different view of the evidence. If so, say 'a second pass by the same model', not 'a second model'.",
+     "severity": "P3",
+     "outcome": "unresolved"
+    }
+   ]
+  },
+  {
+   "lens": "melchior",
+   "kind": "magi",
+   "Pi": [
+    0.15,
+    0.85,
+    0.2,
+    0.4,
+    0.25,
+    -0.3
+   ],
+   "findings": [
+    {
+     "id": "F1",
+     "item": "draft.md ch. 4, 'The same criteria, method by method', third bullet (and the same bullet in draft-pl.md)",
+     "finding": "The counts do not add up to 30. The text says 30 single methods. The bands list 6 + 6 + 18 = 30, and the proposed method is in the middle band. The bullet then says 'Seven methods have a study or a review. The other 22 rest on practice, a standard or their author's own text.' 7 + 22 = 29, so one method is missing. Both languages carry the same error. It sits beside a claim about how thin the evidence is, so a reader cannot tell which method is unaccounted for.",
+     "fix": "Recount against corpus/methods-single.json. Then correct either 7 or 22 in both languages, or name the 30th method.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "F2",
+     "item": "Edition banner, draft.md line 3 and draft-pl.md line 3: 'Reviewed by the author on 19 Dec 2026 (D-024)' and the Polish 'autor zatwierdził go 20 grudnia 2026 (D-024)'",
+     "finding": "The new edition-5 sentence is put in front of the old provenance sentences. The author's review (D-024) and the mechanical translation check (R-017) belong to edition 1 and to the edition-4 translation. They now sit after a text that includes new chapters 3, 4, 5, 6, 9, 10 and 12. The Polish chapters were translated for edition 5 and have had no R-017 pass and no author approval. The log says only that R-023 passed, mechanically, and that release needs the owner's separate OK. The banner now reads as if the whole of edition 5 was approved.",
+     "fix": "Add 'applies to edition 1 only' or 'edition 5 text not yet reviewed by the author' to both banners. Name R-023 as the only check run on edition 5. Delete the line at release if it is still untrue.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "F3",
+     "item": "draft.md ch. 5, 'Seven tools: Linear and Azure DevOps added', against the unchanged F16 caption and text; also the banner 'seven work systems'",
+     "finding": "The new section moves the matrix to seven tools and changes the verdict. The 'five tools' wording is left in place. The F16 caption and image (the hunk context reads 'Heat map of five tools' scores…, with large-team values') still show five tools and the five-tool bounds. The new bullets say that GitHub 'kept the start-up weights up to 50 people' with five tools and 'leads nowhere' with seven. A reader sees a figure that contradicts the text just under it. The banner also calls these 'seven work systems', but the chapter and the log call them tools. The 'work system' term is used in chapter 3 for a different idea.",
+     "fix": "Label F16 as the five-tool matrix, or redraw it with seven tools. Add a sentence saying which figure the bullets refer to. Use 'seven tools' in the banner, in both languages.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "F4",
+     "item": "draft.md ch. 3, 'The same checks on the tickets', last paragraph (draft-pl.md: 'Drugi model odrzucił cztery werdykty'), against the D-047 log entry",
+     "finding": "The paragraph says 'with one model reading. A second model rejected four verdicts'. The log says the second read was 'by the same model', and the edition banner says reviews are same-model. 'A second model' suggests an independent check, and the paragraph's own first sentence says there was one model. The same applies to 'drugi odczyt zrobił model, który widział strony, a nie oceny' in chapter 5. The text does not say that the same model was run again with different inputs.",
+     "fix": "Write 'a second pass by the same model, which saw the quotes and not the verdicts', or the correct wording from the log. Do this in chapters 3 and 5, in both languages.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "F5",
+     "item": "draft.md ch. 6, 'Why spreading uncertainty evenly did worse' and its table",
+     "finding": "The text says 'Even routing does worse only when one role has both the low capacity and the many kinds'. The table is a 2×2 run on one seed. Even routing is worse in one cell only, 0.83 against 0.78. In the other three cells it is the same or better (1.08 against 1.09, 0.89 against 0.91, 0.14 against 0.23). No spread, sprint count or repeat is given for the four new runs. A 0.05 gap in one cell, with 0.01 and 0.02 gaps elsewhere, does not support 'only when' or the heading's causal 'why'. The closing line, 'no rule', is correct but is weaker than the sentence before it.",
+     "fix": "Change the heading to 'What the four runs show'. Change 'only when' to 'in this run it did worse only in the cell where…'. State the sprint count and give a spread over seeds, or say that none was run.",
+     "severity": "P3",
+     "outcome": "upheld"
+    }
+   ]
+  },
+  {
+   "lens": "balthasar",
+   "kind": "magi",
+   "Pi": [
+    0.1,
+    0.9,
+    0.1,
+    0.0,
+    0.1,
+    0.0
+   ],
+   "findings": [
+    {
+     "id": "F1",
+     "item": "draft.md and draft-pl.md, chapter 4, 'The same criteria, method by method', third bullet (PL: 'Dowody efektu są skąpe także tutaj')",
+     "finding": "The counts do not add up to 30. The bullet says 'Seven methods have a study or a review. The other 22 rest on practice, a standard or their author's own text.' But 7 + 22 = 29, and the section scores 30 methods. Online experiments are named in the same bullet as having a study, so they seem to be among the seven. If so, 23 methods are left, not 22. The log says R-023 ran '30 checks of the new text against its data, all pass'. This sentence is a reason to doubt that. The Polish text has the same figures.",
+     "fix": "Recount from corpus/methods-single.json. Then correct '22' (or '7') in both languages. Add the 7+N=30 sum to the R-023 checks.",
+     "severity": "P2"
+    },
+    {
+     "id": "F2",
+     "item": "draft.md and draft-pl.md, header note (edition 5 note placed before the approval sentence)",
+     "finding": "A stale approval sentence now sits next to new text. The English note still ends 'Reviewed by the author on 19 Dec 2026 (D-024)'. The Polish note still says 'Fakty, liczby, daty i identyfikatory są takie same jak w wersji angielskiej. Przekład wykonał model, sprawdził go mechanicznie przegląd R-017, a autor zatwierdził go 20 grudnia 2026'. The edition 5 text is dated 24 Dec 2026, is unpublished, and the log says release needs the owner's separate OK. A reader would take the author's approval and the R-017 check as covering edition 5. They do not. The Polish edition 5 text was also not checked by R-017, which was run in edition 4's time.",
+     "fix": "Scope the sentence to edition 4 ('Edition 4 was reviewed...' / 'Przekład wydania 4 ... zatwierdził'). Add that edition 5 is awaiting the owner's review. Record in the log whether the Polish edition 5 text had any check.",
+     "severity": "P2"
+    },
+    {
+     "id": "F3",
+     "item": "draft.md chapter 3 ('A second model rejected four verdicts') and chapter 5 / chapter 12 ('second read by a model that saw the pages and not the scores'), against the D-047 log ('read again by the same model')",
+     "finding": "The wording suggests independence the log denies. The log says the second read of 38 vendor facts was done 'by the same model'. The text says 'a second model rejected four verdicts' and 'a second read by a model that saw the pages'. Chapter 4 also says 'the reviewers raised this' and that 'all three attacking lenses' scored decision records too high. Every one of these is one model in several roles, and the header says reviews are same-model. Saying 'a second model' invites a reader to count it as corroboration. Separately, the self-assessment in chapter 3 (6 shown, 2 mixed, 2 no record) is the study judging its own tickets. The text admits this only briefly.",
+     "fix": "Change 'A second model' to 'A second pass by the same model, shown different input'. Say 'lenses' instead of 'reviewers'. Add 'not independent corroboration' beside the 'Shown' verdicts in the chapter 3 table. Do the same in the Polish text.",
+     "severity": "P2"
+    },
+    {
+     "id": "F4",
+     "item": "draft.md and draft-pl.md, chapter 10 table 'Four design tools beside it', ProtoPie row, against D-047 log",
+     "finding": "The log says the second read corrected ProtoPie to 'one handoff recording on Basic, with none listed on Free'. The table still says 'handoff recordings on paid plans' (PL: 'nagrania przekazania w płatnych planach'). That is plural and covers all paid plans, which is broader than the corrected fact. A held or narrow fact reads as general. The ProtoPie accessibility cell says 'No page found' and is correctly marked as unknown.",
+     "fix": "Write 'one handoff recording, on the Basic plan; none listed on Free'. Do the same in the Polish table. Check the other 37 second-read facts against the prose in the same way.",
+     "severity": "P2"
+    },
+    {
+     "id": "F5",
+     "item": "draft.md and draft-pl.md, chapter 6, table 'Why spreading uncertainty evenly did worse' and the sentence after it",
+     "finding": "The explanation is stronger than a single-seed table supports. The text says 'Even routing does worse only when one role has both the low capacity and the many kinds'. That rests on one seed and four cells, with no spread given. In the one cell where even routing loses, the gap is 0.83 against 0.78, which is 0.05. In the other cells the gaps are 0.01 to 0.09 in either direction, for example 1.08 against 1.09, and no variance is shown. 'Only when' is a causal claim that the table cannot show. The closing caveat ('one synthetic team, no rule') helps, but the heading still says 'Why'.",
+     "fix": "Rerun with several seeds and report the mean and range. Or soften to 'In this run, even routing was worse only in the declared setting, by 0.05; the other differences are within 0.1 and no spread was recorded.' Change the heading to 'What changed when capacity or kinds changed'.",
+     "severity": "P3"
+    }
+   ]
+  },
+  {
+   "lens": "samael",
+   "kind": "achiral",
+   "Pi": [
+    0.85,
+    0.3,
+    0.9,
+    0.95,
+    0.8,
+    0.85
+   ],
+   "findings": [
+    {
+     "id": "S1",
+     "item": "draft.md ch. 4, 'The same criteria, method by method', third bullet; draft-pl.md 'Dowody efektu są skąpe także tutaj' (merges casper F1, melchior F1, balthasar F1)",
+     "finding": "The counts add to 29, not 30. The text says 'Seven methods have a study or a review. The other 22 rest on practice…'. The bands list 6 + 6 + 18 = 30 methods. Online experiments are named in the same bullet as having a study, so they are probably among the seven. That would leave 23, not 22. Capture state cannot explain this, because both languages carry the same error. This is a copy error in the text, so the artefact reading is refuted. The log says R-023 passed 30 checks, and none of them caught this sum.",
+     "fix": "Recount from corpus/methods-single.json. Correct 7 or 22 in both languages. Add a check that the groups sum to 30 to R-023.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S2",
+     "item": "draft.md and draft-pl.md, ch. 10 table 'Four design tools beside it', ProtoPie row, against the D-047 log (balthasar F4)",
+     "finding": "The log says the second read corrected ProtoPie: one handoff recording, on Basic, none listed on Free. The table still says 'handoff recordings on paid plans' (PL: 'nagrania przekazania w płatnych planach'). That is plural and covers every paid plan. The log says the correction was made before publication, yet the text does not show it. The text contradicts the log, in both languages. The artefact reading is that the draft was captured before the fix. The diff here is the 24 Dec snapshot and still carries the old wording, so that reading fails.",
+     "fix": "Write 'one handoff recording, on the Basic plan; none listed on Free' in both languages. Check the other 37 second-read facts against the prose in the same way. Check the Figma screen-reader line too, since the log says it is not labelled beta.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S3",
+     "item": "draft.md and draft-pl.md line 3, edition banner (merges melchior F2, balthasar F2)",
+     "finding": "The edition-5 sentence is put before the old provenance sentences. 'Reviewed by the author on 19 Dec 2026 (D-024)' and the Polish 'sprawdził go mechanicznie przegląd R-017, a autor zatwierdził go 20 grudnia 2026' now sit after text that is new and unpublished. The log says only R-023 (mechanical) ran on edition 5, and that release needs the owner's separate OK. The Polish chapters of edition 5 had no R-017 pass and no author approval. Capture cannot explain this, because it is the wording of the banner itself.",
+     "fix": "Scope the sentences to edition 1 and to the edition 4 translation. Add 'edition 5 text: only R-023 run, awaiting the owner's review' in both languages. Remove this line at release if it is still true.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S4",
+     "item": "draft.md ch. 6 'Why spreading uncertainty evenly did worse' and its table; draft-pl.md 'Dlaczego równe rozkładanie wypadło gorzej' (merges casper F2, melchior F5, balthasar F5)",
+     "finding": "The heading says 'why', and the text says even routing does worse 'only when' a role has both low capacity and many kinds. The table is a 2×2 on one seed. Even routing is worse in one cell only (0.83 vs 0.78). Two other gaps are 0.01 and 0.02, which are not separable on one seed. The text does not state the sprint count or any spread. The strongest artefact reading is that a single seed gives a single realisation, and the 0.05 gap could be an outcome of that draw. Means over many sprints narrow this somewhat, but the text does not say that is the case. The closing 'no rule' caveat is correct, but it is weaker than the sentence before it. The claim is stronger than the table.",
+     "fix": "Rename the heading to 'What four runs show'. Change 'only when' to 'in this run, only in the cell where…'. State the sprint count. Run several seeds and report the spread, or say none was run. Do this in both languages.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S5",
+     "item": "draft.md ch. 3 last paragraph ('A second model rejected four verdicts') and ch. 5 second read; draft-pl.md equivalents (merges casper F4, melchior F4, balthasar F3)",
+     "finding": "The log says the 38-fact second read was done by 'the same model'. Chapter 3 says 'a second model', next to 'one model reading', and does not say whether it is the same model with other input. A reader may take it as independent corroboration. The evidence in this diff cannot settle which model ran the chapter 3 pass. The log covers only the vendor-fact read. Chapter 5's wording ('a model that saw the pages and not the scores') does not claim independence, and the banner already says reviews are same-model. So the ch. 5 part is weak. Only the ch. 3 wording is open.",
+     "fix": "Find which model ran the chapter 3 pass in the record. If it is the same model, write 'a second pass by the same model, which saw the quotes and not the verdicts' in both languages. Add 'not independent' beside the 'Shown' verdicts.",
+     "severity": "P3",
+     "outcome": "unresolved"
+    }
+   ]
+  },
+  {
+   "lens": "asmodeus",
+   "kind": "achiral",
+   "Pi": [
+    0.95,
+    0.2,
+    0.95,
+    0.9,
+    0.95,
+    -0.9
+   ],
+   "findings": [
+    {
+     "id": "A1",
+     "item": "draft.md ch. 4, 'The same criteria, method by method', third bullet; draft-pl.md 'Dowody efektu są skąpe także tutaj' (merges casper F1, melchior F1, balthasar F1)",
+     "finding": "Upheld. The bands give 6 + 6 + 18 = 30 methods, and the proposed method is in the middle band. The bullet says 7 have a study or review and 22 rest on practice, a standard or the author's text. 7 + 22 = 29, in both languages. The best case for the status quo is that one method is a hybrid and sits in neither group. If so, the text does not say it. The shop team's hardest question: which method is the 30th? The log says R-023 passed 30 checks, so either the check missed a sum or the text is not what it ran on.",
+     "fix": "Recount from corpus/methods-single.json. Correct 7 or 22, or name the 30th method, in both languages. Add a 7+N=30 sum to R-023.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A2",
+     "item": "draft.md and draft-pl.md ch. 10, ProtoPie row of 'Four design tools beside it', against the D-047 log (balthasar F4)",
+     "finding": "Upheld. This is the one finding the diff itself proves. The log says the second read corrected ProtoPie to one handoff recording on Basic, with none listed on Free, and that it was corrected before publication. The draft table still says 'handoff recordings on paid plans' (PL: 'nagrania przekazania w płatnych planach'). That is plural and covers all paid plans. The other logged correction, Figma's screen-reader access not labelled beta, does match the draft. The status quo cannot defend this one. The log claims a fix the text does not show. Question for the team: where did the correction land?",
+     "fix": "Write 'one handoff recording, on the Basic plan; none listed on Free' in both tables. Correct the log if the fix was meant to go in a data file only.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A3",
+     "item": "draft-pl.md banner: 'Fakty, liczby, daty i identyfikatory są takie same jak w wersji angielskiej. Przekład wykonał model, sprawdził go mechanicznie przegląd R-017, a autor zatwierdził go 20 grudnia 2026 (D-024)' (melchior F2, balthasar F2, narrowed)",
+     "finding": "Upheld, but narrower than the lenses wrote. The English banner opens with 'Edition 5, draft, not published', and its D-024 sentence follows a chronological edition list, so it reads as edition 1. That part is the status quo and is defensible. The Polish banner is different. 'Przekład wydania 4 ... zatwierdził go' is scoped to edition 4, but the next sentences, 'takie same jak w wersji angielskiej' and 'Przekład wykonał ... R-017 ... autor zatwierdził', are unscoped. The new Polish chapters 3, 4, 5, 6, 9, 10 and 12 were written on 24 Dec. The log names only R-023 for them, which is a mechanical check of the text against its data. The Polish text carries a parity and approval claim that no record shows for edition 5.",
+     "fix": "Scope the Polish sentences to 'wydania 4'. Add that the edition 5 translation has had only R-023 and awaits the author's review. Remove the line at release if it is still true.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A4",
+     "item": "draft.md ch. 3 'The same checks on the tickets', last paragraph, and ch. 5 second read, against the D-047 log (merges casper F4, melchior F4, balthasar F3)",
+     "finding": "Upheld at P3. The paragraph says 'with one model reading. A second model rejected four verdicts'. The log says the second read of vendor facts was by 'the same model', and the edition banner says reviews are same-model. Chapter 5's wording ('a model that saw the pages and not the scores') is accurate about the different input and does not claim independence, so that half of the lenses' complaint is weak. Chapter 3 is where 'a second model' sits next to 'one model reading', and it can be read as an independent check. Chapter 4's 'the reviewers raised this' and 'all three attacking lenses' are likewise one model in several roles. The log does not say which model produced the chapter 3 rejections. Question for the team: was it the same model or another?",
+     "fix": "Say 'a second pass by the same model, which saw the quotes and not the verdicts' in ch. 3, in both languages. Use 'lenses' in ch. 4, and add 'not independent' beside the 'Shown' row.",
+     "severity": "P3",
+     "outcome": "unresolved"
+    },
+    {
+     "id": "A5",
+     "item": "draft.md ch. 5 new section against the unchanged F16 caption 'Heat map of five tools' scores'; banner 'seven work systems' (melchior F3)",
+     "finding": "Refuted as a contradiction. The F16 caption says five tools and the new section is headed 'Seven tools'. It contrasts 'with five tools' with 'with seven' by name, so a reader is told which figure shows what. A figure that is accurately labelled is not stale. Redrawing a figure that the log says is held until release would add an unplanned data change, and this edition says no data file changed. Remaining part, minor: nothing charts the seven-tool bounds, and 'work systems' in the banner is a different term from 'tools' in chapter 5 and 'one work system' in chapter 3.",
+     "fix": "Add one sentence saying F16 shows the five-tool matrix and the seven-tool bounds are in the text only. Use 'seven tools' in the banner, in both languages.",
+     "severity": "P3",
+     "outcome": "refuted"
+    }
+   ]
+  },
+  {
+   "lens": "lilith",
+   "kind": "achiral",
+   "Pi": [
+    0.7,
+    0.1,
+    0.8,
+    1.0,
+    0.9,
+    1.0
+   ],
+   "findings": [
+    {
+     "id": "L1",
+     "item": "draft.md and draft-pl.md ch. 4, 'The same criteria, method by method', third bullet (7 + 22 ≠ 30)",
+     "finding": "Three lenses report one defect: casper F1, melchior F1 and balthasar F1. All three read the same bullet: 'Seven methods have a study or a review. The other 22…'. 7 + 22 = 29, and the section scores 30 methods. The three reports are one issue, not three confirmations. The English and Polish bullets carry the same figures, so this is one error in two languages, not two errors. Casper adds that online experiments are likely among the seven, which would make the rest 23. The R-023 remark ('30 checks pass') is also one point, not an extra one. Count it once.",
+     "fix": "Recount from corpus/methods-single.json. Correct 7 or 22 in both languages. Add a sum check to R-023.",
+     "severity": "P2",
+     "outcome": "merged"
+    },
+    {
+     "id": "L2",
+     "item": "Edition banners (both languages) and ch. 3 / ch. 5 wording 'a second model' / 'drugi model'",
+     "finding": "Two groups share one root: review claims read as stronger than what was done. (a) Stale approval: melchior F2 and balthasar F2. The D-024 approval and the R-017 check were put after new edition 5 text, and they only cover earlier editions. (b) 'Second model' wording: casper F4, melchior F4 and balthasar F3. The D-047 log says the second read was by the same model, and the banner says reviews are same-model. Balthasar F3 also adds 'reviewers' and 'attacking lenses', which is the same point. Each group is one issue. Casper F4 is rated P3 and unresolved only because it does not know which model chapter 3 means. The other two lenses and the log settle that. Count (a) once and (b) once. They share one fix: scope each review claim to what it covered.",
+     "fix": "Banner: say the author's review and R-017 cover edition 4 and earlier, and that R-023 is the only check on edition 5. Chapters 3 and 5: write 'a second pass by the same model, shown different input'. Make the same changes in Polish.",
+     "severity": "P2",
+     "outcome": "merged"
+    },
+    {
+     "id": "L3",
+     "item": "draft.md and draft-pl.md ch. 6, 'Why spreading uncertainty evenly did worse' and its table",
+     "finding": "Casper F2, melchior F5 and balthasar F5 are one finding. Each says 'only when' and 'why' are stronger than a one-seed, 2×2 table can show. In one cell even routing loses by 0.05 (0.83 vs 0.78). The other gaps are 0.01 to 0.09 in either direction, and no spread is given. The three lenses cite the same cells, so this is one finding and carries no extra weight. The three ratings (P2, P3, P3) also differ. It ranks P3 because the closing sentence already says 'no rule, one synthetic team'. A decoy-priority risk: it should not rank above L1 or L4 only because three lenses raised it.",
+     "fix": "Change the heading to 'What the four runs show'. Change 'only when' to 'in this run, only in the cell where…'. State the sprint count and say no spread over seeds was run, or run several seeds.",
+     "severity": "P3",
+     "outcome": "merged"
+    },
+    {
+     "id": "L4",
+     "item": "draft.md ch. 5 'Seven tools' section against the unchanged F16 caption and image ('five tools'); banner 'seven work systems'",
+     "finding": "Melchior F3 only. No other lens found it, so it is not a duplicate. The new bullets say that with five tools GitHub 'kept the start-up weights up to 50 people' and that with seven it leads nowhere. The F16 caption and image in the hunk context still show five tools. A reader sees a figure that contradicts the text just above it. The banner also says 'seven work systems', which is not the chapter's term ('tools'). Chapter 3 already uses 'work system' for a different idea.",
+     "fix": "Label F16 as the five-tool matrix, or redraw it with seven tools. Say which figure the bullets refer to. Change the banner to 'seven tools' in both languages.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "L5",
+     "item": "draft.md and draft-pl.md ch. 10, table 'Four design tools beside it' and the sentence after it",
+     "finding": "Casper F3 and balthasar F4 are two distinct defects in one table, so they stay separate in substance but count as one place to fix. (a) Casper: 'Two of the four put out HTML that a checker can read' treats Axure as settled, on a 2017 vendor blog. ProtoPie has 'No page found', which is unknown and not 'no'. The heading says four tools, but Figma is the fourth, so three are new. (b) Balthasar: the ProtoPie row says 'handoff recordings on paid plans', but the D-047 log says the second read narrowed this to one recording on Basic and none listed on Free. The plural reads broader than the corrected fact. Both are held or narrow facts that read as settled.",
+     "fix": "ProtoPie cell: 'one handoff recording, on Basic; none listed on Free'. Reword the sentence: 'Two of the three new tools are documented to produce HTML (Axure's claim rests on a 2017 blog; ProtoPie unknown)'. Mark the comparison with the product's own components as the author's reading. Change the heading to three tools beside Figma. Make the same changes in Polish.",
+     "severity": "P2",
+     "outcome": "upheld"
+    }
+   ]
+  }
+ ]
+}

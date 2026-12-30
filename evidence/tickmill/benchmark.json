@@ -1,0 +1,309 @@
+{
+ "study": "tickmill",
+ "generated_at": "2026-12-05T06:18:34+00:00",
+ "read_at": "2026-12-05",
+ "checks": {
+  "B1": "The home page shows the CFD risk warning with the current loss figure",
+  "B2": "The warning is pinned, so it stays in view while the visitor scrolls (desktop)",
+  "B3": "The warning is set at least at the size of the page's predominant body text (desktop)",
+  "B4": "The cost page states a typical or average EUR/USD spread, not only a minimum",
+  "B5": "The spread figure names the account type it belongs to",
+  "B6": "The overnight (swap) charge for EUR/USD has a figure with its unit on the cost page",
+  "B7": "No analytics or advertising cookie is set before the visitor chooses (home page, desktop)"
+ },
+ "items": [
+  {
+   "firm": "tickmill",
+   "name": "Tickmill (EU)",
+   "via": "study",
+   "home": "https://www.tickmill.com/eu/pl",
+   "cost_page": "https://www.tickmill.com/eu/conditions/spreads-swaps",
+   "checks": {
+    "B1": "PASS",
+    "B2": "PASS",
+    "B3": "FAIL",
+    "B4": "PASS",
+    "B5": "FAIL",
+    "B6": "FAIL",
+    "B7": "PASS"
+   },
+   "values": {
+    "loss": 74.0,
+    "pinned": "sticky",
+    "font_size": 14,
+    "body_font_size": 18,
+    "size_ratio": 0.78,
+    "eurusd": "typical 0.1, minimum 0 (live table)",
+    "trackers": [],
+    "consent_box_shown": false
+   }
+  },
+  {
+   "firm": "xtb",
+   "name": "XTB",
+   "via": "headless",
+   "home": "https://www.xtb.com/pl",
+   "cost_page": "https://www.xtb.com/pl/konto-i-oplaty",
+   "checks": {
+    "B1": "PASS",
+    "B2": "PASS",
+    "B3": "PASS",
+    "B4": "FAIL",
+    "B5": "FAIL",
+    "B6": "FAIL",
+    "B7": "PASS"
+   },
+   "values": {
+    "loss": 79.0,
+    "pinned": "sticky",
+    "font_size": 16,
+    "body_font_size": 16,
+    "size_ratio": 1.0,
+    "eurusd": "no spread figure on the account and fees page; points to the instrument specification",
+    "before_confirm": "unknown",
+    "trackers": []
+   }
+  },
+  {
+   "firm": "ig",
+   "name": "IG",
+   "via": "headless",
+   "home": "https://www.ig.com/ie/pl",
+   "cost_page": "https://www.ig.com/ie/charges",
+   "checks": {
+    "B1": "PASS",
+    "B2": "PASS",
+    "B3": "PASS",
+    "B4": "PASS",
+    "B5": "PASS",
+    "B6": "FAIL",
+    "B7": "PASS"
+   },
+   "values": {
+    "loss": 74.0,
+    "pinned": "sticky",
+    "font_size": 16,
+    "body_font_size": 16,
+    "size_ratio": 1.0,
+    "eurusd": "minimum 0.8, average 0.93",
+    "before_confirm": "unknown",
+    "trackers": []
+   },
+   "note": "Polish visitors land on the Irish site in English ('IG Poland'); overnight funding explained as an interest adjustment, no figure on the page."
+  },
+  {
+   "firm": "cmc",
+   "name": "CMC Markets",
+   "via": "headless",
+   "home": "https://www.cmcmarkets.com/pl-pl",
+   "cost_page": "https://www.cmcmarkets.com/pl-pl/koszty-transakcyjne",
+   "checks": {
+    "B1": "PASS",
+    "B2": "PASS",
+    "B3": "FAIL",
+    "B4": "FAIL",
+    "B5": "FAIL",
+    "B6": "FAIL",
+    "B7": "PASS"
+   },
+   "values": {
+    "loss": 70.0,
+    "pinned": "sticky",
+    "font_size": 15,
+    "body_font_size": 16,
+    "size_ratio": 0.94,
+    "eurusd": "'from 0.5 pips' (minimum only)",
+    "before_confirm": "unknown",
+    "trackers": []
+   }
+  },
+  {
+   "firm": "etoro",
+   "name": "eToro",
+   "via": "headless",
+   "home": "https://www.etoro.com/pl/",
+   "cost_page": "https://www.etoro.com/pl/trading/fees/",
+   "checks": {
+    "B1": "PASS",
+    "B2": "FAIL",
+    "B3": "FAIL",
+    "B4": "FAIL",
+    "B5": "FAIL",
+    "B6": "FAIL",
+    "B7": "PASS"
+   },
+   "values": {
+    "loss": 55.0,
+    "pinned": null,
+    "font_size": 14,
+    "body_font_size": 18,
+    "size_ratio": 0.78,
+    "eurusd": "no EUR/USD figure on the fees page",
+    "before_confirm": "claimed",
+    "trackers": []
+   },
+   "note": "States that every spread, commission and fee is shown on the order before confirmation (not verified: needs an account)."
+  },
+  {
+   "firm": "plus500",
+   "name": "Plus500",
+   "via": "owner-chrome",
+   "home": "https://www.plus500.com/pl-pl/",
+   "cost_page": "https://www.plus500.com/pl-pl/help/feescharges?productType=CFD",
+   "checks": {
+    "B1": "PASS",
+    "B2": "PASS",
+    "B3": "PASS",
+    "B4": "FAIL",
+    "B5": "FAIL",
+    "B6": "FAIL",
+    "B7": "UNKNOWN"
+   },
+   "values": {
+    "loss": 82.0,
+    "pinned": "sticky",
+    "font_size": 16,
+    "body_font_size": 16,
+    "size_ratio": 1.0,
+    "eurusd": "no EUR/USD figure on the fees page; overnight funding described, figures on instrument pages",
+    "before_confirm": "unknown",
+    "trackers": []
+   }
+  },
+  {
+   "firm": "pepperstone",
+   "name": "Pepperstone (EU)",
+   "via": "owner-chrome",
+   "home": "https://pepperstone.com/en-eu/",
+   "cost_page": "https://pepperstone.com/en-eu/ways-to-trade/pricing/",
+   "checks": {
+    "B1": "PASS",
+    "B2": "FAIL",
+    "B3": "FAIL",
+    "B4": "PASS",
+    "B5": "PASS",
+    "B6": "FAIL",
+    "B7": "UNKNOWN"
+   },
+   "values": {
+    "loss": 74.1,
+    "pinned": null,
+    "font_size": 16,
+    "body_font_size": 18,
+    "size_ratio": 0.89,
+    "eurusd": "Razor: minimum 0, average 0.1; Standard: minimum 1, average 1.1; Razor commission by account currency and lot size",
+    "before_confirm": "unknown",
+    "trackers": []
+   }
+  },
+  {
+   "firm": "admirals",
+   "name": "Admirals",
+   "via": "owner-chrome",
+   "home": "https://admiralmarkets.com/pl",
+   "cost_page": "https://admiralmarkets.com/pl/products/fees-and-charges",
+   "checks": {
+    "B1": "PASS",
+    "B2": "PASS",
+    "B3": "PASS",
+    "B4": "FAIL",
+    "B5": "FAIL",
+    "B6": "FAIL",
+    "B7": "UNKNOWN"
+   },
+   "values": {
+    "loss": 76.0,
+    "pinned": "sticky",
+    "font_size": 16,
+    "body_font_size": 16,
+    "size_ratio": 1.0,
+    "eurusd": "'from 0.5 pips' and 'from 0 pips' by account; swap values in the contract specification or MetaTrader",
+    "before_confirm": "unknown",
+    "trackers": []
+   }
+  },
+  {
+   "firm": "avatrade",
+   "name": "AvaTrade",
+   "via": "owner-chrome",
+   "home": "https://www.avatrade.com/",
+   "cost_page": "https://www.avatrade.com/trading-info/our-fees-charges",
+   "checks": {
+    "B1": "PASS",
+    "B2": "PASS",
+    "B3": "PASS",
+    "B4": "FAIL",
+    "B5": "FAIL",
+    "B6": "FAIL",
+    "B7": "UNKNOWN"
+   },
+   "values": {
+    "loss": 65.0,
+    "pinned": "sticky",
+    "font_size": 16,
+    "body_font_size": 15,
+    "size_ratio": 1.07,
+    "eurusd": "no EUR/USD figure on the fees page",
+    "before_confirm": "unknown",
+    "trackers": []
+   }
+  },
+  {
+   "firm": "trading212",
+   "name": "Trading 212",
+   "via": "owner-chrome",
+   "home": "https://www.trading212.com/pl",
+   "cost_page": "https://www.trading212.com/pl/terms/invest",
+   "checks": {
+    "B1": "UNKNOWN",
+    "B2": "UNKNOWN",
+    "B3": "UNKNOWN",
+    "B4": "UNKNOWN",
+    "B5": "UNKNOWN",
+    "B6": "UNKNOWN",
+    "B7": "UNKNOWN"
+   },
+   "values": {
+    "eurusd": "not read",
+    "before_confirm": "unknown",
+    "trackers": []
+   },
+   "note": "The Polish home page sells share investing and shows no CFD warning; the CFD page /pl/cfd shows 77%. Home-page checks do not apply, so they stay UNKNOWN."
+  }
+ ],
+ "summary": {
+  "B1": {
+   "PASS": 9,
+   "UNKNOWN": 1
+  },
+  "B2": {
+   "PASS": 7,
+   "FAIL": 2,
+   "UNKNOWN": 1
+  },
+  "B3": {
+   "FAIL": 4,
+   "PASS": 5,
+   "UNKNOWN": 1
+  },
+  "B4": {
+   "PASS": 3,
+   "FAIL": 6,
+   "UNKNOWN": 1
+  },
+  "B5": {
+   "FAIL": 7,
+   "PASS": 2,
+   "UNKNOWN": 1
+  },
+  "B6": {
+   "FAIL": 9,
+   "UNKNOWN": 1
+  },
+  "B7": {
+   "PASS": 5,
+   "UNKNOWN": 5
+  }
+ },
+ "note": "One home page and one cost page per firm, as served to a visitor from Poland. Owner-chrome values are desktop only and carry no cookie reading. A description of public pages on one day, never a ranking of firms or advice on choosing one."
+}

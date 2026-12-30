@@ -1,0 +1,99 @@
+{
+ "study": "s3",
+ "generated_at": "2026-12-02T09:52:47+00:00",
+ "note": "Calibration (§ 3.4): the claim extractor on the frozen labelled set, and agreement on the double-coded sample as Krippendorff's α with its inputs. α ≥ .800 reliable, ≥ .667 tentative.",
+ "extractor": {
+  "set": "tools/edzio/tests/fixtures/claims-labelled.json",
+  "frozen": "2026-12-02",
+  "n": 40,
+  "by_origin": {
+   "synthetic": {
+    "award": {
+     "tp": 1,
+     "fp": 0,
+     "fn": 0,
+     "tn": 39,
+     "precision": 1.0,
+     "recall": 1.0,
+     "specificity": 1.0,
+     "floor": {
+      "precision": 0.8,
+      "recall": 0.8
+     }
+    },
+    "date": {
+     "tp": 5,
+     "fp": 0,
+     "fn": 0,
+     "tn": 35,
+     "precision": 1.0,
+     "recall": 1.0,
+     "specificity": 1.0,
+     "floor": {
+      "precision": 0.9,
+      "recall": 0.9
+     }
+    },
+    "outcome": {
+     "tp": 6,
+     "fp": 0,
+     "fn": 0,
+     "tn": 34,
+     "precision": 1.0,
+     "recall": 1.0,
+     "specificity": 1.0,
+     "floor": {
+      "precision": 0.8,
+      "recall": 0.75
+     }
+    },
+    "regulatory": {
+     "tp": 15,
+     "fp": 0,
+     "fn": 0,
+     "tn": 32,
+     "precision": 1.0,
+     "recall": 1.0,
+     "specificity": 1.0,
+     "floor": {
+      "precision": 0.9,
+      "recall": 0.9
+     }
+    },
+    "scale": {
+     "tp": 10,
+     "fp": 0,
+     "fn": 0,
+     "tn": 31,
+     "precision": 1.0,
+     "recall": 1.0,
+     "specificity": 1.0,
+     "floor": {
+      "precision": 0.85,
+      "recall": 0.85
+     }
+    },
+    "social_proof": {
+     "tp": 4,
+     "fp": 0,
+     "fn": 0,
+     "tn": 36,
+     "precision": 1.0,
+     "recall": 1.0,
+     "specificity": 1.0,
+     "floor": {
+      "precision": 0.8,
+      "recall": 0.75
+     }
+    }
+   }
+  },
+  "below_floor": [],
+  "meets_floors": true
+ },
+ "agreement": {
+  "status": "pending",
+  "reason": "no double-coded sample yet: it is drawn from the BRO-209 and BRO-210 findings and screens",
+  "samples": []
+ }
+}

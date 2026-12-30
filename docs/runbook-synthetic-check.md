@@ -8,7 +8,7 @@ nothing about what readers see.
 
 - **Where:** pequ.dev's repository, workflow `ledger-synthetic` (every 6 hours and on demand), script
   `scripts/ledger-synthetic.mjs` (`npm run ledger:synthetic`).
-- **What it opens:** `https://pequ.dev/publications/` and `https://pequ.dev/pl/publications/` at 1440 wide,
+- **What it opens:** one study's page, `https://pequ.dev/publications/when-a-remote-fails/` and the same under `/pl/`, at 1440 wide,
   scrolled to the ledger.
 - **What passes:** the host's mount node reports `data-remote-state="mounted"`, a `data-remote-release`, a
   `data-remote-ms` above 0 and claim rows in the remote's table. A load over 4 s passes but is marked slow (the

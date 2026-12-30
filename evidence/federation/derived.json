@@ -1,0 +1,17 @@
+{
+ "study": "federation",
+ "generated_at": "2026-12-12",
+ "from": [
+  "taxonomy.json",
+  "decalogue.json"
+ ],
+ "failure_reports": 4133,
+ "top2_share": 0.6392,
+ "runtime_reports": 1338,
+ "passes": {
+  "P0": 0,
+  "P1": 2,
+  "P2": 7,
+  "P3": 9
+ }
+}

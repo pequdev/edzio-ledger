@@ -1,0 +1,144 @@
+{
+ "study": "fan-commerce",
+ "note": "Proposed by a model on 26 December 2026 (BRO-342, D-024), corrected after review 8, wording approved by the owner the same day (\"Yes, I approve\"). Each quote is verbatim from the English public PDF and states the value; table rows are quoted as the PDF's text gives them. The export checks every quote again.",
+ "publication": {
+  "url": "https://pequ.dev/publications/a-reason-to-own/",
+  "pdf": "a-reason-to-own.pdf"
+ },
+ "reviewed": {
+  "by": "owner",
+  "at": "2026-12-26"
+ },
+ "items": [
+  {
+   "id": "reason-r1",
+   "quote": "The format and what is in the package Only 5 of 6",
+   "text": "5 of 6 record pages state the format and what is in the package. A model's reading."
+  },
+  {
+   "id": "reason-r2",
+   "quote": "A picture of the sleeve open, Cover art 4 of 6",
+   "text": "4 of 6 record pages show the real object, not only cover art or a mock-up. A model's reading."
+  },
+  {
+   "id": "reason-r3",
+   "quote": "Speed, sides or the weight of the disc Words about atmosphere 4 of 6",
+   "text": "4 of 6 record pages state the speed, the sides or the weight of the disc. A model's reading."
+  },
+  {
+   "id": "reason-r4",
+   "quote": "The full tracklist \"The full album\" 4 of 6",
+   "text": "4 of 6 record pages give the full tracklist. A model's reading."
+  },
+  {
+   "id": "reason-r5",
+   "quote": "A named booklet, lyrics, notes or credits \"Comes with extras\" 5 of 6",
+   "text": "5 of 6 record pages name a booklet, lyrics, notes or credits. A model's reading."
+  },
+  {
+   "id": "reason-r6",
+   "quote": "Who receives it, or that the artist's own \"Official\" 0 of 6",
+   "text": "0 of 6 record pages say how the money reaches the artist. A model's reading."
+  },
+  {
+   "id": "reason-r7",
+   "quote": "Its name, and what sets it \"For collectors\" 6 of 6",
+   "text": "6 of 6 record pages name the edition and what sets it apart. A model's reading."
+  },
+  {
+   "id": "reason-r8",
+   "quote": "A number of copies or a closing date \"Limited\" 1 of 6",
+   "text": "1 of 6 record pages gives a number of copies or a closing date. A model's reading."
+  },
+  {
+   "id": "reason-r9",
+   "quote": "A person, a place, a material or a process \"High quality\" 4 of 6",
+   "text": "4 of 6 record pages name a person, a place, a material or a process behind the record. A model's reading."
+  },
+  {
+   "id": "reason-r10",
+   "quote": "A named event, date or community \"For true fans\" 3 of 6",
+   "text": "3 of 6 record pages name the event, date or community it belongs to. A model's reading."
+  },
+  {
+   "id": "copies",
+   "quote": "City Slang writes \"Limited to 1000 copies worldwide\".",
+   "text": "City Slang's page states a limit of 1000 copies."
+  },
+  {
+   "id": "rules-dg",
+   "quote": "Deutsche Grammophon 2 8 below below below",
+   "text": "Deutsche Grammophon: an automatic check found 2 critical and 8 serious accessibility rules failed. The pages read differ per shop."
+  },
+  {
+   "id": "rules-bravado",
+   "quote": "Bravado 1 3 seen seen below",
+   "text": "Bravado: an automatic check found 1 critical and 3 serious accessibility rules failed. The pages read differ per shop."
+  },
+  {
+   "id": "rules-monkeytown",
+   "quote": "Monkeytown 0 3 seen seen below",
+   "text": "Monkeytown: an automatic check found 0 critical and 3 serious accessibility rules failed. The pages read differ per shop."
+  },
+  {
+   "id": "rules-cityslang",
+   "quote": "City Slang 0 5 seen seen below",
+   "text": "City Slang: an automatic check found 0 critical and 5 serious accessibility rules failed. The pages read differ per shop."
+  },
+  {
+   "id": "rules-weverse",
+   "quote": "Weverse (BTS) 5 5 seen seen not measured",
+   "text": "Weverse (BTS): an automatic check found 5 critical and 5 serious accessibility rules failed. The pages read differ per shop."
+  },
+  {
+   "id": "rules-aerzte",
+   "quote": "Die Ärzte 0 2 no record on sale",
+   "text": "Die Ärzte: an automatic check found 0 critical and 2 serious accessibility rules failed. The pages read differ per shop."
+  },
+  {
+   "id": "answers",
+   "quote": "A model coded the 60 answers.",
+   "text": "A model coded the 60 answers behind the table of reasons."
+  },
+  {
+   "id": "checked",
+   "quote": "I checked 10 of them after seeing the model's code, and kept all 10.",
+   "text": "The author checked 10 of the 60 answers, after seeing the model's code."
+  },
+  {
+   "id": "model-only",
+   "quote": "The other 50 are the model's reading only.",
+   "text": "50 of the 60 answers are the model's reading only."
+  },
+  {
+   "id": "not-shown",
+   "quote": "The other 17 \"not shown\" answers were read again and stand.",
+   "text": "17 of the 60 answers are \"not shown\", after one correction."
+  },
+  {
+   "id": "physical-growth",
+   "quote": "In 2025 physical formats grew 8.0% to US$5.3 billion worldwide, and vinyl grew for the 19th year in a row (1).",
+   "text": "Physical formats grew 8.0% worldwide in 2025 (IFPI)."
+  },
+  {
+   "id": "physical-revenue",
+   "quote": "In 2025 physical formats grew 8.0% to US$5.3 billion worldwide, and vinyl grew for the 19th year in a row (1).",
+   "text": "Physical formats brought US$5.3 billion worldwide in 2025 (IFPI)."
+  },
+  {
+   "id": "vinyl-buyers-de",
+   "quote": "In Germany vinyl buyers were 1.1% of the population and brought about 6% of the industry's revenue (2).",
+   "text": "Vinyl buyers were 1.1% of Germany's population in 2025 (BVMI)."
+  },
+  {
+   "id": "vinyl-revenue-de",
+   "quote": "In Germany vinyl buyers were 1.1% of the population and brought about 6% of the industry's revenue (2).",
+   "text": "Vinyl buyers brought about 6% of the German industry's revenue in 2025 (BVMI)."
+  },
+  {
+   "id": "support-reason",
+   "quote": "In an industry survey 26% of vinyl buyers gave this as a reason (3).",
+   "text": "26% of vinyl buyers named supporting the artist as a reason (IFPI, 2022)."
+  }
+ ]
+}

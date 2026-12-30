@@ -1,0 +1,231 @@
+{
+ "study": "1global",
+ "wave": "2026-12-18",
+ "developer_page": {
+  "url": "https://play.google.com/store/apps/developer?id=TP+GLOBAL+OPERATIONS+Limited&hl=en_GB",
+  "apps": [
+   "com.my1global.my1global",
+   "com.truphone.betterroaming",
+   "com.truphone.esim",
+   "com.truphone.truapp"
+  ]
+ },
+ "note": "Apps linked from each provider's pages; 1GLOBAL's from its Play developer page. Ratings in aggregate; Play shows a few reviews, masked; Apple review text is not read (robots.txt). Not a count of opinion.",
+ "apps": [
+  {
+   "provider": "BetterRoaming",
+   "store": "play",
+   "id": "com.truphone.betterroaming",
+   "status": 200,
+   "downloads": "10k+",
+   "rating": null,
+   "reviews": null,
+   "updated": "23 Nov 2026",
+   "data_safety": [
+    "This app may share these data types with third parties",
+    "No data collected",
+    "Data is encrypted in transit",
+    "You can request that data be deleted"
+   ],
+   "developer": "TP GLOBAL OPERATIONS Limited",
+   "shown_reviews": []
+  },
+  {
+   "provider": "Holafly Business",
+   "store": "play",
+   "id": "com.holafly.holafly",
+   "status": 200,
+   "downloads": "5m+",
+   "rating": 4.9,
+   "reviews": "106k",
+   "updated": "6 Dec 2026",
+   "data_safety": [
+    "This app may share these data types with third parties",
+    "This app may collect these data types",
+    "Data is encrypted in transit",
+    "You can request that data be deleted"
+   ],
+   "developer": "NETGEAR, Inc",
+   "shown_reviews": [
+    {
+     "date": "11 October 2026",
+     "text": "[64 words]"
+    },
+    {
+     "date": "13 November 2026",
+     "text": "[94 words]"
+    },
+    {
+     "date": "2 October 2026",
+     "text": "[70 words]"
+    }
+   ]
+  },
+  {
+   "provider": "Ubigi Business",
+   "store": "play",
+   "id": "com.transatel.selfcare.ubigi",
+   "status": 200,
+   "downloads": "1m+",
+   "rating": 3.6,
+   "reviews": "9.23k",
+   "updated": null,
+   "data_safety": [
+    "This app may share these data types with third parties",
+    "This app may collect these data types",
+    "Data is encrypted in transit",
+    "You can request that data be deleted"
+   ],
+   "developer": "Orange Polska S.A.",
+   "shown_reviews": [
+    {
+     "date": "10 December 2026",
+     "text": "[56 words]"
+    },
+    {
+     "date": "13 December 2026",
+     "text": "[51 words]"
+    },
+    {
+     "date": "10 December 2026",
+     "text": "[66 words]"
+    }
+   ]
+  },
+  {
+   "provider": "1GLOBAL",
+   "store": "play",
+   "id": "com.my1global.my1global",
+   "status": 200,
+   "downloads": "1k+",
+   "rating": null,
+   "reviews": null,
+   "updated": "13 Aug 2026",
+   "data_safety": [
+    "No data shared with third parties",
+    "No data collected",
+    "Data is encrypted in transit"
+   ],
+   "developer": "TP GLOBAL OPERATIONS Limited",
+   "shown_reviews": []
+  },
+  {
+   "provider": "1GLOBAL",
+   "store": "play",
+   "id": "com.truphone.esim",
+   "status": 200,
+   "downloads": "50k+",
+   "rating": 1.7,
+   "reviews": "272",
+   "updated": "10 Nov 2026",
+   "data_safety": [
+    "This app may share these data types with third parties",
+    "This app may collect these data types",
+    "Data is encrypted in transit",
+    "You can request that data be deleted"
+   ],
+   "developer": "TP GLOBAL OPERATIONS Limited",
+   "shown_reviews": [
+    {
+     "date": "24 September 2025",
+     "text": "[89 words]"
+    },
+    {
+     "date": "18 December 2022",
+     "text": "[90 words]"
+    },
+    {
+     "date": "31 October 2022",
+     "text": "[73 words]"
+    }
+   ]
+  },
+  {
+   "provider": "1GLOBAL",
+   "store": "play",
+   "id": "com.truphone.truapp",
+   "status": 200,
+   "downloads": "10k+",
+   "rating": null,
+   "reviews": null,
+   "updated": "4 Aug 2026",
+   "data_safety": [
+    "No data shared with third parties",
+    "This app may collect these data types",
+    "Data is encrypted in transit"
+   ],
+   "developer": "TP GLOBAL OPERATIONS Limited",
+   "shown_reviews": []
+  },
+  {
+   "provider": "Airalo Partners",
+   "store": "apple",
+   "id": 1475911720,
+   "name": "Airalo: eSIM for travel & data",
+   "seller": "Airgsm Pte. Ltd.",
+   "rating": 4.64,
+   "rating_count": 48945,
+   "version": "2.31.0",
+   "current_version_date": "2026-12-14T11:01:25Z"
+  },
+  {
+   "provider": "Holafly Business",
+   "store": "apple",
+   "id": 1629600786,
+   "name": "Holafly eSIM: Travel Data",
+   "seller": "HOLAFLY LIMITED",
+   "rating": 4.79,
+   "rating_count": 18626,
+   "version": "4.15.0",
+   "current_version_date": "2026-12-07T15:13:30Z"
+  },
+  {
+   "provider": "Ubigi Business",
+   "store": "apple",
+   "id": 1375857674,
+   "name": "Ubigi: Travel eSIM & data plan",
+   "seller": "TRANSATEL",
+   "rating": 4.51,
+   "rating_count": 5358,
+   "version": "3.8.3",
+   "current_version_date": "2026-09-22T08:36:39Z"
+  }
+ ],
+ "themes_in_shown_reviews": {
+  "BetterRoaming": {
+   "activation": 0,
+   "connection": 0,
+   "billing": 0,
+   "support": 0,
+   "app": 0
+  },
+  "Airalo Partners": {
+   "activation": 0,
+   "connection": 0,
+   "billing": 0,
+   "support": 0,
+   "app": 0
+  },
+  "Holafly Business": {
+   "activation": 1,
+   "connection": 0,
+   "billing": 2,
+   "support": 2,
+   "app": 2
+  },
+  "Ubigi Business": {
+   "activation": 1,
+   "connection": 2,
+   "billing": 1,
+   "support": 0,
+   "app": 1
+  },
+  "1GLOBAL": {
+   "activation": 1,
+   "connection": 2,
+   "billing": 1,
+   "support": 1,
+   "app": 2
+  }
+ }
+}

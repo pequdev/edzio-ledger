@@ -1,0 +1,112 @@
+{
+ "study": "zalando",
+ "generated_at": "2026-12-04",
+ "snapshot": {
+  "digest": "sha256:4522ef9bd3eea78e4fc3f23aafb3a02b958afb9a0e93c7ec0ca81c29f599466b",
+  "files": {
+   "claims.json": "sha256:4dbe1faf3aeb19673249f9e4f70cd544e5ef4c3f8a3fd20ddee9a5abadc0b491",
+   "consistency.json": "sha256:6d537ecb43c7843139b7ee4b7cea45f5beb3c501824a3c0f3b27067df76b0b04",
+   "findings.json": "sha256:5a913e8662b7674e3a856b47f3f56a7a71f165081ce18026a07188a498327df0",
+   "identity.json": "sha256:2c933f10fab6ddd7aa5381575eccc085d6bfced4e6753b4cf79da34947e9459a",
+   "literature.json": "sha256:678129219273cc8a9a0c51350a36a8442124c686977625723ed866b22fee1275",
+   "reference-matrix.json": "sha256:0987431fcf3f5126d486139e12704ab4164554aac39de77f206252d2440e58da",
+   "tokens.json": "sha256:8eecdfe6f4b79a4f247e6d0e2784ee8ec9f2f868626963b1a03e9c7a21e69d34"
+  }
+ },
+ "decalogue": [
+  {
+   "id": "D1",
+   "invariant": "Temporal causality",
+   "check": "deprecations have dates and a path",
+   "benchmark": "UNKNOWN: 18 deprecated colour tokens still ship at the root of zalando.de; whether any product uses them is not visible from outside (O1)."
+  },
+  {
+   "id": "D2",
+   "invariant": "Quantity conservation",
+   "check": "one token set across tools and surfaces",
+   "benchmark": "UNKNOWN: Five public surfaces show four token schemes (semantic, utility with own names, none exposed, brand font only). If one system is the goal, D2 fails today; if separate systems are deliberate, D2 applies per system."
+  },
+  {
+   "id": "D3",
+   "invariant": "Chain of custody",
+   "check": "token values trace to the brand guideline",
+   "benchmark": "UNKNOWN: Style Dictionary with TOML as one source (2024 post); the guideline link is not public."
+  },
+  {
+   "id": "D4",
+   "invariant": "Identity uniqueness",
+   "check": "one component or value per purpose",
+   "benchmark": "FAIL: Two pill radii (9984px, 9999px) on zalando.de (O2); ten product card components in the library (2023 post); ownership of common components named as a pain point (2022 post)."
+  },
+  {
+   "id": "D5",
+   "invariant": "Dwell feasibility",
+   "check": "a contribution fits the contributing team's time",
+   "benchmark": "UNKNOWN: A contribution process with light, medium and heavy weights and weekly grooming (2020); no public lead time."
+  },
+  {
+   "id": "D6",
+   "invariant": "Equilibrium",
+   "check": "every semantic token resolves in every theme",
+   "benchmark": "UNKNOWN: Base and Designer themes with three colour schemes (2024 posts); only the base theme was seen on public pages (O3)."
+  },
+  {
+   "id": "D7",
+   "invariant": "Non-demolition provenance",
+   "check": "decisions append, breaking changes migrate",
+   "benchmark": "UNKNOWN: Deprecated tokens kept rather than removed is consistent with a migration path; no public decision records."
+  },
+  {
+   "id": "D8",
+   "invariant": "Regulatory compliance",
+   "check": "WCAG 2.2 AA per component, statement reachable",
+   "benchmark": "FAIL: axe on zalando.de mobile: aria-allowed-attr (critical), label-title-only and target-size (serious); zeos.eu: aria-required-parent and aria-required-children (critical, 7 nodes), color-contrast (serious); statements linked from zalando.de, Lounge and ABOUT YOU, none from zeos.eu or partner.zalando.com."
+  },
+  {
+   "id": "D9",
+   "invariant": "Data protection",
+   "check": "consent and tracking as system components",
+   "benchmark": "UNKNOWN: The consent banner was not detected in headless captures; not assessed."
+  },
+  {
+   "id": "D10",
+   "invariant": "Interface-cut accounting",
+   "check": "AI output shown as such",
+   "benchmark": "UNKNOWN: ZEOS Content Services offers generated imagery and AI Face Swap; no public statement on how shoppers are told (void V5)."
+  }
+ ],
+ "decisions": [
+  {
+   "id": "DR2",
+   "decision": "Public pages only; signed-out views; no account, no form sent",
+   "why": "consent and terms; § 10.8"
+  },
+  {
+   "id": "DR3",
+   "decision": "Separate systems are reported as 'separate', never 'forked' or 'drift'",
+   "why": "intent is not visible from outside (§ 7.3.2)"
+  },
+  {
+   "id": "DR4",
+   "decision": "zalando.de at 1440 read in the owner's Chrome after a headless 403; never worked around",
+   "why": "the stop rule on bot defence"
+  },
+  {
+   "id": "DR5",
+   "decision": "Lens votes are one model: one source family",
+   "why": "App. D.10"
+  },
+  {
+   "id": "DR7",
+   "decision": "Roadmap ranked by EIG per first test with λ_cost 0.05, then sequenced by dependency",
+   "why": "§ 4.1.4"
+  }
+ ],
+ "caveats": [
+  "An outside view: public, signed-out pages, two widths, a German locale. Apps, internal tools and Figma libraries were not seen.",
+  "Token schemes describe what a page exposes at its root; a system can live in components without root tokens.",
+  "The six roles are one model; their agreement is not independent evidence.",
+  "Business figures carry their own scope and date; ZEOS markets range from 23 (2023) to 28 (zeos.eu, 2026) for that reason.",
+  "Peer design systems are compared on their public documentation only, in the companion document (BRO-221); the literature register holds its checked records there too."
+ ]
+}

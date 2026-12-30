@@ -1,0 +1,909 @@
+{
+ "study": "s3",
+ "generated_at": "2026-12-02T10:02:07+00:00",
+ "features": {
+  "we": "\\b(we|our|ours|us)\\b",
+  "you": "\\b(you|your|yours)\\b",
+  "imperative": "^(discover|learn|find|get|book|request|contact|download|explore|join|see|read|talk|start|watch)\\b|\\b(find out|get in touch|learn more|read more|book a demo|request a demo)\\b",
+  "regulatory": "\\b(iso ?\\d{4,5}|iec ?\\d{4,5}(-\\d)?|mdr|ivdr|fda|510\\(k\\)|de novo|ce[- ]mark\\w*|hipaa|gdpr|cpra|samd|class (i{1,3}|iia|iib)|notified body|regulated|compliance|compliant|qms|dhf|technical file)\\b",
+  "outcome_num": "\\b\\d+([.,]\\d+)?\\s?(%|percent|x|fold)\\s+(\\w+\\s){0,3}(improv\\w*|reduc\\w*|increas\\w*|higher|lower|better|fewer|adherence|engagement|retention|outcomes?)\\b",
+  "outcome_vague": "\\b(improv\\w*|better|enhanc\\w*|optimi[sz]\\w*|transform\\w*|empower\\w*)\\s+(\\w+\\s){0,2}(outcomes?|adherence|engagement|experience|lives|care|health)\\b",
+  "patient": "\\b(patient[- ]cent(red|ered)|patients?|caregivers?|people living with|quality of life|human[- ]cent(red|ered))\\b",
+  "clinical": "\\b(clinic\\w*|therap\\w*|disease|chronic|diagnos\\w*|treatment|medication|adherence|rpm|remote patient monitoring|epro|ecoa|dtx|digital therapeutic\\w*)\\b",
+  "hedge": "\\b(may|might|can help|could|potentially|aims? to|designed to|helps?)\\b",
+  "superlative": "\\b(leading|best|unique|unrivall?ed|world[- ]class|state[- ]of[- ]the[- ]art|cutting[- ]edge|innovative|seamless\\w*|end[- ]to[- ]end|trusted)\\b",
+  "scale": "\\b\\d[\\d,.]*\\+?\\s?(million|thousand|countries|programs?|programmes?|projects?|professionals|employees|people|years|clients|partners|therapy areas|patients)\\b",
+  "tech": "\\b(platform|cloud|sdk|api|integration\\w*|interoperab\\w*|fhir|hl7|ehr|emr|ble|bluetooth|connected|iot|ai|machine learning|data)\\b"
+ },
+ "note": "Each vendor's public copy, boilerplate lines once per site. Rates per 1,000 words; z against the mean of these vendors. Profiles describe copy, never people. Kaiku has no own copy since Elekta absorbed it: no profile, which is missing and not zero.",
+ "delta": {
+  "vocabulary": [
+   "and",
+   "the",
+   "to",
+   "a",
+   "of",
+   "in",
+   "for",
+   "with",
+   "our",
+   "is",
+   "we",
+   "that",
+   "on",
+   "your",
+   "from",
+   "are",
+   "by",
+   "as",
+   "can",
+   "it",
+   "you",
+   "an",
+   "at",
+   "or",
+   "how",
+   "their",
+   "into",
+   "what",
+   "through",
+   "more",
+   "this",
+   "has",
+   "all",
+   "not",
+   "have",
+   "about",
+   "be",
+   "most",
+   "they",
+   "was",
+   "its",
+   "each",
+   "while",
+   "been",
+   "will",
+   "who",
+   "but",
+   "than",
+   "so",
+   "these",
+   "such",
+   "which",
+   "both",
+   "other",
+   "also",
+   "any",
+   "were"
+  ],
+  "names": [
+   "s3",
+   "brightinsight",
+   "huma",
+   "aptar",
+   "medisafe",
+   "newel",
+   "cambridge",
+   "sagentia",
+   "dataart",
+   "miquido",
+   "spyrosoft"
+  ],
+  "matrix": [
+   [
+    0.0,
+    1.2919,
+    0.9772,
+    1.0639,
+    1.2369,
+    1.0102,
+    0.8706,
+    1.0995,
+    0.9103,
+    1.436,
+    1.2009
+   ],
+   [
+    1.2919,
+    0.0,
+    1.1867,
+    1.4062,
+    1.0575,
+    1.2344,
+    1.4115,
+    1.2484,
+    1.0239,
+    1.3528,
+    1.1515
+   ],
+   [
+    0.9772,
+    1.1867,
+    0.0,
+    0.9997,
+    0.9978,
+    1.0567,
+    1.1005,
+    0.8521,
+    0.9481,
+    1.2842,
+    0.7579
+   ],
+   [
+    1.0639,
+    1.4062,
+    0.9997,
+    0.0,
+    1.364,
+    1.3346,
+    0.9831,
+    1.1483,
+    1.138,
+    1.3926,
+    1.2073
+   ],
+   [
+    1.2369,
+    1.0575,
+    0.9978,
+    1.364,
+    0.0,
+    1.2572,
+    1.4829,
+    1.2614,
+    0.9397,
+    1.3381,
+    1.0037
+   ],
+   [
+    1.0102,
+    1.2344,
+    1.0567,
+    1.3346,
+    1.2572,
+    0.0,
+    1.2994,
+    1.3184,
+    1.1291,
+    1.5007,
+    1.2054
+   ],
+   [
+    0.8706,
+    1.4115,
+    1.1005,
+    0.9831,
+    1.4829,
+    1.2994,
+    0.0,
+    0.9636,
+    1.0388,
+    1.4884,
+    1.1537
+   ],
+   [
+    1.0995,
+    1.2484,
+    0.8521,
+    1.1483,
+    1.2614,
+    1.3184,
+    0.9636,
+    0.0,
+    1.062,
+    1.3714,
+    0.8469
+   ],
+   [
+    0.9103,
+    1.0239,
+    0.9481,
+    1.138,
+    0.9397,
+    1.1291,
+    1.0388,
+    1.062,
+    0.0,
+    1.2548,
+    0.9679
+   ],
+   [
+    1.436,
+    1.3528,
+    1.2842,
+    1.3926,
+    1.3381,
+    1.5007,
+    1.4884,
+    1.3714,
+    1.2548,
+    0.0,
+    1.2108
+   ],
+   [
+    1.2009,
+    1.1515,
+    0.7579,
+    1.2073,
+    1.0037,
+    1.2054,
+    1.1537,
+    0.8469,
+    0.9679,
+    1.2108,
+    0.0
+   ]
+  ],
+  "order": [
+   "miquido",
+   "newel",
+   "aptar",
+   "s3",
+   "cambridge",
+   "brightinsight",
+   "sagentia",
+   "huma",
+   "spyrosoft",
+   "medisafe",
+   "dataart"
+  ]
+ },
+ "items": [
+  {
+   "site": "s3",
+   "pages": [
+    "https://www.s3connectedhealth.com/",
+    "https://www.s3connectedhealth.com/pharma-digital-health",
+    "https://www.s3connectedhealth.com/connected-medical-devices-and-digital-health-solutions",
+    "https://www.s3connectedhealth.com/digital-health-platform",
+    "https://www.s3connectedhealth.com/digital-companions",
+    "https://www.s3connectedhealth.com/chronic-disease-management",
+    "https://www.s3connectedhealth.com/digital-therapeutics-dtx",
+    "https://www.s3connectedhealth.com/digital-health-consultancy",
+    "https://www.s3connectedhealth.com/disease-management-solutions",
+    "https://www.s3connectedhealth.com/about-us-digital-health-connected-health",
+    "https://www.s3connectedhealth.com/careers",
+    "https://www.s3connectedhealth.com/regulatory-compliance"
+   ],
+   "words": 13825,
+   "rates": {
+    "we": 12.95,
+    "you": 4.41,
+    "imperative": 1.59,
+    "regulatory": 4.41,
+    "outcome_num": 0.0,
+    "outcome_vague": 2.53,
+    "patient": 10.63,
+    "clinical": 17.14,
+    "hedge": 2.39,
+    "superlative": 5.21,
+    "scale": 2.46,
+    "tech": 18.73,
+    "sentence_len": 13.88,
+    "word_len": 5.84
+   },
+   "z": {
+    "we": -0.71,
+    "you": -0.93,
+    "imperative": -1.41,
+    "regulatory": -0.75,
+    "outcome_num": -0.84,
+    "outcome_vague": 1.06,
+    "patient": -0.18,
+    "clinical": 0.2,
+    "hedge": -0.51,
+    "superlative": 0.77,
+    "scale": 1.43,
+    "tech": -0.08,
+    "sentence_len": 1.2,
+    "word_len": -0.52
+   },
+   "voice": {
+    "archetype": "scale-led",
+    "en": "proves with size: people, years, programmes, countries; promises in superlatives and unmeasured outcomes"
+   },
+   "narrative": "Proves with size: people, years, programmes, countries; promises in superlatives and unmeasured outcomes. Strongest against the market: scale claims (+1.4 sd), unmeasured outcomes (+1.1 sd); weakest: calls to action (-1.4 sd). Outcomes: no measured outcome against 2.5 unmeasured per 1,000 words; nearest voice by Burrows' Delta: cambridge (0.87).",
+   "nearest": {
+    "site": "cambridge",
+    "delta": 0.8706
+   },
+   "provenance": {
+    "origin": "extracted",
+    "source": "tmp/out/research/s3/pages (raw captures)",
+    "captured_at": "2026-12-02T09:57:38+00:00",
+    "tool": "edzio text/stylometry.py; s3/03_stylometry.py"
+   }
+  },
+  {
+   "site": "brightinsight",
+   "pages": [
+    "https://brightinsight.com/",
+    "https://brightinsight.com/compliance-quality-and-security",
+    "https://brightinsight.com/case-studies",
+    "https://brightinsight.com/therapy-areas",
+    "https://brightinsight.com/solution-overview",
+    "https://brightinsight.com/critical-patient-moments",
+    "https://brightinsight.com/our-purpose-and-people"
+   ],
+   "words": 5177,
+   "rates": {
+    "we": 8.11,
+    "you": 11.59,
+    "imperative": 10.24,
+    "regulatory": 6.76,
+    "outcome_num": 0.0,
+    "outcome_vague": 0.0,
+    "patient": 25.11,
+    "clinical": 13.33,
+    "hedge": 5.41,
+    "superlative": 0.19,
+    "scale": 0.77,
+    "tech": 15.65,
+    "sentence_len": 7.29,
+    "word_len": 5.82
+   },
+   "z": {
+    "we": -1.15,
+    "you": 0.31,
+    "imperative": 1.51,
+    "regulatory": -0.35,
+    "outcome_num": -0.84,
+    "outcome_vague": -1.21,
+    "patient": 1.11,
+    "clinical": -0.16,
+    "hedge": 1.29,
+    "superlative": -1.88,
+    "scale": -0.67,
+    "tech": -0.3,
+    "sentence_len": -1.49,
+    "word_len": -0.61
+   },
+   "voice": {
+    "archetype": "conversational",
+    "en": "addresses the reader and asks for action; hedges: may, can help, designed to"
+   },
+   "narrative": "Addresses the reader and asks for action; hedges: may, can help, designed to. Strongest against the market: calls to action (+1.5 sd), hedges (+1.3 sd); weakest: superlatives (-1.9 sd). Outcomes: no outcome phrases either way; nearest voice by Burrows' Delta: dataart (1.02).",
+   "nearest": {
+    "site": "dataart",
+    "delta": 1.0239
+   },
+   "provenance": {
+    "origin": "extracted",
+    "source": "tmp/out/research/s3/pages (raw captures)",
+    "captured_at": "2026-12-02T09:57:52+00:00",
+    "tool": "edzio text/stylometry.py; s3/03_stylometry.py"
+   }
+  },
+  {
+   "site": "huma",
+   "pages": [
+    "https://www.huma.com/",
+    "https://www.huma.com/case-studies",
+    "https://www.huma.com/solutions/life-sciences-clinical-research",
+    "https://www.huma.com/solutions/national-health-systems",
+    "https://www.huma.com/about",
+    "https://www.huma.com/legal/quality-regulatory",
+    "https://www.huma.com/products/clinical-trials",
+    "https://www.huma.com/products/mg"
+   ],
+   "words": 2985,
+   "rates": {
+    "we": 20.44,
+    "you": 10.39,
+    "imperative": 6.7,
+    "regulatory": 19.43,
+    "outcome_num": 0.0,
+    "outcome_vague": 1.01,
+    "patient": 8.04,
+    "clinical": 19.77,
+    "hedge": 1.34,
+    "superlative": 3.02,
+    "scale": 1.68,
+    "tech": 25.46,
+    "sentence_len": 10.51,
+    "word_len": 5.84
+   },
+   "z": {
+    "we": -0.04,
+    "you": 0.1,
+    "imperative": 0.32,
+    "regulatory": 1.82,
+    "outcome_num": -0.84,
+    "outcome_vague": -0.3,
+    "patient": -0.41,
+    "clinical": 0.45,
+    "hedge": -1.14,
+    "superlative": -0.39,
+    "scale": 0.46,
+    "tech": 0.39,
+    "sentence_len": -0.18,
+    "word_len": -0.52
+   },
+   "voice": {
+    "archetype": "regulated-assurer",
+    "en": "leads with compliance and regulation"
+   },
+   "narrative": "Leads with compliance and regulation. Strongest against the market: regulation (+1.8 sd), scale claims (+0.5 sd); weakest: hedges (-1.1 sd). Outcomes: no measured outcome against 1.0 unmeasured per 1,000 words; nearest voice by Burrows' Delta: spyrosoft (0.76).",
+   "nearest": {
+    "site": "spyrosoft",
+    "delta": 0.7579
+   },
+   "provenance": {
+    "origin": "extracted",
+    "source": "tmp/out/research/s3/pages (raw captures)",
+    "captured_at": "2026-12-02T10:01:29+00:00",
+    "tool": "edzio text/stylometry.py; s3/03_stylometry.py"
+   }
+  },
+  {
+   "site": "aptar",
+   "pages": [
+    "https://aptardigitalhealth.com/",
+    "https://aptardigitalhealth.com/what-we-do/study-and-data-services/",
+    "https://aptardigitalhealth.com/about-us/a-division-of-aptar-pharma/",
+    "https://aptardigitalhealth.com/therapeutic-areas/other-therapeutic-areas/",
+    "https://aptardigitalhealth.com/about-us/",
+    "https://aptardigitalhealth.com/therapeutic-areas/",
+    "https://aptardigitalhealth.com/what-we-do/connected-drug-delivery-devices/",
+    "https://aptardigitalhealth.com/therapeutic-areas/oncology/",
+    "https://aptardigitalhealth.com/therapeutic-areas/neurology/"
+   ],
+   "words": 4303,
+   "rates": {
+    "we": 19.75,
+    "you": 7.44,
+    "imperative": 9.99,
+    "regulatory": 4.18,
+    "outcome_num": 0.23,
+    "outcome_vague": 3.72,
+    "patient": 24.63,
+    "clinical": 25.1,
+    "hedge": 6.04,
+    "superlative": 5.35,
+    "scale": 1.86,
+    "tech": 12.78,
+    "sentence_len": 12.48,
+    "word_len": 5.94
+   },
+   "z": {
+    "we": -0.1,
+    "you": -0.41,
+    "imperative": 1.43,
+    "regulatory": -0.79,
+    "outcome_num": -0.17,
+    "outcome_vague": 2.13,
+    "patient": 1.07,
+    "clinical": 0.95,
+    "hedge": 1.67,
+    "superlative": 0.84,
+    "scale": 0.68,
+    "tech": -0.5,
+    "sentence_len": 0.63,
+    "word_len": -0.06
+   },
+   "voice": {
+    "archetype": "aspirational",
+    "en": "promises in superlatives and unmeasured outcomes; hedges: may, can help, designed to"
+   },
+   "narrative": "Promises in superlatives and unmeasured outcomes; hedges: may, can help, designed to. Strongest against the market: unmeasured outcomes (+2.1 sd), hedges (+1.7 sd); weakest: regulation (-0.8 sd). Outcomes: 0.2 measured to 3.7 unmeasured per 1,000 words; nearest voice by Burrows' Delta: cambridge (0.98).",
+   "nearest": {
+    "site": "cambridge",
+    "delta": 0.9831
+   },
+   "provenance": {
+    "origin": "extracted",
+    "source": "tmp/out/research/s3/pages (raw captures)",
+    "captured_at": "2026-12-02T09:58:30+00:00",
+    "tool": "edzio text/stylometry.py; s3/03_stylometry.py"
+   }
+  },
+  {
+   "site": "medisafe",
+   "pages": [
+    "https://medisafe.com/",
+    "https://medisafe.com/solutions/for-pharma",
+    "https://medisafe.com/solutions/for-patients",
+    "https://medisafe.com/company/about-medisafe",
+    "https://medisafe.com/platform",
+    "https://medisafe.com/solutions/for-providers"
+   ],
+   "words": 3523,
+   "rates": {
+    "we": 9.37,
+    "you": 11.07,
+    "imperative": 3.69,
+    "regulatory": 4.83,
+    "outcome_num": 1.14,
+    "outcome_vague": 2.84,
+    "patient": 39.17,
+    "clinical": 35.48,
+    "hedge": 5.39,
+    "superlative": 6.24,
+    "scale": 1.99,
+    "tech": 13.06,
+    "sentence_len": 9.25,
+    "word_len": 6.16
+   },
+   "z": {
+    "we": -1.03,
+    "you": 0.22,
+    "imperative": -0.7,
+    "regulatory": -0.68,
+    "outcome_num": 2.47,
+    "outcome_vague": 1.34,
+    "patient": 2.36,
+    "clinical": 1.94,
+    "hedge": 1.28,
+    "superlative": 1.31,
+    "scale": 0.84,
+    "tech": -0.48,
+    "sentence_len": -0.69,
+    "word_len": 0.94
+   },
+   "voice": {
+    "archetype": "evidence-led",
+    "en": "proves with measured outcomes; speaks about patients and their lives"
+   },
+   "narrative": "Proves with measured outcomes; speaks about patients and their lives. Strongest against the market: measured outcomes (+2.5 sd), patient language (+2.4 sd); weakest: self-reference (-1.0 sd). Outcomes: 1.1 measured to 2.8 unmeasured per 1,000 words; nearest voice by Burrows' Delta: dataart (0.94).",
+   "nearest": {
+    "site": "dataart",
+    "delta": 0.9397
+   },
+   "provenance": {
+    "origin": "extracted",
+    "source": "tmp/out/research/s3/pages (raw captures)",
+    "captured_at": "2026-12-02T09:58:44+00:00",
+    "tool": "edzio text/stylometry.py; s3/03_stylometry.py"
+   }
+  },
+  {
+   "site": "newel",
+   "pages": [
+    "https://www.newel.health/",
+    "https://newel.health/about-us",
+    "https://newel.health/quality-policy",
+    "https://newel.health/information-security-policy",
+    "https://newel.health/hcore",
+    "https://newel.health/therapeutic-areas/pain",
+    "https://newel.health/therapeutic-areas/neurology",
+    "https://newel.health/therapeutic-areas/cardiometabolic",
+    "https://newel.health/science"
+   ],
+   "words": 7805,
+   "rates": {
+    "we": 11.27,
+    "you": 3.07,
+    "imperative": 1.28,
+    "regulatory": 9.74,
+    "outcome_num": 0.64,
+    "outcome_vague": 0.51,
+    "patient": 8.07,
+    "clinical": 28.32,
+    "hedge": 1.67,
+    "superlative": 1.28,
+    "scale": 1.02,
+    "tech": 13.32,
+    "sentence_len": 12.35,
+    "word_len": 5.81
+   },
+   "z": {
+    "we": -0.86,
+    "you": -1.16,
+    "imperative": -1.52,
+    "regulatory": 0.16,
+    "outcome_num": 1.02,
+    "outcome_vague": -0.75,
+    "patient": -0.41,
+    "clinical": 1.26,
+    "hedge": -0.94,
+    "superlative": -1.3,
+    "scale": -0.36,
+    "tech": -0.46,
+    "sentence_len": 0.57,
+    "word_len": -0.66
+   },
+   "voice": {
+    "archetype": "clinical",
+    "en": "speaks in clinical and therapy terms; proves with measured outcomes"
+   },
+   "narrative": "Speaks in clinical and therapy terms; proves with measured outcomes. Strongest against the market: clinical language (+1.3 sd), measured outcomes (+1.0 sd); weakest: calls to action (-1.5 sd). Outcomes: 0.6 measured to 0.5 unmeasured per 1,000 words; nearest voice by Burrows' Delta: s3 (1.01).",
+   "nearest": {
+    "site": "s3",
+    "delta": 1.0102
+   },
+   "provenance": {
+    "origin": "extracted",
+    "source": "tmp/out/research/s3/pages (raw captures)",
+    "captured_at": "2026-12-02T10:01:46+00:00",
+    "tool": "edzio text/stylometry.py; s3/03_stylometry.py"
+   }
+  },
+  {
+   "site": "cambridge",
+   "pages": [
+    "https://www.cambridgeconsultants.com/",
+    "https://www.cambridgeconsultants.com/industries/medical-devices/",
+    "https://www.cambridgeconsultants.com/industries/pharmaceuticals/",
+    "https://www.cambridgeconsultants.com/about-us/",
+    "https://www.cambridgeconsultants.com/client-stories/"
+   ],
+   "words": 5208,
+   "rates": {
+    "we": 36.1,
+    "you": 6.91,
+    "imperative": 4.03,
+    "regulatory": 2.3,
+    "outcome_num": 0.0,
+    "outcome_vague": 1.34,
+    "patient": 6.34,
+    "clinical": 4.42,
+    "hedge": 2.11,
+    "superlative": 6.34,
+    "scale": 0.58,
+    "tech": 7.68,
+    "sentence_len": 14.84,
+    "word_len": 6.01
+   },
+   "z": {
+    "we": 1.38,
+    "you": -0.5,
+    "imperative": -0.59,
+    "regulatory": -1.12,
+    "outcome_num": -0.84,
+    "outcome_vague": -0.01,
+    "patient": -0.56,
+    "clinical": -1.01,
+    "hedge": -0.68,
+    "superlative": 1.36,
+    "scale": -0.91,
+    "tech": -0.85,
+    "sentence_len": 1.59,
+    "word_len": 0.26
+   },
+   "voice": {
+    "archetype": "self-referential",
+    "en": "talks about itself; promises in superlatives and unmeasured outcomes"
+   },
+   "narrative": "Talks about itself; promises in superlatives and unmeasured outcomes. Strongest against the market: self-reference (+1.4 sd), superlatives (+1.4 sd); weakest: regulation (-1.1 sd). Outcomes: no measured outcome against 1.3 unmeasured per 1,000 words; nearest voice by Burrows' Delta: s3 (0.87).",
+   "nearest": {
+    "site": "s3",
+    "delta": 0.8706
+   },
+   "provenance": {
+    "origin": "extracted",
+    "source": "tmp/out/research/s3/pages (raw captures)",
+    "captured_at": "2026-12-02T10:01:52+00:00",
+    "tool": "edzio text/stylometry.py; s3/03_stylometry.py"
+   }
+  },
+  {
+   "site": "sagentia",
+   "pages": [
+    "https://www.sagentiainnovation.com/",
+    "https://sagentia.com/",
+    "https://sagentia.com/medical/",
+    "https://sagentia.com/regulatory/"
+   ],
+   "words": 2328,
+   "rates": {
+    "we": 38.23,
+    "you": 7.73,
+    "imperative": 5.15,
+    "regulatory": 7.3,
+    "outcome_num": 0.43,
+    "outcome_vague": 0.43,
+    "patient": 0.86,
+    "clinical": 2.15,
+    "hedge": 4.3,
+    "superlative": 4.73,
+    "scale": 2.58,
+    "tech": 0.43,
+    "sentence_len": 13.05,
+    "word_len": 6.21
+   },
+   "z": {
+    "we": 1.57,
+    "you": -0.36,
+    "imperative": -0.21,
+    "regulatory": -0.26,
+    "outcome_num": 0.41,
+    "outcome_vague": -0.82,
+    "patient": -1.05,
+    "clinical": -1.22,
+    "hedge": 0.63,
+    "superlative": 0.51,
+    "scale": 1.58,
+    "tech": -1.36,
+    "sentence_len": 0.86,
+    "word_len": 1.17
+   },
+   "voice": {
+    "archetype": "scale-led",
+    "en": "proves with size: people, years, programmes, countries; talks about itself"
+   },
+   "narrative": "Proves with size: people, years, programmes, countries; talks about itself. Strongest against the market: scale claims (+1.6 sd), self-reference (+1.6 sd); weakest: technology (-1.4 sd). Outcomes: 0.4 measured to 0.4 unmeasured per 1,000 words; nearest voice by Burrows' Delta: spyrosoft (0.85).",
+   "nearest": {
+    "site": "spyrosoft",
+    "delta": 0.8469
+   },
+   "provenance": {
+    "origin": "extracted",
+    "source": "tmp/out/research/s3/pages (raw captures)",
+    "captured_at": "2026-12-02T10:01:56+00:00",
+    "tool": "edzio text/stylometry.py; s3/03_stylometry.py"
+   }
+  },
+  {
+   "site": "dataart",
+   "pages": [
+    "https://www.dataart.com/",
+    "https://www.dataart.com/industries/healthcare-and-life-sciences",
+    "https://www.dataart.com/digital-health-consulting",
+    "https://www.dataart.com/medical-device-software-compliance",
+    "https://www.dataart.com/health-data-interoperability",
+    "https://www.dataart.com/clients/case-studies/scalable-digital-care-platform",
+    "https://www.dataart.com/clients/case-studies/modernising-healthcare-data-infrastructure"
+   ],
+   "words": 8111,
+   "rates": {
+    "we": 10.6,
+    "you": 8.63,
+    "imperative": 5.55,
+    "regulatory": 20.84,
+    "outcome_num": 0.37,
+    "outcome_vague": 0.99,
+    "patient": 4.56,
+    "clinical": 7.52,
+    "hedge": 3.45,
+    "superlative": 2.84,
+    "scale": 0.74,
+    "tech": 57.82,
+    "sentence_len": 10.4,
+    "word_len": 6.17
+   },
+   "z": {
+    "we": -0.92,
+    "you": -0.2,
+    "imperative": -0.07,
+    "regulatory": 2.06,
+    "outcome_num": 0.24,
+    "outcome_vague": -0.32,
+    "patient": -0.72,
+    "clinical": -0.72,
+    "hedge": 0.12,
+    "superlative": -0.48,
+    "scale": -0.71,
+    "tech": 2.64,
+    "sentence_len": -0.22,
+    "word_len": 0.99
+   },
+   "voice": {
+    "archetype": "technical",
+    "en": "describes technology: platform, data, integration; leads with compliance and regulation"
+   },
+   "narrative": "Describes technology: platform, data, integration; leads with compliance and regulation. Strongest against the market: technology (+2.6 sd), regulation (+2.1 sd); weakest: self-reference (-0.9 sd). Outcomes: 0.4 measured to 1.0 unmeasured per 1,000 words; nearest voice by Burrows' Delta: s3 (0.91).",
+   "nearest": {
+    "site": "s3",
+    "delta": 0.9103
+   },
+   "provenance": {
+    "origin": "extracted",
+    "source": "tmp/out/research/s3/pages (raw captures)",
+    "captured_at": "2026-12-02T10:02:02+00:00",
+    "tool": "edzio text/stylometry.py; s3/03_stylometry.py"
+   }
+  },
+  {
+   "site": "miquido",
+   "pages": [
+    "https://www.miquido.com/",
+    "https://www.miquido.com/industry/healthcare-software-development/",
+    "https://www.miquido.com/about-us/"
+   ],
+   "words": 2706,
+   "rates": {
+    "we": 36.22,
+    "you": 26.24,
+    "imperative": 9.24,
+    "regulatory": 6.28,
+    "outcome_num": 0.37,
+    "outcome_vague": 0.74,
+    "patient": 7.39,
+    "clinical": 4.43,
+    "hedge": 2.22,
+    "superlative": 2.96,
+    "scale": 0.74,
+    "tech": 27.35,
+    "sentence_len": 9.06,
+    "word_len": 5.47
+   },
+   "z": {
+    "we": 1.39,
+    "you": 2.83,
+    "imperative": 1.18,
+    "regulatory": -0.43,
+    "outcome_num": 0.24,
+    "outcome_vague": -0.54,
+    "patient": -0.47,
+    "clinical": -1.01,
+    "hedge": -0.61,
+    "superlative": -0.42,
+    "scale": -0.71,
+    "tech": 0.52,
+    "sentence_len": -0.77,
+    "word_len": -2.21
+   },
+   "voice": {
+    "archetype": "conversational",
+    "en": "addresses the reader and asks for action; talks about itself"
+   },
+   "narrative": "Addresses the reader and asks for action; talks about itself. Strongest against the market: reader address (+2.8 sd), self-reference (+1.4 sd); weakest: clinical language (-1.0 sd). Outcomes: 0.4 measured to 0.7 unmeasured per 1,000 words; nearest voice by Burrows' Delta: spyrosoft (1.21).",
+   "nearest": {
+    "site": "spyrosoft",
+    "delta": 1.2108
+   },
+   "provenance": {
+    "origin": "extracted",
+    "source": "tmp/out/research/s3/pages (raw captures)",
+    "captured_at": "2026-12-02T10:02:04+00:00",
+    "tool": "edzio text/stylometry.py; s3/03_stylometry.py"
+   }
+  },
+  {
+   "site": "spyrosoft",
+   "pages": [
+    "https://spyro-soft.com/",
+    "https://spyro-soft.com/expertise/healthcare-life-sciences",
+    "https://spyro-soft.com/case-studies"
+   ],
+   "words": 2864,
+   "rates": {
+    "we": 26.19,
+    "you": 10.47,
+    "imperative": 5.94,
+    "regulatory": 10.82,
+    "outcome_num": 0.0,
+    "outcome_vague": 0.7,
+    "patient": 4.54,
+    "clinical": 8.03,
+    "hedge": 1.4,
+    "superlative": 3.14,
+    "scale": 0.0,
+    "tech": 26.89,
+    "sentence_len": 7.25,
+    "word_len": 6.22
+   },
+   "z": {
+    "we": 0.48,
+    "you": 0.11,
+    "imperative": 0.06,
+    "regulatory": 0.34,
+    "outcome_num": -0.84,
+    "outcome_vague": -0.58,
+    "patient": -0.72,
+    "clinical": -0.67,
+    "hedge": -1.1,
+    "superlative": -0.32,
+    "scale": -1.63,
+    "tech": 0.49,
+    "sentence_len": -1.5,
+    "word_len": 1.22
+   },
+   "voice": {
+    "archetype": "neutral",
+    "en": "neutral"
+   },
+   "narrative": "Close to the market mean on every feature. Strongest against the market: technology (+0.5 sd), self-reference (+0.5 sd); weakest: scale claims (-1.6 sd). Outcomes: no measured outcome against 0.7 unmeasured per 1,000 words; nearest voice by Burrows' Delta: huma (0.76).",
+   "nearest": {
+    "site": "huma",
+    "delta": 0.7579
+   },
+   "provenance": {
+    "origin": "extracted",
+    "source": "tmp/out/research/s3/pages (raw captures)",
+    "captured_at": "2026-12-02T10:02:07+00:00",
+    "tool": "edzio text/stylometry.py; s3/03_stylometry.py"
+   }
+  }
+ ]
+}

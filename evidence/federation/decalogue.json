@@ -1,0 +1,278 @@
+{
+ "study": "federation",
+ "generated_at": "2026-12-12T08:03:21Z",
+ "checks": [
+  {
+   "id": "FD1",
+   "label": "Isolation",
+   "check": "a failing or throwing remote never takes the host down: the host shell stays up and the other remotes stay usable"
+  },
+  {
+   "id": "FD2",
+   "label": "Bounded wait",
+   "check": "a remote slower than the budget is replaced by a fallback within the budget, never an endless spinner"
+  },
+  {
+   "id": "FD3",
+   "label": "Never blank",
+   "check": "every failed slot shows something a person can use (a saved view), not nothing and not a generic error"
+  },
+  {
+   "id": "FD4",
+   "label": "Announced",
+   "check": "the change from remote to fallback is announced in a polite live region"
+  },
+  {
+   "id": "FD5",
+   "label": "Focus kept",
+   "check": "focus is not thrown to the page body when a slot fails or recovers"
+  },
+  {
+   "id": "FD6",
+   "label": "Accessible fallback",
+   "check": "the page in its fallback state has no axe violations at 1440 and 375"
+  },
+  {
+   "id": "FD7",
+   "label": "Contract before code",
+   "check": "a contract major the host does not speak is refused before any remote code loads"
+  },
+  {
+   "id": "FD8",
+   "label": "Integrity before code",
+   "check": "a manifest that does not match its pointer is refused before any remote code loads"
+  },
+  {
+   "id": "FD9",
+   "label": "Recovery without reload",
+   "check": "when the remote returns, a retry restores it in the page"
+  },
+  {
+   "id": "FD10",
+   "label": "One copy, no silent skew",
+   "check": "a shared-library or design-system mismatch is reported or contained, and no dependency is loaded twice"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "P0",
+   "results": [
+    {
+     "id": "FD1",
+     "state": "FAIL",
+     "why": "10 of 10 cells breach it (F1a@1440, F1a@375, F1b@1440, F1b@375, F3@1440, F3@375, …)"
+    },
+    {
+     "id": "FD2",
+     "state": "FAIL",
+     "why": "2 of 2 cells breach it (F2b@1440, F2b@375)"
+    },
+    {
+     "id": "FD3",
+     "state": "FAIL",
+     "why": "10 of 12 cells breach it (F1a@1440, F1a@375, F1b@1440, F1b@375, F3@1440, F3@375, …)"
+    },
+    {
+     "id": "FD4",
+     "state": "FAIL",
+     "why": "10 of 10 cells breach it (F1a@1440, F1a@375, F1b@1440, F1b@375, F3@1440, F3@375, …)"
+    },
+    {
+     "id": "FD5",
+     "state": "FAIL",
+     "why": "2 of 2 cells breach it (F8@1440, F8@375)"
+    },
+    {
+     "id": "FD6",
+     "state": "FAIL",
+     "why": "8 of 8 cells breach it (F1a@1440, F1a@375, F1b@1440, F1b@375, F3@1440, F3@375, …)"
+    },
+    {
+     "id": "FD7",
+     "state": "FAIL",
+     "why": "2 of 2 cells breach it (F4a@1440, F4a@375)"
+    },
+    {
+     "id": "FD8",
+     "state": "FAIL",
+     "why": "2 of 2 cells breach it (F4b@1440, F4b@375)"
+    },
+    {
+     "id": "FD9",
+     "state": "FAIL",
+     "why": "2 of 2 cells breach it (F8@1440, F8@375)"
+    },
+    {
+     "id": "FD10",
+     "state": "FAIL",
+     "why": "2 of 4 cells breach it (F5@1440, F5@375)"
+    }
+   ]
+  },
+  {
+   "id": "P1",
+   "results": [
+    {
+     "id": "FD1",
+     "state": "PASS",
+     "why": "all 10 cells ran and meet it"
+    },
+    {
+     "id": "FD2",
+     "state": "FAIL",
+     "why": "2 of 2 cells breach it (F2b@1440, F2b@375)"
+    },
+    {
+     "id": "FD3",
+     "state": "FAIL",
+     "why": "10 of 12 cells breach it (F1a@1440, F1a@375, F1b@1440, F1b@375, F3@1440, F3@375, …)"
+    },
+    {
+     "id": "FD4",
+     "state": "FAIL",
+     "why": "10 of 10 cells breach it (F1a@1440, F1a@375, F1b@1440, F1b@375, F3@1440, F3@375, …)"
+    },
+    {
+     "id": "FD5",
+     "state": "FAIL",
+     "why": "2 of 2 cells breach it (F8@1440, F8@375)"
+    },
+    {
+     "id": "FD6",
+     "state": "PASS",
+     "why": "all 8 cells ran and meet it"
+    },
+    {
+     "id": "FD7",
+     "state": "FAIL",
+     "why": "2 of 2 cells breach it (F4a@1440, F4a@375)"
+    },
+    {
+     "id": "FD8",
+     "state": "FAIL",
+     "why": "2 of 2 cells breach it (F4b@1440, F4b@375)"
+    },
+    {
+     "id": "FD9",
+     "state": "FAIL",
+     "why": "2 of 2 cells breach it (F8@1440, F8@375)"
+    },
+    {
+     "id": "FD10",
+     "state": "FAIL",
+     "why": "2 of 4 cells breach it (F5@1440, F5@375)"
+    }
+   ]
+  },
+  {
+   "id": "P2",
+   "results": [
+    {
+     "id": "FD1",
+     "state": "PASS",
+     "why": "all 10 cells ran and meet it"
+    },
+    {
+     "id": "FD2",
+     "state": "PASS",
+     "why": "all 2 cells ran and meet it"
+    },
+    {
+     "id": "FD3",
+     "state": "PASS",
+     "why": "all 12 cells ran and meet it"
+    },
+    {
+     "id": "FD4",
+     "state": "PASS",
+     "why": "all 10 cells ran and meet it"
+    },
+    {
+     "id": "FD5",
+     "state": "FAIL",
+     "why": "2 of 2 cells breach it (F8@1440, F8@375)"
+    },
+    {
+     "id": "FD6",
+     "state": "PASS",
+     "why": "all 8 cells ran and meet it"
+    },
+    {
+     "id": "FD7",
+     "state": "FAIL",
+     "why": "2 of 2 cells breach it (F4a@1440, F4a@375)"
+    },
+    {
+     "id": "FD8",
+     "state": "FAIL",
+     "why": "2 of 2 cells breach it (F4b@1440, F4b@375)"
+    },
+    {
+     "id": "FD9",
+     "state": "PASS",
+     "why": "all 2 cells ran and meet it"
+    },
+    {
+     "id": "FD10",
+     "state": "PASS",
+     "why": "all 4 cells ran and meet it"
+    }
+   ]
+  },
+  {
+   "id": "P3",
+   "results": [
+    {
+     "id": "FD1",
+     "state": "PASS",
+     "why": "all 10 cells ran and meet it"
+    },
+    {
+     "id": "FD2",
+     "state": "PASS",
+     "why": "all 2 cells ran and meet it"
+    },
+    {
+     "id": "FD3",
+     "state": "PASS",
+     "why": "all 12 cells ran and meet it"
+    },
+    {
+     "id": "FD4",
+     "state": "PASS",
+     "why": "all 10 cells ran and meet it"
+    },
+    {
+     "id": "FD5",
+     "state": "FAIL",
+     "why": "2 of 2 cells breach it (F8@1440, F8@375)"
+    },
+    {
+     "id": "FD6",
+     "state": "PASS",
+     "why": "all 8 cells ran and meet it"
+    },
+    {
+     "id": "FD7",
+     "state": "PASS",
+     "why": "all 2 cells ran and meet it"
+    },
+    {
+     "id": "FD8",
+     "state": "PASS",
+     "why": "all 2 cells ran and meet it"
+    },
+    {
+     "id": "FD9",
+     "state": "PASS",
+     "why": "all 2 cells ran and meet it"
+    },
+    {
+     "id": "FD10",
+     "state": "PASS",
+     "why": "all 4 cells ran and meet it"
+    }
+   ]
+  }
+ ]
+}

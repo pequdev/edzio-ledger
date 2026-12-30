@@ -1,0 +1,1495 @@
+{
+ "study": "1global",
+ "wave": "2026-12-18",
+ "codebook": {
+  "version": 2,
+  "frozen_at": "2026-12-18",
+  "tasks": {
+   "provision": {
+    "role": "IT admin",
+    "pattern": "\\b(order\\w* (a |new )?(e?sims?|sim cards?)|activat\\w* (a |an |the |your )?(single )?(e?sims?|sim cards?|lines?)|install\\w* (your |the |an? )?(new )?e?sim|register\\w* sims?|bulk activation)\\b"
+   },
+   "assign": {
+    "role": "IT admin",
+    "pattern": "\\b(assign\\w* (a |the )?(e?sims?|numbers?|lines?|users?|devices?)|add (a |new )?users?|user management|invite (a |new )?users?|prepare an employee)\\b"
+   },
+   "monitor": {
+    "role": "IT admin",
+    "pattern": "\\b(check\\w* (your |the )?(data )?usage|data usage (per|by|in)|usage (levels|details|overview|per)|sim inventory|overview of (my |your )?sim)\\b"
+   },
+   "alert": {
+    "role": "finance",
+    "pattern": "\\b((high )?usage alerts?|spend alerts?|data alerts?|thresholds?|data limits?|usage limits?|limit enforcement)\\b"
+   },
+   "bill": {
+    "role": "finance",
+    "pattern": "\\b(invoic\\w*|billing (cycle|works|for)|payment methods?|price plans?)\\b"
+   },
+   "report": {
+    "role": "finance",
+    "pattern": "\\b((usage |daily |file |download\\w* )reports?|reports? (in|from) (the )?(portal|dashboard|auriga)|export\\w* (to |as )?(csv|excel|data))\\b"
+   },
+   "secure": {
+    "role": "IT admin",
+    "pattern": "\\b(sso|single sign[- ]on|user roles?|roles and permissions|permissions? (for|to)|two[- ]factor|2fa|multi[- ]factor)\\b"
+   },
+   "change": {
+    "role": "IT admin",
+    "pattern": "\\b(sim swap|suspend\\w*|cancel\\w* (a |the |your )?(plan|order|sim|subscription)|terminat\\w*|transfer\\w* (my |your |the )?(e?sim|plan|profile)|change (countries|plans?|price plans?)|top[- ]?ups?)\\b"
+   },
+   "integrate": {
+    "role": "IT admin",
+    "pattern": "\\b(apis?|webhooks?|rest api|intune|jamf|mdm|data streamer)\\b"
+   }
+  }
+ },
+ "method": "rules, no model; a task counts with a quoted sentence (title match, or two matching sentences); 'how' is page-level: what the page says about doing it (self-service, people, both, not said)",
+ "summary": {
+  "1GLOBAL": {
+   "pages": 26,
+   "tasks": {
+    "provision": 5,
+    "assign": 0,
+    "monitor": 5,
+    "alert": 1,
+    "bill": 0,
+    "report": 0,
+    "secure": 0,
+    "change": 1,
+    "integrate": 1
+   },
+   "covered": 5,
+   "hubs": 11
+  },
+  "BetterRoaming": {
+   "pages": 26,
+   "tasks": {
+    "provision": 2,
+    "assign": 0,
+    "monitor": 0,
+    "alert": 3,
+    "bill": 1,
+    "report": 0,
+    "secure": 0,
+    "change": 1,
+    "integrate": 0
+   },
+   "covered": 4,
+   "hubs": 3
+  },
+  "emnify": {
+   "pages": 26,
+   "tasks": {
+    "provision": 18,
+    "assign": 0,
+    "monitor": 2,
+    "alert": 3,
+    "bill": 2,
+    "report": 0,
+    "secure": 2,
+    "change": 2,
+    "integrate": 18
+   },
+   "covered": 7,
+   "hubs": 64
+  },
+  "Airalo Partners": {
+   "pages": 4,
+   "tasks": {
+    "provision": 0,
+    "assign": 0,
+    "monitor": 0,
+    "alert": 0,
+    "bill": 0,
+    "report": 0,
+    "secure": 0,
+    "change": 0,
+    "integrate": 1
+   },
+   "covered": 1,
+   "hubs": 1
+  },
+  "Holafly Business": {
+   "pages": 12,
+   "tasks": {
+    "provision": 4,
+    "assign": 0,
+    "monitor": 0,
+    "alert": 0,
+    "bill": 2,
+    "report": 0,
+    "secure": 0,
+    "change": 2,
+    "integrate": 0
+   },
+   "covered": 3,
+   "hubs": 1
+  },
+  "Ubigi Business": {
+   "pages": 23,
+   "tasks": {
+    "provision": 6,
+    "assign": 1,
+    "monitor": 1,
+    "alert": 0,
+    "bill": 4,
+    "report": 2,
+    "secure": 0,
+    "change": 3,
+    "integrate": 1
+   },
+   "covered": 7,
+   "hubs": 35
+  },
+  "Vodafone Business": {
+   "pages": 1,
+   "tasks": {
+    "provision": 0,
+    "assign": 0,
+    "monitor": 0,
+    "alert": 0,
+    "bill": 0,
+    "report": 0,
+    "secure": 0,
+    "change": 0,
+    "integrate": 0
+   },
+   "covered": 0,
+   "hubs": 1
+  }
+ },
+ "pages": [
+  {
+   "provider": "1GLOBAL",
+   "url": "https://www.1global.com/support",
+   "title": "1GLOBAL Support",
+   "tasks": []
+  },
+  {
+   "provider": "1GLOBAL",
+   "url": "https://docs.rsp.1global.com/",
+   "title": "Home | 1GLOBAL RSP",
+   "tasks": []
+  },
+  {
+   "provider": "1GLOBAL",
+   "url": "https://support.jira.1global.com/servicedesk/customer/portal/4",
+   "title": "Website Help - Jira Service Management",
+   "tasks": []
+  },
+  {
+   "provider": "1GLOBAL",
+   "url": "https://www.1global.com/support/enterprise",
+   "title": "Enterprise Support Home",
+   "tasks": [
+    {
+     "task": "provision",
+     "role": "IT admin",
+     "quote": "How to activate eSIM on iPhone",
+     "how": "self-service"
+    },
+    {
+     "task": "monitor",
+     "role": "IT admin",
+     "quote": "How To Check Data Usage",
+     "how": "self-service"
+    }
+   ]
+  },
+  {
+   "provider": "1GLOBAL",
+   "url": "https://www.1global.com/support/enterprise/why-can-t-i-send-texts-to-short-codes",
+   "title": "Why Can't I Send Texts to Short Codes?",
+   "tasks": []
+  },
+  {
+   "provider": "1GLOBAL",
+   "url": "https://www.1global.com/support/enterprise/migrating-with-a-physical-plastic-sim",
+   "title": "Migrating with a Physical Plastic SIM",
+   "tasks": []
+  },
+  {
+   "provider": "1GLOBAL",
+   "url": "https://www.1global.com/support/enterprise/migrating-with-esim",
+   "title": "Migrating with eSIM",
+   "tasks": [
+    {
+     "task": "provision",
+     "role": "IT admin",
+     "quote": "If you received a QR code to activate your SIM, it means that you were identified as having an eSIM-capable device, and you won’t need […] [33 words]",
+     "how": "both"
+    }
+   ]
+  },
+  {
+   "provider": "1GLOBAL",
+   "url": "https://www.1global.com/support/enterprise/installing-your-new-esim-on-iphone",
+   "title": "How to activate eSIM on iPhone",
+   "tasks": [
+    {
+     "task": "provision",
+     "role": "IT admin",
+     "quote": "How to activate eSIM on iPhone",
+     "how": "both"
+    }
+   ]
+  },
+  {
+   "provider": "1GLOBAL",
+   "url": "https://www.1global.com/support/enterprise/installing-your-new-esim-on-android",
+   "title": "Installing Your New eSIM on Android",
+   "tasks": [
+    {
+     "task": "provision",
+     "role": "IT admin",
+     "quote": "Installing Your New eSIM on Android",
+     "how": "both"
+    }
+   ]
+  },
+  {
+   "provider": "1GLOBAL",
+   "url": "https://www.1global.com/support/enterprise/check-if-your-device-supports-esim",
+   "title": "Check if your device is eSIM compatible | 1GLOBAL Support",
+   "tasks": []
+  },
+  {
+   "provider": "1GLOBAL",
+   "url": "https://www.1global.com/support/enterprise/my-service-seems-unstable",
+   "title": "My Service Seems Unstable",
+   "tasks": []
+  },
+  {
+   "provider": "1GLOBAL",
+   "url": "https://www.1global.com/support/enterprise/why-can-t-i-make-a-call-whilst-overseas",
+   "title": "Why Can't I Make A Call Whilst Overseas?",
+   "tasks": []
+  },
+  {
+   "provider": "1GLOBAL",
+   "url": "https://www.1global.com/support/enterprise/why-can-t-i-make-voice-calls",
+   "title": "Why Can't I Make Voice Calls?",
+   "tasks": []
+  },
+  {
+   "provider": "1GLOBAL",
+   "url": "https://www.1global.com/support/enterprise/what-is-smart-dialing",
+   "title": "What Is Smart Dialing?",
+   "tasks": []
+  },
+  {
+   "provider": "1GLOBAL",
+   "url": "https://www.1global.com/support/enterprise/how-to-activate-call-waiting",
+   "title": "How To Activate Call Waiting?",
+   "tasks": []
+  },
+  {
+   "provider": "1GLOBAL",
+   "url": "https://www.1global.com/support/enterprise/blocked-numbers",
+   "title": "Blocked Numbers",
+   "tasks": []
+  },
+  {
+   "provider": "1GLOBAL",
+   "url": "https://www.1global.com/support/enterprise/high-usage-alert-overview",
+   "title": "High Usage Alert Overview",
+   "tasks": [
+    {
+     "task": "monitor",
+     "role": "IT admin",
+     "quote": "To protect you from excessive charges we track usage levels and make this information transparent.",
+     "how": "both"
+    },
+    {
+     "task": "alert",
+     "role": "finance",
+     "quote": "High Usage Alert Overview",
+     "how": "both"
+    }
+   ]
+  },
+  {
+   "provider": "1GLOBAL",
+   "url": "https://www.1global.com/support/enterprise/how-to-check-data-usage",
+   "title": "How To Check Data Usage",
+   "tasks": [
+    {
+     "task": "monitor",
+     "role": "IT admin",
+     "quote": "How To Check Data Usage",
+     "how": "both"
+    }
+   ]
+  },
+  {
+   "provider": "1GLOBAL",
+   "url": "https://www.1global.com/support/enterprise/what-is-data-roaming",
+   "title": "What Is Data Roaming?",
+   "tasks": []
+  },
+  {
+   "provider": "1GLOBAL",
+   "url": "https://www.1global.com/support/enterprise/how-do-i-estimate-my-data-usage",
+   "title": "How Do I Estimate My Data Usage?",
+   "tasks": [
+    {
+     "task": "monitor",
+     "role": "IT admin",
+     "quote": "Estimates of possible data usage per internet activity.",
+     "how": "both"
+    }
+   ]
+  },
+  {
+   "provider": "1GLOBAL",
+   "url": "https://www.1global.com/support/enterprise/data-explained",
+   "title": "Data Explained",
+   "tasks": [
+    {
+     "task": "monitor",
+     "role": "IT admin",
+     "quote": "If you would like to check how much data you have used, it is possible to check your data usage on most handsets.",
+     "how": "both"
+    }
+   ]
+  },
+  {
+   "provider": "1GLOBAL",
+   "url": "https://www.1global.com/support/enterprise/what-is-a-b2b-enterprise-sim-swap",
+   "title": "What Is A B2B Enterprise SIM Swap?",
+   "tasks": [
+    {
+     "task": "change",
+     "role": "IT admin",
+     "quote": "What Is A B2B Enterprise SIM Swap?",
+     "how": "both"
+    }
+   ]
+  },
+  {
+   "provider": "1GLOBAL",
+   "url": "https://www.1global.com/support/enterprise/why-do-i-have-a-sim-card-error",
+   "title": "Why Do I Have A SIM Card Error?",
+   "tasks": []
+  },
+  {
+   "provider": "1GLOBAL",
+   "url": "https://www.1global.com/support/enterprise/esim-for-business-plans",
+   "title": "eSIM For Business Plans",
+   "tasks": [
+    {
+     "task": "provision",
+     "role": "IT admin",
+     "quote": "It only takes 3 simple steps to activate your eSIM for your 1GLOBAL Business plan:",
+     "how": "both"
+    }
+   ]
+  },
+  {
+   "provider": "1GLOBAL",
+   "url": "https://www.1global.com/support/enterprise/dual-sim-guide",
+   "title": "1GLOBAL: Using Dual SIM on iOS & Android Devices",
+   "tasks": [
+    {
+     "task": "integrate",
+     "role": "IT admin",
+     "quote": "Embedded Telco & API",
+     "how": "self-service"
+    }
+   ]
+  },
+  {
+   "provider": "1GLOBAL",
+   "url": "https://www.1global.com/support/finance",
+   "title": "Finance Support Home",
+   "tasks": []
+  },
+  {
+   "provider": "BetterRoaming",
+   "url": "https://www.betterroaming.com/support/",
+   "title": "Support Center | BetterRoaming",
+   "tasks": [
+    {
+     "task": "provision",
+     "role": "IT admin",
+     "quote": "A guide to downloading and installing an eSIM from our website or app",
+     "how": "people"
+    },
+    {
+     "task": "alert",
+     "role": "finance",
+     "quote": "How do I set a data limit?",
+     "how": "people"
+    }
+   ]
+  },
+  {
+   "provider": "BetterRoaming",
+   "url": "https://www.betterroaming.com/support/will-a-betterroaming-esim-work-on-my-device/",
+   "title": "Will a BetterRoaming eSIM work on my device?",
+   "tasks": []
+  },
+  {
+   "provider": "BetterRoaming",
+   "url": "https://www.betterroaming.com/support/how-do-i-get-a-betterroaming-esim-with-a-qr-code/",
+   "title": "How do I get a BetterRoaming eSIM with a QR code?",
+   "tasks": []
+  },
+  {
+   "provider": "BetterRoaming",
+   "url": "https://www.betterroaming.com/support/can-i-use-my-regular-sim-and-a-betterroaming-esim-together/",
+   "title": "Can I use my regular SIM and a BetterRoaming eSIM together?",
+   "tasks": []
+  },
+  {
+   "provider": "BetterRoaming",
+   "url": "https://www.betterroaming.com/support/unlocking-your-smartphone-for-esim/",
+   "title": "Unlocking your Smartphone for eSIM",
+   "tasks": []
+  },
+  {
+   "provider": "BetterRoaming",
+   "url": "https://www.betterroaming.com/support/why-is-my-esim-not-working-smartphone/",
+   "title": "Why is my eSIM not working?",
+   "tasks": [
+    {
+     "task": "provision",
+     "role": "IT admin",
+     "quote": "Activate the eSIM under the Cellular/Mobile Data section in your phone’s Settings:",
+     "how": "both"
+    }
+   ]
+  },
+  {
+   "provider": "BetterRoaming",
+   "url": "https://www.betterroaming.com/support/does-my-esim-come-with-a-phone-number-smartphone/",
+   "title": "Does my eSIM come with a phone number?",
+   "tasks": []
+  },
+  {
+   "provider": "BetterRoaming",
+   "url": "https://www.betterroaming.com/support/what-if-my-plan-expires-or-i-run-out-of-data/",
+   "title": "What happens if my plan expires or I run out of data?",
+   "tasks": []
+  },
+  {
+   "provider": "BetterRoaming",
+   "url": "https://www.betterroaming.com/support/how-do-i-set-a-data-limit/",
+   "title": "How Do I Set a Data Limit?",
+   "tasks": [
+    {
+     "task": "alert",
+     "role": "finance",
+     "quote": "How do I set a data limit?",
+     "how": "people"
+    }
+   ]
+  },
+  {
+   "provider": "BetterRoaming",
+   "url": "https://www.betterroaming.com/support/can-i-uninstall-my-betterroaming-esim/",
+   "title": "Can I uninstall my BetterRoaming eSIM?",
+   "tasks": []
+  },
+  {
+   "provider": "BetterRoaming",
+   "url": "https://www.betterroaming.com/support/when-should-i-set-up-my-esim/",
+   "title": "When should I set up my eSIM?",
+   "tasks": []
+  },
+  {
+   "provider": "BetterRoaming",
+   "url": "https://www.betterroaming.com/support/watches/apple/",
+   "title": "Support Center - Apple Watch | BetterRoaming",
+   "tasks": []
+  },
+  {
+   "provider": "BetterRoaming",
+   "url": "https://www.betterroaming.com/support/watches/apple/account-management/",
+   "title": "Account Management",
+   "tasks": []
+  },
+  {
+   "provider": "BetterRoaming",
+   "url": "https://www.betterroaming.com/support/watches/apple/available-plans/",
+   "title": "Available Plans",
+   "tasks": []
+  },
+  {
+   "provider": "BetterRoaming",
+   "url": "https://www.betterroaming.com/support/watches/apple/transferring-plans/",
+   "title": "Transferring Plans - Cellular Apple Watch",
+   "tasks": []
+  },
+  {
+   "provider": "BetterRoaming",
+   "url": "https://www.betterroaming.com/support/watches/apple/buying-a-plan/",
+   "title": "Buying a Plan - Apple Watch | BetterRoaming",
+   "tasks": []
+  },
+  {
+   "provider": "BetterRoaming",
+   "url": "https://www.betterroaming.com/support/watches/apple/payment-methods/",
+   "title": "Payment Methods - BetterRoaming Apple Watch Plans",
+   "tasks": [
+    {
+     "task": "bill",
+     "role": "finance",
+     "quote": "To use the mobile cellular service, you must have a valid payment method connected to your account.",
+     "how": "both"
+    }
+   ]
+  },
+  {
+   "provider": "BetterRoaming",
+   "url": "https://www.betterroaming.com/support/watches/apple/cancelling-a-plan/",
+   "title": "Cancelling an Apple Watch data plan",
+   "tasks": [
+    {
+     "task": "change",
+     "role": "IT admin",
+     "quote": "You can cancel your plan online at any time by logging into your account and deactivating the auto-renewal option.",
+     "how": "both"
+    }
+   ]
+  },
+  {
+   "provider": "BetterRoaming",
+   "url": "https://www.betterroaming.com/support/watches/apple/support-with-payments/",
+   "title": "Support with payments",
+   "tasks": []
+  },
+  {
+   "provider": "BetterRoaming",
+   "url": "https://www.betterroaming.com/support/watches/apple/online-portal/",
+   "title": "BetterRoaming Online portal - Cellular Apple Watch",
+   "tasks": []
+  },
+  {
+   "provider": "BetterRoaming",
+   "url": "https://www.betterroaming.com/support/watches/apple/changing-countries-or-plans/",
+   "title": "Changing countries or plans for your Apple Watch",
+   "tasks": []
+  },
+  {
+   "provider": "BetterRoaming",
+   "url": "https://www.betterroaming.com/support/watches/apple/usage-limits/",
+   "title": "Usage limits - BetterRoaming",
+   "tasks": [
+    {
+     "task": "alert",
+     "role": "finance",
+     "quote": "Usage limits - BetterRoaming",
+     "how": "people"
+    }
+   ]
+  },
+  {
+   "provider": "BetterRoaming",
+   "url": "https://www.betterroaming.com/support/tablets/apple/",
+   "title": "Support Center - iPad | BetterRoaming",
+   "tasks": []
+  },
+  {
+   "provider": "BetterRoaming",
+   "url": "https://www.betterroaming.com/support/tablets/apple/ipad-what-is-an-esim/",
+   "title": "What is an eSIM?",
+   "tasks": []
+  },
+  {
+   "provider": "BetterRoaming",
+   "url": "https://www.betterroaming.com/support/tablets/apple/our-ipad-data-plans/",
+   "title": "Betterroaming iPad cellular data plans",
+   "tasks": []
+  },
+  {
+   "provider": "BetterRoaming",
+   "url": "https://www.betterroaming.com/support/tablets/apple/how-to-buy-an-ipad-data-plan/",
+   "title": "How do I purchase a BetterRoaming mobile data plan on my iPad?",
+   "tasks": []
+  },
+  {
+   "provider": "emnify",
+   "url": "https://docs.emnify.com/",
+   "title": "emnify IoT SuperNetwork | emnify Documentation",
+   "tasks": [
+    {
+     "task": "provision",
+     "role": "IT admin",
+     "quote": "Order and auto-register SIMs",
+     "how": "self-service"
+    },
+    {
+     "task": "integrate",
+     "role": "IT admin",
+     "quote": "Looking for APIs and SDKs?",
+     "how": "self-service"
+    }
+   ]
+  },
+  {
+   "provider": "emnify",
+   "url": "https://docs.emnify.com/services/esims",
+   "title": "emnify eSIMs | emnify Documentation",
+   "tasks": [
+    {
+     "task": "provision",
+     "role": "IT admin",
+     "quote": "Order and auto-register SIMs",
+     "how": "both"
+    },
+    {
+     "task": "integrate",
+     "role": "IT admin",
+     "quote": "Device manufacturers can then continue using emnify SuperNetwork connectivity, allow their end customers to switch to a different provider (for example, by scanning a QR […] [33 words]",
+     "how": "both"
+    }
+   ]
+  },
+  {
+   "provider": "emnify",
+   "url": "https://docs.emnify.com/portal",
+   "title": "Dashboard | emnify Documentation",
+   "tasks": [
+    {
+     "task": "monitor",
+     "role": "IT admin",
+     "quote": "Data usage per coverage area",
+     "how": "self-service"
+    },
+    {
+     "task": "bill",
+     "role": "finance",
+     "quote": "It summarizes your usage during the current billing cycle and provides a log of recent events.",
+     "how": "self-service"
+    }
+   ]
+  },
+  {
+   "provider": "emnify",
+   "url": "https://docs.emnify.com/developers",
+   "title": "Getting started | emnify Documentation",
+   "tasks": [
+    {
+     "task": "integrate",
+     "role": "IT admin",
+     "quote": "Make your first API call",
+     "how": "self-service"
+    }
+   ]
+  },
+  {
+   "provider": "emnify",
+   "url": "https://docs.emnify.com/quickstart",
+   "title": "Sign up for an account | emnify Documentation",
+   "tasks": [
+    {
+     "task": "provision",
+     "role": "IT admin",
+     "quote": "Order and auto-register SIMs",
+     "how": "self-service"
+    }
+   ]
+  },
+  {
+   "provider": "emnify",
+   "url": "https://docs.emnify.com/quickstart/trial",
+   "title": "emnify Trial plan | emnify Documentation",
+   "tasks": [
+    {
+     "task": "provision",
+     "role": "IT admin",
+     "quote": "Order and auto-register SIMs",
+     "how": "self-service"
+    },
+    {
+     "task": "integrate",
+     "role": "IT admin",
+     "quote": "Access via APIs, SDKs, Zapier",
+     "how": "self-service"
+    }
+   ]
+  },
+  {
+   "provider": "emnify",
+   "url": "https://docs.emnify.com/quickstart/order-sims",
+   "title": "Order and auto-register SIMs | emnify Documentation",
+   "tasks": [
+    {
+     "task": "provision",
+     "role": "IT admin",
+     "quote": "Order and auto-register SIMs",
+     "how": "self-service"
+    },
+    {
+     "task": "bill",
+     "role": "finance",
+     "quote": "Enter your Invoice details.",
+     "how": "self-service"
+    }
+   ]
+  },
+  {
+   "provider": "emnify",
+   "url": "https://docs.emnify.com/quickstart/register-sims",
+   "title": "Register SIMs | emnify Documentation",
+   "tasks": [
+    {
+     "task": "provision",
+     "role": "IT admin",
+     "quote": "Register SIMs in the emnify Portal",
+     "how": "self-service"
+    },
+    {
+     "task": "integrate",
+     "role": "IT admin",
+     "quote": "Register SIMs with the emnify REST API",
+     "how": "self-service"
+    }
+   ]
+  },
+  {
+   "provider": "emnify",
+   "url": "https://docs.emnify.com/quickstart/rest",
+   "title": "emnify REST API | emnify Documentation",
+   "tasks": [
+    {
+     "task": "provision",
+     "role": "IT admin",
+     "quote": "Order and auto-register SIMs",
+     "how": "self-service"
+    },
+    {
+     "task": "integrate",
+     "role": "IT admin",
+     "quote": "The emnify REST API lets you monitor and manage M2M connectivity, SIMs, and devices from the programming language of your choice.",
+     "how": "self-service"
+    }
+   ]
+  },
+  {
+   "provider": "emnify",
+   "url": "https://docs.emnify.com/services/consumer-esim",
+   "title": "Consumer eSIM Global | emnify Documentation",
+   "tasks": [
+    {
+     "task": "provision",
+     "role": "IT admin",
+     "quote": "Activate your eSIM using one of the following methods: Mobile Device Management (MDM), QR code, activation code (LPA string), or Apple Universal Link.",
+     "how": "self-service"
+    },
+    {
+     "task": "integrate",
+     "role": "IT admin",
+     "quote": "Activate your eSIM using one of the following methods: Mobile Device Management (MDM), QR code, activation code (LPA string), or Apple Universal Link.",
+     "how": "self-service"
+    }
+   ]
+  },
+  {
+   "provider": "emnify",
+   "url": "https://docs.emnify.com/services/sim-lifecycle-management",
+   "title": "SIM lifecycle management | emnify Documentation",
+   "tasks": [
+    {
+     "task": "provision",
+     "role": "IT admin",
+     "quote": "Suspended\tTemporarily blocks an Activated SIM from network access.",
+     "how": "self-service"
+    },
+    {
+     "task": "monitor",
+     "role": "IT admin",
+     "quote": "The SIMs have five different states that can be configured via the SIM Inventory in the emnify Portal or the emnify SIM REST API:",
+     "how": "self-service"
+    },
+    {
+     "task": "alert",
+     "role": "finance",
+     "quote": "It can be used up to defined data and SMS thresholds without incurring charges.",
+     "how": "self-service"
+    },
+    {
+     "task": "change",
+     "role": "IT admin",
+     "quote": "Suspended\tTemporarily blocks an Activated SIM from network access.",
+     "how": "self-service"
+    },
+    {
+     "task": "integrate",
+     "role": "IT admin",
+     "quote": "The SIMs have five different states that can be configured via the SIM Inventory in the emnify Portal or the emnify SIM REST API:",
+     "how": "self-service"
+    }
+   ]
+  },
+  {
+   "provider": "emnify",
+   "url": "https://docs.emnify.com/multicloud-data-streamer/usage",
+   "title": "Use the Data Streamer | emnify Documentation",
+   "tasks": [
+    {
+     "task": "provision",
+     "role": "IT admin",
+     "quote": "Order and auto-register SIMs",
+     "how": "self-service"
+    },
+    {
+     "task": "integrate",
+     "role": "IT admin",
+     "quote": "Data Streamer in the Portal",
+     "how": "self-service"
+    }
+   ]
+  },
+  {
+   "provider": "emnify",
+   "url": "https://docs.emnify.com/system-events/event-types/application-and-user-authentication",
+   "title": "Application and user authentication | emnify Documentation",
+   "tasks": [
+    {
+     "task": "provision",
+     "role": "IT admin",
+     "quote": "Order and auto-register SIMs",
+     "how": "self-service"
+    }
+   ]
+  },
+  {
+   "provider": "emnify",
+   "url": "https://docs.emnify.com/system-events/event-types/user-management",
+   "title": "User and application token management | emnify Documentation",
+   "tasks": [
+    {
+     "task": "provision",
+     "role": "IT admin",
+     "quote": "Order and auto-register SIMs",
+     "how": "self-service"
+    },
+    {
+     "task": "secure",
+     "role": "IT admin",
+     "quote": "79\tUser role assigned",
+     "how": "self-service"
+    }
+   ]
+  },
+  {
+   "provider": "emnify",
+   "url": "https://docs.emnify.com/system-events/event-types/esim-profile-lifecycle",
+   "title": "eSIM profile lifecycle | emnify Documentation",
+   "tasks": [
+    {
+     "task": "provision",
+     "role": "IT admin",
+     "quote": "A device reported the result of installing an eSIM profile.",
+     "how": "self-service"
+    },
+    {
+     "task": "integrate",
+     "role": "IT admin",
+     "quote": "After a fallback, the Portal and the API can show the previous profile as active until an eUICC audit succeeds and the platform syncs the […] [26 words]",
+     "how": "self-service"
+    }
+   ]
+  },
+  {
+   "provider": "emnify",
+   "url": "https://docs.emnify.com/system-events/event-types/esim-operations",
+   "title": "eSIM operations | emnify Documentation",
+   "tasks": [
+    {
+     "task": "provision",
+     "role": "IT admin",
+     "quote": "Order and auto-register SIMs",
+     "how": "self-service"
+    },
+    {
+     "task": "integrate",
+     "role": "IT admin",
+     "quote": "An eSIM operation is a request that you start in the emnify Portal or through the emnify REST API:",
+     "how": "self-service"
+    }
+   ]
+  },
+  {
+   "provider": "emnify",
+   "url": "https://docs.emnify.com/system-events/event-types/limit-enforcement",
+   "title": "Limit enforcement | emnify Documentation",
+   "tasks": [
+    {
+     "task": "provision",
+     "role": "IT admin",
+     "quote": "Order and auto-register SIMs",
+     "how": "self-service"
+    },
+    {
+     "task": "alert",
+     "role": "finance",
+     "quote": "A device with a configured data limit has hit its warning percentage.",
+     "how": "self-service"
+    },
+    {
+     "task": "integrate",
+     "role": "IT admin",
+     "quote": "To use the emnify REST API, see Add a data limit to a service profile.",
+     "how": "self-service"
+    }
+   ]
+  },
+  {
+   "provider": "emnify",
+   "url": "https://docs.emnify.com/system-events/event-types/organization-and-billing",
+   "title": "Organization and billing | emnify Documentation",
+   "tasks": [
+    {
+     "task": "provision",
+     "role": "IT admin",
+     "quote": "Order and auto-register SIMs",
+     "how": "self-service"
+    }
+   ]
+  },
+  {
+   "provider": "emnify",
+   "url": "https://docs.emnify.com/system-events/usage",
+   "title": "Work with system events | emnify Documentation",
+   "tasks": [
+    {
+     "task": "provision",
+     "role": "IT admin",
+     "quote": "Order and auto-register SIMs",
+     "how": "self-service"
+    },
+    {
+     "task": "integrate",
+     "role": "IT admin",
+     "quote": "Retrieve events with the Event API",
+     "how": "self-service"
+    }
+   ]
+  },
+  {
+   "provider": "emnify",
+   "url": "https://docs.emnify.com/services/security",
+   "title": "Security | emnify Documentation",
+   "tasks": [
+    {
+     "task": "provision",
+     "role": "IT admin",
+     "quote": "Order and auto-register SIMs",
+     "how": "self-service"
+    },
+    {
+     "task": "secure",
+     "role": "IT admin",
+     "quote": "This mechanism limits the rate at which an attacker can guess credentials, complementing the mandatory multi-factor authentication policy and ensuring regulatory security compliance.",
+     "how": "self-service"
+    },
+    {
+     "task": "integrate",
+     "role": "IT admin",
+     "quote": "Flow Logs are available through the emnify Portal, REST API, and Data Streamer.",
+     "how": "self-service"
+    }
+   ]
+  },
+  {
+   "provider": "emnify",
+   "url": "https://www.emnify.com/premium-support",
+   "title": "Support Options | emnify",
+   "tasks": []
+  },
+  {
+   "provider": "emnify",
+   "url": "https://www.emnify.com/buyers-guide-navigating-iot-connectivity",
+   "title": "Buyer's Guide | Navigating IoT Connectivity Services",
+   "tasks": [
+    {
+     "task": "integrate",
+     "role": "IT admin",
+     "quote": "There’s a high degree of variability among connectivity  providers in their approach to enabling integration, from network  architecture to API management to support.",
+     "how": "self-service"
+    }
+   ]
+  },
+  {
+   "provider": "emnify",
+   "url": "https://support.emnify.com/hc/en-us",
+   "title": "Just a moment...",
+   "tasks": []
+  },
+  {
+   "provider": "emnify",
+   "url": "https://www.emnify.com/integration-guides",
+   "title": "Integration Guides | emnify",
+   "tasks": [
+    {
+     "task": "integrate",
+     "role": "IT admin",
+     "quote": "Data Streamer integration to Gurtam flespi and Wialon",
+     "how": "self-service"
+    }
+   ]
+  },
+  {
+   "provider": "emnify",
+   "url": "https://www.emnify.com/integration-guides/smpp-integration-flespi-wialon-gurtam",
+   "title": "EMnify SMS via SMPP integration with Gurtams' flespi and Wialon",
+   "tasks": [
+    {
+     "task": "change",
+     "role": "IT admin",
+     "quote": "You will also need to pay mobile terminating SMS fees - with EMnify this is one cent per SMS.",
+     "how": "self-service"
+    },
+    {
+     "task": "integrate",
+     "role": "IT admin",
+     "quote": "Integrate EMnify SMS via SMPP API with Gurtams' flespi and Wialon",
+     "how": "self-service"
+    }
+   ]
+  },
+  {
+   "provider": "emnify",
+   "url": "https://www.emnify.com/integration-guides/datastreamer-integration-google-bigquery",
+   "title": "DataStreamer integration for BigQuery | Developer Blog",
+   "tasks": [
+    {
+     "task": "alert",
+     "role": "finance",
+     "quote": "Devices that have reached their monthly data limit",
+     "how": "self-service"
+    },
+    {
+     "task": "integrate",
+     "role": "IT admin",
+     "quote": "EMnify Data Streamer integration for Google Cloud Pub/Sub",
+     "how": "self-service"
+    }
+   ]
+  },
+  {
+   "provider": "Airalo Partners",
+   "url": "https://blog.partners.airalo.com/blog/guide-to-esim-technology",
+   "title": "Guide to eSIM technology: definition, benefits, and business impact",
+   "tasks": [
+    {
+     "task": "integrate",
+     "role": "IT admin",
+     "quote": "API partners: These partners can integrate eSIM technology into their apps or websites using our API, SDK, or WooCommerce tools.",
+     "how": "self-service"
+    }
+   ]
+  },
+  {
+   "provider": "Airalo Partners",
+   "url": "https://partners.airalo.com/sign-up?utm_source=blog&utm_medium=referral&utm_content=cta&utm_campaign=guide_to_esim_technology_definition_benefits_and_business_impact",
+   "title": "Airalo Partners: Partner with the world's leading eSIM provider | Airalo Partners",
+   "tasks": []
+  },
+  {
+   "provider": "Airalo Partners",
+   "url": "https://partners.airalo.com/sign-up?utm_source=blog&utm_medium=referral&utm_content=cta&utm_campaign=guide_to_esim_technology:_definition,_benefits,_and_business_impact",
+   "title": "Airalo Partners: Partner with the world's leading eSIM provider | Airalo Partners",
+   "tasks": []
+  },
+  {
+   "provider": "Airalo Partners",
+   "url": "https://www.airalo.com/help/about-airalo%2FNFHQSUXFCZOM%2Fwhat-devices-support-esim%2FD2N6OZSVVM9W/NFHQSUXFCZOM/about-airalo%2FNFHQSUXFCZOM%2Fwhat-devices-support-esim%2FD2N6OZSVVM9W/D2N6OZSVVM9W?srsltid=AfmBOopY0524ROlQNfLilEfZ88_kGTUqwsZ80W99e98bKsUohPW897wK",
+   "title": "November 2026: What devices support eSIM? - Airalo Help Center",
+   "tasks": []
+  },
+  {
+   "provider": "Holafly Business",
+   "url": "https://esim.holafly.com/faq/",
+   "title": "eSIM Frequently Asked Questions - Holafly",
+   "tasks": []
+  },
+  {
+   "provider": "Holafly Business",
+   "url": "https://esim.holafly.com/faq/tools-and-benefits/can-i-reuse-esim/",
+   "title": "Can I reuse my eSIM for multiple trips? - Holafly FAQs",
+   "tasks": [
+    {
+     "task": "provision",
+     "role": "IT admin",
+     "quote": "Any new package will automatically attach to your installed eSIM, so you just switch it on in your settings when you arrive or as needed.",
+     "how": "both"
+    },
+    {
+     "task": "bill",
+     "role": "finance",
+     "quote": "A monthly plan (whether billed monthly, quarterly, or annually) begins its billing cycle immediately upon purchase.",
+     "how": "both"
+    },
+    {
+     "task": "change",
+     "role": "IT admin",
+     "quote": "If you cancel your subscription, your plan will remain active until the end of your current billing period.",
+     "how": "both"
+    }
+   ]
+  },
+  {
+   "provider": "Holafly Business",
+   "url": "https://esim.holafly.com/faq/how-to-use-an-esim/how-to-transfer-esim/",
+   "title": "How does eSIM and trip transfer work in Holafly? - Holafly FAQs",
+   "tasks": [
+    {
+     "task": "provision",
+     "role": "IT admin",
+     "quote": "Because an installed eSIM is linked to your original phone, moving your remaining days and data to a replacement device requires a quick profile replacement […] [31 words]",
+     "how": "both"
+    }
+   ]
+  },
+  {
+   "provider": "Holafly Business",
+   "url": "https://esim.holafly.com/faq/how-to-use-an-esim/how-to-find-esim-iphone-android/",
+   "title": "How to find your eSIM on iPhone and Android? - Holafly FAQs",
+   "tasks": [
+    {
+     "task": "change",
+     "role": "IT admin",
+     "quote": "Can I top up a Holafly eSIM?",
+     "how": "both"
+    }
+   ]
+  },
+  {
+   "provider": "Holafly Business",
+   "url": "https://esim.holafly.com/faq/tools-and-benefits/stay-online-with-always-on/",
+   "title": "What is Always On and how does it work? - Holafly FAQs",
+   "tasks": []
+  },
+  {
+   "provider": "Holafly Business",
+   "url": "https://esim.holafly.com/faq/esim-setup-guide/when-should-i-set-up-my-esim/",
+   "title": "When to activate your eSIM: Does it start when installed? - Holafly FAQs",
+   "tasks": [
+    {
+     "task": "provision",
+     "role": "IT admin",
+     "quote": "When to activate your eSIM: Does it start when installed?",
+     "how": "people"
+    },
+    {
+     "task": "bill",
+     "role": "finance",
+     "quote": "Since it renews automatically, your data allowance resets each billing cycle, so you don’t need to worry about timing the installation around your trip.",
+     "how": "people"
+    }
+   ]
+  },
+  {
+   "provider": "Holafly Business",
+   "url": "https://esim.holafly.com/faq/about-esims/",
+   "title": "About eSIM FAQs | Holafly",
+   "tasks": []
+  },
+  {
+   "provider": "Holafly Business",
+   "url": "https://esim.holafly.com/faq/compatibility/",
+   "title": "eSIM Compatibility FAQs | Holafly",
+   "tasks": []
+  },
+  {
+   "provider": "Holafly Business",
+   "url": "https://esim.holafly.com/faq/connection-or-qr-issues/",
+   "title": "eSIM QR Code & Connection FAQs | Holafly",
+   "tasks": []
+  },
+  {
+   "provider": "Holafly Business",
+   "url": "https://esim.holafly.com/faq/esim-setup-guide/",
+   "title": "eSIM Setup Guide FAQs | Holafly",
+   "tasks": [
+    {
+     "task": "provision",
+     "role": "IT admin",
+     "quote": "How to install and activate an eSIM on a Vivo mobile?",
+     "how": "people"
+    }
+   ]
+  },
+  {
+   "provider": "Holafly Business",
+   "url": "https://esim.holafly.com/faq/tools-and-benefits/",
+   "title": "eSIM Benefits, Tools & Services FAQs | Holafly",
+   "tasks": []
+  },
+  {
+   "provider": "Holafly Business",
+   "url": "https://esim.holafly.com/faq/how-to-use-an-esim/",
+   "title": "How to Use an eSIM: FAQs | Holafly",
+   "tasks": []
+  },
+  {
+   "provider": "Ubigi Business",
+   "url": "https://cellulardata.ubigi.com/help-center/faq/",
+   "title": "Ubigi - Answers to Your Questions about Ubigi and eSIM",
+   "tasks": []
+  },
+  {
+   "provider": "Ubigi Business",
+   "url": "https://business.ubigi.com/resources/installation-guides/",
+   "title": "Ubigi Business eSIM & SIM Installation Guide | Quick Activation",
+   "tasks": []
+  },
+  {
+   "provider": "Ubigi Business",
+   "url": "https://cellulardata.ubigi.com/help-center/faq/ubigi-esim-service/",
+   "title": "Answers to Your Questions About Ubigi Services - Ubigi FAQ",
+   "tasks": [
+    {
+     "task": "provision",
+     "role": "IT admin",
+     "quote": "Installing an eSIM on iPhone 17, iPhone 17 Pro, iPhone17 Pro Max and iPhone Air",
+     "how": "both"
+    },
+    {
+     "task": "change",
+     "role": "IT admin",
+     "quote": "How to transfer my eSIM profile from an Android device to an iPhone?",
+     "how": "both"
+    }
+   ]
+  },
+  {
+   "provider": "Ubigi Business",
+   "url": "https://cellulardata.ubigi.com/help-center/faq/esim-data-plan/",
+   "title": "Prepaid / Pay As You Go eSIM Data Plans - Ubigi FAQ",
+   "tasks": [
+    {
+     "task": "provision",
+     "role": "IT admin",
+     "quote": "Can I still use my SIM Card after installing eSIM?",
+     "how": "both"
+    }
+   ]
+  },
+  {
+   "provider": "Ubigi Business",
+   "url": "https://business.ubigi.com/resources/faqs/",
+   "title": "Ubigi for Business - FAQs",
+   "tasks": [
+    {
+     "task": "provision",
+     "role": "IT admin",
+     "quote": "Is there a cost to activate an eSIM?",
+     "how": "both"
+    },
+    {
+     "task": "bill",
+     "role": "finance",
+     "quote": "How can I change price plans ?",
+     "how": "both"
+    }
+   ]
+  },
+  {
+   "provider": "Ubigi Business",
+   "url": "https://business.ubigi.com/resources/faqs/general/can-i-manage-my-services-directly-using-apis/",
+   "title": "Can I manage my services directly using APIs?",
+   "tasks": [
+    {
+     "task": "integrate",
+     "role": "IT admin",
+     "quote": "Can I manage my services directly using APIs?",
+     "how": "both"
+    }
+   ]
+  },
+  {
+   "provider": "Ubigi Business",
+   "url": "https://business.ubigi.com/resources/faqs/esim/what-steps-should-i-follow-to-activate-my-esim-when-traveling-abroad/",
+   "title": "What are the steps to prepare an employee to use their eSIM when traveling abroad?​",
+   "tasks": [
+    {
+     "task": "provision",
+     "role": "IT admin",
+     "quote": "First, the Fleet administrator must activate the SIM in our SIM Management Portal.",
+     "how": "both"
+    },
+    {
+     "task": "assign",
+     "role": "IT admin",
+     "quote": "What are the steps to prepare an employee to use their eSIM when traveling abroad?​",
+     "how": "both"
+    }
+   ]
+  },
+  {
+   "provider": "Ubigi Business",
+   "url": "https://business.ubigi.com/resources/faqs/esim/is-there-a-cost-to-activate-an-esim/",
+   "title": "Is there a cost to activate an eSIM?",
+   "tasks": [
+    {
+     "task": "provision",
+     "role": "IT admin",
+     "quote": "Is there a cost to activate an eSIM?",
+     "how": "both"
+    }
+   ]
+  },
+  {
+   "provider": "Ubigi Business",
+   "url": "https://business.ubigi.com/resources/faqs/esim/how-long-does-an-esim-or-physical-sim-last/",
+   "title": "How long does an eSIM or physical SIM last?",
+   "tasks": [
+    {
+     "task": "change",
+     "role": "IT admin",
+     "quote": "They can remain active and be used until the SIM or the contract is terminated.",
+     "how": "both"
+    }
+   ]
+  },
+  {
+   "provider": "Ubigi Business",
+   "url": "https://business.ubigi.com/resources/faqs/esim/what-is-the-delivery-time-for-sim-cards-and-esims/",
+   "title": "What is the delivery time for SIM cards and eSIMs?",
+   "tasks": []
+  },
+  {
+   "provider": "Ubigi Business",
+   "url": "https://business.ubigi.com/resources/faqs/esim/do-i-need-to-change-my-esim-for-each-new-destination/",
+   "title": "Do I need to change my eSIM for each new destination?",
+   "tasks": []
+  },
+  {
+   "provider": "Ubigi Business",
+   "url": "https://business.ubigi.com/resources/faqs/esim/am-i-automatically-switched-back-to-my-local-provider-after-my-trip-ends/",
+   "title": "Is the end-user automatically switched back to the local provider when they return to their home country?​",
+   "tasks": []
+  },
+  {
+   "provider": "Ubigi Business",
+   "url": "https://business.ubigi.com/resources/faqs/esim/",
+   "title": "FAQ - eSIM questions - Ubigi for Business",
+   "tasks": []
+  },
+  {
+   "provider": "Ubigi Business",
+   "url": "https://business.ubigi.com/resources/faqs/sim-management-portal/how-can-i-access-the-auriga-portal/",
+   "title": "How can I access the SIM management portal?​",
+   "tasks": []
+  },
+  {
+   "provider": "Ubigi Business",
+   "url": "https://business.ubigi.com/resources/faqs/sim-management-portal/how-can-i-activate-a-single-sim-card/",
+   "title": "How to activate SIMs or eSIM?​",
+   "tasks": [
+    {
+     "task": "provision",
+     "role": "IT admin",
+     "quote": "How can to activate SIMs or eSIM?",
+     "how": "both"
+    }
+   ]
+  },
+  {
+   "provider": "Ubigi Business",
+   "url": "https://business.ubigi.com/resources/faqs/sim-management-portal/how-can-i-see-an-overview-of-my-sim-cards-on-the-home-page/",
+   "title": "Can I easily view the SIM inventory?",
+   "tasks": [
+    {
+     "task": "monitor",
+     "role": "IT admin",
+     "quote": "Can I easily view the SIM inventory?",
+     "how": "both"
+    },
+    {
+     "task": "report",
+     "role": "finance",
+     "quote": "We also provide daily file reports containing all the SIM details.",
+     "how": "both"
+    }
+   ]
+  },
+  {
+   "provider": "Ubigi Business",
+   "url": "https://business.ubigi.com/resources/faqs/sim-management-portal/how-can-i-view-and-download-reports-in-auriga/",
+   "title": "Can I view and download reports in the SIM management portal?​",
+   "tasks": [
+    {
+     "task": "report",
+     "role": "finance",
+     "quote": "Can I view and download reports in the SIM management portal?​",
+     "how": "both"
+    }
+   ]
+  },
+  {
+   "provider": "Ubigi Business",
+   "url": "https://business.ubigi.com/resources/faqs/sim-management-portal/can-i-manage-data-plans-for-individual-sims-through-auriga/",
+   "title": "Can I manage data plans for individual SIMs through the SIM management portal?​",
+   "tasks": []
+  },
+  {
+   "provider": "Ubigi Business",
+   "url": "https://business.ubigi.com/resources/faqs/sim-management-portal/how-do-i-perform-a-bulk-activation-of-sim-cards/",
+   "title": "Can actions be performed in bulk in the portal?",
+   "tasks": []
+  },
+  {
+   "provider": "Ubigi Business",
+   "url": "https://business.ubigi.com/resources/faqs/sim-management-portal/",
+   "title": "FAQ - SIM Management Portal questions - Ubigi for Business",
+   "tasks": []
+  },
+  {
+   "provider": "Ubigi Business",
+   "url": "https://business.ubigi.com/resources/faqs/pricing/how-can-i-change-price-plans/",
+   "title": "How can I change price plans ?",
+   "tasks": [
+    {
+     "task": "bill",
+     "role": "finance",
+     "quote": "How can I change price plans ?",
+     "how": "both"
+    },
+    {
+     "task": "change",
+     "role": "IT admin",
+     "quote": "How can I change price plans ?",
+     "how": "both"
+    }
+   ]
+  },
+  {
+   "provider": "Ubigi Business",
+   "url": "https://business.ubigi.com/resources/faqs/pricing/how-does-billing-work-for-international-customers/",
+   "title": "How does billing work for international customers? ",
+   "tasks": [
+    {
+     "task": "bill",
+     "role": "finance",
+     "quote": "How can I change price plans ?",
+     "how": "both"
+    }
+   ]
+  },
+  {
+   "provider": "Ubigi Business",
+   "url": "https://business.ubigi.com/resources/faqs/pricing/is-it-possible-to-receive-a-detailed-invoice-for-our-accounting-records/",
+   "title": "Is it possible to receive a detailed invoice for our accounting records?",
+   "tasks": [
+    {
+     "task": "bill",
+     "role": "finance",
+     "quote": "Is it possible to receive a detailed invoice for our accounting records?",
+     "how": "both"
+    }
+   ]
+  },
+  {
+   "provider": "Vodafone Business",
+   "url": "https://www.vodafone.com/business/contact-us/vodafone-support",
+   "title": "Local Vodafone support",
+   "tasks": []
+  }
+ ]
+}

@@ -1,0 +1,185 @@
+{
+ "study": "federation",
+ "generated_at": "2026-12-11T12:00:00Z",
+ "sample": {
+  "share": 0.15,
+  "stratified_by": [
+   "repo"
+  ],
+  "seed": 20261212,
+  "units": 925,
+  "excludes": "the 50 pilot issues"
+ },
+ "runs": [
+  {
+   "coders": [
+    "claude-sonnet-5-5",
+    "magi-achiral panel"
+   ],
+   "units": 925,
+   "agreement": 0.835,
+   "kappa": 0.794,
+   "floor": 0.6,
+   "per_class": {
+    "C1": {
+     "kappa": 0.744,
+     "units": 67,
+     "reliable": true
+    },
+    "C10": {
+     "kappa": 0.792,
+     "units": 256,
+     "reliable": true
+    },
+    "C2": {
+     "kappa": 0.868,
+     "units": 13,
+     "reliable": true
+    },
+    "C3": {
+     "kappa": 0.819,
+     "units": 107,
+     "reliable": true
+    },
+    "C4": {
+     "kappa": null,
+     "units": 3,
+     "reason": "fewer than 5 units"
+    },
+    "C5": {
+     "kappa": 0.922,
+     "units": 14,
+     "reliable": true
+    },
+    "C6": {
+     "kappa": 0.327,
+     "units": 15,
+     "reliable": false
+    },
+    "C7": {
+     "kappa": 0.813,
+     "units": 196,
+     "reliable": true
+    },
+    "C8": {
+     "kappa": 0.846,
+     "units": 19,
+     "reliable": true
+    },
+    "C9": {
+     "kappa": 0.862,
+     "units": 21,
+     "reliable": true
+    },
+    "UNKNOWN": {
+     "kappa": 0.431,
+     "units": 58,
+     "reliable": false
+    },
+    "not-a-failure": {
+     "kappa": 0.854,
+     "units": 309,
+     "reliable": true
+    }
+   },
+   "confusion": {
+    "C1": {
+     "C1": 41,
+     "UNKNOWN": 1,
+     "not-a-failure": 4,
+     "C7": 1,
+     "C10": 6
+    },
+    "C10": {
+     "C10": 186,
+     "not-a-failure": 13,
+     "C7": 9,
+     "C3": 5,
+     "UNKNOWN": 4,
+     "C1": 5
+    },
+    "C2": {
+     "C2": 10,
+     "not-a-failure": 3
+    },
+    "C3": {
+     "C3": 77,
+     "UNKNOWN": 5,
+     "not-a-failure": 8,
+     "C6": 2,
+     "C10": 3,
+     "C7": 2,
+     "C8": 1
+    },
+    "C4": {
+     "UNKNOWN": 1
+    },
+    "C5": {
+     "C5": 12,
+     "C3": 1,
+     "UNKNOWN": 1
+    },
+    "C6": {
+     "C6": 3,
+     "C1": 3,
+     "C10": 1,
+     "C8": 1
+    },
+    "C7": {
+     "C10": 14,
+     "C7": 144,
+     "not-a-failure": 10,
+     "UNKNOWN": 5,
+     "C3": 1,
+     "C6": 3,
+     "C1": 3
+    },
+    "C8": {
+     "C8": 14,
+     "C10": 1
+    },
+    "C9": {
+     "C9": 16,
+     "UNKNOWN": 3,
+     "not-a-failure": 1,
+     "C10": 1
+    },
+    "UNKNOWN": {
+     "C7": 3,
+     "C10": 3,
+     "UNKNOWN": 17,
+     "C1": 3,
+     "not-a-failure": 2,
+     "C3": 1,
+     "C4": 1,
+     "C6": 2
+    },
+    "not-a-failure": {
+     "not-a-failure": 252,
+     "C8": 2,
+     "UNKNOWN": 6,
+     "C10": 5,
+     "C3": 1,
+     "C7": 1,
+     "C4": 1
+    }
+   },
+   "independent": false,
+   "panel_status": {
+    "pair": 843,
+    "unanimous": 0,
+    "majority": 38,
+    "contested": 29,
+    "needs-person": 15
+   },
+   "lean": {
+    "third_coder": "only where the first two split",
+    "audit_share": 0.2,
+    "pairs": 858,
+    "pairs_challenged": 160,
+    "pairs_challenged_with_objection": 15
+   },
+   "note": "Model against model: claude-sonnet-5-5 against a panel of claude-opus-5-5 in three readings (the third only where the first two split) with two adversaries (on every split label and a seeded 20% audit of agreed ones). One model family, so not independent corroboration. The owner's blind check was not done (BRO-263)."
+  }
+ ]
+}

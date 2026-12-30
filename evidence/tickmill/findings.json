@@ -1,0 +1,628 @@
+{
+ "study": "tickmill",
+ "generated_at": "2026-12-05T12:00:00Z",
+ "items": [
+  {
+   "id": "TM-1",
+   "title": {
+    "en": "The cost of one trade cannot be worked out from the public pages"
+   },
+   "site": "eu",
+   "page": "/conditions/spreads-swaps, /conditions/trading-costs-fees, /trading/accounts-overview",
+   "viewport": "both",
+   "template": "pricing",
+   "heuristics": [
+    "H1",
+    "H10"
+   ],
+   "checklist": [
+    "T3",
+    "T5"
+   ],
+   "severity": 3,
+   "effort": "S",
+   "evidence": [
+    {
+     "note": "EUR/USD, 1 lot, one night: Raw spread 1.0; commission 6; swap not stated; Classic: no typical spread published. The live table's spreads match the Raw account (typical 0.1 pip) but the table does not say so; a Classic visitor reads spreads that are not theirs. The spreads page says MT4/MT5 charts show raw spreads whatever the account type, so a Classic trader's chart understates the spread they pay. The costs page's worked example uses 1.2 pips on a mini lot, a figure not tied to any instrument in the table. The spreads page promises 'clear visibility into every trading cost before you place a trade', but swap rates carry no unit."
+    }
+   ],
+   "recommendation": {
+    "en": "Put a unit on every swap figure, name the account type on every spread table, and show one worked example per account with live figures: spread, commission and one night's swap, as a total."
+   },
+   "hypothesis": {
+    "en": "A trader who sees the total before opening an account trusts the figure and asks support less about costs."
+   },
+   "mechanisms": [],
+   "votes": {
+    "casper": 3,
+    "melchior": 3,
+    "balthasar": 3
+   },
+   "divergence": 0.0,
+   "eii": {
+    "value": 0.0,
+    "components": {
+     "d": 0.0,
+     "j": 0.0
+    },
+    "flags": []
+   },
+   "state": "active",
+   "adversary": [
+    {
+     "by": "asmodeus",
+     "claim": "Swaps move daily; a fixed unit or example may mislead more than it helps.",
+     "outcome": "unresolved"
+    },
+    {
+     "by": "samael",
+     "claim": "The live table fills client-side; it was read in Chrome, not in the headless capture.",
+     "outcome": "merged"
+    }
+   ],
+   "provenance": {
+    "origin": "observed",
+    "source": "tmp/out/research/tickmill/surfaces/ and data/research/tickmill/",
+    "captured_at": "2026-12-05T12:00:00Z",
+    "tool": "edzio capture/browser.py (styles.js, disclosure.js, consent.js, axe-core); votes in-session, one model (not independent)"
+   }
+  },
+  {
+   "id": "TM-2",
+   "title": {
+    "en": "The client-area sign-in carries no risk warning, the Seychelles entity's legal text, and blocks zoom"
+   },
+   "site": "client",
+   "page": "my.tickmill.com/pl/login",
+   "viewport": "both",
+   "template": "sign-in",
+   "heuristics": [
+    "H1",
+    "H4"
+   ],
+   "checklist": [
+    "T1",
+    "T7",
+    "T8",
+    "WCAG 1.4.4"
+   ],
+   "severity": 3,
+   "effort": "S",
+   "evidence": [
+    {
+     "note": "No CFD warning found at either width; the footer names Tickmill Ltd (FSA Seychelles) for a visitor from Poland; meta viewport user-scalable=no; the e-mail field is labelled only by its placeholder (axe label, critical)."
+    }
+   ],
+   "recommendation": {
+    "en": "Serve the client entry with the visitor's entity: its legal text and its risk warning, in the same bar as the public site. Allow zoom and give every field a visible label."
+   },
+   "hypothesis": {
+    "en": "The last page before the account shows the same warning and entity as the first."
+   },
+   "mechanisms": [],
+   "votes": {
+    "casper": 3,
+    "melchior": 2,
+    "balthasar": 3
+   },
+   "divergence": 0.5794,
+   "eii": {
+    "value": 0.2357,
+    "components": {
+     "d": 0.2357,
+     "j": 0.201
+    },
+    "flags": []
+   },
+   "state": "active",
+   "adversary": [
+    {
+     "by": "asmodeus",
+     "claim": "A sign-in page may sit outside the marketing rules that require the warning.",
+     "outcome": "unresolved"
+    },
+    {
+     "by": "samael",
+     "claim": "The client area may decide the entity after sign-in; only the signed-out page was seen.",
+     "outcome": "unresolved"
+    }
+   ],
+   "provenance": {
+    "origin": "observed",
+    "source": "tmp/out/research/tickmill/surfaces/ and data/research/tickmill/",
+    "captured_at": "2026-12-05T12:00:00Z",
+    "tool": "edzio capture/browser.py (styles.js, disclosure.js, consent.js, axe-core); votes in-session, one model (not independent)"
+   }
+  },
+  {
+   "id": "TM-3",
+   "title": {
+    "en": "First-time visitors are never shown a consent choice; the UK site sets analytics and advertising cookies before any"
+   },
+   "site": "group",
+   "page": "/eu, /eu/pl, /uk",
+   "viewport": "both",
+   "template": "global",
+   "heuristics": [
+    "H3"
+   ],
+   "checklist": [
+    "T9",
+    "GDPR Art. 7",
+    "ePrivacy Art. 5(3)"
+   ],
+   "severity": 3,
+   "effort": "S",
+   "evidence": [
+    {
+     "note": "6 of 6 fresh first visits: the CookieYes box is in the page but hidden. Records before any choice: /eu analytics and advertising 'no', functional and performance 'yes'; /uk all 'yes'. Set before any choice: _ga (/uk), _ga_1KQF7MN5TZ (/uk), _ga_Q003PPV42B (/uk), _ga_V5QSJ1FRBW (/uk), _ga_X3HLTDF6DK (/uk), _gcl_au (/uk)."
+    }
+   ],
+   "recommendation": {
+    "en": "Show the consent box to every first visit in the EU and UK, with reject as easy as accept, and set nothing beyond strictly necessary until the visitor chooses."
+   },
+   "hypothesis": {
+    "en": "Consent records hold up to a regulator's check, and the analytics that remain are ones visitors agreed to."
+   },
+   "mechanisms": [],
+   "votes": {
+    "casper": 3,
+    "melchior": 2,
+    "balthasar": 3
+   },
+   "divergence": 0.5794,
+   "eii": {
+    "value": 0.2357,
+    "components": {
+     "d": 0.2357,
+     "j": 0.201
+    },
+    "flags": []
+   },
+   "state": "active",
+   "adversary": [
+    {
+     "by": "samael",
+     "claim": "The banner may be geo-targeted on the visitor's IP; the captures came from Poland only.",
+     "outcome": "unresolved"
+    },
+    {
+     "by": "lilith",
+     "claim": "Tracker cookies were seen on one of two UK visits; timing decides what a probe sees.",
+     "outcome": "merged"
+    }
+   ],
+   "provenance": {
+    "origin": "observed",
+    "source": "tmp/out/research/tickmill/surfaces/ and data/research/tickmill/",
+    "captured_at": "2026-12-05T12:00:00Z",
+    "tool": "edzio capture/browser.py (styles.js, disclosure.js, consent.js, axe-core); votes in-session, one model (not independent)"
+   }
+  },
+  {
+   "id": "TM-4",
+   "title": {
+    "en": "The risk warning is pinned on every page, but set smaller than the body text"
+   },
+   "site": "group",
+   "page": "58 www page views",
+   "viewport": "both",
+   "template": "global",
+   "heuristics": [
+    "H1",
+    "H8"
+   ],
+   "checklist": [
+    "T1",
+    "T2",
+    "ESMA Decision (EU) 2018/796 Annex II A(1)",
+    "CySEC national measures (ESMA35-43-1982)",
+    "FCA COBS 22.5.8R, 22.5.9G"
+   ],
+   "severity": 2,
+   "effort": "S",
+   "evidence": [
+    {
+     "note": "Present and on the first screen on all 58 www views; contrast 15.5–16.4:1; smaller than the page's body text on 39 views, down to 0.67 of it on phones. Tickmill Europe 74%, Tickmill UK 68% (4 Dec 2026)."
+    },
+    {
+     "note": "The EU product-intervention rule, carried into CySEC's national measures, asks for the warning in a font size at least equal to the predominant font size of the page; the FCA asks for a prominent warning with its own border, statically fixed at the top of the screen, in a font size proportionate to the page's text. The bar meets the fixed and bordered parts; the size is the gap."
+    }
+   ],
+   "recommendation": {
+    "en": "Set the warning at body size at least, from one token, and keep the bar; the regulator's wording stays as it is."
+   },
+   "hypothesis": {
+    "en": "More visitors read the warning without the bar taking more room than it does today."
+   },
+   "mechanisms": [],
+   "votes": {
+    "casper": 2,
+    "melchior": 3,
+    "balthasar": 2
+   },
+   "divergence": 0.5794,
+   "eii": {
+    "value": 0.2357,
+    "components": {
+     "d": 0.2357,
+     "j": 0.201
+    },
+    "flags": []
+   },
+   "state": "active",
+   "adversary": [
+    {
+     "by": "asmodeus",
+     "claim": "A larger bar pushes the offer below the first screen on phones.",
+     "outcome": "unresolved"
+    }
+   ],
+   "provenance": {
+    "origin": "observed",
+    "source": "tmp/out/research/tickmill/surfaces/ and data/research/tickmill/",
+    "captured_at": "2026-12-05T12:00:00Z",
+    "tool": "edzio capture/browser.py (styles.js, disclosure.js, consent.js, axe-core); votes in-session, one model (not independent)"
+   }
+  },
+  {
+   "id": "TM-5",
+   "title": {
+    "en": "One unlabelled control in the shared header fails on every page, and no accessibility statement is linked"
+   },
+   "site": "group",
+   "page": "every www page",
+   "viewport": "both",
+   "template": "header",
+   "heuristics": [
+    "H4"
+   ],
+   "checklist": [
+    "T8",
+    "EAA Art. 3(28)(b)",
+    "WCAG 1.3.1, 4.1.2"
+   ],
+   "severity": 2,
+   "effort": "S",
+   "evidence": [
+    {
+     "note": "axe 'label' (critical) on the #mobile-drawer checkbox: 29 nodes across both entities and every language; calculator selects without a name; 241 critical nodes in all. The EAA counts MiFID II order execution as a consumer banking service, so Tickmill Europe's site and app are in scope."
+    }
+   ],
+   "recommendation": {
+    "en": "Fix the header once and add axe to the shared components' tests; publish an accessibility statement for the EU entity."
+   },
+   "hypothesis": {
+    "en": "One fix removes the most frequent critical failure from every page at once."
+   },
+   "mechanisms": [],
+   "votes": {
+    "casper": 3,
+    "melchior": 2,
+    "balthasar": 2
+   },
+   "divergence": 0.5794,
+   "eii": {
+    "value": 0.2357,
+    "components": {
+     "d": 0.2357,
+     "j": 0.201
+    },
+    "flags": []
+   },
+   "state": "active",
+   "adversary": [
+    {
+     "by": "lilith",
+     "claim": "The checkbox is visually hidden; screen readers may skip it in practice.",
+     "outcome": "unresolved"
+    }
+   ],
+   "provenance": {
+    "origin": "observed",
+    "source": "tmp/out/research/tickmill/surfaces/ and data/research/tickmill/",
+    "captured_at": "2026-12-05T12:00:00Z",
+    "tool": "edzio capture/browser.py (styles.js, disclosure.js, consent.js, axe-core); votes in-session, one model (not independent)"
+   }
+  },
+  {
+   "id": "TM-6",
+   "title": {
+    "en": "One system across entities and languages, two builds within it, and a separate client area"
+   },
+   "site": "group",
+   "page": "www and my.tickmill.com",
+   "viewport": "both",
+   "template": "global",
+   "heuristics": [
+    "H4"
+   ],
+   "checklist": [
+    "T6",
+    "T7"
+   ],
+   "severity": 2,
+   "effort": "L",
+   "evidence": [
+    {
+     "note": "main build on 42 captures, second build on 16 (costs, calculators, calendar, vulnerable clients, UK futures); /uk shares 85% of the /eu palette; the client area 12%."
+    }
+   ],
+   "recommendation": {
+    "en": "Treat the shared /eu and /uk system as the asset it is: retire the second build into it, and give the client area the same tokens for colour, type and the risk bar."
+   },
+   "hypothesis": {
+    "en": "A trader moving from the site to the client area meets one product, and a fix lands once."
+   },
+   "mechanisms": [],
+   "votes": {
+    "casper": 2,
+    "melchior": 2,
+    "balthasar": 2
+   },
+   "divergence": 0.0,
+   "eii": {
+    "value": 0.0,
+    "components": {
+     "d": 0.0,
+     "j": 0.0
+    },
+    "flags": []
+   },
+   "state": "active",
+   "adversary": [
+    {
+     "by": "asmodeus",
+     "claim": "The second build may be the migration target, not the leftover.",
+     "outcome": "unresolved"
+    }
+   ],
+   "provenance": {
+    "origin": "observed",
+    "source": "tmp/out/research/tickmill/surfaces/ and data/research/tickmill/",
+    "captured_at": "2026-12-05T12:00:00Z",
+    "tool": "edzio capture/browser.py (styles.js, disclosure.js, consent.js, axe-core); votes in-session, one model (not independent)"
+   }
+  },
+  {
+   "id": "TM-7",
+   "title": {
+    "en": "The typical EUR/USD spread is five steps from the home page"
+   },
+   "site": "eu",
+   "page": "/conditions/spreads-swaps",
+   "viewport": "desktop",
+   "template": "pricing",
+   "heuristics": [
+    "H7"
+   ],
+   "checklist": [
+    "T4"
+   ],
+   "severity": 2,
+   "effort": "S",
+   "evidence": [
+    {
+     "note": "load www.tickmill.com/eu; open the main menu; choose Spreads and swaps; scroll to the Forex table; page EURUSD is not on the first page of an alphabetical list of ten rows; page on or type into Search"
+    }
+   ],
+   "recommendation": {
+    "en": "Open the table on the most traded pairs, with the search labelled, and show the typical spread of the main pairs next to the account cards."
+   },
+   "hypothesis": {
+    "en": "Visitors comparing brokers find the figure they came for before they leave."
+   },
+   "mechanisms": [],
+   "votes": {
+    "casper": 2,
+    "melchior": 1,
+    "balthasar": 2
+   },
+   "divergence": 0.5794,
+   "eii": {
+    "value": 0.2357,
+    "components": {
+     "d": 0.2357,
+     "j": 0.201
+    },
+    "flags": []
+   },
+   "state": "active",
+   "adversary": [
+    {
+     "by": "asmodeus",
+     "claim": "An alphabetical list is predictable for traders who know the symbol.",
+     "outcome": "unresolved"
+    }
+   ],
+   "provenance": {
+    "origin": "observed",
+    "source": "tmp/out/research/tickmill/surfaces/ and data/research/tickmill/",
+    "captured_at": "2026-12-05T12:00:00Z",
+    "tool": "edzio capture/browser.py (styles.js, disclosure.js, consent.js, axe-core); votes in-session, one model (not independent)"
+   }
+  },
+  {
+   "id": "TM-8",
+   "title": {
+    "en": "The UK page for vulnerable clients hides its help in collapsed sections above a free-text form"
+   },
+   "site": "uk",
+   "page": "/uk/about/vulnerable-clients",
+   "viewport": "both",
+   "template": "support",
+   "heuristics": [
+    "H6",
+    "H10"
+   ],
+   "checklist": [
+    "FCA FG21/1"
+   ],
+   "severity": 2,
+   "effort": "S",
+   "evidence": [
+    {
+     "note": "Three accordions (Vulnerable Clients, Vulnerability Characteristics, Take action) closed on load; the form invites details of health and circumstances in free text; outside help is listed as links. The page exists only on /uk."
+    }
+   ],
+   "recommendation": {
+    "en": "Open the first section, offer a phone or callback route beside the form, and say what happens to the details given."
+   },
+   "hypothesis": {
+    "en": "A client in difficulty reaches a person without describing their health in a web form first."
+   },
+   "mechanisms": [],
+   "votes": {
+    "casper": 2,
+    "melchior": 2,
+    "balthasar": 1
+   },
+   "divergence": 0.5794,
+   "eii": {
+    "value": 0.2357,
+    "components": {
+     "d": 0.2357,
+     "j": 0.201
+    },
+    "flags": []
+   },
+   "state": "nominal",
+   "adversary": [
+    {
+     "by": "lilith",
+     "claim": "The page exists at all, which many brokers lack; this is a refinement.",
+     "outcome": "merged"
+    }
+   ],
+   "provenance": {
+    "origin": "observed",
+    "source": "tmp/out/research/tickmill/surfaces/ and data/research/tickmill/",
+    "captured_at": "2026-12-05T12:00:00Z",
+    "tool": "edzio capture/browser.py (styles.js, disclosure.js, consent.js, axe-core); votes in-session, one model (not independent)"
+   }
+  },
+  {
+   "id": "TM-9",
+   "title": {
+    "en": "The Polish risk sentence is worded two ways on one page"
+   },
+   "site": "eu-pl",
+   "page": "/eu/pl",
+   "viewport": "both",
+   "template": "global",
+   "heuristics": [
+    "H4"
+   ],
+   "checklist": [
+    "content"
+   ],
+   "severity": 1,
+   "effort": "S",
+   "evidence": [
+    {
+     "note": "Top bar: 'kont inwestorów detalicznych'; footer: 'rachunków inwestorów detalicznych'."
+    }
+   ],
+   "recommendation": {
+    "en": "Keep each regulated sentence in one translated string that the bar and the footer both use."
+   },
+   "hypothesis": {
+    "en": "Regulated wording stays identical wherever it appears."
+   },
+   "mechanisms": [],
+   "votes": {
+    "casper": 1,
+    "melchior": 2,
+    "balthasar": 1
+   },
+   "divergence": 0.5794,
+   "eii": {
+    "value": 0.2357,
+    "components": {
+     "d": 0.2357,
+     "j": 0.201
+    },
+    "flags": []
+   },
+   "state": "active",
+   "adversary": [],
+   "provenance": {
+    "origin": "observed",
+    "source": "tmp/out/research/tickmill/surfaces/ and data/research/tickmill/",
+    "captured_at": "2026-12-05T12:00:00Z",
+    "tool": "edzio capture/browser.py (styles.js, disclosure.js, consent.js, axe-core); votes in-session, one model (not independent)"
+   }
+  },
+  {
+   "id": "TM-10",
+   "title": {
+    "en": "The EU home page shows protections and licences that belong to the group's other entities"
+   },
+   "site": "eu",
+   "page": "/eu, /eu/pl",
+   "viewport": "both",
+   "template": "home",
+   "heuristics": [
+    "H2",
+    "H4"
+   ],
+   "checklist": [
+    "T6",
+    "MiFID II Art. 24(3) fair, clear and not misleading"
+   ],
+   "severity": 3,
+   "effort": "S",
+   "evidence": [
+    {
+     "note": "C7: '£85,000 FSCS protection' (UK entity only; shown on the CySEC entity's home page); against: Tickmill Europe's own safety-of-funds page: member of the Investor Compensation Fund (ICF) of Cyprus."
+    },
+    {
+     "note": "C8: '$1M Lloyd's insurance' (group strip); against: Tickmill Europe's safety-of-funds page: insurance with Lloyd's from €20,000 to €1,000,000."
+    },
+    {
+     "note": "C9: 'FCA Regulated, CySEC Regulated, FSC Regulated' (group strip on the CySEC entity's page); against: Tickmill Europe Ltd is authorised by CySEC only."
+    }
+   ],
+   "recommendation": {
+    "en": "Feed the trust strip from the entity that serves the page: Tickmill Europe's own compensation scheme, insurance cover and licence; list the group's other licences as the group's, in their own place."
+   },
+   "hypothesis": {
+    "en": "A visitor from the EU reads the protections that apply to the account they would open."
+   },
+   "mechanisms": [],
+   "votes": {
+    "casper": 3,
+    "melchior": 3,
+    "balthasar": 2
+   },
+   "divergence": 0.5794,
+   "eii": {
+    "value": 0.2357,
+    "components": {
+     "d": 0.2357,
+     "j": 0.201
+    },
+    "flags": []
+   },
+   "state": "active",
+   "adversary": [
+    {
+     "by": "asmodeus",
+     "claim": "The strip may be meant as group facts; group marketing often lists every licence.",
+     "outcome": "unresolved"
+    },
+    {
+     "by": "samael",
+     "claim": "The strip may be a shared component that has not been scoped yet; the fix is one data source per entity.",
+     "outcome": "merged"
+    }
+   ],
+   "provenance": {
+    "origin": "observed",
+    "source": "tmp/out/research/tickmill/surfaces/ and data/research/tickmill/",
+    "captured_at": "2026-12-05T12:00:00Z",
+    "tool": "edzio capture/browser.py (styles.js, disclosure.js, consent.js, axe-core); votes in-session, one model (not independent)"
+   }
+  }
+ ]
+}

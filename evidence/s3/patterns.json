@@ -1,0 +1,87 @@
+{
+ "study": "s3",
+ "generated_at": "2026-12-02",
+ "note": "The owner's patterns from his projects, as seen on public store screens (BRO-210).",
+ "items": [
+  {
+   "id": "device-states",
+   "name": {
+    "en": "Deterministic device states: pairing, connected, lost and failed each have their own screen"
+   },
+   "presence": {
+    "nightbalance": "partial",
+    "medisafe": "unknown",
+    "mysugr": "partial",
+    "huma-care": "unknown"
+   },
+   "exemplar": "ZenMate (VPN connection states)",
+   "note": {
+    "en": "NightBalance shows pairing with a spinner but no lost or failed state; mySugr shows meters, not their states"
+   }
+  },
+  {
+   "id": "repeat-action",
+   "name": {
+    "en": "Repeat-action shortcuts for the daily task"
+   },
+   "presence": {
+    "nightbalance": "unknown",
+    "medisafe": "present",
+    "mysugr": "partial",
+    "huma-care": "present"
+   },
+   "exemplar": "Delivery Hero (reorder)",
+   "note": {
+    "en": "Medisafe: Take, Skip, Reschedule on one card; Huma Care: 'Log all as taken'; mySugr: tags and saved searches"
+   }
+  },
+  {
+   "id": "low-end-devices",
+   "name": {
+    "en": "Low-end phones and weak networks: small install, old OS versions, offline use"
+   },
+   "presence": {
+    "nightbalance": "unknown",
+    "medisafe": "unknown",
+    "mysugr": "unknown",
+    "huma-care": "unknown"
+   },
+   "exemplar": "Zalora and Lazada (South-East Asia)",
+   "note": {
+    "en": "Offline use cannot be seen on public screens; install size and minimum OS are in apps.json"
+   }
+  },
+  {
+   "id": "fewer-choices",
+   "name": {
+    "en": "Fewer choices and good defaults on the first screen"
+   },
+   "presence": {
+    "nightbalance": "present",
+    "medisafe": "partial",
+    "mysugr": "partial",
+    "huma-care": "present"
+   },
+   "exemplar": "Amerano",
+   "note": {
+    "en": "NightBalance: three numbers and three tabs; Huma Care: '3 items to do'; Medisafe and mySugr show dense day views"
+   }
+  },
+  {
+   "id": "visible-sponsorship",
+   "name": {
+    "en": "Branded content inside the app with the sponsor visible, so trust is kept"
+   },
+   "presence": {
+    "nightbalance": "absent",
+    "medisafe": "unknown",
+    "mysugr": "unknown",
+    "huma-care": "unknown"
+   },
+   "exemplar": "Ścigacz.pl (ads in a content site)",
+   "note": {
+    "en": "No sponsored content is labelled on any public screen; Medisafe's medication cards ('Learn how to take this medication') are where a hands-on check should look. NightBalance shows no content at all"
+   }
+  }
+ ]
+}

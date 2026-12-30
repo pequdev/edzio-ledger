@@ -1,0 +1,397 @@
+{
+ "study": "tickmill",
+ "generated_at": "2026-12-05T12:00:00Z",
+ "note": "Checked 2026-12-05 through Crossref, EUR-Lex, ESMA, the FCA Handbook, FCA publications, the EDPB, W3C and NN/g pages named in checked_via.",
+ "grades": {
+  "A": "meta-analysis, or a large randomised field experiment",
+  "B": "preregistered or replicated experiments, or a large observational study with a strong design",
+  "C": "a single experiment, a correlational or development study, or a review without new data",
+  "WP": "working paper, not yet peer-reviewed",
+  "N": "normative: a standard, law or regulator's guidance; states a requirement, not evidence of effect",
+  "P": "practice: an expert method, book or industry survey without a published method",
+  "M": "the owner's own method (ACHERON); never cited as evidence"
+ },
+ "statuses": {
+  "record": "the bibliographic record and abstract (or the official page) were read and match",
+  "catalogue": "a paywalled standard checked at its catalogue page (scope, edition), not the full text",
+  "secondary": "part of the entry rests on a secondary source; the caveat says which part",
+  "to-verify": "not yet checked; cannot be cited in the report"
+ },
+ "items": [
+  {
+   "id": "esma-2018-796",
+   "practice": "Show the firm's own retail-loss percentage in a prominent warning, at least the predominant font size, updated quarterly over the last 12 months",
+   "source": {
+    "authors": "European Securities and Markets Authority",
+    "year": 2018,
+    "title": "Decision (EU) 2018/796 to temporarily restrict contracts for differences in the Union in accordance with Article 40 of Regulation (EU) No 600/2014",
+    "venue": "Official Journal of the European Union L 136",
+    "url": "https://eur-lex.europa.eu/eli/dec/2018/796/oj/eng"
+   },
+   "kind": "normative",
+   "grade": "N",
+   "grade_reason": "The EU measure that set the CFD risk warning; temporary, then carried into national measures.",
+   "finding": "Annex II, Section A(1): the warning in a layout ensuring its prominence, in a font size at least equal to the predominant font size, in the language of the communication. Recital (130): the percentage of retail accounts that lost money over the last 12 months, updated quarterly. National analyses found 74–89% of retail accounts typically lose money.",
+   "rubrics": [
+    "trading-decalogue"
+   ],
+   "status": "record",
+   "checked_at": "2026-12-05",
+   "checked_via": [
+    "https://eur-lex.europa.eu/eli/dec/2018/796/oj/eng",
+    "https://www.esma.europa.eu/press-news/esma-news/esma-agrees-prohibit-binary-options-and-restrict-cfds-protect-retail-investors"
+   ]
+  },
+  {
+   "id": "esma-opinion-cysec-cfd",
+   "practice": "Cyprus's national CFD measures carry the ESMA warning and are considered equivalent",
+   "source": {
+    "authors": "European Securities and Markets Authority",
+    "year": 2019,
+    "title": "Opinion under Article 43(2) MiFIR on the product intervention measures relating to CFDs by CySEC (ESMA35-43-1982)",
+    "venue": "ESMA",
+    "url": "https://www.esma.europa.eu/sites/default/files/library/esma-35-43-1982-_esma_opinion_under_article_432_mifir_cy_cfd.pdf"
+   },
+   "kind": "normative",
+   "grade": "N",
+   "grade_reason": "Regulator's opinion on the national measure that binds Tickmill Europe Ltd.",
+   "finding": "CySEC notified national product intervention measures on CFDs in 2019; ESMA's opinion finds the standardised risk warning equivalent to its own measures.",
+   "status": "record",
+   "checked_at": "2026-12-05",
+   "checked_via": [
+    "https://www.esma.europa.eu/sites/default/files/library/esma-35-43-1982-_esma_opinion_under_article_432_mifir_cy_cfd.pdf"
+   ],
+   "caveats": [
+    "The CySEC directive text itself was not read; the equivalence rests on ESMA's opinion."
+   ]
+  },
+  {
+   "id": "fca-cobs-22-5",
+   "practice": "In the UK: a prominent warning in its own border, statically fixed at the top of the screen while scrolling, on every linked page; font size proportionate, on a neutral background",
+   "source": {
+    "authors": "Financial Conduct Authority",
+    "year": 2019,
+    "title": "COBS 22.5 Restrictions on the retail marketing, distribution and sale of contracts for differences and similar speculative investments",
+    "venue": "FCA Handbook",
+    "url": "https://handbook.fca.org.uk/handbook/cobs22/cobs22s5"
+   },
+   "kind": "normative",
+   "grade": "N",
+   "grade_reason": "Binding rules (R) and guidance (G) for Tickmill UK Ltd.",
+   "finding": "COBS 22.5.8R: prominent; within its own border with bold and unbold text; on a website or app statically fixed and visible at the top of the screen even when scrolling; on each linked webpage. COBS 22.5.9G: font size proportionate to the material, on a neutral background.",
+   "rubrics": [
+    "trading-decalogue"
+   ],
+   "status": "record",
+   "checked_at": "2026-12-05",
+   "checked_via": [
+    "https://handbook.fca.org.uk/handbook/cobs22/cobs22s5"
+   ]
+  },
+  {
+   "id": "fca-ps19-18",
+   "practice": "UK retail CFD restrictions: leverage limits, margin close-out, negative balance protection, no incentives, standardised warnings",
+   "source": {
+    "authors": "Financial Conduct Authority",
+    "year": 2019,
+    "title": "PS19/18 Restricting contract for difference products sold to retail clients and a discussion of other retail derivative products",
+    "venue": "FCA Policy Statement",
+    "url": "https://www.fca.org.uk/publication/policy/ps19-18.pdf"
+   },
+   "kind": "normative",
+   "grade": "N",
+   "grade_reason": "The policy statement behind COBS 22.5.",
+   "finding": "Makes the ESMA-style restrictions permanent in the UK.",
+   "status": "record",
+   "checked_at": "2026-12-05",
+   "checked_via": [
+    "https://www.fca.org.uk/publication/policy/ps19-18.pdf"
+   ],
+   "caveats": [
+    "Retrieved; read only for its scope."
+   ]
+  },
+  {
+   "id": "fca-ps22-9",
+   "practice": "Consumer Duty: firms must support consumer understanding and avoid foreseeable harm",
+   "source": {
+    "authors": "Financial Conduct Authority",
+    "year": 2022,
+    "title": "PS22/9 A new Consumer Duty",
+    "venue": "FCA Policy Statement",
+    "url": "https://www.fca.org.uk/publication/policy/ps22-9.pdf"
+   },
+   "kind": "normative",
+   "grade": "N",
+   "grade_reason": "Binding for Tickmill UK Ltd since 31 July 2023.",
+   "finding": "Sets the consumer-understanding outcome and the duty to avoid foreseeable harm, which cost presentation and support routes are judged against.",
+   "status": "record",
+   "checked_at": "2026-12-05",
+   "checked_via": [
+    "https://www.fca.org.uk/publication/policy/ps22-9.pdf"
+   ],
+   "caveats": [
+    "Retrieved; the outcome names are cited, not specific paragraphs."
+   ]
+  },
+  {
+   "id": "fca-fg21-1",
+   "practice": "Treat customers in vulnerable circumstances fairly: understand their needs, design products, services and communications for them",
+   "source": {
+    "authors": "Financial Conduct Authority",
+    "year": 2021,
+    "title": "FG21/1 Guidance for firms on the fair treatment of vulnerable customers",
+    "venue": "FCA Finalised Guidance",
+    "url": "https://www.fca.org.uk/publication/finalised-guidance/fg21-1.pdf"
+   },
+   "kind": "normative",
+   "grade": "N",
+   "grade_reason": "Regulator's guidance for UK firms.",
+   "finding": "Names four drivers of vulnerability (health, life events, resilience, capability); Tickmill UK's page uses the same four.",
+   "status": "record",
+   "checked_at": "2026-12-05",
+   "checked_via": [
+    "https://www.fca.org.uk/publication/finalised-guidance/fg21-1.pdf"
+   ]
+  },
+  {
+   "id": "eaa-2019-882",
+   "practice": "Consumer banking services, MiFID order execution included, must make their websites and apps accessible",
+   "source": {
+    "authors": "European Parliament and Council",
+    "year": 2019,
+    "title": "Directive (EU) 2019/882 on the accessibility requirements for products and services",
+    "venue": "Official Journal of the European Union L 151",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L0882"
+   },
+   "kind": "normative",
+   "grade": "N",
+   "grade_reason": "Applies since 28 June 2025.",
+   "finding": "Art. 3(28)(b) counts services in points 1, 2, 4 and 5 of Section A of Annex I to MiFID II as consumer banking services; Art. 2(2)(d) brings them into scope.",
+   "rubrics": [
+    "trading-decalogue"
+   ],
+   "status": "record",
+   "checked_at": "2026-12-05",
+   "checked_via": [
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L0882"
+   ]
+  },
+  {
+   "id": "wcag-22",
+   "practice": "WCAG 2.2 AA: contrast, names and labels, zoom",
+   "source": {
+    "authors": "W3C",
+    "year": 2023,
+    "title": "Web Content Accessibility Guidelines (WCAG) 2.2",
+    "venue": "W3C Recommendation",
+    "url": "https://www.w3.org/TR/WCAG22/"
+   },
+   "kind": "normative",
+   "grade": "N",
+   "grade_reason": "The standard the EAA's harmonised standard (EN 301 549) points to.",
+   "finding": "1.4.3 contrast, 1.4.4 resize text, 1.3.1 and 4.1.2 names and roles.",
+   "status": "record",
+   "checked_at": "2026-12-05",
+   "checked_via": [
+    "https://www.w3.org/TR/WCAG22/"
+   ]
+  },
+  {
+   "id": "edpb-05-2020",
+   "practice": "Consent must be freely given, specific, informed and unambiguous, by a clear affirmative act; silence or pre-ticked boxes are not consent",
+   "source": {
+    "authors": "European Data Protection Board",
+    "year": 2020,
+    "title": "Guidelines 05/2020 on consent under Regulation 2016/679",
+    "venue": "EDPB",
+    "url": "https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-052020-consent-under-regulation-2016679_en"
+   },
+   "kind": "normative",
+   "grade": "N",
+   "grade_reason": "The EU data protection authorities' guidance.",
+   "finding": "Consent needs a clear affirmative act; inactivity cannot count as consent.",
+   "rubrics": [
+    "trading-decalogue"
+   ],
+   "status": "record",
+   "checked_at": "2026-12-05",
+   "checked_via": [
+    "https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-052020-consent-under-regulation-2016679_en"
+   ]
+  },
+  {
+   "id": "heimer-simsek-2019",
+   "practice": "Leverage limits on retail forex reduce trading volume and losses",
+   "source": {
+    "authors": "Heimer R, Simsek A",
+    "year": 2019,
+    "title": "Should retail investors' leverage be limited?",
+    "venue": "Journal of Financial Economics 132(3), 1–21",
+    "doi": "10.1016/j.jfineco.2018.10.017",
+    "url": "https://doi.org/10.1016/j.jfineco.2018.10.017"
+   },
+   "kind": "empirical",
+   "grade": "A",
+   "grade_reason": "A natural experiment (the 2010 US leverage cap on retail forex) with a comparison group, in a top finance journal.",
+   "finding": "The US cap on retail forex leverage reduced trading volume and improved investors' returns, with brokers' revenue falling.",
+   "status": "record",
+   "checked_at": "2026-12-05",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1016/j.jfineco.2018.10.017"
+   ],
+   "caveats": [
+    "Abstract and metadata read; the effect sizes are not quoted."
+   ]
+  },
+  {
+   "id": "barber-odean-2000",
+   "practice": "Individual investors who trade most earn least",
+   "source": {
+    "authors": "Barber BM, Odean T",
+    "year": 2000,
+    "title": "Trading is hazardous to your wealth: The common stock investment performance of individual investors",
+    "venue": "The Journal of Finance 55(2), 773–806",
+    "doi": "10.1111/0022-1082.00226",
+    "url": "https://doi.org/10.1111/0022-1082.00226"
+   },
+   "kind": "empirical",
+   "grade": "A",
+   "grade_reason": "Large brokerage panel, replicated widely.",
+   "finding": "Households that traded most underperformed the market and those that traded least; overconfidence explains the turnover.",
+   "status": "record",
+   "checked_at": "2026-12-05",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1111/0022-1082.00226"
+   ]
+  },
+  {
+   "id": "odean-1998",
+   "practice": "Investors hold losers and sell winners (the disposition effect)",
+   "source": {
+    "authors": "Odean T",
+    "year": 1998,
+    "title": "Are investors reluctant to realize their losses?",
+    "venue": "The Journal of Finance 53(5), 1775–1798",
+    "doi": "10.1111/0022-1082.00072",
+    "url": "https://doi.org/10.1111/0022-1082.00072"
+   },
+   "kind": "empirical",
+   "grade": "A",
+   "grade_reason": "Large account-level dataset; one of the field's most replicated results.",
+   "finding": "Individual investors realise gains more readily than losses.",
+   "status": "record",
+   "checked_at": "2026-12-05",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1111/0022-1082.00072"
+   ]
+  },
+  {
+   "id": "barber-et-al-2022",
+   "practice": "App design that draws attention concentrates retail buying, and the herding loses money",
+   "source": {
+    "authors": "Barber BM, Huang X, Odean T, Schwarz C",
+    "year": 2022,
+    "title": "Attention-induced trading and returns: Evidence from Robinhood users",
+    "venue": "The Journal of Finance 77(6), 3141–3190",
+    "doi": "10.1111/jofi.13183",
+    "url": "https://doi.org/10.1111/jofi.13183"
+   },
+   "kind": "empirical",
+   "grade": "A",
+   "grade_reason": "Large dataset of app users, top journal.",
+   "finding": "Robinhood users herded into attention-grabbing stocks more than other investors, and those herding episodes were followed by negative returns.",
+   "status": "record",
+   "checked_at": "2026-12-05",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1111/jofi.13183"
+   ]
+  },
+  {
+   "id": "chapkovski-et-al-2026",
+   "practice": "Gamified trading features raise trading activity, notably in riskier assets",
+   "source": {
+    "authors": "Chapkovski P, Khapko M, Zoican M",
+    "year": 2026,
+    "title": "Trading gamification and investor behavior",
+    "venue": "Management Science 72(1), 32–56",
+    "doi": "10.1287/mnsc.2022.02650",
+    "url": "https://doi.org/10.1287/mnsc.2022.02650"
+   },
+   "kind": "empirical",
+   "grade": "A",
+   "grade_reason": "Randomised online experiment, peer-reviewed in a top management journal.",
+   "finding": "Game-like features (rewards, notifications, rankings) increased trading activity in the experiment.",
+   "status": "record",
+   "checked_at": "2026-12-05",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1287/mnsc.2022.02650"
+   ],
+   "caveats": [
+    "Abstract and metadata read; the 2021 working paper is the same study."
+   ]
+  },
+  {
+   "id": "gigerenzer-hoffrage-1995",
+   "practice": "Natural frequencies ('74 of every 100 accounts') are understood better than percentages and probabilities",
+   "source": {
+    "authors": "Gigerenzer G, Hoffrage U",
+    "year": 1995,
+    "title": "How to improve Bayesian reasoning without instruction: Frequency formats",
+    "venue": "Psychological Review 102(4), 684–704",
+    "doi": "10.1037/0033-295x.102.4.684",
+    "url": "https://doi.org/10.1037/0033-295x.102.4.684"
+   },
+   "kind": "empirical",
+   "grade": "A",
+   "grade_reason": "Experiments, widely replicated.",
+   "finding": "People reason correctly far more often when information is given as natural frequencies.",
+   "status": "record",
+   "checked_at": "2026-12-05",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1037/0033-295x.102.4.684"
+   ]
+  },
+  {
+   "id": "lipkus-2007",
+   "practice": "Pair numbers with visuals and plain words when communicating risk; verbal labels alone are read inconsistently",
+   "source": {
+    "authors": "Lipkus IM",
+    "year": 2007,
+    "title": "Numeric, verbal, and visual formats of conveying health risks: suggested best practices and future recommendations",
+    "venue": "Medical Decision Making 27(5), 696–713",
+    "doi": "10.1177/0272989x07307271",
+    "url": "https://doi.org/10.1177/0272989x07307271"
+   },
+   "kind": "review",
+   "grade": "B",
+   "grade_reason": "A systematic review from health risk communication; transfer to finance is an inference.",
+   "finding": "Numeric formats with consistent denominators and simple graphics improve understanding; verbal probability terms are interpreted variably.",
+   "status": "record",
+   "checked_at": "2026-12-05",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1177/0272989x07307271"
+   ]
+  },
+  {
+   "id": "nielsen-heuristics",
+   "practice": "Ten usability heuristics and a 0–4 severity scale",
+   "source": {
+    "authors": "Nielsen J",
+    "year": 1994,
+    "title": "10 Usability Heuristics for User Interface Design",
+    "venue": "Nielsen Norman Group",
+    "url": "https://www.nngroup.com/articles/ten-usability-heuristics/"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "Practice standard, not evidence.",
+   "finding": "The heuristics (H1–H10) the findings are tagged with.",
+   "status": "record",
+   "checked_at": "2026-12-05",
+   "checked_via": [
+    "https://www.nngroup.com/articles/ten-usability-heuristics/"
+   ]
+  }
+ ]
+}

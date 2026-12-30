@@ -1,0 +1,1876 @@
+{
+ "study": "federation",
+ "generated_at": "2026-12-12",
+ "items": [
+  {
+   "id": "corpus-items",
+   "subject": "corpus",
+   "predicate": "items",
+   "value": 6212,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/corpus.json:counts.items"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "corpus-repos",
+   "subject": "corpus",
+   "predicate": "repos",
+   "value": 9,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/corpus.json:repos"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "corpus-issues",
+   "subject": "corpus",
+   "predicate": "issues",
+   "value": 5479,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/corpus.json:counts.by_kind.issue"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "corpus-discussions",
+   "subject": "corpus",
+   "predicate": "discussions",
+   "value": 733,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/corpus.json:counts.by_kind.discussion"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "failure-reports",
+   "subject": "taxonomy",
+   "predicate": "failure reports",
+   "value": 4133,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/derived.json:failure_reports"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "top2-share",
+   "subject": "taxonomy",
+   "predicate": "C10 and C7 share",
+   "value": 63.9,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/derived.json:top2_share"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "runtime-reports",
+   "subject": "taxonomy",
+   "predicate": "injectable runtime classes",
+   "value": 1338,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/derived.json:runtime_reports"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "agree-units",
+   "subject": "agreement",
+   "predicate": "units",
+   "value": 925,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/agreement.json:runs[0].units"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "agree-kappa",
+   "subject": "agreement",
+   "predicate": "kappa",
+   "value": 0.794,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/agreement.json:runs[0].kappa"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "agree-raw",
+   "subject": "agreement",
+   "predicate": "raw agreement",
+   "value": 83.5,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/agreement.json:runs[0].agreement"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "agree-floor",
+   "subject": "agreement",
+   "predicate": "floor",
+   "value": 0.6,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/agreement.json:runs[0].floor"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "agree-share",
+   "subject": "agreement",
+   "predicate": "sample share",
+   "value": 15.0,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/agreement.json:sample.share"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "agree-c6",
+   "subject": "agreement",
+   "predicate": "C6 kappa",
+   "value": 0.327,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/agreement.json:runs[0].per_class.C6.kappa"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "agree-c6-units",
+   "subject": "agreement",
+   "predicate": "C6 units",
+   "value": 15,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/agreement.json:runs[0].per_class.C6.units"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "agree-person",
+   "subject": "agreement",
+   "predicate": "needs a person",
+   "value": 15,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/agreement.json:runs[0].panel_status.needs-person"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "lit-n",
+   "subject": "literature",
+   "predicate": "entries",
+   "value": 15,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/literature.json:items"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "runs-n",
+   "subject": "faults",
+   "predicate": "runs",
+   "value": 440,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/runs.json:runs"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "cells-n",
+   "subject": "faults",
+   "predicate": "cells",
+   "value": 88,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/faults.json:cells"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "variants-n",
+   "subject": "faults",
+   "predicate": "variants",
+   "value": 11,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/faults.json:variants"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "per-cell",
+   "subject": "faults",
+   "predicate": "runs per cell",
+   "value": 5,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/faults.json:protocol.runs_per_cell"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "budget-s",
+   "subject": "faults",
+   "predicate": "budget",
+   "value": 5,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/faults.json:protocol.budget_ms"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "settle-s",
+   "subject": "faults",
+   "predicate": "settle",
+   "value": 14,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/faults.json:protocol.settle_ms"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "runbook-n",
+   "subject": "faults",
+   "predicate": "runbook alerts",
+   "value": 8,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/faults.json:runbook"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "class-C1",
+   "subject": "taxonomy",
+   "predicate": "C1 reports",
+   "value": 288,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/taxonomy.json:counts[class=C1].reports"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "class-C2",
+   "subject": "taxonomy",
+   "predicate": "C2 reports",
+   "value": 81,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/taxonomy.json:counts[class=C2].reports"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "class-C3",
+   "subject": "taxonomy",
+   "predicate": "C3 reports",
+   "value": 678,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/taxonomy.json:counts[class=C3].reports"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "class-C4",
+   "subject": "taxonomy",
+   "predicate": "C4 reports",
+   "value": 35,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/taxonomy.json:counts[class=C4].reports"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "class-C5",
+   "subject": "taxonomy",
+   "predicate": "C5 reports",
+   "value": 76,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/taxonomy.json:counts[class=C5].reports"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "class-C6",
+   "subject": "taxonomy",
+   "predicate": "C6 reports",
+   "value": 52,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/taxonomy.json:counts[class=C6].reports"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "class-C7",
+   "subject": "taxonomy",
+   "predicate": "C7 reports",
+   "value": 1157,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/taxonomy.json:counts[class=C7].reports"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "class-C8",
+   "subject": "taxonomy",
+   "predicate": "C8 reports",
+   "value": 153,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/taxonomy.json:counts[class=C8].reports"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "class-C9",
+   "subject": "taxonomy",
+   "predicate": "C9 reports",
+   "value": 128,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/taxonomy.json:counts[class=C9].reports"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "class-C10",
+   "subject": "taxonomy",
+   "predicate": "C10 reports",
+   "value": 1485,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/taxonomy.json:counts[class=C10].reports"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "class-UNKNOWN",
+   "subject": "taxonomy",
+   "predicate": "UNKNOWN reports",
+   "value": 251,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/taxonomy.json:counts[class=UNKNOWN].reports"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "class-not-a-failure",
+   "subject": "taxonomy",
+   "predicate": "not-a-failure reports",
+   "value": 1828,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/taxonomy.json:counts[class=not-a-failure].reports"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "share-C1",
+   "subject": "taxonomy",
+   "predicate": "C1 share",
+   "value": 7.0,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/taxonomy.json:counts[class=C1].share"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "share-C2",
+   "subject": "taxonomy",
+   "predicate": "C2 share",
+   "value": 2.0,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/taxonomy.json:counts[class=C2].share"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "share-C3",
+   "subject": "taxonomy",
+   "predicate": "C3 share",
+   "value": 16.4,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/taxonomy.json:counts[class=C3].share"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "share-C4",
+   "subject": "taxonomy",
+   "predicate": "C4 share",
+   "value": 0.9,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/taxonomy.json:counts[class=C4].share"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "share-C5",
+   "subject": "taxonomy",
+   "predicate": "C5 share",
+   "value": 1.8,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/taxonomy.json:counts[class=C5].share"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "share-C6",
+   "subject": "taxonomy",
+   "predicate": "C6 share",
+   "value": 1.3,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/taxonomy.json:counts[class=C6].share"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "share-C7",
+   "subject": "taxonomy",
+   "predicate": "C7 share",
+   "value": 28.0,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/taxonomy.json:counts[class=C7].share"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "share-C8",
+   "subject": "taxonomy",
+   "predicate": "C8 share",
+   "value": 3.7,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/taxonomy.json:counts[class=C8].share"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "share-C9",
+   "subject": "taxonomy",
+   "predicate": "C9 share",
+   "value": 3.1,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/taxonomy.json:counts[class=C9].share"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "share-C10",
+   "subject": "taxonomy",
+   "predicate": "C10 share",
+   "value": 35.9,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/taxonomy.json:counts[class=C10].share"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "P0-FAIL",
+   "subject": "faults",
+   "predicate": "P0 FAIL cells",
+   "value": 12,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/faults.json:summary.P0.FAIL"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "P0-PASS",
+   "subject": "faults",
+   "predicate": "P0 PASS cells",
+   "value": 10,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/faults.json:summary.P0.PASS"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "P1-FAIL",
+   "subject": "faults",
+   "predicate": "P1 FAIL cells",
+   "value": 12,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/faults.json:summary.P1.FAIL"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "P1-PASS",
+   "subject": "faults",
+   "predicate": "P1 PASS cells",
+   "value": 10,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/faults.json:summary.P1.PASS"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "P2-PASS",
+   "subject": "faults",
+   "predicate": "P2 PASS cells",
+   "value": 22,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/faults.json:summary.P2.PASS"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "P3-PASS",
+   "subject": "faults",
+   "predicate": "P3 PASS cells",
+   "value": 22,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/faults.json:summary.P3.PASS"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "P0-checks",
+   "subject": "decalogue",
+   "predicate": "P0 checks passed",
+   "value": 0,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/derived.json:passes.P0"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "P1-checks",
+   "subject": "decalogue",
+   "predicate": "P1 checks passed",
+   "value": 2,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/derived.json:passes.P1"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "P2-checks",
+   "subject": "decalogue",
+   "predicate": "P2 checks passed",
+   "value": 7,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/derived.json:passes.P2"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "P3-checks",
+   "subject": "decalogue",
+   "predicate": "P3 checks passed",
+   "value": 9,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-12T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/derived.json:passes.P3"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  }
+ ]
+}

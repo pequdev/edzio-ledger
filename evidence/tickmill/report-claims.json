@@ -1,0 +1,937 @@
+{
+ "study": "tickmill",
+ "generated_at": "2026-12-05",
+ "items": [
+  {
+   "id": "findings-n",
+   "subject": "findings",
+   "predicate": "count",
+   "value": 10,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/findings.json:items"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "lit-n",
+   "subject": "literature",
+   "predicate": "entries",
+   "value": 17,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/literature.json:items"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "peers-n",
+   "subject": "benchmark",
+   "predicate": "firms",
+   "value": 10,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/benchmark.json:items"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "pages-n",
+   "subject": "disclosure",
+   "predicate": "views",
+   "value": 60,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/disclosure.json:items"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "eu-loss",
+   "subject": "Tickmill Europe",
+   "predicate": "loss",
+   "value": "74",
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/disclosure.json:items[0].values.loss"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "tm-ratio",
+   "subject": "Tickmill /eu/pl",
+   "predicate": "warning size",
+   "value": 0.78,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/benchmark.json:items[firm=tickmill].values.size_ratio"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "tm-ratio-min",
+   "subject": "Tickmill",
+   "predicate": "warning size min",
+   "value": 0.67,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/disclosure.json:items"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "tm-size-fail",
+   "subject": "Tickmill",
+   "predicate": "views smaller",
+   "value": 39,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/disclosure.json:items"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "tm-www",
+   "subject": "Tickmill",
+   "predicate": "www views",
+   "value": 58,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/disclosure.json:items"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "cost-steps",
+   "subject": "Tickmill",
+   "predicate": "steps to spread",
+   "value": 5,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/costs.json:steps"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "losses",
+   "subject": "peers",
+   "predicate": "loss range",
+   "value": [
+    55,
+    82
+   ],
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/market.json:loss_rates"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "history-eu",
+   "subject": "Tickmill Europe",
+   "predicate": "loss history",
+   "value": [
+    70,
+    71,
+    73,
+    74
+   ],
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/market.json:history[0].points"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "history-uk",
+   "subject": "Tickmill UK",
+   "predicate": "loss history",
+   "value": [
+    71,
+    72,
+    72,
+    68
+   ],
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/market.json:history[1].points"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "registered",
+   "subject": "Tickmill",
+   "predicate": "registered",
+   "value": "1.3M registered accounts",
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/market.json:claims[id=C1].text"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "fscs",
+   "subject": "Tickmill",
+   "predicate": "FSCS",
+   "value": "£85,000 FSCS protection",
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/market.json:claims[id=C7].text"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "lloyds",
+   "subject": "Tickmill",
+   "predicate": "Lloyd's",
+   "value": "Tickmill Europe's safety-of-funds page: insurance with Lloyd's from €20,000 to €1,000,000",
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/market.json:claims[id=C8].against"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "lloyds-eu",
+   "subject": "Tickmill",
+   "predicate": "Lloyd's",
+   "value": "$1M Lloyd's insurance",
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/market.json:claims[id=C8].text"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "b4-pass",
+   "subject": "peers",
+   "predicate": "typical spread",
+   "value": 3,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/benchmark.json:summary.B4.PASS"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "b4-peers",
+   "subject": "peers",
+   "predicate": "typical spread",
+   "value": 2,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/benchmark.json:items"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "b6-fail",
+   "subject": "peers",
+   "predicate": "swap unit",
+   "value": 9,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/benchmark.json:summary.B6.FAIL"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "b3-pass",
+   "subject": "peers",
+   "predicate": "warning size",
+   "value": 5,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/benchmark.json:summary.B3.PASS"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "palette",
+   "subject": "client area",
+   "predicate": "palette overlap",
+   "value": 0.115,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/tokens.json:surfaces"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "copy-tm",
+   "subject": "Tickmill",
+   "predicate": "promise to risk",
+   "value": 0.88,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/copy.json:items[firm=tickmill].promise_to_risk"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "copy-xtb",
+   "subject": "XTB",
+   "predicate": "promise to risk",
+   "value": 3.17,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/copy.json:items[firm=xtb].promise_to_risk"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "ig-spread",
+   "subject": "IG",
+   "predicate": "EUR/USD",
+   "value": "minimum 0.8, average 0.93",
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/benchmark.json:items[firm=ig].values.eurusd"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "pp-spread",
+   "subject": "Pepperstone",
+   "predicate": "EUR/USD",
+   "value": "Razor: minimum 0, average 0.1; Standard: minimum 1, average 1.1; Razor commission by account currency and lot size",
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "extracted",
+   "valid": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/benchmark.json:items[firm=pepperstone].values.eurusd"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "matrix-rows",
+   "subject": "matrix",
+   "predicate": "rows",
+   "value": 26,
+   "unit": null,
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-05T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/reference-matrix.json:items"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  }
+ ]
+}

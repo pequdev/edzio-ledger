@@ -1,0 +1,1514 @@
+{
+ "study": "zalando",
+ "generated_at": "2026-12-04T12:00:00Z",
+ "scope": "Public documentation of nine peer design systems, signed out, captured at 1440 in en-GB on 4 December 2026; Material 3 could not be read (PV1). A dimension without a captured claim is 'not public' on those pages, never 'absent'.",
+ "dimensions": {
+  "tokens": "Token model and naming",
+  "theming": "Themes, brands and modes",
+  "platforms": "Platforms and surfaces",
+  "contribution": "Contribution, lifecycle and governance",
+  "accessibility": "Accessibility commitments",
+  "ai": "AI output and explainability",
+  "data": "Dense data and merchant tools",
+  "openness": "Openness and history"
+ },
+ "peers": [
+  {
+   "id": "polaris",
+   "name": "Shopify Polaris",
+   "owner": "Shopify",
+   "group": "merchant",
+   "pages": [
+    {
+     "url": "https://shopify.dev/docs/api/polaris",
+     "final_url": "https://shopify.dev/docs/api/polaris",
+     "status": 200,
+     "captured_at": "2026-12-04T08:09:32+00:00",
+     "sha256": "sha256:9f78689bb825836acd2e363315a9be43da010ea1dff0e063edbdc38b291bd783"
+    }
+   ]
+  },
+  {
+   "id": "cloudscape",
+   "name": "Cloudscape",
+   "owner": "Amazon Web Services",
+   "group": "merchant",
+   "pages": [
+    {
+     "url": "https://cloudscape.design/",
+     "final_url": "https://cloudscape.design/",
+     "status": 200,
+     "captured_at": "2026-12-04T08:09:44+00:00",
+     "sha256": "sha256:b7e3f605c8871e80d9fbe8693fb8c0030f7840cc997fcf1a9b3e662d861d1212"
+    },
+    {
+     "url": "https://cloudscape.design/about/",
+     "final_url": "https://cloudscape.design/about/",
+     "status": 200,
+     "captured_at": "2026-12-04T08:10:01+00:00",
+     "sha256": "sha256:ef964853c47b0070a8bc9b26399a5331403c46061611a5b773f48141f1d2ca2c"
+    },
+    {
+     "url": "https://cloudscape.design/foundation/visual-foundation/design-tokens/",
+     "final_url": "https://cloudscape.design/foundation/visual-foundation/design-tokens/",
+     "status": 200,
+     "captured_at": "2026-12-04T08:10:22+00:00",
+     "sha256": "sha256:ccd5ca38c05374180ccad0b198071ce8c4c191aa7d3fce7d7d955d51e6282469"
+    },
+    {
+     "url": "https://cloudscape.design/foundation/visual-foundation/theming/",
+     "final_url": "https://cloudscape.design/foundation/visual-foundation/theming/",
+     "status": 200,
+     "captured_at": "2026-12-04T08:10:30+00:00",
+     "sha256": "sha256:c8b195b7121d9fc70c1a066d0ef618981ceff21cd69155346babab51a938d998"
+    },
+    {
+     "url": "https://cloudscape.design/gen-ai/patterns/generative-ai-output-label/",
+     "final_url": "https://cloudscape.design/gen-ai/patterns/generative-ai-output-label/",
+     "status": 200,
+     "captured_at": "2026-12-04T08:10:37+00:00",
+     "sha256": "sha256:bacbcce0995fd5f71abda2a5d69a252541ec46205a019a6eafde8c2b1da791c3"
+    },
+    {
+     "url": "https://cloudscape.design/components/table/",
+     "final_url": "https://cloudscape.design/components/table/",
+     "status": 200,
+     "captured_at": "2026-12-04T08:10:47+00:00",
+     "sha256": "sha256:ee2428c2e2d95651208f876c07c112baff41140da5347a48e599801c878a83be"
+    },
+    {
+     "url": "https://cloudscape.design/foundation/core-principles/accessibility/",
+     "final_url": "https://cloudscape.design/foundation/core-principles/accessibility/",
+     "status": 200,
+     "captured_at": "2026-12-04T08:11:09+00:00",
+     "sha256": "sha256:ff3cf99811374ea26695903ed66fd8342a1cb69b65d754600cc3c483102675d1"
+    }
+   ]
+  },
+  {
+   "id": "atlassian",
+   "name": "Atlassian Design System",
+   "owner": "Atlassian",
+   "group": "merchant",
+   "pages": [
+    {
+     "url": "https://atlassian.design/",
+     "final_url": "https://atlassian.design/",
+     "status": 200,
+     "captured_at": "2026-12-04T08:11:21+00:00",
+     "sha256": "sha256:4c8d0251643343251c819a2af89fa178c53aa59bcbe7ba43e9dc83e58fea6570"
+    },
+    {
+     "url": "https://atlassian.design/foundations/tokens/design-tokens",
+     "final_url": "https://atlassian.design/foundations/tokens/design-tokens",
+     "status": 200,
+     "captured_at": "2026-12-04T08:11:31+00:00",
+     "sha256": "sha256:dd1b01cd349bbd8cda5085b5f1420bb0cfd7ac1561e6a9e23e606538811be7e4"
+    },
+    {
+     "url": "https://atlassian.design/foundations/accessibility",
+     "final_url": "https://atlassian.design/foundations/accessibility",
+     "status": 200,
+     "captured_at": "2026-12-04T08:11:39+00:00",
+     "sha256": "sha256:92518b4569140f4719c4992f4736899652b69ab7aa360c7e5366c6d089188082"
+    }
+   ]
+  },
+  {
+   "id": "carbon",
+   "name": "Carbon Design System",
+   "owner": "IBM",
+   "group": "merchant",
+   "pages": [
+    {
+     "url": "https://www.carbondesignsystem.com/",
+     "final_url": "https://www.carbondesignsystem.com/",
+     "status": 200,
+     "captured_at": "2026-12-04T08:12:04+00:00",
+     "sha256": "sha256:ae7afc03dd4f0eb0a121fb050b25d59c191eeda8901708fee259d8b3ad09b062"
+    },
+    {
+     "url": "https://www.carbondesignsystem.com/building-blocks/foundations/themes/overview",
+     "final_url": "https://www.carbondesignsystem.com/building-blocks/foundations/themes/overview",
+     "status": 200,
+     "captured_at": "2026-12-04T08:12:26+00:00",
+     "sha256": "sha256:413d44e37f4bc66bac832e6fc277b3ddc9ba3dccce8caababab7f41bc92d4c6d"
+    },
+    {
+     "url": "https://www.carbondesignsystem.com/building-blocks/foundations/carbon-for-ai",
+     "final_url": "https://www.carbondesignsystem.com/building-blocks/foundations/carbon-for-ai",
+     "status": 200,
+     "captured_at": "2026-12-04T08:12:48+00:00",
+     "sha256": "sha256:3dfcbeba5ce5842382c748db8c17114bba8e173829c0bb38cc75323189718d5f"
+    },
+    {
+     "url": "https://www.carbondesignsystem.com/getting-started/contributing/overview",
+     "final_url": "https://www.carbondesignsystem.com/getting-started/contributing/overview",
+     "status": 200,
+     "captured_at": "2026-12-04T08:13:10+00:00",
+     "sha256": "sha256:7720430bcadd49f7a651d7f980e2a8a94609fa91c369f8f01f1b76c62e1d98dd"
+    },
+    {
+     "url": "https://www.carbondesignsystem.com/building-blocks/foundations/accessibility/overview",
+     "final_url": "https://www.carbondesignsystem.com/building-blocks/foundations/accessibility/overview",
+     "status": 200,
+     "captured_at": "2026-12-04T08:13:31+00:00",
+     "sha256": "sha256:60138ace9611377737df6741810a699e01968c7cc4466629d351e930254bb2c2"
+    }
+   ]
+  },
+  {
+   "id": "spectrum",
+   "name": "Spectrum",
+   "owner": "Adobe",
+   "group": "brands",
+   "pages": [
+    {
+     "url": "https://spectrum.adobe.com/",
+     "final_url": "https://spectrum.adobe.com/",
+     "status": 200,
+     "captured_at": "2026-12-04T08:13:54+00:00",
+     "sha256": "sha256:2fd4d5ed0d1800d16b11248806cbde7b69db03b39ce5c5309c2d6adbfab62c5d"
+    },
+    {
+     "url": "https://spectrum.adobe.com/page/design-tokens/",
+     "final_url": "https://spectrum.adobe.com/page/design-tokens/",
+     "status": 200,
+     "captured_at": "2026-12-04T08:14:04+00:00",
+     "sha256": "sha256:632fdc5aa796d9b9ca6d7aa6b8680df1feb2ffda95050678ba3805c9250af784"
+    }
+   ]
+  },
+  {
+   "id": "lightning",
+   "name": "Lightning Design System",
+   "owner": "Salesforce",
+   "group": "brands",
+   "pages": [
+    {
+     "url": "https://www.lightningdesignsystem.com/",
+     "final_url": "https://www.lightningdesignsystem.com/2e1ef8501/p/85bd85-lightning-design-system-2",
+     "status": 200,
+     "captured_at": "2026-12-04T08:14:40+00:00",
+     "sha256": "sha256:d17314d314da46f6561787d006b806c64b26b6656125df8e8848db9ef49aec50"
+    }
+   ]
+  },
+  {
+   "id": "material",
+   "name": "Material Design 3",
+   "owner": "Google",
+   "group": "brands",
+   "pages": [
+    {
+     "url": "https://m3.material.io/foundations/design-tokens/overview",
+     "final_url": "https://m3.material.io/foundations/design-tokens/overview",
+     "status": 200,
+     "captured_at": "2026-12-04T08:15:27+00:00",
+     "sha256": "sha256:99648a82c323d942edccc9da4eec994f8623e6b861156fed2c170987780cbe86"
+    },
+    {
+     "url": "https://m3.material.io/foundations/designing/overview",
+     "final_url": null,
+     "status": null,
+     "captured_at": "",
+     "sha256": null
+    }
+   ]
+  },
+  {
+   "id": "govuk",
+   "name": "GOV.UK Design System",
+   "owner": "Government Digital Service",
+   "group": "public",
+   "pages": [
+    {
+     "url": "https://design-system.service.gov.uk/",
+     "final_url": "https://design-system.service.gov.uk/",
+     "status": 200,
+     "captured_at": "2026-12-04T08:16:14+00:00",
+     "sha256": "sha256:d847e924a86fd7971bcd347d78fcfb173bdef57adb0bc04464a20075cc22076c"
+    },
+    {
+     "url": "https://design-system.service.gov.uk/accessibility/",
+     "final_url": "https://design-system.service.gov.uk/accessibility/",
+     "status": 200,
+     "captured_at": "2026-12-04T08:16:21+00:00",
+     "sha256": "sha256:1c5ac36edb97ce371d09f2c7b1368765f50c713be49d87b153f0e3c301dccb74"
+    },
+    {
+     "url": "https://design-system.service.gov.uk/community/propose-a-component-or-pattern/",
+     "final_url": "https://design-system.service.gov.uk/community/propose-a-component-or-pattern/",
+     "status": 200,
+     "captured_at": "2026-12-04T08:16:27+00:00",
+     "sha256": "sha256:8605a1095c424fec7fe3d29cccc9e6063a2bd512029dba796ab382a84f6f89dd"
+    },
+    {
+     "url": "https://design-system.service.gov.uk/community/roadmap/",
+     "final_url": "https://design-system.service.gov.uk/community/roadmap/",
+     "status": 200,
+     "captured_at": "2026-12-04T08:16:34+00:00",
+     "sha256": "sha256:1bb007f5caacfe4ce917497c1220860b88d51bb2fc8c455a3cea7d4e2f45b16d"
+    }
+   ]
+  },
+  {
+   "id": "ebay",
+   "name": "eBay Playbook",
+   "owner": "eBay",
+   "group": "commerce",
+   "pages": [
+    {
+     "url": "https://playbook.ebay.com/",
+     "final_url": "https://playbook.ebay.com/",
+     "status": 200,
+     "captured_at": "2026-12-04T08:17:30+00:00",
+     "sha256": "sha256:5a06f408db47ac816c2f65f06d08f7d4c7bef0ec0b6a0e56853ddf1064b98751"
+    },
+    {
+     "url": "https://playbook.ebay.com/foundations/color",
+     "final_url": "https://playbook.ebay.com/foundations/color",
+     "status": 200,
+     "captured_at": "2026-12-04T08:17:53+00:00",
+     "sha256": "sha256:964bb0f54c46b77541f6a76a344c42e7b7b660673e3e2e268ad800f495375009"
+    }
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "PO1",
+   "peer": "polaris",
+   "dim": "platforms",
+   "page": "https://shopify.dev/docs/api/polaris",
+   "quote": "Shopify's unified UI framework built on web components, to deliver a consistent experience across the platform.",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "PO2",
+   "peer": "polaris",
+   "dim": "platforms",
+   "page": "https://shopify.dev/docs/api/polaris",
+   "quote": "Each surface has its own extension APIs and its own subset of Polaris web components.",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "PO3",
+   "peer": "polaris",
+   "dim": "data",
+   "page": "https://shopify.dev/docs/api/polaris",
+   "quote": "Analytics web components use ShopifyQL to render store data as charts, tables, and lists in your app.",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "CS1",
+   "peer": "cloudscape",
+   "dim": "openness",
+   "page": "https://cloudscape.design/about/",
+   "quote": "Created for and used by Amazon Web Services (AWS) since 2016",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "CS2",
+   "peer": "cloudscape",
+   "dim": "theming",
+   "page": "https://cloudscape.design/about/",
+   "quote": "has a functional, theme-able color palette with both light and dark modes and content density settings",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "CS3",
+   "peer": "cloudscape",
+   "dim": "tokens",
+   "page": "https://cloudscape.design/foundation/visual-foundation/design-tokens/",
+   "quote": "Our tokens follow the CTI ( Category > Type > Item > State ) naming convention",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "CS4",
+   "peer": "cloudscape",
+   "dim": "theming",
+   "page": "https://cloudscape.design/foundation/visual-foundation/theming/",
+   "quote": "There are three categories of design tokens: typography, colors, and border radii",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "CS5",
+   "peer": "cloudscape",
+   "dim": "theming",
+   "page": "https://cloudscape.design/foundation/visual-foundation/theming/",
+   "quote": "Cloudscape doesn’t currently support theming individual instances of components.",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "CS6",
+   "peer": "cloudscape",
+   "dim": "theming",
+   "page": "https://cloudscape.design/foundation/visual-foundation/theming/",
+   "quote": "Runtime theming: you can apply a theme in the browser, on top of the default Cloudscape components.",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "CS7",
+   "peer": "cloudscape",
+   "dim": "ai",
+   "page": "https://cloudscape.design/gen-ai/patterns/generative-ai-output-label/",
+   "quote": "A short label to indicate that an output is produced by generative AI.",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "CS8",
+   "peer": "cloudscape",
+   "dim": "ai",
+   "page": "https://cloudscape.design/gen-ai/patterns/generative-ai-output-label/",
+   "quote": "Use this text: Generated by AI",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "CS9",
+   "peer": "cloudscape",
+   "dim": "ai",
+   "page": "https://cloudscape.design/gen-ai/patterns/generative-ai-output-label/",
+   "quote": "Don't use this label for outputs produced by other forms of AI that are not generative.",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "CS10",
+   "peer": "cloudscape",
+   "dim": "tokens",
+   "page": "https://cloudscape.design/foundation/visual-foundation/design-tokens/",
+   "quote": "the number-one recommendation will always be to use the pre-built components provided by the design system",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "AT1",
+   "peer": "atlassian",
+   "dim": "tokens",
+   "page": "https://atlassian.design/foundations/tokens/design-tokens",
+   "quote": "Design tokens are the new way to apply visual foundations in Atlassian app experiences.",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "AT2",
+   "peer": "atlassian",
+   "dim": "theming",
+   "page": "https://atlassian.design/foundations/tokens/design-tokens",
+   "quote": "Non-color themes are also possible: think cozy/comfortable/compact views, reduced motion, or custom typography styles.",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "AT3",
+   "peer": "atlassian",
+   "dim": "tokens",
+   "page": "https://atlassian.design/foundations/tokens/design-tokens",
+   "quote": "Don't use a token just because the colors appear to match. This can break the experience in other themes.",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "AT4",
+   "peer": "atlassian",
+   "dim": "accessibility",
+   "page": "https://atlassian.design/foundations/accessibility",
+   "quote": "However, you still need to review your patterns, content, and interactions so your app is accessible end-to-end.",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "AT5",
+   "peer": "atlassian",
+   "dim": "accessibility",
+   "page": "https://atlassian.design/foundations/accessibility",
+   "quote": "Aim for content to be written at a reading level of ages 12 to 14.",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "CB1",
+   "peer": "carbon",
+   "dim": "tokens",
+   "page": "https://www.carbondesignsystem.com/building-blocks/foundations/themes/overview",
+   "quote": "Tokens are universal and never change across themes",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "CB2",
+   "peer": "carbon",
+   "dim": "theming",
+   "page": "https://www.carbondesignsystem.com/building-blocks/foundations/themes/overview",
+   "quote": "Carbon provides four themes",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "CB3",
+   "peer": "carbon",
+   "dim": "ai",
+   "page": "https://www.carbondesignsystem.com/building-blocks/foundations/carbon-for-ai",
+   "quote": "Carbon for AI is the framework for identifying AI-generated content and delivering explainability in our products.",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "CB4",
+   "peer": "carbon",
+   "dim": "ai",
+   "page": "https://www.carbondesignsystem.com/building-blocks/foundations/carbon-for-ai",
+   "quote": "The AI label is the primary indicator to communicate that AI is present, and it’s how users can access explainability content.",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "CB5",
+   "peer": "carbon",
+   "dim": "ai",
+   "page": "https://www.carbondesignsystem.com/building-blocks/foundations/carbon-for-ai",
+   "quote": "Using the AI tokens does not require a different theme or elements package.",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "CB6",
+   "peer": "carbon",
+   "dim": "contribution",
+   "page": "https://www.carbondesignsystem.com/getting-started/contributing/overview",
+   "quote": "Anyone can contribute code, design, and documentation.",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "CB7",
+   "peer": "carbon",
+   "dim": "contribution",
+   "page": "https://www.carbondesignsystem.com/getting-started/contributing/overview",
+   "quote": "a dedicated environment for explorations, separate from the stable design system assets",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "CB8",
+   "peer": "carbon",
+   "dim": "contribution",
+   "page": "https://www.carbondesignsystem.com/getting-started/contributing/overview",
+   "quote": "All components and patterns require usage, style, code, and accessibility guidance on the Carbon website.",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "CB9",
+   "peer": "carbon",
+   "dim": "accessibility",
+   "page": "https://www.carbondesignsystem.com/building-blocks/foundations/accessibility/overview",
+   "quote": "Carbon components follow the IBM Accessibility Checklist which is based on WCAG AA, Section 508, and European standards.",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "SP1",
+   "peer": "spectrum",
+   "dim": "tokens",
+   "page": "https://spectrum.adobe.com/page/design-tokens/",
+   "quote": "a methodology for expressing reusable design decisions as structured data",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "SP2",
+   "peer": "spectrum",
+   "dim": "tokens",
+   "page": "https://spectrum.adobe.com/page/design-tokens/",
+   "quote": "Spectrum also prioritizes semantic design decisions over direct values whenever possible.",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "SP3",
+   "peer": "spectrum",
+   "dim": "platforms",
+   "page": "https://spectrum.adobe.com/",
+   "quote": "Spectrum remains one connected system, now organized by the language each product team builds with.",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "SP4",
+   "peer": "spectrum",
+   "dim": "contribution",
+   "page": "https://spectrum.adobe.com/",
+   "quote": "The playground is connected to Spectrum’s repositories, bringing real component data directly into the documentation.",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "LI1",
+   "peer": "lightning",
+   "dim": "tokens",
+   "page": "https://www.lightningdesignsystem.com/",
+   "quote": "a new architecture that prioritizes CSS custom properties and offers new tools that make it easier to validate, migrate, and create components",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "LI2",
+   "peer": "lightning",
+   "dim": "ai",
+   "page": "https://www.lightningdesignsystem.com/",
+   "quote": "SLDS 2 is expanding to support the dynamic UI needs of generative-AI experiences.",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "GV1",
+   "peer": "govuk",
+   "dim": "accessibility",
+   "page": "https://design-system.service.gov.uk/accessibility/",
+   "quote": "Using the GOV.UK Design System in a service does not immediately make that service accessible.",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "GV2",
+   "peer": "govuk",
+   "dim": "accessibility",
+   "page": "https://design-system.service.gov.uk/accessibility/",
+   "quote": "Our work to make the GOV.UK Design System meet public sector accessibility regulations is a continuous and iterative process.",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "GV3",
+   "peer": "govuk",
+   "dim": "contribution",
+   "page": "https://design-system.service.gov.uk/community/propose-a-component-or-pattern/",
+   "quote": "Anyone can propose a new component or pattern for the GOV.UK Design System.",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "GV4",
+   "peer": "govuk",
+   "dim": "contribution",
+   "page": "https://design-system.service.gov.uk/community/propose-a-component-or-pattern/",
+   "quote": "At this stage, you just need to present your idea and evidence of the user needs.",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "GV5",
+   "peer": "govuk",
+   "dim": "contribution",
+   "page": "https://design-system.service.gov.uk/community/propose-a-component-or-pattern/",
+   "quote": "Every year the Design System community prioritises components and patterns to work on",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "GV6",
+   "peer": "govuk",
+   "dim": "contribution",
+   "page": "https://design-system.service.gov.uk/community/roadmap/",
+   "quote": "Both these components have been released as trial components, using our new component lifecycle statuses",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "GV7",
+   "peer": "govuk",
+   "dim": "contribution",
+   "page": "https://design-system.service.gov.uk/community/roadmap/",
+   "quote": "We recently added change history pages to most of our components.",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "GV8",
+   "peer": "govuk",
+   "dim": "ai",
+   "page": "https://design-system.service.gov.uk/community/roadmap/",
+   "quote": "explore patterns for data sharing between services and for services where AI is in use",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "EB1",
+   "peer": "ebay",
+   "dim": "theming",
+   "page": "https://playbook.ebay.com/",
+   "quote": "created so we show up consistently all around the world with the flexibility to strengthen local market relevance",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "EB2",
+   "peer": "ebay",
+   "dim": "tokens",
+   "page": "https://playbook.ebay.com/foundations/color",
+   "quote": "We have 17 color families (including neutral) with 8 shades in each family, totaling 136 colors in our full palette.",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "EB3",
+   "peer": "ebay",
+   "dim": "openness",
+   "page": "https://playbook.ebay.com/",
+   "quote": "Fully developed in-house, Evo has grown over the past five years into what you see and experience today.",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "MA1",
+   "peer": "material",
+   "dim": "tokens",
+   "page": "https://m3.material.io/foundations/design-tokens/overview",
+   "quote": "Even if a token’s end value is changed, its name and use remain the same",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "MA2",
+   "peer": "material",
+   "dim": "theming",
+   "page": "https://m3.material.io/foundations/design-tokens/overview",
+   "quote": "you can use tokens to systematically apply a high-contrast color palette for improved visibility",
+   "found": true,
+   "seen": "2026-12-04"
+  },
+  {
+   "id": "MA3",
+   "peer": "material",
+   "dim": "accessibility",
+   "page": "https://m3.material.io/foundations/designing/overview",
+   "quote": "The framework Material uses draws on WCAG standards and industry best practices.",
+   "found": true,
+   "seen": ""
+  },
+  {
+   "id": "MA4",
+   "peer": "material",
+   "dim": "accessibility",
+   "page": "https://m3.material.io/foundations/designing/overview",
+   "quote": "By using standard platform controls and semantic HTML (on the web), apps automatically contain the markup and code needed to work well with a platform’s […] [27 words]",
+   "found": true,
+   "seen": ""
+  },
+  {
+   "id": "MA5",
+   "peer": "material",
+   "dim": "accessibility",
+   "page": "https://m3.material.io/foundations/designing/overview",
+   "quote": "Accessibility markup is an integral part of creating documentation for design specs.",
+   "found": true,
+   "seen": ""
+  }
+ ],
+ "matrix": [
+  {
+   "peer": "polaris",
+   "dim": "tokens",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "polaris",
+   "dim": "theming",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "polaris",
+   "dim": "platforms",
+   "state": "documented",
+   "claims": [
+    "PO1",
+    "PO2"
+   ]
+  },
+  {
+   "peer": "polaris",
+   "dim": "contribution",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "polaris",
+   "dim": "accessibility",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "polaris",
+   "dim": "ai",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "polaris",
+   "dim": "data",
+   "state": "documented",
+   "claims": [
+    "PO3"
+   ]
+  },
+  {
+   "peer": "polaris",
+   "dim": "openness",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "cloudscape",
+   "dim": "tokens",
+   "state": "documented",
+   "claims": [
+    "CS3",
+    "CS10"
+   ]
+  },
+  {
+   "peer": "cloudscape",
+   "dim": "theming",
+   "state": "documented",
+   "claims": [
+    "CS2",
+    "CS4",
+    "CS5",
+    "CS6"
+   ]
+  },
+  {
+   "peer": "cloudscape",
+   "dim": "platforms",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "cloudscape",
+   "dim": "contribution",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "cloudscape",
+   "dim": "accessibility",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "cloudscape",
+   "dim": "ai",
+   "state": "documented",
+   "claims": [
+    "CS7",
+    "CS8",
+    "CS9"
+   ]
+  },
+  {
+   "peer": "cloudscape",
+   "dim": "data",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "cloudscape",
+   "dim": "openness",
+   "state": "documented",
+   "claims": [
+    "CS1"
+   ]
+  },
+  {
+   "peer": "atlassian",
+   "dim": "tokens",
+   "state": "documented",
+   "claims": [
+    "AT1",
+    "AT3"
+   ]
+  },
+  {
+   "peer": "atlassian",
+   "dim": "theming",
+   "state": "documented",
+   "claims": [
+    "AT2"
+   ]
+  },
+  {
+   "peer": "atlassian",
+   "dim": "platforms",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "atlassian",
+   "dim": "contribution",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "atlassian",
+   "dim": "accessibility",
+   "state": "documented",
+   "claims": [
+    "AT4",
+    "AT5"
+   ]
+  },
+  {
+   "peer": "atlassian",
+   "dim": "ai",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "atlassian",
+   "dim": "data",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "atlassian",
+   "dim": "openness",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "carbon",
+   "dim": "tokens",
+   "state": "documented",
+   "claims": [
+    "CB1"
+   ]
+  },
+  {
+   "peer": "carbon",
+   "dim": "theming",
+   "state": "documented",
+   "claims": [
+    "CB2"
+   ]
+  },
+  {
+   "peer": "carbon",
+   "dim": "platforms",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "carbon",
+   "dim": "contribution",
+   "state": "documented",
+   "claims": [
+    "CB6",
+    "CB7",
+    "CB8"
+   ]
+  },
+  {
+   "peer": "carbon",
+   "dim": "accessibility",
+   "state": "documented",
+   "claims": [
+    "CB9"
+   ]
+  },
+  {
+   "peer": "carbon",
+   "dim": "ai",
+   "state": "documented",
+   "claims": [
+    "CB3",
+    "CB4",
+    "CB5"
+   ]
+  },
+  {
+   "peer": "carbon",
+   "dim": "data",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "carbon",
+   "dim": "openness",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "spectrum",
+   "dim": "tokens",
+   "state": "documented",
+   "claims": [
+    "SP1",
+    "SP2"
+   ]
+  },
+  {
+   "peer": "spectrum",
+   "dim": "theming",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "spectrum",
+   "dim": "platforms",
+   "state": "documented",
+   "claims": [
+    "SP3"
+   ]
+  },
+  {
+   "peer": "spectrum",
+   "dim": "contribution",
+   "state": "documented",
+   "claims": [
+    "SP4"
+   ]
+  },
+  {
+   "peer": "spectrum",
+   "dim": "accessibility",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "spectrum",
+   "dim": "ai",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "spectrum",
+   "dim": "data",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "spectrum",
+   "dim": "openness",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "lightning",
+   "dim": "tokens",
+   "state": "documented",
+   "claims": [
+    "LI1"
+   ]
+  },
+  {
+   "peer": "lightning",
+   "dim": "theming",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "lightning",
+   "dim": "platforms",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "lightning",
+   "dim": "contribution",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "lightning",
+   "dim": "accessibility",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "lightning",
+   "dim": "ai",
+   "state": "documented",
+   "claims": [
+    "LI2"
+   ]
+  },
+  {
+   "peer": "lightning",
+   "dim": "data",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "lightning",
+   "dim": "openness",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "material",
+   "dim": "tokens",
+   "state": "documented",
+   "claims": [
+    "MA1"
+   ]
+  },
+  {
+   "peer": "material",
+   "dim": "theming",
+   "state": "documented",
+   "claims": [
+    "MA2"
+   ]
+  },
+  {
+   "peer": "material",
+   "dim": "platforms",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "material",
+   "dim": "contribution",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "material",
+   "dim": "accessibility",
+   "state": "documented",
+   "claims": [
+    "MA3",
+    "MA4",
+    "MA5"
+   ]
+  },
+  {
+   "peer": "material",
+   "dim": "ai",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "material",
+   "dim": "data",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "material",
+   "dim": "openness",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "govuk",
+   "dim": "tokens",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "govuk",
+   "dim": "theming",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "govuk",
+   "dim": "platforms",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "govuk",
+   "dim": "contribution",
+   "state": "documented",
+   "claims": [
+    "GV3",
+    "GV4",
+    "GV5",
+    "GV6",
+    "GV7"
+   ]
+  },
+  {
+   "peer": "govuk",
+   "dim": "accessibility",
+   "state": "documented",
+   "claims": [
+    "GV1",
+    "GV2"
+   ]
+  },
+  {
+   "peer": "govuk",
+   "dim": "ai",
+   "state": "documented",
+   "claims": [
+    "GV8"
+   ]
+  },
+  {
+   "peer": "govuk",
+   "dim": "data",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "govuk",
+   "dim": "openness",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "ebay",
+   "dim": "tokens",
+   "state": "documented",
+   "claims": [
+    "EB2"
+   ]
+  },
+  {
+   "peer": "ebay",
+   "dim": "theming",
+   "state": "documented",
+   "claims": [
+    "EB1"
+   ]
+  },
+  {
+   "peer": "ebay",
+   "dim": "platforms",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "ebay",
+   "dim": "contribution",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "ebay",
+   "dim": "accessibility",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "ebay",
+   "dim": "ai",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "ebay",
+   "dim": "data",
+   "state": "not public",
+   "claims": []
+  },
+  {
+   "peer": "ebay",
+   "dim": "openness",
+   "state": "documented",
+   "claims": [
+    "EB3"
+   ]
+  }
+ ],
+ "voids": [
+  {
+   "id": "PV1",
+   "peer": "material",
+   "text": "Material 3's documentation renders its text in a way the headless capture does not reach. Its two pages were read in the owner's Chrome through […] [43 words]"
+  },
+  {
+   "id": "PV2",
+   "peer": "all",
+   "text": "No captured peer page states a measure of adoption, satisfaction or contribution lead time. Peers that publish measures elsewhere are not a sample of all […] [27 words]"
+  },
+  {
+   "id": "PV3",
+   "peer": "all",
+   "text": "Internal practice (review boards, staffing, funding) is not public for any peer; only what the documentation says is compared."
+  }
+ ],
+ "applications": [
+  {
+   "id": "AP1",
+   "title": "Themes as values, never as new tokens",
+   "claims": [
+    "CB1",
+    "CB2",
+    "CS4",
+    "CS5",
+    "AT3"
+   ],
+   "literature": [
+    "brand-2018"
+   ],
+   "zds": "Keep one semantic token set; Base, Designer and any brand theme change values only. Limit what a theme may change (Cloudscape: type, colour, radius) so accessibility and interaction stay shared.",
+   "roadmap": [
+    "R7"
+   ],
+   "finding": [
+    "ZDS-1",
+    "ZDS-5"
+   ]
+  },
+  {
+   "id": "AP2",
+   "title": "Density as a mode, for ZEOS",
+   "claims": [
+    "CS2",
+    "AT2",
+    "PO3"
+   ],
+   "literature": [
+    "skelton-pais-2019"
+   ],
+   "zds": "Build the ZEOS B2B layer as a density mode on the same semantics (compact tables, filters, bulk actions), not as a fork.",
+   "roadmap": [
+    "R6"
+   ],
+   "finding": []
+  },
+  {
+   "id": "AP3",
+   "title": "One framework, a subset per surface, partners included",
+   "claims": [
+    "PO1",
+    "PO2",
+    "SP3"
+   ],
+   "literature": [
+    "conway-1968"
+   ],
+   "zds": "Give ZEOS One, partner apps and SCAYLE storefronts each a declared subset of ZDS, so partners build with the same semantics (the three-year vision).",
+   "roadmap": [
+    "R6",
+    "R7"
+   ],
+   "finding": [
+    "ZDS-1"
+   ]
+  },
+  {
+   "id": "AP4",
+   "title": "A standard label for generated content, with explainability behind it",
+   "claims": [
+    "CS7",
+    "CS8",
+    "CS9",
+    "CB3",
+    "CB4",
+    "CB5",
+    "LI2",
+    "GV8"
+   ],
+   "literature": [
+    "amershi-2019",
+    "mitchell-2019",
+    "ai-act-art50"
+   ],
+   "zds": "One AI-output label for Content Services imagery, AI Face Swap and assistant answers; a pop-over states what was generated and how; reserve the AI mark for generated output only.",
+   "roadmap": [
+    "R8"
+   ],
+   "finding": []
+  },
+  {
+   "id": "AP5",
+   "title": "Accessibility is a shared duty, stated in public",
+   "claims": [
+    "GV1",
+    "GV2",
+    "AT4",
+    "CB9"
+   ],
+   "literature": [
+    "wcag-22",
+    "en-301-549-v321",
+    "eaa-2019"
+   ],
+   "zds": "The gate tests components and pages; every surface links an accessibility statement (zeos.eu has none); teams still own their journeys.",
+   "roadmap": [
+    "R3"
+   ],
+   "finding": [
+    "ZDS-2",
+    "ZDS-3",
+    "ZDS-4"
+   ]
+  },
+  {
+   "id": "AP6",
+   "title": "Propose with evidence of need, release in stages",
+   "claims": [
+    "GV3",
+    "GV4",
+    "GV5",
+    "GV6",
+    "GV7",
+    "CB6",
+    "CB7"
+   ],
+   "literature": [
+    "capraro-riehle-2017",
+    "forsgren-2018"
+   ],
+   "zds": "Light, medium and heavy contributions keep their weights; proposals carry evidence of need; components move experimental → trial → stable, with a change history and a stated lead time.",
+   "roadmap": [
+    "R5"
+   ],
+   "finding": [
+    "ZDS-5"
+   ]
+  },
+  {
+   "id": "AP7",
+   "title": "Documentation as a definition of done",
+   "claims": [
+    "CB8",
+    "SP4",
+    "CS10"
+   ],
+   "literature": [
+    "churchill-2019"
+   ],
+   "zds": "A component is done with usage, style, code and accessibility guidance; a live playground from the repository; the prototyping kit uses the same components.",
+   "roadmap": [
+    "R2",
+    "R4"
+   ],
+   "finding": [
+    "ZDS-6"
+   ]
+  },
+  {
+   "id": "AP8",
+   "title": "Migration tooling with every architecture change",
+   "claims": [
+    "LI1",
+    "SP1",
+    "SP2",
+    "CS3"
+   ],
+   "literature": [
+    "brand-2018"
+   ],
+   "zds": "Ship validation and migration tools with token changes: the deprecated colour tokens on zalando.de get a removal date and a code-mod.",
+   "roadmap": [
+    "R2",
+    "R5"
+   ],
+   "finding": [
+    "ZDS-5"
+   ]
+  },
+  {
+   "id": "AP9",
+   "title": "Global consistency, local relevance",
+   "claims": [
+    "EB1",
+    "EB2",
+    "EB3"
+   ],
+   "literature": [],
+   "zds": "A market or brand may flex within the shared palette and rules, as eBay Evo does across markets; measure where flex turns into divergence.",
+   "roadmap": [
+    "R7"
+   ],
+   "finding": [
+    "ZDS-1"
+   ]
+  },
+  {
+   "id": "AP10",
+   "title": "Publish the measures no peer publishes",
+   "claims": [],
+   "literature": [
+    "forsgren-2018",
+    "sparkbox-2022"
+   ],
+   "zds": "None of the captured peer pages states an adoption measure. Publishing ZDS's health measures with their samples would set the standard, not follow it.",
+   "roadmap": [
+    "R2"
+   ],
+   "finding": [
+    "ZDS-6"
+   ]
+  },
+  {
+   "id": "AP11",
+   "title": "Shop patterns built to the ARIA patterns, and tested with screen-reader users",
+   "claims": [
+    "MA3",
+    "MA4",
+    "GV1",
+    "AT4"
+   ],
+   "literature": [
+    "wcag-22",
+    "aria-apg",
+    "en-301-549-v321",
+    "eaa-2019",
+    "lazar-2007"
+   ],
+   "zds": "Size picker, filters, add to bag, cart and checkout as native elements or APG patterns (listbox, combobox, dialog), with live regions for price, stock and bag count. The gate checks WCAG 2.2 AA in each component's stories; sessions with blind, low-vision and motor-impaired shoppers check what axe cannot. The European Accessibility Act has applied to online shops since 28 June 2025.",
+   "roadmap": [
+    "R3"
+   ],
+   "finding": [
+    "ZDS-3",
+    "ZDS-4"
+   ]
+  },
+  {
+   "id": "AP12",
+   "title": "Braille-ready components",
+   "claims": [
+    "MA4",
+    "MA5"
+   ],
+   "literature": [
+    "webaim-sr10",
+    "wai-aria-13"
+   ],
+   "zds": "Refreshable braille displays reach the shop through VoiceOver, NVDA, JAWS and TalkBack, so they read only what the accessibility tree gives them. Every component spec carries its accessibility markup (Material's practice); prices, sizes and status get short names that fit a short braille line; nothing is said by colour or icon alone. Where a spoken name is too long, aria-braillelabel (ARIA 1.3, draft) is tested per platform. A braille check joins the gate: each component read on a display with VoiceOver and NVDA.",
+   "roadmap": [
+    "R3"
+   ],
+   "finding": []
+  },
+  {
+   "id": "AP13",
+   "title": "3D product views as system components",
+   "claims": [
+    "MA1",
+    "MA2"
+   ],
+   "literature": [
+    "wcag-22"
+   ],
+   "zds": "Kiveda ran a 3D kitchen configurator in the browser on WebGL in 2013, with 1.2 million configurations from a handful of master models. For ZDS: 3D and turntable views as components, not one-offs: lighting, material and camera tokens beside the colour tokens; a performance budget per surface; reduced motion respected; and a text equivalent for every view (fit, fabric, colour by name), so a screen-reader or braille user gets what the view shows.",
+   "roadmap": [
+    "R7"
+   ],
+   "finding": []
+  }
+ ]
+}

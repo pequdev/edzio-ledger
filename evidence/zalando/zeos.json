@@ -1,0 +1,314 @@
+{
+ "study": "zalando",
+ "generated_at": "2026-12-04T12:00:00Z",
+ "scope": "ZEOS and the Zalando ecosystem from public pages: modules backed by ledger claims, the brand register of each surface and the design system that serves it (observed from outside, or to verify).",
+ "modules": [
+  {
+   "id": "fashion-store",
+   "name": "Zalando Fashion Store",
+   "register": "Consumer Zalando",
+   "surface": "https://www.zalando.de/",
+   "system": {
+    "label": "ZDS (observed)",
+    "state": "observed",
+    "evidence": "ZDS semantic tokens at the root: --color-text-*, --color-background-*, --typography-*, --component-*"
+   },
+   "claims": [
+    "G03",
+    "G09",
+    "D01"
+   ],
+   "precedents": [
+    "rocket-internet"
+   ]
+  },
+  {
+   "id": "lounge",
+   "name": "Lounge by Zalando",
+   "register": "Consumer Zalando",
+   "surface": "https://www.zalando-lounge.de/",
+   "system": {
+    "label": "its own system (observed)",
+    "state": "observed",
+    "evidence": "Its own semantic names (--background-color--*, --complementary-color--*, --function-color--*) on a utility layer (--tw-*); primary #581ef8, no #ff4c00"
+   },
+   "claims": [
+    "G09"
+   ],
+   "precedents": []
+  },
+  {
+   "id": "about-you",
+   "name": "ABOUT YOU",
+   "register": "ABOUT YOU / SCAYLE",
+   "surface": "https://www.aboutyou.de/",
+   "system": {
+    "label": "its own system (observed)",
+    "state": "observed",
+    "evidence": "No colour tokens exposed at the root; its own type family (ABC Whyte)"
+   },
+   "claims": [
+    "G09"
+   ],
+   "precedents": []
+  },
+  {
+   "id": "zeos-one",
+   "name": "ZEOS One (merchant portal)",
+   "register": "B2B ZEOS",
+   "surface": "https://zeos.eu/zeos-one",
+   "system": {
+    "label": "product UI: to verify",
+    "state": "to verify",
+    "evidence": "Only the marketing page is public; it runs its own system (A utility-first token set (--tw-*, --text-*, --radius-*) with its own palette (ink, midnight, ultraviolet, clay, ivy, marine, crystal))"
+   },
+   "claims": [
+    "Z28",
+    "Z29",
+    "G10"
+   ],
+   "precedents": [
+    "rocket-internet",
+    "kasu",
+    "delivery-hero"
+   ]
+  },
+  {
+   "id": "fulfilment",
+   "name": "ZEOS Fulfilment",
+   "register": "B2B ZEOS",
+   "surface": "https://zeos.eu/",
+   "system": {
+    "label": "product UI: to verify",
+    "state": "to verify",
+    "evidence": "Only the marketing page is public; it runs its own system (A utility-first token set (--tw-*, --text-*, --radius-*) with its own palette (ink, midnight, ultraviolet, clay, ivy, marine, crystal))"
+   },
+   "claims": [
+    "Z09",
+    "Z16",
+    "Z19",
+    "Z24"
+   ],
+   "precedents": [
+    "delivery-hero",
+    "lazada"
+   ]
+  },
+  {
+   "id": "fulfilment-for-zalando",
+   "name": "Fulfilment for Zalando",
+   "register": "B2B ZEOS",
+   "surface": "https://zeos.eu/",
+   "system": {
+    "label": "product UI: to verify",
+    "state": "to verify",
+    "evidence": "Only the marketing page is public; it runs its own system (A utility-first token set (--tw-*, --text-*, --radius-*) with its own palette (ink, midnight, ultraviolet, clay, ivy, marine, crystal))"
+   },
+   "claims": [
+    "Z14",
+    "Z22",
+    "Z23"
+   ],
+   "precedents": [
+    "delivery-hero"
+   ]
+  },
+  {
+   "id": "returns",
+   "name": "ZEOS Returns",
+   "register": "B2B ZEOS",
+   "surface": "https://zeos.eu/",
+   "system": {
+    "label": "product UI: to verify",
+    "state": "to verify",
+    "evidence": "Only the marketing page is public; it runs its own system (A utility-first token set (--tw-*, --text-*, --radius-*) with its own palette (ink, midnight, ultraviolet, clay, ivy, marine, crystal))"
+   },
+   "claims": [
+    "Z17",
+    "Z20",
+    "Z21"
+   ],
+   "precedents": [
+    "amerano"
+   ]
+  },
+  {
+   "id": "content",
+   "name": "ZEOS Content Services (generative AI)",
+   "register": "B2B ZEOS",
+   "surface": "https://zeos.eu/",
+   "system": {
+    "label": "product UI: to verify",
+    "state": "to verify",
+    "evidence": "Only the marketing page is public; it runs its own system (A utility-first token set (--tw-*, --text-*, --radius-*) with its own palette (ink, midnight, ultraviolet, clay, ivy, marine, crystal))"
+   },
+   "claims": [
+    "Z25",
+    "Z26"
+   ],
+   "precedents": [
+    "kiveda",
+    "amerano"
+   ]
+  },
+  {
+   "id": "replenishment",
+   "name": "Replenishment Engine",
+   "register": "B2B ZEOS",
+   "surface": "https://zeos.eu/",
+   "system": {
+    "label": "product UI: to verify",
+    "state": "to verify",
+    "evidence": "Only the marketing page is public; it runs its own system (A utility-first token set (--tw-*, --text-*, --radius-*) with its own palette (ink, midnight, ultraviolet, clay, ivy, marine, crystal))"
+   },
+   "claims": [
+    "Z27",
+    "G11"
+   ],
+   "precedents": []
+  },
+  {
+   "id": "multichannel",
+   "name": "Multichannel sales",
+   "register": "B2B ZEOS",
+   "surface": "https://zeos.eu/",
+   "system": {
+    "label": "product UI: to verify",
+    "state": "to verify",
+    "evidence": "Only the marketing page is public; it runs its own system (A utility-first token set (--tw-*, --text-*, --radius-*) with its own palette (ink, midnight, ultraviolet, clay, ivy, marine, crystal))"
+   },
+   "claims": [
+    "Z08",
+    "Z11",
+    "Z13"
+   ],
+   "precedents": [
+    "siroop",
+    "lazada"
+   ]
+  },
+  {
+   "id": "partner-portal",
+   "name": "Partner portal",
+   "register": "B2B ZEOS",
+   "surface": "https://partner.zalando.com/",
+   "system": {
+    "label": "partly ZDS (observed)",
+    "state": "observed",
+    "evidence": "Zalando Sans as the type family; no ZDS colour or typography tokens at the root"
+   },
+   "claims": [],
+   "precedents": [
+    "siroop"
+   ]
+  },
+  {
+   "id": "tradebyte",
+   "name": "Tradebyte (TB.360)",
+   "register": "ABOUT YOU / SCAYLE",
+   "surface": "tradebyte.com (not captured)",
+   "system": {
+    "label": "not known",
+    "state": "to verify",
+    "evidence": "surface not captured"
+   },
+   "claims": [
+    "Z30"
+   ],
+   "precedents": [
+    "siroop"
+   ]
+  },
+  {
+   "id": "scayle",
+   "name": "SCAYLE commerce engine",
+   "register": "ABOUT YOU / SCAYLE",
+   "surface": "scayle.com (not captured)",
+   "system": {
+    "label": "not known",
+    "state": "to verify",
+    "evidence": "surface not captured"
+   },
+   "claims": [
+    "G01",
+    "G02"
+   ],
+   "precedents": [
+    "rocket-internet"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "from": "zeos-one",
+   "to": "fulfilment",
+   "label": "stock and orders"
+  },
+  {
+   "from": "zeos-one",
+   "to": "returns",
+   "label": "returns"
+  },
+  {
+   "from": "zeos-one",
+   "to": "content",
+   "label": "product content"
+  },
+  {
+   "from": "zeos-one",
+   "to": "replenishment",
+   "label": "forecasts"
+  },
+  {
+   "from": "zeos-one",
+   "to": "multichannel",
+   "label": "listings"
+  },
+  {
+   "from": "multichannel",
+   "to": "fashion-store",
+   "label": "sells on"
+  },
+  {
+   "from": "multichannel",
+   "to": "lounge",
+   "label": "sells on"
+  },
+  {
+   "from": "multichannel",
+   "to": "tradebyte",
+   "label": "other marketplaces"
+  },
+  {
+   "from": "fulfilment-for-zalando",
+   "to": "fashion-store",
+   "label": "ships for"
+  },
+  {
+   "from": "content",
+   "to": "fashion-store",
+   "label": "product pages"
+  },
+  {
+   "from": "returns",
+   "to": "fashion-store",
+   "label": "shopper returns"
+  },
+  {
+   "from": "scayle",
+   "to": "about-you",
+   "label": "runs"
+  },
+  {
+   "from": "partner-portal",
+   "to": "zeos-one",
+   "label": "partner entry"
+  }
+ ],
+ "voids": [
+  "ZEOS Capital and the Shopify app are named in public material but have no captured claim; they stay off the map.",
+  "No ZEOS One screens are public: its register and design system come from zeos.eu/zeos-one, the marketing page.",
+  "Tradebyte and SCAYLE pages were not captured; their design system is not known."
+ ],
+ "mermaid": "flowchart LR\n  subgraph reg_consumer[\"Consumer Zalando\"]\n    fashion_store[\"Zalando Fashion Store<br/>ZDS (observed)\"]\n    lounge[\"Lounge by Zalando<br/>its own system (observed)\"]\n  end\n  subgraph reg_b2b[\"B2B ZEOS\"]\n    zeos_one[\"ZEOS One (merchant portal)<br/>product UI: to verify\"]\n    fulfilment[\"ZEOS Fulfilment<br/>product UI: to verify\"]\n    fulfilment_for_zalando[\"Fulfilment for Zalando<br/>product UI: to verify\"]\n    returns[\"ZEOS Returns<br/>product UI: to verify\"]\n    content[\"ZEOS Content Services (generative AI)<br/>product UI: to verify\"]\n    replenishment[\"Replenishment Engine<br/>product UI: to verify\"]\n    multichannel[\"Multichannel sales<br/>product UI: to verify\"]\n    partner_portal[\"Partner portal<br/>partly ZDS (observed)\"]\n  end\n  subgraph reg_scayle[\"ABOUT YOU / SCAYLE\"]\n    about_you[\"ABOUT YOU<br/>its own system (observed)\"]\n    tradebyte[\"Tradebyte (TB.360)<br/>not known\"]\n    scayle[\"SCAYLE commerce engine<br/>not known\"]\n  end\n  zeos_one -->|stock and orders| fulfilment\n  zeos_one -->|returns| returns\n  zeos_one -->|product content| content\n  zeos_one -->|forecasts| replenishment\n  zeos_one -->|listings| multichannel\n  multichannel -->|sells on| fashion_store\n  multichannel -->|sells on| lounge\n  multichannel -->|other marketplaces| tradebyte\n  fulfilment_for_zalando -->|ships for| fashion_store\n  content -->|product pages| fashion_store\n  returns -->|shopper returns| fashion_store\n  scayle -->|runs| about_you\n  partner_portal -->|partner entry| zeos_one"
+}

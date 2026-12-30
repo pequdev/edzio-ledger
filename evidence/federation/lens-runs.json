@@ -1,0 +1,267 @@
+{
+ "study": "federation",
+ "generated_at": "2026-12-12",
+ "note": "in-session, one model for all six roles: not independent (ACHERON App. D.10)",
+ "items": [
+  {
+   "lens": "casper",
+   "kind": "magi",
+   "config": {
+    "Pi": [
+     0.05,
+     0.98,
+     0.02,
+     0.1,
+     0.05,
+     0.0
+    ],
+    "model": "in-session, one model for all six roles: not independent (ACHERON App. D.10)",
+    "brief": "tools/edzio/engine/src/edzio/lenses/prompts/casper.md"
+   },
+   "snapshot": "data/research/federation snapshot sha256:14511094f0f1… (7 files, 2026-12-12)",
+   "scope": "BRO-266 synthesis: corpus, taxonomy, agreement, fault matrix, Decalogue",
+   "started_at": "2026-12-12",
+   "claims": [
+    {
+     "id": "C1",
+     "target": "fault matrix",
+     "claim": "Without a guard and with an error boundary alone, 12 of 22 cells fail; with a timeout and a saved view, and with contract and integrity checks on top, all 22 pass.",
+     "evidence": [
+      "faults.json: summary"
+     ],
+     "confidence": 0.9
+    },
+    {
+     "id": "C2",
+     "target": "Decalogue",
+     "claim": "The four patterns separate on the Decalogue: 0, 2, 7 and 9 of 10 checks hold.",
+     "evidence": [
+      "decalogue.json: patterns"
+     ],
+     "confidence": 0.9
+    },
+    {
+     "id": "C3",
+     "target": "FD5",
+     "claim": "Focus is lost on recovery (F8) under every pattern: the retry restores the remote in the page, but focus falls to the page body.",
+     "evidence": [
+      "runs.json: F8 focus_kept"
+     ],
+     "confidence": 0.85
+    }
+   ],
+   "failed_attempts": [],
+   "origin": "inferred"
+  },
+  {
+   "lens": "melchior",
+   "kind": "magi",
+   "config": {
+    "Pi": [
+     0.15,
+     0.85,
+     0.2,
+     0.4,
+     0.25,
+     -0.3
+    ],
+    "model": "in-session, one model for all six roles: not independent (ACHERON App. D.10)",
+    "brief": "tools/edzio/engine/src/edzio/lenses/prompts/melchior.md"
+   },
+   "snapshot": "data/research/federation snapshot sha256:14511094f0f1… (7 files, 2026-12-12)",
+   "scope": "BRO-266 synthesis: corpus, taxonomy, agreement, fault matrix, Decalogue",
+   "started_at": "2026-12-12",
+   "claims": [
+    {
+     "id": "M1",
+     "target": "taxonomy",
+     "claim": "What people report is mostly the developer workflow and the build (C10 and C7); the runtime classes a user sees are smaller in the trackers, and those are the ones a host can guard.",
+     "evidence": [
+      "taxonomy.json: counts"
+     ],
+     "confidence": 0.75
+    }
+   ],
+   "failed_attempts": [],
+   "origin": "inferred"
+  },
+  {
+   "lens": "balthasar",
+   "kind": "magi",
+   "config": {
+    "Pi": [
+     0.1,
+     0.9,
+     0.1,
+     0.0,
+     0.1,
+     0.0
+    ],
+    "model": "in-session, one model for all six roles: not independent (ACHERON App. D.10)",
+    "brief": "tools/edzio/engine/src/edzio/lenses/prompts/balthasar.md"
+   },
+   "snapshot": "data/research/federation snapshot sha256:14511094f0f1… (7 files, 2026-12-12)",
+   "scope": "BRO-266 synthesis: corpus, taxonomy, agreement, fault matrix, Decalogue",
+   "started_at": "2026-12-12",
+   "claims": [
+    {
+     "id": "B1",
+     "target": "question",
+     "question": "Would the owner's blind check of the pilot move the weak class C6?",
+     "claim": "C6 rests on few units and a kappa below the floor.",
+     "evidence": [
+      "agreement.json: per_class.C6"
+     ],
+     "confidence": 0.8
+    },
+    {
+     "id": "B2",
+     "target": "question",
+     "question": "Do production failures follow the shares people report?",
+     "claim": "Trackers show what was filed, not how often it happens; no incidence data was read.",
+     "evidence": [
+      "taxonomy.json: scope"
+     ],
+     "confidence": 0.85
+    },
+    {
+     "id": "B3",
+     "target": "question",
+     "question": "Is a static saved view enough for a data view that must be current?",
+     "claim": "The testbed's saved view is synthetic; staleness was not measured.",
+     "evidence": [
+      "faults.json: protocol"
+     ],
+     "confidence": 0.7
+    }
+   ],
+   "failed_attempts": [],
+   "origin": "inferred"
+  },
+  {
+   "lens": "samael",
+   "kind": "achiral",
+   "config": {
+    "Pi": [
+     0.85,
+     0.3,
+     0.9,
+     0.95,
+     0.8,
+     0.85
+    ],
+    "model": "in-session, one model for all six roles: not independent (ACHERON App. D.10)",
+    "brief": "tools/edzio/engine/src/edzio/lenses/prompts/samael.md"
+   },
+   "snapshot": "data/research/federation snapshot sha256:14511094f0f1… (7 files, 2026-12-12)",
+   "scope": "BRO-266 synthesis: corpus, taxonomy, agreement, fault matrix, Decalogue",
+   "started_at": "2026-12-12",
+   "claims": [
+    {
+     "id": "S1",
+     "target": "measurement",
+     "claim": "One testbed, synthetic data, headless Chrome with reduced motion, 5 runs per cell at two widths. C7, C10 and C8 cannot be injected at runtime; F7b and F2c were not run.",
+     "evidence": [
+      "faults.json: protocol, classes, not_run"
+     ],
+     "confidence": 0.9
+    }
+   ],
+   "failed_attempts": [],
+   "origin": "synthetic"
+  },
+  {
+   "lens": "asmodeus",
+   "kind": "achiral",
+   "config": {
+    "Pi": [
+     0.95,
+     0.2,
+     0.95,
+     0.9,
+     0.95,
+     -0.9
+    ],
+    "model": "in-session, one model for all six roles: not independent (ACHERON App. D.10)",
+    "brief": "tools/edzio/engine/src/edzio/lenses/prompts/asmodeus.md"
+   },
+   "snapshot": "data/research/federation snapshot sha256:14511094f0f1… (7 files, 2026-12-12)",
+   "scope": "BRO-266 synthesis: corpus, taxonomy, agreement, fault matrix, Decalogue",
+   "started_at": "2026-12-12",
+   "claims": [
+    {
+     "id": "A1",
+     "target": "C1",
+     "claim": "A passing cell means the page stayed usable, not that the right code ran: under P0 to P2 the contract mismatch and the swapped manifest render content, so the wrong release ran silently. Only the Decalogue (FD7, FD8) shows it.",
+     "evidence": [
+      "faults.json: cells F4a, F4b"
+     ],
+     "confidence": 0.85
+    },
+    {
+     "id": "A2",
+     "target": "C1",
+     "claim": "P2 already passes every cell; the case for P3 is safety (refusing unknown code), not what a user sees.",
+     "evidence": [
+      "faults.json: summary",
+      "decalogue.json"
+     ],
+     "confidence": 0.7
+    }
+   ],
+   "failed_attempts": [],
+   "origin": "synthetic"
+  },
+  {
+   "lens": "lilith",
+   "kind": "achiral",
+   "config": {
+    "Pi": [
+     0.7,
+     0.1,
+     0.8,
+     1.0,
+     0.9,
+     1.0
+    ],
+    "model": "in-session, one model for all six roles: not independent (ACHERON App. D.10)",
+    "brief": "tools/edzio/engine/src/edzio/lenses/prompts/lilith.md"
+   },
+   "snapshot": "data/research/federation snapshot sha256:14511094f0f1… (7 files, 2026-12-12)",
+   "scope": "BRO-266 synthesis: corpus, taxonomy, agreement, fault matrix, Decalogue",
+   "started_at": "2026-12-12",
+   "claims": [
+    {
+     "id": "L1",
+     "target": "overclaiming",
+     "claim": "The testbed, the faults and the patterns come from one author, so P3 passing checks the design against its own specification. It is not evidence that the pattern holds in other hosts, bundlers or CDNs.",
+     "evidence": [
+      "faults.json: testbed_commit"
+     ],
+     "confidence": 0.9
+    },
+    {
+     "id": "L2",
+     "target": "counting",
+     "claim": "Report counts are what people filed in nine repos chosen for federation, model-labelled; they rank what is discussed, not what fails most.",
+     "evidence": [
+      "corpus.json",
+      "taxonomy.json"
+     ],
+     "confidence": 0.85
+    },
+    {
+     "id": "L3",
+     "target": "agreement",
+     "claim": "The kappa is model against model in one family; it shows the labels are stable, not that they are right.",
+     "evidence": [
+      "agreement.json: independent"
+     ],
+     "confidence": 0.9
+    }
+   ],
+   "failed_attempts": [],
+   "origin": "synthetic"
+  }
+ ]
+}

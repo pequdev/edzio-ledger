@@ -1,0 +1,66 @@
+{
+ "study": "piernikowski-method",
+ "publication": {
+  "url": "https://pequ.dev/publications/the-piernikowski-method/",
+  "pdf": "the-piernikowski-method.pdf"
+ },
+ "reviewed": {
+  "by": "owner",
+  "at": "2026-12-24"
+ },
+ "items": [
+  {
+   "id": "case-studies",
+   "quote": "24 dated case studies and publications, 44 graded sources, 657 GitHub tickets planned with models and 77 logged decisions and reviews."
+  },
+  {
+   "id": "sources",
+   "quote": "References The 44 entries of the evidence register (chapter 3, literature.json), by first author."
+  },
+  {
+   "id": "tickets",
+   "quote": "Half of the 414 closed tickets closed within 0.18 days (about four hours), and 243 of the 657 are still open; the working practice is […] [39 words]"
+  },
+  {
+   "id": "tickets-closed",
+   "quote": "Half of the 414 closed tickets closed within 0.18 days (about four hours), and 243 of the 657 are still open; the working practice is […] [39 words]"
+  },
+  {
+   "id": "median-cycle",
+   "quote": "Half of the 414 closed tickets closed within 0.18 days (about four hours), and 243 of the 657 are still open; the working practice is […] [39 words]"
+  },
+  {
+   "id": "decision-log-tickets",
+   "quote": "In PM S4 the caps were tested against the work ledger with rules fixed before the rescore (D-023): C2 lifted (12 tickets carry a decision […] [69 words]"
+  },
+  {
+   "id": "klm-ratio",
+   "quote": "A keystroke-level estimate of the same structural steps done by hand in a web interface (Card, Moran and Newell 1980: one mental step, four pointing […] [39 words]"
+  },
+  {
+   "id": "records",
+   "quote": "Of the 77 records, 53 were posted on one working day, 19 Dec 2026, between 06:25 and 17:32 UTC; the other nine followed on 20 […] [61 words]"
+  },
+  {
+   "id": "reviews",
+   "quote": "Bar chart of 77 logged records by kind: review 26, method 16, record 15, input 10, scope 7, boundary 3."
+  },
+  {
+   "id": "intuition-hits",
+   "quote": "All eleven cases are scored from sources: 9 hits, 2 misses, two of them prospective (corpus/intuition-record.json)."
+  },
+  {
+   "id": "intuition-misses",
+   "quote": "All eleven cases are scored from sources: 9 hits, 2 misses, two of them prospective (corpus/intuition-record.json)."
+  },
+  {
+   "id": "mc-draws",
+   "quote": "The weight is 0.34 to 0.45 depending on the declared regularity, counting closed tickets only (0.29 to 0.45 when open tickets count as no feedback, […] [50 words]"
+  },
+  {
+   "id": "method-m-total",
+   "quote": "The method moved from 7 to 9."
+  }
+ ],
+ "note": "Approved by the owner on 19 Dec 2026 (BRO-307); the wording and counts of edition 6 with the release of v0.6.8 (D-051). Quotes come from the pre-release PDF; the export runs against the final edition and fails on any quote it no longer states. Left out: counts the text gives only in words or inside a table (decisions, crawler requests and crawlers, intuition cases, plan-driven governance)."
+}

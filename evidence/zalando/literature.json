@@ -1,0 +1,535 @@
+{
+ "study": "zalando",
+ "generated_at": "2026-12-04T12:00:00Z",
+ "note": "Checked 2026-12-04 through the publisher, Crossref, dblp, EUR-Lex or W3C pages named in checked_via.",
+ "grades": {
+  "A": "meta-analysis, or a large randomised field experiment",
+  "B": "preregistered or replicated experiments, or a large observational study with a strong design",
+  "C": "a single experiment, a correlational or development study, or a review without new data",
+  "WP": "working paper, not yet peer-reviewed",
+  "N": "normative: a standard, law or regulator's guidance; states a requirement, not evidence of effect",
+  "P": "practice: an expert method, book or industry survey without a published method",
+  "M": "the owner's own method (ACHERON); never cited as evidence"
+ },
+ "statuses": {
+  "record": "the bibliographic record and abstract (or the official page) were read and match",
+  "catalogue": "a paywalled standard checked at its catalogue page (scope, edition), not the full text",
+  "secondary": "part of the entry rests on a secondary source; the caveat says which part",
+  "to-verify": "not yet checked; cannot be cited in the report"
+ },
+ "items": [
+  {
+   "id": "lamine-cheng-2022",
+   "practice": "Treat a design system as a product that must hold stable design knowledge and stay flexible to its consumers' needs",
+   "source": {
+    "authors": "Lamine Y, Cheng J",
+    "year": 2022,
+    "title": "Understanding and supporting the design systems practice",
+    "venue": "Empirical Software Engineering 27(6), 146",
+    "doi": "10.1007/s10664-022-10181-y",
+    "url": "https://doi.org/10.1007/s10664-022-10181-y"
+   },
+   "kind": "empirical",
+   "grade": "C",
+   "grade_reason": "One exploratory study of open-source design system issues and interviews with project leaders; no comparison group.",
+   "finding": "Open-source communities around design systems discuss mostly component behaviour; leaders struggle to evolve systems that capture stable design knowledge while staying flexible to the needs of the various teams using them.",
+   "rubrics": [
+    "ds-decalogue"
+   ],
+   "status": "record",
+   "checked_at": "2026-12-04",
+   "checked_via": [
+    "https://link.springer.com/article/10.1007/s10664-022-10181-y"
+   ],
+   "caveats": [
+    "Abstract and citation metadata read; full text behind a paywall."
+   ]
+  },
+  {
+   "id": "capraro-riehle-2017",
+   "practice": "Run a shared library as inner source: any team may contribute under maintainers' review",
+   "source": {
+    "authors": "Capraro M, Riehle D",
+    "year": 2017,
+    "title": "Inner Source Definition, Benefits, and Challenges",
+    "venue": "ACM Computing Surveys 49(4), 67:1–67:36",
+    "doi": "10.1145/2856821",
+    "url": "https://doi.org/10.1145/2856821"
+   },
+   "kind": "review",
+   "grade": "C",
+   "grade_reason": "A literature review without new data.",
+   "finding": "Defines inner source (open-source practices inside a company) and collects the benefits and challenges reported in the literature.",
+   "status": "record",
+   "checked_at": "2026-12-04",
+   "checked_via": [
+    "https://dblp.org/search?q=Inner+Source+Definition+Benefits+Challenges+Capraro"
+   ],
+   "caveats": [
+    "dblp record only; the summary rests on the title and the survey's known scope, not the full text."
+   ]
+  },
+  {
+   "id": "edmondson-1999",
+   "practice": "Build psychological safety so a team admits errors and asks for help",
+   "source": {
+    "authors": "Edmondson A",
+    "year": 1999,
+    "title": "Psychological Safety and Learning Behavior in Work Teams",
+    "venue": "Administrative Science Quarterly 44(2), 350–383",
+    "doi": "10.2307/2666999",
+    "url": "https://doi.org/10.2307/2666999"
+   },
+   "kind": "empirical",
+   "grade": "C",
+   "grade_reason": "One field study in one manufacturing company (51 teams); correlational.",
+   "finding": "Team psychological safety was associated with learning behaviour, which in turn was associated with team performance.",
+   "status": "secondary",
+   "checked_at": "2026-12-04",
+   "checked_via": [
+    "https://api.crossref.org/works/10.2307/2666999"
+   ],
+   "caveats": [
+    "Crossref record read; the team count and design are from the widely cited abstract, not re-read here."
+   ]
+  },
+  {
+   "id": "brand-2018",
+   "practice": "Shape a system's architecture around layers that change at different speeds",
+   "source": {
+    "authors": "Brand S",
+    "year": 2018,
+    "title": "Pace Layering: How Complex Systems Learn and Keep Learning",
+    "venue": "Journal of Design and Science",
+    "doi": "10.21428/7f2e5f08",
+    "url": "https://doi.org/10.21428/7f2e5f08"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "An essay; no data.",
+   "finding": "Fast layers innovate, slow layers stabilise; a healthy system lets each run at its own pace.",
+   "status": "record",
+   "checked_at": "2026-12-04",
+   "checked_via": [
+    "https://api.crossref.org/works/10.21428/7f2e5f08"
+   ]
+  },
+  {
+   "id": "frost-2016",
+   "practice": "Build interfaces as a hierarchy of components (atoms, molecules, organisms, templates, pages)",
+   "source": {
+    "authors": "Frost B",
+    "year": 2016,
+    "title": "Atomic Design",
+    "venue": "self-published book",
+    "url": "https://atomicdesign.bradfrost.com/"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "A practitioner's book; no published method of evaluation.",
+   "finding": "A methodology for thinking about interfaces as hierarchies and a guide to pattern libraries and workflows.",
+   "status": "record",
+   "checked_at": "2026-12-04",
+   "checked_via": [
+    "https://atomicdesign.bradfrost.com/"
+   ],
+   "caveats": [
+    "The year is not on the page; 2016 is the print edition commonly cited."
+   ]
+  },
+  {
+   "id": "dtcg-2025",
+   "practice": "Exchange design tokens between tools in one vendor-neutral format",
+   "source": {
+    "authors": "W3C Design Tokens Community Group",
+    "year": 2025,
+    "title": "Design Tokens Format Module 2025.10",
+    "venue": "Final Community Group Report, 28 October 2025",
+    "url": "https://www.w3.org/community/reports/design-tokens/CG-FINAL-format-20251028/"
+   },
+   "kind": "normative",
+   "grade": "N",
+   "grade_reason": "A community group's specification; not a W3C Standard.",
+   "finding": "A file format for design tokens, stable for production use, with a separate resolver module for themes and sets.",
+   "status": "record",
+   "checked_at": "2026-12-04",
+   "checked_via": [
+    "https://www.w3.org/community/reports/design-tokens/CG-FINAL-format-20251028/"
+   ],
+   "caveats": [
+    "The status section also calls it a Candidate Recommendation; the page title says Final Community Group Report."
+   ]
+  },
+  {
+   "id": "wcag-22",
+   "practice": "Meet WCAG 2.2 level AA on every component and template",
+   "source": {
+    "authors": "W3C",
+    "year": 2024,
+    "title": "Web Content Accessibility Guidelines (WCAG) 2.2",
+    "venue": "W3C Recommendation, 12 December 2024",
+    "url": "https://www.w3.org/TR/WCAG22/"
+   },
+   "kind": "normative",
+   "grade": "N",
+   "grade_reason": "A W3C Recommendation.",
+   "finding": "Testable success criteria at levels A, AA and AAA; 2.2 adds nine criteria to 2.1, among them target size (minimum).",
+   "status": "record",
+   "checked_at": "2026-12-04",
+   "checked_via": [
+    "https://www.w3.org/TR/WCAG22/"
+   ]
+  },
+  {
+   "id": "eaa-2019",
+   "practice": "Make e-commerce services accessible under the European Accessibility Act",
+   "source": {
+    "authors": "European Parliament and Council",
+    "year": 2019,
+    "title": "Directive (EU) 2019/882 on the accessibility requirements for products and services",
+    "venue": "Official Journal of the European Union",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L0882"
+   },
+   "kind": "normative",
+   "grade": "N",
+   "grade_reason": "EU law, published in the Official Journal.",
+   "finding": "Member states apply the measures from 28 June 2025; e-commerce services are in scope.",
+   "status": "record",
+   "checked_at": "2026-12-04",
+   "checked_via": [
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L0882"
+   ],
+   "caveats": [
+    "Whether B2B surfaces such as zeos.eu fall in scope depends on national law and the service; not assessed."
+   ]
+  },
+  {
+   "id": "ai-act-art50",
+   "practice": "Disclose AI-generated or manipulated images of people (deep fakes) to the people who see them",
+   "source": {
+    "authors": "European Parliament and Council",
+    "year": 2024,
+    "title": "Regulation (EU) 2024/1689 (Artificial Intelligence Act), Article 50",
+    "venue": "Official Journal of the European Union",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689"
+   },
+   "kind": "normative",
+   "grade": "N",
+   "grade_reason": "EU law, published in the Official Journal.",
+   "finding": "Deployers of a system that generates or manipulates image, audio or video content constituting a deep fake shall disclose that it is artificial; the Regulation applies from 2 August 2026, with earlier dates for some chapters.",
+   "status": "record",
+   "checked_at": "2026-12-04",
+   "checked_via": [
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689"
+   ],
+   "caveats": [
+    "Whether a generated product image on a model is a deep fake under Art. 3(60) is a legal question, not answered here."
+   ]
+  },
+  {
+   "id": "omnibus-2019",
+   "practice": "Show the prior price with every price reduction",
+   "source": {
+    "authors": "European Parliament and Council",
+    "year": 2019,
+    "title": "Directive (EU) 2019/2161 (better enforcement and modernisation of consumer protection rules)",
+    "venue": "Official Journal of the European Union",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L2161"
+   },
+   "kind": "normative",
+   "grade": "N",
+   "grade_reason": "EU law, published in the Official Journal.",
+   "finding": "Any announcement of a price reduction must indicate the prior price, the lowest price in a period before the reduction.",
+   "status": "record",
+   "checked_at": "2026-12-04",
+   "checked_via": [
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019L2161"
+   ]
+  },
+  {
+   "id": "sparkbox-2022",
+   "practice": "Benchmark design-system maturity against an industry survey",
+   "source": {
+    "authors": "Sparkbox",
+    "year": 2022,
+    "title": "2022 Sparkbox Design Systems Survey",
+    "venue": "industry survey, fifth edition",
+    "url": "https://designsystemssurvey.seesparkbox.com/"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "An open-call survey (219 responses), not a random sample.",
+   "finding": "A self-selected sample of design-system maintainers and subscribers; useful for vocabulary, not for effect sizes.",
+   "status": "record",
+   "checked_at": "2026-12-04",
+   "checked_via": [
+    "https://designsystemssurvey.seesparkbox.com/"
+   ]
+  },
+  {
+   "id": "acheron-v17",
+   "practice": "Separate support, conflict and voids; let a referee say 'not yet'; count copies once",
+   "source": {
+    "authors": "Piernikowski M",
+    "year": 2026,
+    "title": "ACHERON whitepaper v17",
+    "venue": "private",
+    "url": "https://pequ.dev/case-studies/acheron/"
+   },
+   "kind": "method",
+   "grade": "M",
+   "grade_reason": "The owner's own method; never cited as evidence.",
+   "finding": "The method behind the ledger, the consistency report, the hexad and the Decalogue.",
+   "status": "record",
+   "checked_at": "2026-12-04",
+   "checked_via": [
+    "https://pequ.dev/case-studies/acheron/"
+   ]
+  },
+  {
+   "id": "amershi-2019",
+   "practice": "Make clear what an AI feature can do and how well, show why it acted, and support correction and dismissal",
+   "source": {
+    "authors": "Amershi S, Weld D, Vorvoreanu M, Fourney A, Nushi B, Collisson P, Suh J, Iqbal S, Bennett PN, Inkpen K, Teevan J, Kikin-Gil R, Horvitz E",
+    "year": 2019,
+    "title": "Guidelines for Human-AI Interaction",
+    "venue": "Proceedings of the 2019 CHI Conference on Human Factors in Computing Systems, 1–13",
+    "doi": "10.1145/3290605.3300233",
+    "url": "https://doi.org/10.1145/3290605.3300233"
+   },
+   "kind": "empirical",
+   "grade": "B",
+   "grade_reason": "Peer-reviewed; 18 guidelines distilled from 150+ recommendations and evaluated in a user study with design practitioners; no field outcome measured.",
+   "finding": "Eighteen guidelines for human-AI interaction, grouped by when they apply (initially, during interaction, when wrong, over time), held up when practitioners applied them to AI products.",
+   "status": "record",
+   "checked_at": "2026-12-04",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1145/3290605.3300233"
+   ],
+   "caveats": [
+    "Crossref record read; the guideline count and study design from the paper's abstract."
+   ]
+  },
+  {
+   "id": "mitchell-2019",
+   "practice": "Document a model's intended use, performance and limits in a short, standard card",
+   "source": {
+    "authors": "Mitchell M, Wu S, Zaldivar A, Barnes P, Vasserman L, Hutchinson B, Spitzer E, Raji ID, Gebru T",
+    "year": 2019,
+    "title": "Model Cards for Model Reporting",
+    "venue": "Proceedings of the Conference on Fairness, Accountability, and Transparency (FAT* '19), 220–229",
+    "doi": "10.1145/3287560.3287596",
+    "url": "https://doi.org/10.1145/3287560.3287596"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "A peer-reviewed proposal with worked examples; no evaluation of effect.",
+   "finding": "Proposes model cards: short documents that state a model's intended use, evaluation and limits, so people downstream can judge it.",
+   "status": "record",
+   "checked_at": "2026-12-04",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1145/3287560.3287596"
+   ]
+  },
+  {
+   "id": "churchill-2019",
+   "practice": "Treat a design system as the way UX scales across an organisation, not as a component kit",
+   "source": {
+    "authors": "Churchill EF",
+    "year": 2019,
+    "title": "Scaling UX with design systems",
+    "venue": "Interactions 26(5), 22–23",
+    "doi": "10.1145/3352681",
+    "url": "https://doi.org/10.1145/3352681"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "A column in a practitioner magazine of the ACM; no data.",
+   "finding": "Argues that design systems carry design decisions and their rationale across many teams, which is how UX quality scales.",
+   "status": "record",
+   "checked_at": "2026-12-04",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1145/3352681"
+   ],
+   "caveats": [
+    "Crossref record only; the summary rests on the title and the column's known scope."
+   ]
+  },
+  {
+   "id": "conway-1968",
+   "practice": "Expect a system's structure to mirror the organisation that builds it",
+   "source": {
+    "authors": "Conway ME",
+    "year": 1968,
+    "title": "How Do Committees Invent?",
+    "venue": "Datamation 14(4), April 1968",
+    "url": "https://www.melconway.com/Home/Committees_Paper.html"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "An argued essay; no data.",
+   "finding": "Organisations which design systems produce designs that copy their own communication structures.",
+   "status": "record",
+   "checked_at": "2026-12-04",
+   "checked_via": [
+    "https://www.melconway.com/Home/Committees_Paper.html"
+   ]
+  },
+  {
+   "id": "skelton-pais-2019",
+   "practice": "Run a shared capability as a platform team with a thin, self-service interface, and use enabling teams to lift others",
+   "source": {
+    "authors": "Skelton M, Pais M",
+    "year": 2019,
+    "title": "Team Topologies: Organizing Business and Technology Teams for Fast Flow",
+    "venue": "IT Revolution Press",
+    "url": "https://openlibrary.org/isbn/9781942788812"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "A practitioner book drawing on case experience; no controlled evaluation.",
+   "finding": "Four team types (stream-aligned, enabling, complicated-subsystem, platform) and three interaction modes; platforms reduce the cognitive load of stream-aligned teams.",
+   "status": "record",
+   "checked_at": "2026-12-04",
+   "checked_via": [
+    "https://openlibrary.org/api/books?bibkeys=ISBN:9781942788812&format=json&jscmd=data"
+   ]
+  },
+  {
+   "id": "forsgren-2018",
+   "practice": "Measure delivery by lead time, deployment frequency, change failure rate and time to restore",
+   "source": {
+    "authors": "Forsgren N, Humble J, Kim G",
+    "year": 2018,
+    "title": "Accelerate: The Science of Lean Software and DevOps",
+    "venue": "IT Revolution Press",
+    "url": "https://openlibrary.org/isbn/9781942788331"
+   },
+   "kind": "empirical",
+   "grade": "C",
+   "grade_reason": "Several years of cross-sectional surveys with construct validation; self-reported, no experiment.",
+   "finding": "Four delivery measures cluster with organisational performance in the State of DevOps surveys; lead time is measured from commit to production.",
+   "status": "record",
+   "checked_at": "2026-12-04",
+   "checked_via": [
+    "https://openlibrary.org/api/books?bibkeys=ISBN:9781942788331&format=json&jscmd=data"
+   ]
+  },
+  {
+   "id": "en-301-549-v321",
+   "practice": "Meet the harmonised European accessibility requirements for ICT products and services",
+   "source": {
+    "authors": "ETSI, CEN, CENELEC",
+    "year": 2021,
+    "title": "EN 301 549 V3.2.1 Accessibility requirements for ICT products and services",
+    "venue": "Harmonised European Standard",
+    "url": "https://www.etsi.org/deliver/etsi_en/301500_301599/301549/03.02.01_60/en_301549v030201p.pdf"
+   },
+   "kind": "normative",
+   "grade": "N",
+   "grade_reason": "A harmonised standard; its web clauses reference WCAG 2.1 AA.",
+   "finding": "The European standard for ICT accessibility; conformity with it gives a presumption of conformity under the Web Accessibility Directive.",
+   "status": "record",
+   "checked_at": "2026-12-04",
+   "checked_via": [
+    "https://www.etsi.org/deliver/etsi_en/301500_301599/301549/03.02.01_60/en_301549v030201p.pdf"
+   ],
+   "caveats": [
+    "The PDF was reached (HTTP 200); the summary is the standard's stated scope."
+   ]
+  },
+  {
+   "id": "wai-aria-13",
+   "practice": "Give braille displays their own concise label and role text where the spoken name is too long for a braille line",
+   "source": {
+    "authors": "W3C Accessible Rich Internet Applications Working Group",
+    "year": 2024,
+    "title": "Accessible Rich Internet Applications (WAI-ARIA) 1.3",
+    "venue": "W3C Working Draft",
+    "url": "https://www.w3.org/TR/wai-aria-1.3/"
+   },
+   "kind": "normative",
+   "grade": "N",
+   "grade_reason": "A W3C specification; 1.3 is a Working Draft, so its braille attributes are not yet a Recommendation.",
+   "finding": "ARIA 1.3 adds aria-braillelabel and aria-brailleroledescription, so an element can carry a braille-specific name and role text alongside its spoken name.",
+   "status": "record",
+   "checked_at": "2026-12-04",
+   "checked_via": [
+    "https://www.w3.org/TR/wai-aria-1.3/"
+   ],
+   "caveats": [
+    "Working Draft; support across screen readers varies and must be tested per platform."
+   ]
+  },
+  {
+   "id": "aria-apg",
+   "practice": "Build interactive widgets to the ARIA Authoring Practices patterns, with their keyboard and focus behaviour",
+   "source": {
+    "authors": "W3C Web Accessibility Initiative",
+    "year": 2024,
+    "title": "ARIA Authoring Practices Guide (APG)",
+    "venue": "W3C WAI",
+    "url": "https://www.w3.org/WAI/ARIA/apg/"
+   },
+   "kind": "normative",
+   "grade": "N",
+   "grade_reason": "W3C guidance (not a normative standard), maintained by the ARIA Authoring Practices Task Force.",
+   "finding": "Patterns for listbox, combobox, dialog, carousel, disclosure, tabs and others, each with the roles, states and keyboard interaction a screen reader expects.",
+   "status": "record",
+   "checked_at": "2026-12-04",
+   "checked_via": [
+    "https://www.w3.org/WAI/ARIA/apg/"
+   ],
+   "caveats": [
+    "Guidance, not a conformance requirement; conformance is WCAG 2.2 AA and EN 301 549."
+   ]
+  },
+  {
+   "id": "lazar-2007",
+   "practice": "Test the shop with blind screen-reader users, since frustration comes from layout, labelling and widget conflicts more than from missing features",
+   "source": {
+    "authors": "Lazar J, Allen A, Kleinman J, Malarkey C",
+    "year": 2007,
+    "title": "What Frustrates Screen Reader Users on the Web: A Study of 100 Blind Users",
+    "venue": "International Journal of Human-Computer Interaction 22(3)",
+    "doi": "10.1080/10447310709336964",
+    "url": "https://doi.org/10.1080/10447310709336964"
+   },
+   "kind": "empirical",
+   "grade": "B",
+   "grade_reason": "Peer-reviewed field study with 100 blind users recording their own sessions; dated (2007) and not shop-specific.",
+   "finding": "A diary study of 100 blind screen-reader users that recorded what frustrated them on the web.",
+   "status": "record",
+   "checked_at": "2026-12-04",
+   "checked_via": [
+    "https://api.crossref.org/works/10.1080/10447310709336964"
+   ],
+   "caveats": [
+    "The publisher's abstract page showed a bot check and was not worked around; only the Crossref record (title, venue, authors) was read, so no result beyond the design is claimed."
+   ]
+  },
+  {
+   "id": "webaim-sr10",
+   "practice": "Design for braille output as a normal screen-reader mode, not an edge case",
+   "source": {
+    "authors": "WebAIM",
+    "year": 2024,
+    "title": "Screen Reader User Survey #10 Results",
+    "venue": "WebAIM, Utah State University",
+    "url": "https://webaim.org/projects/screenreadersurvey10/"
+   },
+   "kind": "practice",
+   "grade": "C",
+   "grade_reason": "Large practitioner survey with a self-selected sample; not peer-reviewed.",
+   "finding": "38% of respondents with disabilities use braille output with their screen reader, up from 27.7% in 2012; VoiceOver users use braille most (54.2%).",
+   "status": "record",
+   "checked_at": "2026-12-04",
+   "checked_via": [
+    "https://webaim.org/projects/screenreadersurvey10/"
+   ],
+   "caveats": [
+    "Self-selected respondents; 30.7% from Europe."
+   ]
+  }
+ ]
+}

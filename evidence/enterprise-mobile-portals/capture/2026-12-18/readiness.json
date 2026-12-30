@@ -1,0 +1,691 @@
+{
+ "study": "1global",
+ "wave": "2026-12-18",
+ "checks": {
+  "SOC 2": "\\bSOC ?2\\b",
+  "ISO 27001": "\\bISO(/IEC)? ?27001\\b",
+  "Data processing agreement": "\\b(data processing (agreement|addendum)|DPA)\\b",
+  "Sub-processor list": "\\bsub-?processors?\\b",
+  "Data location stated": "\\b(data (residency|centres?|centers?)|(stored|hosted|processed) (with)?in the (EU|European Union|EEA|UK|United States))\\b",
+  "SLA or uptime": "\\b(service level agreement|SLAs?|uptime|99[.,]\\d+ ?%)\\b",
+  "Status page": null,
+  "Security contact": "\\b(contact:|report (a )?(security )?vulnerabilit\\w+|responsible disclosure|vulnerability disclosure|bug bounty)",
+  "Trust centre": "\\btrust (center|centre|portal|hub)\\b"
+ },
+ "note": "Quote-checked cells (edzio.evidence.matrix.cell). Fail: not shown on the public pages read, never 'not held'. Pages: each provider's linked security, trust, legal and status pages, security.txt.",
+ "pages_read": {
+  "1GLOBAL": 11,
+  "BetterRoaming": 3,
+  "emnify": 7,
+  "Airalo Partners": 3,
+  "Holafly Business": 4,
+  "Ubigi Business": 4,
+  "Vodafone Business": 10
+ },
+ "review": {
+  "1GLOBAL | Data processing agreement": [
+   "fail",
+   "vendors' agreements only"
+  ],
+  "BetterRoaming | Data processing agreement": [
+   "fail",
+   "vendors' agreements only"
+  ],
+  "emnify | Data processing agreement": [
+   "fail",
+   "its own vendor's agreement"
+  ],
+  "Holafly Business | Data processing agreement": [
+   "fail",
+   "a legal definition, no agreement offered"
+  ],
+  "1GLOBAL | Data location stated": [
+   "fail",
+   "manufacturing sites, not data"
+  ],
+  "Airalo Partners | Data location stated": [
+   "fail",
+   "\"around the world\""
+  ],
+  "emnify | SLA or uptime": [
+   "fail",
+   "marketing uptime, no SLA"
+  ],
+  "Ubigi Business | Security contact": [
+   "fail",
+   "a privacy contact"
+  ],
+  "Ubigi Business | ISO 27001": [
+   null,
+   "its data centres"
+  ],
+  "BetterRoaming | ISO 27001": [
+   null,
+   "on 1GLOBAL's page"
+  ]
+ },
+ "rows": [
+  {
+   "capability": "SOC 2",
+   "cells": {
+    "1GLOBAL": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    },
+    "BetterRoaming": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    },
+    "emnify": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    },
+    "Airalo Partners": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    },
+    "Holafly Business": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    },
+    "Ubigi Business": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    },
+    "Vodafone Business": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    }
+   },
+   "passes": 0
+  },
+  {
+   "capability": "ISO 27001",
+   "cells": {
+    "1GLOBAL": {
+     "state": "pass",
+     "label": "pass",
+     "qualifier": null,
+     "found": true,
+     "url": "https://www.1global.com/privacy-policy",
+     "quote": "1GLOBAL maintains robust information security policies and processes and has obtained ISO/IEC 27001 and GSMA accreditation.",
+     "dropped": false
+    },
+    "BetterRoaming": {
+     "state": "pass",
+     "label": "pass (on 1GLOBAL's page)",
+     "qualifier": "on 1GLOBAL's page",
+     "found": true,
+     "url": "https://www.betterroaming.com/legal/privacy-policy/",
+     "quote": "1GLOBAL maintains robust information security policies and processes and has obtained ISO/IEC 27001 and GSMA accreditation.",
+     "dropped": false
+    },
+    "emnify": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    },
+    "Airalo Partners": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    },
+    "Holafly Business": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    },
+    "Ubigi Business": {
+     "state": "pass",
+     "label": "pass (its data centres)",
+     "qualifier": "its data centres",
+     "found": true,
+     "url": "https://business.ubigi.com/benefits/reinforce-security/",
+     "quote": "Data centers certified ISO 27001 (information security) and ISO 9001 (quality).",
+     "dropped": false
+    },
+    "Vodafone Business": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    }
+   },
+   "passes": 3
+  },
+  {
+   "capability": "Data processing agreement",
+   "cells": {
+    "1GLOBAL": {
+     "state": "fail",
+     "label": "fail (vendors' agreements only)",
+     "qualifier": "vendors' agreements only",
+     "found": true,
+     "url": "https://www.1global.com/privacy-policy",
+     "quote": "Third party service providers have a data processing agreement enforced by 1GLOBAL, thus cascading to them the security and privacy requirements we uphold with you.",
+     "dropped": false
+    },
+    "BetterRoaming": {
+     "state": "fail",
+     "label": "fail (vendors' agreements only)",
+     "qualifier": "vendors' agreements only",
+     "found": true,
+     "url": "https://www.betterroaming.com/legal/privacy-policy/",
+     "quote": "Third party service providers have a data processing agreement enforced by 1GLOBAL, thus cascading to them the security and privacy requirements we uphold with you.",
+     "dropped": false
+    },
+    "emnify": {
+     "state": "fail",
+     "label": "fail (its own vendor's agreement)",
+     "qualifier": "its own vendor's agreement",
+     "found": true,
+     "url": "https://www.emnify.com/privacy-policy",
+     "quote": "Furthermore, we have concluded a data processing agreement with HubSpot.",
+     "dropped": false
+    },
+    "Airalo Partners": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    },
+    "Holafly Business": {
+     "state": "fail",
+     "label": "fail (a legal definition, no agreement offered)",
+     "qualifier": "a legal definition, no agreement offered",
+     "found": true,
+     "url": "https://esim.holafly.com/privacy-policy/",
+     "quote": "“Applicable Data Protection Laws” shall be understood to mean the regulations applicable to the processing of your personal information, depending on your location and our […] [44 words]",
+     "dropped": false
+    },
+    "Ubigi Business": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    },
+    "Vodafone Business": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    }
+   },
+   "passes": 0
+  },
+  {
+   "capability": "Sub-processor list",
+   "cells": {
+    "1GLOBAL": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    },
+    "BetterRoaming": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    },
+    "emnify": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    },
+    "Airalo Partners": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    },
+    "Holafly Business": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    },
+    "Ubigi Business": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    },
+    "Vodafone Business": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    }
+   },
+   "passes": 0
+  },
+  {
+   "capability": "Data location stated",
+   "cells": {
+    "1GLOBAL": {
+     "state": "fail",
+     "label": "fail (manufacturing sites, not data)",
+     "qualifier": "manufacturing sites, not data",
+     "found": true,
+     "url": "https://www.1global.com/blog/enterprise/esims-zero-touch-apis-transforming-enterprise-cybersecurity",
+     "quote": "The sites where eUICC hardware are manufactured have their own certification, as do the secure data centers where providers manage their eSIM profiles and operate […] [29 words]",
+     "dropped": false
+    },
+    "BetterRoaming": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    },
+    "emnify": {
+     "state": "pass",
+     "label": "pass",
+     "qualifier": null,
+     "found": true,
+     "url": "https://www.emnify.com/product/security",
+     "quote": "Regional breakouts keep traffic inside the regions you choose, preventing data residency violations caused by misrouting or roaming.",
+     "dropped": false
+    },
+    "Airalo Partners": {
+     "state": "fail",
+     "label": "fail (\"around the world\")",
+     "qualifier": "\"around the world\"",
+     "found": true,
+     "url": "https://www.airalo.com/more-info/privacy-policy",
+     "quote": "More specifically, your personal data will be securely stored in data centres around the world, and not necessarily in the country where you are resident.",
+     "dropped": false
+    },
+    "Holafly Business": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    },
+    "Ubigi Business": {
+     "state": "pass",
+     "label": "pass",
+     "qualifier": null,
+     "found": true,
+     "url": "https://business.ubigi.com/benefits/reinforce-security/",
+     "quote": "Data centers certified ISO 27001 (information security) and ISO 9001 (quality).",
+     "dropped": false
+    },
+    "Vodafone Business": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    }
+   },
+   "passes": 2
+  },
+  {
+   "capability": "SLA or uptime",
+   "cells": {
+    "1GLOBAL": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    },
+    "BetterRoaming": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    },
+    "emnify": {
+     "state": "fail",
+     "label": "fail (marketing uptime, no SLA)",
+     "qualifier": "marketing uptime, no SLA",
+     "found": true,
+     "url": "https://www.emnify.com/industries/smart-building",
+     "quote": "Minimize risk and maximize uptime with redundant IoT connectivity—keeping your smart buildings operational and interconnected, worldwide.",
+     "dropped": false
+    },
+    "Airalo Partners": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    },
+    "Holafly Business": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    },
+    "Ubigi Business": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    },
+    "Vodafone Business": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    }
+   },
+   "passes": 0
+  },
+  {
+   "capability": "Status page",
+   "cells": {
+    "1GLOBAL": {
+     "state": "pass",
+     "label": "pass",
+     "qualifier": null,
+     "found": true,
+     "url": "https://status.1global.com/",
+     "quote": "1GLOBAL Status /* basic styles */ a { color: #0c91c3; } .service-status .servic",
+     "dropped": false
+    },
+    "BetterRoaming": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    },
+    "emnify": {
+     "state": "pass",
+     "label": "pass",
+     "qualifier": null,
+     "found": true,
+     "url": "https://status.emnify.com/",
+     "quote": "emnify Status /* Dynamic Font Stack based on Feature Flag */ /* Using Atlassian",
+     "dropped": false
+    },
+    "Airalo Partners": {
+     "state": "pass",
+     "label": "pass",
+     "qualifier": null,
+     "found": true,
+     "url": "https://status.airalo.com/",
+     "quote": "Airalo Status Status /* Dynamic Font Stack based on Feature Flag */ /* Using At",
+     "dropped": false
+    },
+    "Holafly Business": {
+     "state": "pass",
+     "label": "pass",
+     "qualifier": null,
+     "found": true,
+     "url": "https://status.holafly.com/",
+     "quote": ":root{--il-shape-borderRadius:10px;--il-shadows-0:none;--il-shadows-1:0px 2px 1",
+     "dropped": false
+    },
+    "Ubigi Business": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    },
+    "Vodafone Business": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    }
+   },
+   "passes": 4
+  },
+  {
+   "capability": "Security contact",
+   "cells": {
+    "1GLOBAL": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    },
+    "BetterRoaming": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    },
+    "emnify": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    },
+    "Airalo Partners": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    },
+    "Holafly Business": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    },
+    "Ubigi Business": {
+     "state": "fail",
+     "label": "fail (a privacy contact)",
+     "qualifier": "a privacy contact",
+     "found": true,
+     "url": "https://www.ubigi.com/conditions/",
+     "quote": "For any question concerning your personal data you can contact: [EMAIL].",
+     "dropped": false
+    },
+    "Vodafone Business": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    }
+   },
+   "passes": 0
+  },
+  {
+   "capability": "Trust centre",
+   "cells": {
+    "1GLOBAL": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    },
+    "BetterRoaming": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    },
+    "emnify": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    },
+    "Airalo Partners": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    },
+    "Holafly Business": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    },
+    "Ubigi Business": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    },
+    "Vodafone Business": {
+     "state": "fail",
+     "label": "fail",
+     "qualifier": null,
+     "found": false,
+     "url": null,
+     "quote": null,
+     "dropped": false
+    }
+   },
+   "passes": 0
+  }
+ ],
+ "dropped": 0
+}

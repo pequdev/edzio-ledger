@@ -1,0 +1,272 @@
+{
+ "study": "s3",
+ "generated_at": "2026-12-04",
+ "note": "in-session, one model for all six roles: not independent (ACHERON App. D.10)",
+ "items": [
+  {
+   "lens": "casper",
+   "kind": "magi",
+   "config": {
+    "Pi": [
+     0.05,
+     0.98,
+     0.02,
+     0.1,
+     0.05,
+     0.0
+    ],
+    "model": "in-session, one model for all six roles: not independent (ACHERON App. D.10)",
+    "brief": "tools/edzio/src/edzio/lenses/prompts/casper.md"
+   },
+   "snapshot": "data/research/s3 snapshot sha256:adce7b4e4830… (17 files, 2026-12-04)",
+   "scope": "BRO-212 synthesis: findings, app benchmark, market map",
+   "started_at": "2026-12-04",
+   "claims": [
+    {
+     "id": "C1",
+     "target": "proof",
+     "claim": "No case study on the S3 site carries an outcome number or a date, and no vendor of the twelve publishes a sourced outcome. The proof gap is the market's, not only S3's.",
+     "evidence": [
+      "findings.json: S3-EV-1",
+      "competitors.json",
+      "sections/market.md"
+     ],
+     "confidence": 0.8
+    },
+    {
+     "id": "C2",
+     "target": "accessibility",
+     "claim": "Every captured template fails axe at critical or serious level, and no page links an accessibility statement.",
+     "evidence": [
+      "findings.json: S3-A11Y-2, S3-A11Y-4"
+     ],
+     "confidence": 0.9
+    },
+    {
+     "id": "C3",
+     "target": "apps",
+     "claim": "The one public app S3 built (NightBalance) has had no iOS update since 2021-10-19; the benchmark apps ship every two to three weeks.",
+     "evidence": [
+      "apps.json"
+     ],
+     "confidence": 0.9
+    }
+   ],
+   "failed_attempts": [],
+   "origin": "inferred"
+  },
+  {
+   "lens": "melchior",
+   "kind": "magi",
+   "config": {
+    "Pi": [
+     0.15,
+     0.85,
+     0.2,
+     0.4,
+     0.25,
+     -0.3
+    ],
+    "model": "in-session, one model for all six roles: not independent (ACHERON App. D.10)",
+    "brief": "tools/edzio/src/edzio/lenses/prompts/melchior.md"
+   },
+   "snapshot": "data/research/s3 snapshot sha256:adce7b4e4830… (17 files, 2026-12-04)",
+   "scope": "BRO-212 synthesis: findings, app benchmark, market map",
+   "started_at": "2026-12-04",
+   "claims": [
+    {
+     "id": "M1",
+     "target": "regulatory copy",
+     "claim": "Affinial is 'developed as a medical device' with no class or intended purpose; for a regulatory reader this reads as a claim without its scope.",
+     "evidence": [
+      "findings.json: S3-REG-2"
+     ],
+     "confidence": 0.7
+    },
+    {
+     "id": "M3",
+     "target": "patient copy",
+     "claim": "NightBalance labels ('Supine', 'Responses 86 %') are clinical words on a patient screen with no explanation.",
+     "evidence": [
+      "rubric-scores.json: nightbalance zhang Z12"
+     ],
+     "confidence": 0.6
+    }
+   ],
+   "failed_attempts": [],
+   "origin": "inferred"
+  },
+  {
+   "lens": "balthasar",
+   "kind": "magi",
+   "config": {
+    "Pi": [
+     0.1,
+     0.9,
+     0.1,
+     0.0,
+     0.1,
+     0.0
+    ],
+    "model": "in-session, one model for all six roles: not independent (ACHERON App. D.10)",
+    "brief": "tools/edzio/src/edzio/lenses/prompts/balthasar.md"
+   },
+   "snapshot": "data/research/s3 snapshot sha256:adce7b4e4830… (17 files, 2026-12-04)",
+   "scope": "BRO-212 synthesis: findings, app benchmark, market map",
+   "started_at": "2026-12-04",
+   "claims": [
+    {
+     "id": "B2",
+     "target": "NightBalance",
+     "claim": "The update cadence may be the client's decision, not S3's.",
+     "evidence": [
+      "apps.json"
+     ],
+     "confidence": 0.6,
+     "question": "Who owns the post-launch roadmap of a client app: S3, the client, or both under a service contract?"
+    },
+    {
+     "id": "B3",
+     "target": "Affinial",
+     "claim": "Whether Affinial is a product with its own roadmap or an accelerator inside services decides whether its SDKs need a themable design system.",
+     "evidence": [
+      "sections/market.md"
+     ],
+     "confidence": 0.6,
+     "question": "Is Affinial sold as a product, or as an accelerator inside services?"
+    },
+    {
+     "id": "B4",
+     "target": "AI",
+     "claim": "What S3 may claim about AI in regulated copy is a separate question from how the team uses AI in delivery.",
+     "evidence": [
+      "C4"
+     ],
+     "confidence": 0.7,
+     "question": "Which AI tools does the team use today, and what does QA allow in the DHF?"
+    }
+   ],
+   "failed_attempts": [],
+   "origin": "inferred"
+  },
+  {
+   "lens": "asmodeus",
+   "kind": "achiral",
+   "config": {
+    "Pi": [
+     0.95,
+     0.2,
+     0.95,
+     0.9,
+     0.95,
+     -0.9
+    ],
+    "model": "in-session, one model for all six roles: not independent (ACHERON App. D.10)",
+    "brief": "tools/edzio/src/edzio/lenses/prompts/asmodeus.md"
+   },
+   "snapshot": "data/research/s3 snapshot sha256:adce7b4e4830… (17 files, 2026-12-04)",
+   "scope": "BRO-212 synthesis: findings, app benchmark, market map",
+   "started_at": "2026-12-04",
+   "claims": [
+    {
+     "id": "A1",
+     "target": "C1",
+     "claim": "Client contracts often forbid publishing outcomes; the gap may be legal, not a design choice.",
+     "outcome": "unresolved",
+     "question": "What does a client contract allow S3 to publish?"
+    },
+    {
+     "id": "A2",
+     "target": "C3",
+     "claim": "NightBalance belongs to Philips; its cadence is Philips' call.",
+     "outcome": "unresolved",
+     "question": "Does S3 offer post-launch service to clients like Philips?"
+    },
+    {
+     "id": "A3",
+     "target": "C4",
+     "claim": "In regulated copy, saying less about AI is a deliberate risk choice.",
+     "outcome": "upheld"
+    }
+   ],
+   "failed_attempts": [],
+   "origin": "synthetic"
+  },
+  {
+   "lens": "lilith",
+   "kind": "achiral",
+   "config": {
+    "Pi": [
+     0.7,
+     0.1,
+     0.8,
+     1.0,
+     0.9,
+     1.0
+    ],
+    "model": "in-session, one model for all six roles: not independent (ACHERON App. D.10)",
+    "brief": "tools/edzio/src/edzio/lenses/prompts/lilith.md"
+   },
+   "snapshot": "data/research/s3 snapshot sha256:adce7b4e4830… (17 files, 2026-12-04)",
+   "scope": "BRO-212 synthesis: findings, app benchmark, market map",
+   "started_at": "2026-12-04",
+   "claims": [
+    {
+     "id": "L1",
+     "target": "sources",
+     "claim": "The three lens votes on every finding and app rubric come from one model: they are one source family in the ledger, not three.",
+     "outcome": "merged"
+    },
+    {
+     "id": "L2",
+     "target": "sources",
+     "claim": "NightBalance's two signals (no iOS update since 2021, no goal on screen) come from one store listing: the store family counts once.",
+     "outcome": "merged"
+    }
+   ],
+   "failed_attempts": [],
+   "origin": "synthetic"
+  },
+  {
+   "lens": "samael",
+   "kind": "achiral",
+   "config": {
+    "Pi": [
+     0.85,
+     0.3,
+     0.9,
+     0.95,
+     0.8,
+     0.85
+    ],
+    "model": "in-session, one model for all six roles: not independent (ACHERON App. D.10)",
+    "brief": "tools/edzio/src/edzio/lenses/prompts/samael.md"
+   },
+   "snapshot": "data/research/s3 snapshot sha256:adce7b4e4830… (17 files, 2026-12-04)",
+   "scope": "BRO-212 synthesis: findings, app benchmark, market map",
+   "started_at": "2026-12-04",
+   "claims": [
+    {
+     "id": "S1",
+     "target": "capture",
+     "claim": "All captures come from one day (2 December 2026) and one country (GB store): a release or a regional listing could change the app facts.",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S2",
+     "target": "axe",
+     "claim": "HubSpot widgets may add axe nodes that S3 does not write itself; the baseline still stands per template.",
+     "outcome": "unresolved"
+    },
+    {
+     "id": "S3",
+     "target": "reviews",
+     "claim": "Five Play reviews for NightBalance are an anecdote, not a distribution; the topics stay a void.",
+     "outcome": "upheld"
+    }
+   ],
+   "failed_attempts": [],
+   "origin": "synthetic"
+  }
+ ]
+}

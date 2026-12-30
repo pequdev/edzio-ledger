@@ -1,0 +1,315 @@
+{
+ "study": "zalando",
+ "generated_at": "2026-12-04T12:00:00Z",
+ "samples": [
+  {
+   "id": "findings-severity",
+   "rubric": "nielsen",
+   "units": [
+    {
+     "unit": "ZDS-1",
+     "votes": {
+      "owner": 2,
+      "owner-proxy": 3,
+      "lens-a": 2,
+      "lens-b": 3
+     }
+    },
+    {
+     "unit": "ZDS-2",
+     "votes": {
+      "owner": 3,
+      "owner-proxy": 3,
+      "lens-a": 2,
+      "lens-b": 2
+     }
+    },
+    {
+     "unit": "ZDS-3",
+     "votes": {
+      "owner": 2,
+      "owner-proxy": 3,
+      "lens-a": 3,
+      "lens-b": 3
+     }
+    },
+    {
+     "unit": "ZDS-4",
+     "votes": {
+      "owner": 2,
+      "owner-proxy": 2,
+      "lens-a": 2,
+      "lens-b": 2
+     }
+    },
+    {
+     "unit": "ZDS-5",
+     "votes": {
+      "owner": 2,
+      "owner-proxy": 2,
+      "lens-a": 2,
+      "lens-b": 2
+     }
+    },
+    {
+     "unit": "ZDS-6",
+     "votes": {
+      "owner": 3,
+      "owner-proxy": 2,
+      "lens-a": 1,
+      "lens-b": 2
+     }
+    },
+    {
+     "unit": "ZDS-7",
+     "votes": {
+      "owner": 1,
+      "owner-proxy": 1,
+      "lens-a": 1,
+      "lens-b": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "zds-ds-maturity",
+   "rubric": "ds-maturity",
+   "units": [
+    {
+     "unit": "M1",
+     "votes": {
+      "owner": 2,
+      "owner-proxy": 2,
+      "lens-a": 2,
+      "lens-b": 2
+     }
+    },
+    {
+     "unit": "M2",
+     "votes": {
+      "owner": 2,
+      "owner-proxy": 2,
+      "lens-a": 3,
+      "lens-b": 2
+     }
+    },
+    {
+     "unit": "M3",
+     "votes": {
+      "owner": 2,
+      "owner-proxy": 1,
+      "lens-a": 1,
+      "lens-b": 1
+     }
+    },
+    {
+     "unit": "M4",
+     "votes": {
+      "owner": 1,
+      "owner-proxy": 1,
+      "lens-a": 1,
+      "lens-b": 1
+     }
+    },
+    {
+     "unit": "M5",
+     "votes": {
+      "owner": 1,
+      "owner-proxy": 1,
+      "lens-a": 1,
+      "lens-b": 1
+     }
+    },
+    {
+     "unit": "M6",
+     "votes": {
+      "owner": 2,
+      "owner-proxy": "na",
+      "lens-a": "na",
+      "lens-b": "na"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zds-ds-contribution",
+   "rubric": "ds-contribution",
+   "units": [
+    {
+     "unit": "C1",
+     "votes": {
+      "owner": 2,
+      "owner-proxy": 2,
+      "lens-a": 2,
+      "lens-b": 2
+     }
+    },
+    {
+     "unit": "C2",
+     "votes": {
+      "owner": 2,
+      "owner-proxy": 2,
+      "lens-a": 2,
+      "lens-b": 2
+     }
+    },
+    {
+     "unit": "C3",
+     "votes": {
+      "owner": 1,
+      "owner-proxy": 1,
+      "lens-a": 1,
+      "lens-b": 2
+     }
+    },
+    {
+     "unit": "C4",
+     "votes": {
+      "owner": "na",
+      "owner-proxy": "na",
+      "lens-a": "na",
+      "lens-b": "na"
+     }
+    },
+    {
+     "unit": "C5",
+     "votes": {
+      "owner": 2,
+      "owner-proxy": 2,
+      "lens-a": 2,
+      "lens-b": 2
+     }
+    },
+    {
+     "unit": "C6",
+     "votes": {
+      "owner": 2,
+      "owner-proxy": 2,
+      "lens-a": "na",
+      "lens-b": 2
+     }
+    }
+   ]
+  },
+  {
+   "id": "zds-ds-documentation",
+   "rubric": "ds-documentation",
+   "units": [
+    {
+     "unit": "DQ1",
+     "votes": {
+      "owner": "na",
+      "owner-proxy": "na",
+      "lens-a": "na",
+      "lens-b": "na"
+     }
+    },
+    {
+     "unit": "DQ2",
+     "votes": {
+      "owner": "na",
+      "owner-proxy": "na",
+      "lens-a": "na",
+      "lens-b": "na"
+     }
+    },
+    {
+     "unit": "DQ3",
+     "votes": {
+      "owner": "na",
+      "owner-proxy": "na",
+      "lens-a": "na",
+      "lens-b": "na"
+     }
+    },
+    {
+     "unit": "DQ4",
+     "votes": {
+      "owner": "na",
+      "owner-proxy": "na",
+      "lens-a": "na",
+      "lens-b": "na"
+     }
+    },
+    {
+     "unit": "DQ5",
+     "votes": {
+      "owner": "na",
+      "owner-proxy": "na",
+      "lens-a": "na",
+      "lens-b": "na"
+     }
+    },
+    {
+     "unit": "DQ6",
+     "votes": {
+      "owner": "na",
+      "owner-proxy": "na",
+      "lens-a": "na",
+      "lens-b": "na"
+     }
+    }
+   ]
+  },
+  {
+   "id": "zds-ds-theming",
+   "rubric": "ds-theming",
+   "units": [
+    {
+     "unit": "T1",
+     "votes": {
+      "owner": 2,
+      "owner-proxy": 2,
+      "lens-a": 2,
+      "lens-b": 2
+     }
+    },
+    {
+     "unit": "T2",
+     "votes": {
+      "owner": "na",
+      "owner-proxy": "na",
+      "lens-a": "na",
+      "lens-b": "na"
+     }
+    },
+    {
+     "unit": "T3",
+     "votes": {
+      "owner": "na",
+      "owner-proxy": "na",
+      "lens-a": "na",
+      "lens-b": "na"
+     }
+    },
+    {
+     "unit": "T4",
+     "votes": {
+      "owner": "na",
+      "owner-proxy": 1,
+      "lens-a": 1,
+      "lens-b": 1
+     }
+    },
+    {
+     "unit": "T5",
+     "votes": {
+      "owner": "na",
+      "owner-proxy": "na",
+      "lens-a": "na",
+      "lens-b": "na"
+     }
+    },
+    {
+     "unit": "T6",
+     "votes": {
+      "owner": 2,
+      "owner-proxy": 1,
+      "lens-a": 1,
+      "lens-b": 1
+     }
+    }
+   ]
+  }
+ ]
+}

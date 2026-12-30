@@ -1,0 +1,226 @@
+{
+ "study": "euro",
+ "generated_at": "2026-12-01",
+ "note": "ICE inputs and RICE reach are judgments (reach per quarter is an estimate, not Euro data). Rank stability = share of 1,000 perturbed runs where the rank moved ≤ 1.",
+ "items": [
+  {
+   "id": "O1",
+   "title": {
+    "pl": "Szablony dostępne: <main>, nazwy przycisków",
+    "en": "Accessible templates: <main>, button names"
+   },
+   "theme": "dostępność",
+   "findings": [
+    "H-1",
+    "H-2"
+   ],
+   "hypothesis": "Dwie poprawki szablonów usuwają większość krytycznych błędów axe",
+   "metric": "krytyczne naruszenia axe",
+   "method": "audyt axe przed i po",
+   "ice": 8.28,
+   "rice": 180000.0,
+   "eii": {
+    "value": 0.4234,
+    "components": {
+     "d": 0.4082,
+     "j": 0.4234
+    },
+    "flags": []
+   },
+   "lane": "fix_now",
+   "rank": 1,
+   "rank_stability": 0.99
+  },
+  {
+   "id": "O2",
+   "title": {
+    "pl": "Blok wymiarów i „czy się zmieści?” na liście dużego AGD",
+    "en": "Dimensions block and fit helper on large-appliance lists"
+   },
+   "theme": "wybór",
+   "findings": [
+    "IA-4"
+   ],
+   "hypothesis": "Kupujący szybciej zawężają listę i rzadziej zwracają sprzęt",
+   "metric": "czas do listy krótkiej, zwroty z powodu wymiarów",
+   "method": "test A/B, test użyteczności",
+   "ice": 7.32,
+   "rice": 87500.0,
+   "eii": {
+    "value": 0.0,
+    "components": {
+     "d": 0.0,
+     "j": 0.0
+    },
+    "flags": []
+   },
+   "lane": "fix_now",
+   "rank": 2,
+   "rank_stability": 0.944
+  },
+  {
+   "id": "O3",
+   "title": {
+    "pl": "Przejrzysta cena: z kodem i bez, kod w koszyku",
+    "en": "Transparent price: with and without the code, code in the cart"
+   },
+   "theme": "cena",
+   "findings": [
+    "H-3"
+   ],
+   "hypothesis": "Mniej porzuceń koszyka z powodu ceny wyższej niż oczekiwana",
+   "metric": "porzucenia koszyka, kontakt w sprawie ceny",
+   "method": "test A/B, wywiady",
+   "ice": 6.21,
+   "rice": 100000.0,
+   "eii": {
+    "value": 0.2357,
+    "components": {
+     "d": 0.2357,
+     "j": 0.201
+    },
+    "flags": []
+   },
+   "lane": "validate_first",
+   "rank": 4,
+   "rank_stability": 0.796
+  },
+  {
+   "id": "O4",
+   "title": {
+    "pl": "Spokojniejszy kafelek listy",
+    "en": "A calmer list tile"
+   },
+   "theme": "wybór",
+   "findings": [
+    "H-4"
+   ],
+   "hypothesis": "Mniej znaczników zwiększa kliknięcia w produkt i liczbę kafelków w polu widzenia",
+   "metric": "CTR z listy, głębokość przewijania",
+   "method": "test A/B wariantów kafelka",
+   "ice": 5.65,
+   "rice": 58333.33,
+   "eii": {
+    "value": 0.4387,
+    "components": {
+     "d": 0.4082,
+     "j": 0.4387
+    },
+    "flags": []
+   },
+   "lane": "validate_first",
+   "rank": 5,
+   "rank_stability": 0.69
+  },
+  {
+   "id": "O5",
+   "title": {
+    "pl": "Menu: produkty oddzielone od kampanii, etykiety zadaniowe",
+    "en": "Menu: products apart from campaigns, task labels"
+   },
+   "theme": "nawigacja",
+   "findings": [
+    "IA-1",
+    "IA-2",
+    "IA-3"
+   ],
+   "hypothesis": "Kupujący szybciej trafiają do właściwej kategorii",
+   "metric": "skuteczność pierwszego kliknięcia",
+   "method": "test drzewa, sortowanie kart",
+   "ice": 4.93,
+   "rice": 50000.0,
+   "eii": {
+    "value": 0.2357,
+    "components": {
+     "d": 0.2357,
+     "j": 0.201
+    },
+    "flags": []
+   },
+   "lane": "validate_first",
+   "rank": 8,
+   "rank_stability": 0.658
+  },
+  {
+   "id": "O6",
+   "title": {
+    "pl": "Aplikacja: kontekstowe wejścia z webu i śledzenie zamówienia",
+    "en": "App: contextual entry from the web and order tracking"
+   },
+   "theme": "aplikacja",
+   "findings": [
+    "H-6"
+   ],
+   "hypothesis": "Zachęta przy śledzeniu zamówienia zwiększa instalacje bez spadku konwersji webu",
+   "metric": "instalacje z webu, aktywni użytkownicy",
+   "method": "test A/B zachęty, wywiady",
+   "ice": 6.26,
+   "rice": 50000.0,
+   "eii": {
+    "value": 0.2357,
+    "components": {
+     "d": 0.2357,
+     "j": 0.201
+    },
+    "flags": []
+   },
+   "lane": "validate_first",
+   "rank": 3,
+   "rank_stability": 0.765
+  },
+  {
+   "id": "O7",
+   "title": {
+    "pl": "Samoobsługa po zakupie: status, zmiana terminu, reklamacja",
+    "en": "Post-purchase self-service: status, rescheduling, complaints"
+   },
+   "theme": "po zakupie",
+   "findings": [
+    "H-5"
+   ],
+   "hypothesis": "Samoobsługa obniża kontakt z Contact Center po zakupie",
+   "metric": "kontakty na zamówienie, CSAT",
+   "method": "badanie dzienniczkowe, analiza kontaktów",
+   "ice": 5.04,
+   "rice": 20000.0,
+   "eii": {
+    "value": 0.2357,
+    "components": {
+     "d": 0.2357,
+     "j": 0.201
+    },
+    "flags": []
+   },
+   "lane": "validate_first",
+   "rank": 7,
+   "rank_stability": 0.798
+  },
+  {
+   "id": "O8",
+   "title": {
+    "pl": "Głos marki: spokojny duży zakup zamiast krzyku promocji",
+    "en": "Brand voice: a calm big purchase instead of shouting promotions"
+   },
+   "theme": "głos",
+   "findings": [
+    "H-4"
+   ],
+   "hypothesis": "Ton uspokajający na liście (jak na karcie produktu) podnosi zaufanie",
+   "metric": "zaufanie (ankieta), konwersja listy",
+   "method": "test tekstów, ankieta",
+   "ice": 5.19,
+   "rice": 80000.0,
+   "eii": {
+    "value": 0.4387,
+    "components": {
+     "d": 0.4082,
+     "j": 0.4387
+    },
+    "flags": []
+   },
+   "lane": "validate_first",
+   "rank": 6,
+   "rank_stability": 0.663
+  }
+ ]
+}

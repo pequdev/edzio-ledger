@@ -1,0 +1,925 @@
+{
+ "study": "euro",
+ "generated_at": "2026-12-19",
+ "note": "Every number the public edition states, read from the study data by a pointer (support.for), added after the report (BRO-307). A pointer that does not resolve leaves the claim 'neither'.",
+ "items": [
+  {
+   "id": "me-revenue",
+   "subject": "mediaexpert",
+   "predicate": "revenue_pln_bn",
+   "value": 21.5,
+   "unit": "mld zł",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/competitors.json:items[site=mediaexpert].attributes.revenue_pln_bn.value"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "me-growth",
+   "subject": "mediaexpert",
+   "predicate": "revenue_growth",
+   "value": 17,
+   "unit": "%",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/competitors.json:items[site=mediaexpert].attributes.revenue_growth.value"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "euro-revenue",
+   "subject": "euro",
+   "predicate": "revenue_pln_bn",
+   "value": 10.9,
+   "unit": "mld zł",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/competitors.json:items[site=euro].attributes.revenue_pln_bn.value"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "euro-decline",
+   "subject": "euro",
+   "predicate": "revenue_decline",
+   "value": 2.6,
+   "unit": "%",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/competitors.json:items[site=euro].attributes.revenue_growth.value"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "euro-app-ratings",
+   "subject": "euro",
+   "predicate": "app.ratings",
+   "value": 140,
+   "unit": "ratings",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/competitors.json:items[site=euro].attributes"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "me-app-ratings",
+   "subject": "mediaexpert",
+   "predicate": "app.ratings",
+   "value": 122992,
+   "unit": "ratings",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/competitors.json:items[site=mediaexpert].attributes"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "post-purchase-loss",
+   "subject": "euro",
+   "predicate": "simulation.post_purchase_loss",
+   "value": 61,
+   "unit": "%",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/hypotheses.json:items[id=HY2].evidence[0].ref"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "hy1-p",
+   "subject": "euro",
+   "predicate": "hypothesis.HY1.probability",
+   "value": 0.71,
+   "unit": "probability",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/hypotheses.json:items[id=HY1].probability"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "hy2-p",
+   "subject": "euro",
+   "predicate": "hypothesis.HY2.probability",
+   "value": 0.59,
+   "unit": "probability",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/hypotheses.json:items[id=HY2].probability"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "hy3-p",
+   "subject": "euro",
+   "predicate": "hypothesis.HY3.probability",
+   "value": 0.47,
+   "unit": "probability",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/hypotheses.json:items[id=HY3].probability"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "hy4-p",
+   "subject": "euro",
+   "predicate": "hypothesis.HY4.probability",
+   "value": 0.79,
+   "unit": "probability",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/hypotheses.json:items[id=HY4].probability"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "o1-ice",
+   "subject": "euro",
+   "predicate": "opportunity.O1.ice",
+   "value": 8.3,
+   "unit": "ICE",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/opportunities.json:items[id=O1].ice"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "o1-stability",
+   "subject": "euro",
+   "predicate": "opportunity.O1.rank_stability",
+   "value": 99,
+   "unit": "%",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/opportunities.json:items[id=O1].rank_stability"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "o2-ice",
+   "subject": "euro",
+   "predicate": "opportunity.O2.ice",
+   "value": 7.3,
+   "unit": "ICE",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/opportunities.json:items[id=O2].ice"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "o2-stability",
+   "subject": "euro",
+   "predicate": "opportunity.O2.rank_stability",
+   "value": 94,
+   "unit": "%",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/opportunities.json:items[id=O2].rank_stability"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "o3-ice",
+   "subject": "euro",
+   "predicate": "opportunity.O3.ice",
+   "value": 6.2,
+   "unit": "ICE",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/opportunities.json:items[id=O3].ice"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "o3-stability",
+   "subject": "euro",
+   "predicate": "opportunity.O3.rank_stability",
+   "value": 80,
+   "unit": "%",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/opportunities.json:items[id=O3].rank_stability"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "o4-ice",
+   "subject": "euro",
+   "predicate": "opportunity.O4.ice",
+   "value": 5.7,
+   "unit": "ICE",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/opportunities.json:items[id=O4].ice"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "o4-stability",
+   "subject": "euro",
+   "predicate": "opportunity.O4.rank_stability",
+   "value": 69,
+   "unit": "%",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/opportunities.json:items[id=O4].rank_stability"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "o5-ice",
+   "subject": "euro",
+   "predicate": "opportunity.O5.ice",
+   "value": 4.9,
+   "unit": "ICE",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/opportunities.json:items[id=O5].ice"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "o5-stability",
+   "subject": "euro",
+   "predicate": "opportunity.O5.rank_stability",
+   "value": 66,
+   "unit": "%",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/opportunities.json:items[id=O5].rank_stability"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "o6-ice",
+   "subject": "euro",
+   "predicate": "opportunity.O6.ice",
+   "value": 6.3,
+   "unit": "ICE",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/opportunities.json:items[id=O6].ice"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "o6-stability",
+   "subject": "euro",
+   "predicate": "opportunity.O6.rank_stability",
+   "value": 76,
+   "unit": "%",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/opportunities.json:items[id=O6].rank_stability"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "o7-ice",
+   "subject": "euro",
+   "predicate": "opportunity.O7.ice",
+   "value": 5.0,
+   "unit": "ICE",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/opportunities.json:items[id=O7].ice"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "o7-stability",
+   "subject": "euro",
+   "predicate": "opportunity.O7.rank_stability",
+   "value": 80,
+   "unit": "%",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/opportunities.json:items[id=O7].rank_stability"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "o8-ice",
+   "subject": "euro",
+   "predicate": "opportunity.O8.ice",
+   "value": 5.2,
+   "unit": "ICE",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/opportunities.json:items[id=O8].ice"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  },
+  {
+   "id": "o8-stability",
+   "subject": "euro",
+   "predicate": "opportunity.O8.rank_stability",
+   "value": 66,
+   "unit": "%",
+   "comparator": "=",
+   "claim_type": null,
+   "quote": null,
+   "source": {
+    "url": null,
+    "family": "study-data",
+    "domain": "filing"
+   },
+   "origin": "inferred",
+   "valid": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "tx": {
+    "from": "2026-12-01T12:00:00Z",
+    "to": "unbounded"
+   },
+   "version": "1",
+   "supersedes": null,
+   "support": {
+    "for": [
+     "data/research/opportunities.json:items[id=O8].rank_stability"
+    ],
+    "against": []
+   },
+   "support_state": "support_for",
+   "conflict_present": false
+  }
+ ]
+}

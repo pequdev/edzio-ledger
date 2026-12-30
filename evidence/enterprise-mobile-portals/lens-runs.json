@@ -1,0 +1,536 @@
+{
+ "study": "1global",
+ "generated_at": "2026-12-18",
+ "note": "MAGI and ACHIRAL review of publication v2: one model in six roles, not independent; proposals for the owner, never applied automatically.",
+ "items": [
+  {
+   "lens": "casper",
+   "kind": "magi",
+   "config": {
+    "Pi": [
+     0.05,
+     0.98,
+     0.02,
+     0.1,
+     0.05,
+     0.0
+    ],
+    "model": "sonnet, one model for all six roles: not independent (ACHERON App. D.10)",
+    "brief": "tools/edzio/engine/src/edzio/lenses/prompts/casper.md"
+   },
+   "snapshot": "data/research/1global snapshot sha256:0de8cc088d28… (5 files, 2026-12-18)",
+   "scope": "Publication v2 of 'What an enterprise sees before the portal' (enterprise-mobile-portals), en, and its PDF",
+   "started_at": "2026-12-18",
+   "claims": [
+    {
+     "id": "C1",
+     "target": "Fast pages, accessibility faults",
+     "claim": "The text overstates the fix. It says: \"Touch targets too small appear on all 12, from two shared components, a link style and the country selector, so two fixes would reach them all.\" The data lists at least four components on 11–12 pages: .text-blue, a, .mt and li. The country selector (#autocomplete-button-Country) appears on only 6 pages. Two fixes would not clear target-size on every page. Assumption: the selectors map to shared components. Recommendation: name the real component count, or say the number of fixes is not yet known. Hypothesis to test: fixing the base link and list styles clears most of the 12 pages.",
+     "evidence": [
+      "derived.json a11y.components: target-size .text-blue 12, a 12, .mt 12, li 11, #autocomplete-button-Country 6, button 1, .container 1",
+      "derived.json w2_a11y_rules_pages target-size 12"
+     ],
+     "confidence": 0.8,
+     "outcome": "upheld"
+    },
+    {
+     "id": "C2",
+     "target": "Ten checks a buyer can make",
+     "claim": "The data contradicts the self-service check for 1GLOBAL. EP3 passes with \"no task documented as people-only\". The text says customers change alert profiles \"by calling customer service\". BetterRoaming fails EP3 for \"only through people: alert\". The same kind of fact gets two different results. The codebook may miss the support-page evidence, because the alert pages are support pages and not help articles. Recommendation: recheck EP3 for 1GLOBAL against the support pages, or state the rule's input. If EP3 becomes a fail, 1GLOBAL's score drops from 7 to 6 of 10.",
+     "evidence": [
+      "derived.json decalogue.1GLOBAL.EP3 PASS (no task documented as people-only)",
+      "derived.json decalogue.BetterRoaming.EP3 FAIL (only through people: alert)",
+      "Publication text, section 'A new portal, with gaps from the old'"
+     ],
+     "confidence": 0.6,
+     "outcome": "upheld",
+     "question": "Does the EP3 rule read support pages, or only help articles?"
+    },
+    {
+     "id": "C3",
+     "target": "Ten checks a buyer can make",
+     "claim": "The scores are not comparable. The text says \"emnify passes 8 of 10 and 1GLOBAL 7\". EP10 (accessibility) was audited only for 1GLOBAL, and its fail is counted. Every other provider has EP10 unknown (Vodafone has two unknowns). 1GLOBAL is the only provider with 0 unknowns, so it is the only one that can lose a point on accessibility. emnify's 8 comes with 1 unknown. The pass counts mix audited and unaudited checks. Recommendation: report pass, fail and unknown together, or rank on the 9 checks all providers share.",
+     "evidence": [
+      "derived.json w2_decalogue_pass emnify 8, 1GLOBAL 7",
+      "derived.json w2_decalogue_unknown 1GLOBAL 0, emnify 1, Vodafone 2",
+      "derived.json decalogue.*.EP10 UNKNOWN (pages not audited)"
+     ],
+     "confidence": 0.8,
+     "outcome": "upheld"
+    },
+    {
+     "id": "C4",
+     "target": "Fast pages, accessibility faults",
+     "claim": "The derived file disagrees with itself on the audit counts. The top level gives audit_answered 23 and target_size_pages 11. The w2_a11y block and the text give 24 of 24 answered and target-size on 12 pages. The top-level values look like they come from the 15 December capture, before the 18 December rerun. A capture artefact could explain the difference. Recommendation: regenerate derived.json from the 18 December capture only, and say which numbers come from which day.",
+     "evidence": [
+      "derived.json audit_answered 23, target_size_pages 11",
+      "derived.json w2_a11y answered 24; w2_a11y_rules_pages target-size 12",
+      "Publication text: \"24 loads, on 15 and again on 18 December, when all 24 answered\""
+     ],
+     "confidence": 0.7,
+     "outcome": "upheld"
+    },
+    {
+     "id": "C5",
+     "target": "Fast pages, accessibility faults",
+     "claim": "The speed statement has no figure in the evidence. The text says \"Most showed their main content within a third of a second\". No timing metric (LCP, CLS, TTFB) appears in the derived summary. Without a metric, a threshold or a lab or field label, the claim cannot be checked. A lab load at two widths is not field data. Recommendation: give the metric, the median and the worst page, and mark it as a lab number. Separately, the help-page text says \"up to 25 help articles\", but three providers show 26 help pages. The cap or the count needs a fix.",
+     "evidence": [
+      "derived.json: no timing or Core Web Vitals field",
+      "Publication text, section 'Fast pages, accessibility faults'",
+      "derived.json w2_help_pages 1GLOBAL 26, BetterRoaming 26, emnify 26"
+     ],
+     "confidence": 0.6,
+     "outcome": "unresolved",
+     "question": "Which timing metric and which file back 'within a third of a second'?"
+    }
+   ],
+   "failed_attempts": [],
+   "origin": "inferred"
+  },
+  {
+   "lens": "melchior",
+   "kind": "magi",
+   "config": {
+    "Pi": [
+     0.15,
+     0.85,
+     0.2,
+     0.4,
+     0.25,
+     -0.3
+    ],
+    "model": "sonnet, one model for all six roles: not independent (ACHERON App. D.10)",
+    "brief": "tools/edzio/engine/src/edzio/lenses/prompts/melchior.md"
+   },
+   "snapshot": "data/research/1global snapshot sha256:0de8cc088d28… (5 files, 2026-12-18)",
+   "scope": "Publication v2 of 'What an enterprise sees before the portal' (enterprise-mobile-portals), en, and its PDF",
+   "started_at": "2026-12-18",
+   "claims": [
+    {
+     "id": "M1",
+     "target": "Fast pages, accessibility faults",
+     "claim": "The text overstates the data. Quote: \"from two shared components, a link style and the country selector, so two fixes would reach them all.\" The component table lists five or more target-size sources: .text-blue, a, .mt, li, the country selector, plus button and .container. The country selector appears on 6 of 12 pages, and li on 11. Two fixes would not reach all 12 pages on this evidence. Recommendation: name the shared components from the table, or say \"a few shared components\". Hypothesis to test: .text-blue, a and .mt may come from one link style. The data does not show this.",
+     "evidence": [
+      "derived.json: a11y.components (target-size: .text-blue 12, a 12, .mt 12, li 11, #autocomplete-button-Country 6)",
+      "derived.json: w2_a11y_rules_pages"
+     ],
+     "confidence": 0.8,
+     "outcome": "upheld",
+     "question": "Do .text-blue, a and .mt share one stylesheet rule?"
+    },
+    {
+     "id": "M2",
+     "target": "Ten checks a buyer can make",
+     "claim": "The score comparison reads as like for like, but it is not. Quote: \"emnify passes 8 of 10 and 1GLOBAL 7.\" emnify's accessibility check (EP10) is UNKNOWN because its pages were not audited. 1GLOBAL's EP10 is a FAIL because its pages were audited. Only 1GLOBAL's pages were put through axe, so it carries a fail the others could not get. The text says \"a check without its input stays unknown\", yet it ranks the two on raw pass counts. Recommendation: show pass, fail and unknown for each provider (1GLOBAL 7/3/0, emnify 8/1/1). Or compare on the 9 checks all providers share.",
+     "evidence": [
+      "derived.json: decalogue.emnify.EP10 = UNKNOWN (pages not audited)",
+      "derived.json: decalogue.1GLOBAL.EP10 = FAIL (serious violations on 12 of 12 pages)",
+      "derived.json: w2_decalogue_pass / fail / unknown"
+     ],
+     "confidence": 0.8,
+     "outcome": "upheld"
+    },
+    {
+     "id": "M3",
+     "target": "The platform already sends usage alerts",
+     "claim": "The heading and the text claim more than the evidence shows. The heading says \"The platform already sends usage alerts.\" The text says \"So the alerts exist twice, at two thresholds: 80% used in the API and 10% remaining in support.\" Two sections later the study admits it does not know \"whether the API's 80% and support's 10% remaining are one mechanism\". It also says whether the portal runs on Connect \"is not public\". 80% used and 10% remaining (90% used) are different numbers. The API's webhook is registered per SIM by a developer. The support alert goes to a user by text message. They may not be the same alert. Recommendation: rewrite as \"two public descriptions of usage alerts, at different thresholds\". Mark the link between them as an open question.",
+     "evidence": [
+      "publication text: sections 'The platform already sends usage alerts' and 'Alert profiles a customer manages'",
+      "derived.json: usage_threshold_pct = 80"
+     ],
+     "confidence": 0.75,
+     "outcome": "upheld",
+     "question": "Are the API's USAGE_THRESHOLD and the support High Usage Alert one mechanism?"
+    },
+    {
+     "id": "M4",
+     "target": "Ten checks a buyer can make",
+     "claim": "The self-service check (EP3) does not match the text for 1GLOBAL. The text says customers change alert profiles \"by calling customer service\". The data marks 1GLOBAL EP3 as PASS (\"no task documented as people-only\"). BetterRoaming gets FAIL (\"only through people: alert\"). The same pattern is judged differently. The likely cause is that the codebook counts only tasks documented in help, so a phone-only change in support pages is missed. Recommendation: check the rule against the support pages, or note that EP3 reads help articles only.",
+     "evidence": [
+      "publication text: 'A new portal, with gaps from the old'",
+      "derived.json: decalogue.1GLOBAL.EP3 = PASS",
+      "derived.json: decalogue.BetterRoaming.EP3 = FAIL (only through people: alert)"
+     ],
+     "confidence": 0.6,
+     "outcome": "unresolved",
+     "question": "Did the codebook read 1GLOBAL's support pages, or only its help articles?"
+    },
+    {
+     "id": "M5",
+     "target": "What the help pages document",
+     "claim": "The counts do not match the stated method. The text says \"up to 25 help articles per provider\". The data shows 26 help pages for 1GLOBAL, BetterRoaming and emnify. The text says Airalo, Holafly and Vodafone \"link few business help pages\". Holafly has 12, about half of Ubigi's 23, and Holafly documents 3 of 9 tasks. Its low count is less clearly a link problem than Vodafone's 1 page or Airalo's 4. Recommendation: explain the 26 (for example, 25 plus the entry page). Describe Holafly separately.",
+     "evidence": [
+      "derived.json: w2_help_pages (1GLOBAL 26, BetterRoaming 26, emnify 26, Holafly 12, Ubigi 23, Airalo 4, Vodafone 1)",
+      "derived.json: w2_tasks_documented"
+     ],
+     "confidence": 0.6,
+     "outcome": "upheld"
+    }
+   ],
+   "failed_attempts": [],
+   "origin": "inferred"
+  },
+  {
+   "lens": "balthasar",
+   "kind": "magi",
+   "config": {
+    "Pi": [
+     0.1,
+     0.9,
+     0.1,
+     0.0,
+     0.1,
+     0.0
+    ],
+    "model": "sonnet, one model for all six roles: not independent (ACHERON App. D.10)",
+    "brief": "tools/edzio/engine/src/edzio/lenses/prompts/balthasar.md"
+   },
+   "snapshot": "data/research/1global snapshot sha256:0de8cc088d28… (5 files, 2026-12-18)",
+   "scope": "Publication v2 of 'What an enterprise sees before the portal' (enterprise-mobile-portals), en, and its PDF",
+   "started_at": "2026-12-18",
+   "claims": [
+    {
+     "id": "B1",
+     "target": "The platform already sends usage alerts / Alert profiles a customer manages",
+     "claim": "The text says 'the alerts exist twice, at two thresholds: 80% used in the API and 10% remaining in support'. Two paragraphs later it says the team must confirm 'whether the API's 80% and support's 10% remaining are one mechanism'. The first is stated as fact and the second as open, so they conflict. 80% used is 20% remaining, not 10%. That points to two mechanisms, or to two product lines. Connect is built for brands, and the support alerts may belong to the legacy portals. The recommendation (an editable alert-profile screen) rests on this. Assumption: the alerts are one customer-facing system.",
+     "evidence": [
+      "publication text: 'So the alerts exist twice, at two thresholds'",
+      "publication text: 'Two questions only the team can answer'",
+      "derived.json: usage_threshold_pct = 80",
+      "publication text: 'whether the portal runs on it is not public'"
+     ],
+     "confidence": 0.8,
+     "outcome": "unresolved",
+     "question": "Are the API's 80% usage threshold and support's 10% remaining alert one mechanism? Cheapest test: ask 1GLOBAL's product team or support, and run an analytics query on support-call reasons about alerts."
+    },
+    {
+     "id": "B2",
+     "target": "Ten checks a buyer can make / The best features sit in release notes",
+     "claim": "1GLOBAL's pass marks on EP6 (roles or SSO) and EP3 (no task people-only) contradict the text. The text says roles and SSO 'appear only in its product release notes. A buyer comparing providers would not see them.' Yet EP6 passes as 'shown on public pages'. The text also says customers change alert profiles 'by calling customer service', which is a people-only task. Yet EP3 passes with 'no task documented as people-only', while BetterRoaming, a sister brand, fails EP3 on alerts. Without these two passes, 1GLOBAL falls from 7 to 5 of 10, and the claim 'emnify passes 8 of 10 and 1GLOBAL 7' changes.",
+     "evidence": [
+      "derived.json decalogue.1GLOBAL.EP6: PASS (roles or SSO: shown on public pages)",
+      "derived.json decalogue.1GLOBAL.EP3: PASS (no task documented as people-only)",
+      "derived.json decalogue.BetterRoaming.EP3: FAIL (only through people: alert)",
+      "publication text: 'Customers change these alert profiles by calling customer service'"
+     ],
+     "confidence": 0.7,
+     "outcome": "unresolved",
+     "question": "Does EP6 count release notes as a page a buyer would see? Check the rule's input list. Then run a first-click test: where would a buyer look for roles and SSO?"
+    },
+    {
+     "id": "B3",
+     "target": "What the help pages document / Ten checks a buyer can make",
+     "claim": "The text says Airalo, Holafly and Vodafone 'link few business help pages, so their counts say more about the links than the help'. It also says 'A check without its input stays unknown'. But the ten checks score these providers as FAIL on EP2 (Airalo 1 of 9 from 4 help pages, Vodafone 0 of 9 from 1 page) and on other help-dependent checks, not as UNKNOWN. Vodafone shows 7 fails and Airalo 6. The ranking mixes 'not shown' with 'not enough read'. The ranking and the 'passes 8 of 10' framing depend on it.",
+     "evidence": [
+      "derived.json w2_help_pages: Airalo Partners 4, Vodafone Business 1",
+      "derived.json w2_decalogue_fail: Vodafone 7, Airalo 6",
+      "derived.json decalogue.Vodafone Business.EP2: FAIL (0 of 9 tasks documented)",
+      "derived.json decalogue.Vodafone Business.EP3: UNKNOWN (no task documented)"
+     ],
+     "confidence": 0.7,
+     "outcome": "unresolved",
+     "question": "Would EP2, EP4 and EP5 become unknown below a minimum number of help pages read, for example 10? Re-score and see whether the ranking changes. This costs one re-run of the derived step."
+    },
+    {
+     "id": "B4",
+     "target": "Fast pages, accessibility faults",
+     "claim": "The text says touch-target faults come 'from two shared components, a link style and the country selector, so two fixes would reach them all'. The component table lists four selectors on 11–12 pages (.text-blue, a, .mt, li). The country selector (#autocomplete-button-Country) appears on only 6 pages. 'Two fixes' and 'reach them all' are not supported. The table also has more components than the text names. derived.json also shows audit_answered 23 and target_size_pages 11, while w2_a11y shows 24 and 12, so the two numbers conflict. The cause is likely the 15 versus 18 December run.",
+     "evidence": [
+      "derived.json a11y.components: .text-blue 12, a 12, .mt 12, li 11, #autocomplete-button-Country 6",
+      "derived.json: audit_answered 23, target_size_pages 11 versus w2_a11y answered 24, target-size 12",
+      "publication text: 'two fixes would reach them all'"
+     ],
+     "confidence": 0.75,
+     "outcome": "unresolved",
+     "question": "Do the four selectors trace to one or two source components? Cheapest check: ask the front-end team, or trace the DOM on 3 pages, then fix the two numbers in derived.json."
+    },
+    {
+     "id": "B5",
+     "target": "What the help pages document",
+     "claim": "The text says 'up to 25 help articles per provider', but derived.json lists 26 for 1GLOBAL, BetterRoaming and emnify. The identical 26 hints at a cap the text doesn't describe. The text ranks the providers at 7, 7, 5 and 4 of 9 tasks, from one coder, with no reliability figure. A gap of one task (1GLOBAL 5 versus BetterRoaming 4) is within plausible coder error. BetterRoaming is a sister brand, so its help pages may be shared with 1GLOBAL's. Then the 5 versus 4 gap reflects coding noise or different links, not different help.",
+     "evidence": [
+      "derived.json w2_help_pages: 1GLOBAL 26, BetterRoaming 26, emnify 26",
+      "publication text: 'up to 25 help articles per provider'",
+      "publication text: 'The task codebook had one coder'",
+      "derived.json w2_tasks_documented: 1GLOBAL 5, BetterRoaming 4"
+     ],
+     "confidence": 0.6,
+     "outcome": "unresolved",
+     "question": "Are the help pages of 1GLOBAL and BetterRoaming the same set? Recode a 20% sample with a second coder, human or blind, and compute agreement. The sample is small and cheap."
+    }
+   ],
+   "failed_attempts": [],
+   "origin": "inferred"
+  },
+  {
+   "lens": "samael",
+   "kind": "achiral",
+   "config": {
+    "Pi": [
+     0.85,
+     0.3,
+     0.9,
+     0.95,
+     0.8,
+     0.85
+    ],
+    "model": "sonnet, one model for all six roles: not independent (ACHERON App. D.10)",
+    "brief": "tools/edzio/engine/src/edzio/lenses/prompts/samael.md"
+   },
+   "snapshot": "data/research/1global snapshot sha256:0de8cc088d28… (5 files, 2026-12-18)",
+   "scope": "Publication v2 of 'What an enterprise sees before the portal' (enterprise-mobile-portals), en, and its PDF",
+   "started_at": "2026-12-18",
+   "claims": [
+    {
+     "id": "S1",
+     "target": "Ten checks a buyer can make",
+     "claim": "Artefact: the ranking follows capture coverage, not providers. Quote: \"emnify passes 8 of 10 and 1GLOBAL 7.\" Only 1GLOBAL's pages went through axe. So EP10 is a FAIL for 1GLOBAL and UNKNOWN for the others, and 1GLOBAL is the only provider with 0 unknowns. Help-dependent checks have the same problem. Vodafone was read through 1 help page and Airalo through 4, and both score FAIL on EP2, not UNKNOWN. This conflicts with the text's own rule that a check without its input stays unknown. The text also says \"up to 25 help articles\", but three providers show 26. A cap or count error in the capture is possible. What would rule it out: audit the other six providers' pages, or compare on the 9 shared checks. Also set a minimum help-page count below which a check is UNKNOWN, and show pass, fail and unknown together. Re-score and see if the order holds.",
+     "evidence": [
+      "derived.json decalogue.*.EP10 (1GLOBAL FAIL; others UNKNOWN, pages not audited)",
+      "derived.json w2_decalogue_pass / w2_decalogue_unknown",
+      "derived.json w2_help_pages (Vodafone 1, Airalo 4; 1GLOBAL, BetterRoaming and emnify 26)",
+      "derived.json decalogue.Vodafone Business.EP2"
+     ],
+     "confidence": 0.85,
+     "outcome": "upheld",
+     "question": "Does the ranking hold on the 9 shared checks, with a minimum-input rule for help-based checks?"
+    },
+    {
+     "id": "S2",
+     "target": "Ten checks a buyer can make / A new portal, with gaps from the old",
+     "claim": "Artefact: the rule inputs differ from what the text reads. 1GLOBAL passes EP3 (\"no task documented as people-only\"). Yet the text says customers change alert profiles \"by calling customer service\". That fact comes from support pages. BetterRoaming fails EP3 on the same kind of fact (\"only through people: alert\"). The likely cause is that the codebook reads help articles only, so the 1GLOBAL support pages were outside the capture. EP6 passes as \"shown on public pages\", while the text says roles and SSO \"appear only in its product release notes\". Then the check counts release notes as a page a buyer sees, or reads a page the text does not name. If EP3 and EP6 both flip, 1GLOBAL falls from 7 to 5. A capture-scope difference explains this better than a product difference. What would rule it out: list the exact URLs that fed EP3 and EP6 for 1GLOBAL and BetterRoaming, and re-run with support pages included for both.",
+     "evidence": [
+      "derived.json decalogue.1GLOBAL.EP3 PASS",
+      "derived.json decalogue.1GLOBAL.EP6 PASS (roles or SSO: shown on public pages)",
+      "derived.json decalogue.BetterRoaming.EP3 FAIL (only through people: alert)",
+      "Publication text: sections 'The best features sit in release notes' and 'A new portal, with gaps from the old'"
+     ],
+     "confidence": 0.7,
+     "outcome": "unresolved",
+     "question": "Which URLs fed EP3 and EP6 for 1GLOBAL, and were support pages and release notes among them?"
+    },
+    {
+     "id": "S3",
+     "target": "Fast pages, accessibility faults",
+     "claim": "The text overstates what the audit shows. Quote: \"from two shared components, a link style and the country selector, so two fixes would reach them all.\" axe reports CSS selectors, not components. The table lists .text-blue, a, .mt and li on 11 to 12 pages. The country selector is on only 6 pages. So the selector data cannot show two fixes. Capture state may add to this. The text does not say which viewport (1440 or 375) the target-size faults come from. It does not say whether the consent banner or country selector state was left as loaded either. A target-size failure seen at one width would not reach the other. The artefact cannot explain target-size on every page, but it can explain the two-fixes claim. Say \"a few shared styles\" and name the viewport. Confirm by tracing the DOM on 3 pages.",
+     "evidence": [
+      "derived.json a11y.components (target-size: .text-blue 12, a 12, .mt 12, li 11, #autocomplete-button-Country 6, button 1, .container 1)",
+      "derived.json w2_a11y_rules_pages target-size 12",
+      "Publication text: \"two fixes would reach them all\""
+     ],
+     "confidence": 0.8,
+     "outcome": "upheld",
+     "question": "Do .text-blue, a, .mt and li trace to one or two source components, and at which viewport do the target-size faults appear?"
+    },
+    {
+     "id": "S4",
+     "target": "Fast pages, accessibility faults / How the study was made",
+     "claim": "Artefact: derived.json mixes captures from two days. The top level gives audit_answered 23 and target_size_pages 11. The w2_a11y block gives 24 answered and target-size on 12. The text says all 24 loads answered on 18 December, and it implies one load failed on 15 December. The 23 and 11 look like the 15 December run, with one page missing. The finding \"serious violations on every page\" rests on the 18 December run, so a failed load does not undermine it. But two numbers for the same count sit in one file, and the text does not say which day each comes from. Single-day, single-run axe results also cannot show whether the one-page gap is a bot-defence or timeout effect. Regenerate derived.json from the 18 December capture and label the day on each number. A repeat run would show how stable the counts are.",
+     "evidence": [
+      "derived.json audit_answered 23, target_size_pages 11",
+      "derived.json w2_a11y {loads 24, answered 24} and w2_a11y_rules_pages target-size 12",
+      "derived.json from: capture/2026-12-15 and capture/2026-12-18 files",
+      "Publication text: \"on 15 and again on 18 December, when all 24 answered\""
+     ],
+     "confidence": 0.75,
+     "outcome": "upheld",
+     "question": "Which page failed to answer on 15 December, and why: timeout, bot defence or server error?"
+    },
+    {
+     "id": "S5",
+     "target": "Fast pages, accessibility faults",
+     "claim": "The speed statement cannot be checked. Quote: \"Most showed their main content within a third of a second, and none scrolled sideways.\" derived.json has no timing field, no metric such as LCP or TTFB, and no median or worst page. Lab loads depend on capture state: a warm cache, the location and network of the capture machine, an untouched consent banner and no bot challenge. They are not field data. The strongest artefact reading is that the figure comes from a fast lab machine on a warm cache. Nothing in the evidence rules this out. The readiness.json file was not in the data I could check, so this stays open. Recommend naming the metric and the median and worst page, labelling the numbers lab, and stating cold or warm cache and the capture location.",
+     "evidence": [
+      "derived.json: no timing or Core Web Vitals field",
+      "Publication text, section 'Fast pages, accessibility faults'",
+      "derived.json w2_a11y {loads 24, answered 24}"
+     ],
+     "confidence": 0.6,
+     "outcome": "unresolved",
+     "question": "Which file and metric back 'within a third of a second', and was the cache cold or warm?"
+    }
+   ],
+   "failed_attempts": [],
+   "origin": "synthetic"
+  },
+  {
+   "lens": "asmodeus",
+   "kind": "achiral",
+   "config": {
+    "Pi": [
+     0.95,
+     0.2,
+     0.95,
+     0.9,
+     0.95,
+     -0.9
+    ],
+    "model": "sonnet, one model for all six roles: not independent (ACHERON App. D.10)",
+    "brief": "tools/edzio/engine/src/edzio/lenses/prompts/asmodeus.md"
+   },
+   "snapshot": "data/research/1global snapshot sha256:0de8cc088d28… (5 files, 2026-12-18)",
+   "scope": "Publication v2 of 'What an enterprise sees before the portal' (enterprise-mobile-portals), en, and its PDF",
+   "started_at": "2026-12-18",
+   "claims": [
+    {
+     "id": "A1",
+     "target": "Ten checks a buyer can make (Round 1: C3, M2)",
+     "claim": "Status quo is better here. The text says \"emnify passes 8 of 10 and 1GLOBAL 7.\" The critics say unknown versus fail makes this unfair. But the order holds in every case. emnify has 8 passes, with 1 fail and 1 unknown, so its score is 8 at least. 1GLOBAL's 7 is exact, and its fail on accessibility is real. On the 9 checks both share, emnify has 8 and 1GLOBAL has 7. The rule \"a check without its input stays unknown\" is applied, not broken. 1GLOBAL was audited because it is the study's subject. Cheap improvement: print pass/fail/unknown, such as 7/3/0 and 8/1/1. The ranking itself needs no change.",
+     "evidence": [
+      "derived.json w2_decalogue_pass emnify 8, 1GLOBAL 7",
+      "derived.json w2_decalogue_fail emnify 1, 1GLOBAL 3",
+      "derived.json w2_decalogue_unknown emnify 1, 1GLOBAL 0",
+      "derived.json decalogue.emnify.EP10 UNKNOWN (pages not audited)",
+      "Publication text: 'A check without its input stays unknown'"
+     ],
+     "confidence": 0.75,
+     "outcome": "refuted",
+     "question": "If you rank on the 9 checks every provider shares, does emnify still come out ahead of 1GLOBAL? If yes, why is the 8 versus 7 headline a problem?"
+    },
+    {
+     "id": "A2",
+     "target": "Fast pages, accessibility faults (Round 1: C1, M1, B4)",
+     "claim": "The critics are partly right, but the status quo has a defence. The text says: \"from two shared components, a link style and the country selector, so two fixes would reach them all.\" The selectors .text-blue, a and .mt are utility or element classes. They plausibly come from one link style, and li may hold the same links. The country selector is a second component on 6 pages. Two fixes is a reasonable reading, but the data does not prove it. \"Would reach them all\" is stated as fact. Recommendation: write \"likely two fixes\" or name the selectors. Hypothesis to test: trace the DOM on 3 pages to see whether .text-blue, a and .mt share one rule. Assumption: the class names reflect shared styles.",
+     "evidence": [
+      "derived.json a11y.components: target-size .text-blue 12, a 12, .mt 12, li 11, #autocomplete-button-Country 6, button 1, .container 1",
+      "derived.json w2_a11y_rules_pages target-size 12"
+     ],
+     "confidence": 0.6,
+     "outcome": "upheld",
+     "question": "Do .text-blue, a, .mt and li trace to one link style, and would the country selector fix clear the other pages?"
+    },
+    {
+     "id": "A3",
+     "target": "The platform already sends usage alerts / Alert profiles a customer manages (Round 1: M3, B1)",
+     "claim": "The recommendation survives. The wording needs a small fix. The text never says the API's 80% and support's 10% are one mechanism. It lists that as an open question for the team. \"The alerts exist twice, at two thresholds\" does read stronger than the evidence. Also, 80% used is not 10% remaining. But the gap does not depend on the answer. Support says customers change alert profiles by calling customer service, and the launch note says the new portal lacks alert management. Either way, no self-service place exists. Recommendation: say \"two public descriptions of usage alerts\" and keep the alert-profile proposal.",
+     "evidence": [
+      "Publication text: 'So the alerts exist twice, at two thresholds'",
+      "Publication text: 'whether the API's 80% and support's 10% remaining are one mechanism'",
+      "Publication text: 'Customers change these alert profiles by calling customer service'",
+      "derived.json usage_threshold_pct 80"
+     ],
+     "confidence": 0.75,
+     "outcome": "upheld",
+     "question": "If the API's 80% and support's 10% are two separate mechanisms, does your team still have no self-service way to change either one?"
+    },
+    {
+     "id": "A4",
+     "target": "Ten checks a buyer can make (Round 1: C2, M4, B2)",
+     "claim": "Unresolved. A defence exists. EP3 may read only the coded help articles. A phone-only alert change sits on support pages outside that input. EP6 says \"shown on public pages\", and release notes are public. The text says only that a buyer would not see them while comparing. Findability and public presence are different things. But the check is about what a buyer can see. BetterRoaming fails EP3 on an alert, and 1GLOBAL passes with the same fact. That points to uneven input, not to a different product. If EP3 and EP6 both fell, 1GLOBAL would drop to 5. The ranking against emnify would hold. Recommendation: state each rule's page inputs and recheck EP3 on the support pages.",
+     "evidence": [
+      "derived.json decalogue.1GLOBAL.EP3 PASS (no task documented as people-only)",
+      "derived.json decalogue.BetterRoaming.EP3 FAIL (only through people: alert)",
+      "derived.json decalogue.1GLOBAL.EP6 PASS (roles or SSO: shown on public pages)",
+      "Publication text: roles and SSO 'appear only in its product release notes'"
+     ],
+     "confidence": 0.55,
+     "outcome": "unresolved",
+     "question": "Which page types does EP3 read, and does EP6 count release notes as a place a buyer would look?"
+    },
+    {
+     "id": "A5",
+     "target": "What the help pages document / How the study was made (Round 1: C4, C5, M5, B5)",
+     "claim": "Most of these are pipeline hygiene. They are not errors in the text. The text uses 24 of 24 loads and 12 of 12 pages, which matches w2_a11y. The 23 and 11 at the top of derived.json look like stale 15 December values. \"Up to 25 articles\" against 26 pages is likely 25 plus the entry page. Assumption: that is the cause. These need a one-line method note and a regenerated file. The 5 versus 4 task gap between 1GLOBAL and BetterRoaming sits within single-coder noise, and the text already flags the single coder. The \"third of a second\" claim has no timing field in the summaries I can see. That claim stays unresolved until a metric and a lab label are named.",
+     "evidence": [
+      "derived.json audit_answered 23, target_size_pages 11 versus w2_a11y answered 24, target-size 12",
+      "derived.json w2_help_pages 1GLOBAL 26, BetterRoaming 26, emnify 26",
+      "Publication text: 'up to 25 help articles per provider'",
+      "Publication text: 'The task codebook had one coder'",
+      "Publication text: 'within a third of a second'"
+     ],
+     "confidence": 0.55,
+     "outcome": "unresolved",
+     "question": "Does the 26 include an entry page, and which file and metric back the 'third of a second' figure?"
+    }
+   ],
+   "failed_attempts": [],
+   "origin": "synthetic"
+  },
+  {
+   "lens": "lilith",
+   "kind": "achiral",
+   "config": {
+    "Pi": [
+     0.7,
+     0.1,
+     0.8,
+     1.0,
+     0.9,
+     1.0
+    ],
+    "model": "sonnet, one model for all six roles: not independent (ACHERON App. D.10)",
+    "brief": "tools/edzio/engine/src/edzio/lenses/prompts/lilith.md"
+   },
+   "snapshot": "data/research/1global snapshot sha256:0de8cc088d28… (5 files, 2026-12-18)",
+   "scope": "Publication v2 of 'What an enterprise sees before the portal' (enterprise-mobile-portals), en, and its PDF",
+   "started_at": "2026-12-18",
+   "claims": [
+    {
+     "id": "L1",
+     "target": "Fast pages, accessibility faults",
+     "claim": "Count once: C1, M1 and B4 (first half) are one finding. All three read the same sentence, \"from two shared components, a link style and the country selector, so two fixes would reach them all\", against the same table. The table lists .text-blue, a, .mt (12 pages each), li (11) and the country selector (6). Three lenses are not three confirmations. They share one source and one model. Recommendation: say \"a few shared components\" or name the count after a DOM trace. Hypothesis: .text-blue, a and .mt may be one link style. The data does not show it.",
+     "evidence": [
+      "derived.json a11y.components target-size rows",
+      "derived.json w2_a11y_rules_pages",
+      "Publication text, section 'Fast pages, accessibility faults'"
+     ],
+     "confidence": 0.85,
+     "outcome": "merged"
+    },
+    {
+     "id": "L2",
+     "target": "Ten checks a buyer can make",
+     "claim": "Count once: C3 and M2 are the same finding. The text says \"emnify passes 8 of 10 and 1GLOBAL 7\". Only 1GLOBAL was audited, so only it can fail EP10. Other providers show EP10 as unknown. B3 shares the root cause (fail versus unknown mixed in the ranking), but its point is distinct: Airalo and Vodafone fail on thin help reads, not on absence. Keep B3 as a second finding. Recommendation: report pass, fail and unknown together, or rank on the 9 shared checks.",
+     "evidence": [
+      "derived.json w2_decalogue_pass/fail/unknown",
+      "derived.json decalogue.*.EP10",
+      "derived.json w2_help_pages Airalo 4, Vodafone 1",
+      "derived.json decalogue.Vodafone Business.EP2"
+     ],
+     "confidence": 0.8,
+     "outcome": "merged"
+    },
+    {
+     "id": "L3",
+     "target": "Ten checks a buyer can make / A new portal, with gaps from the old",
+     "claim": "Count once: C2, M4 and the EP3 half of B2 are one finding. The text says customers change alert profiles \"by calling customer service\". Yet 1GLOBAL's EP3 is PASS (\"no task documented as people-only\"), while sister brand BetterRoaming fails EP3 (\"only through people: alert\"). The likely cause is the same for all three: the rule reads help articles, not support pages. Do not count the 7 to 6 drop three times. The EP6 half of B2 is distinct. Release notes are not sales pages, so EP6 may be too generous. Upheld as a separate item.",
+     "evidence": [
+      "derived.json decalogue.1GLOBAL.EP3 and decalogue.BetterRoaming.EP3",
+      "derived.json decalogue.1GLOBAL.EP6",
+      "Publication text: 'A new portal, with gaps from the old' and 'The best features sit in release notes'"
+     ],
+     "confidence": 0.7,
+     "outcome": "merged",
+     "question": "Does EP3 read support pages, and does EP6 accept release notes as a public input?"
+    },
+    {
+     "id": "L4",
+     "target": "The platform already sends usage alerts",
+     "claim": "Count once: M3 and B1 are the same finding. The text says \"So the alerts exist twice, at two thresholds: 80% used in the API and 10% remaining in support\". It later asks whether they are \"one mechanism\". The heading \"The platform already sends usage alerts\" states as fact what the later section leaves open. Recommendation: rewrite as two public descriptions at different thresholds, and mark the link as an open question. The recommended alert-profile screen should not rest on the link.",
+     "evidence": [
+      "derived.json usage_threshold_pct 80",
+      "Publication text: sections 'The platform already sends usage alerts' and 'Alert profiles a customer manages'"
+     ],
+     "confidence": 0.8,
+     "outcome": "merged",
+     "question": "Are USAGE_THRESHOLD (80% used) and the High Usage Alert (10% remaining) one mechanism?"
+    },
+    {
+     "id": "L5",
+     "target": "What the help pages document / Fast pages, accessibility faults",
+     "claim": "Three smaller items. (a) Count once: M5, B5 and the second half of C5 all flag \"up to 25 help articles\" against 26 pages for 1GLOBAL, BetterRoaming and emnify. (b) C4 stands apart from L1: derived.json gives audit_answered 23 and target_size_pages 11, but w2_a11y gives 24 and 12. This is a real internal conflict. (c) The first half of C5 stands apart too: \"within a third of a second\" has no timing field in derived.json. Decoy risk: B5's point about 1GLOBAL 5 versus BetterRoaming 4 is a one-coder question, not a second finding. The two brands may share help pages.",
+     "evidence": [
+      "derived.json w2_help_pages",
+      "derived.json audit_answered, target_size_pages vs w2_a11y",
+      "derived.json: no timing field",
+      "Publication text: 'What the help pages document'"
+     ],
+     "confidence": 0.7,
+     "outcome": "merged"
+    }
+   ],
+   "failed_attempts": [],
+   "origin": "synthetic"
+  }
+ ]
+}

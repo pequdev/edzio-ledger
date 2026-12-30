@@ -1,0 +1,48 @@
+# The paths figure 1 draws (BRO-339, BRO-340). Script lane, read from Poland on 2026-12-25; steps and breaks by 04_route.py,
+# except Weverse (walked by Claude in Chrome). The first reason on home and collection pages is a MODEL reading of the saved
+# pages, not checked by the owner.
+#
+# The frozen rule says "the first line on the path, any page, coded verifiable for one of the ten reasons". Read word for word, any
+# item on the home page counts, and every one of the six stores then has a reason at step 0 (Monkeytown's is doubtful). That says
+# little, so a second reading was ADDED AFTER SEEING THE PAGES: the first reason about the sampled record. Both are published.
+stores:
+  dg:
+    pages: ["Home", "Record"]
+    any_item: {step: 0, reason: R7, quote: "Teil der audiophilen Vinyl-Serie The Original Source"}
+    sampled: {step: 0, reason: R7, quote: "9-LP-Box als Teil der audiophilen Vinyl-Serie The Original Source"}
+  bravado:
+    pages: ["Home", "Vinyl & CDs", "Record"]
+    any_item: {step: 0, reason: R7, quote: "Picture Vinyl + Signed Card"}
+    sampled: {step: 1, reason: R1, quote: "Idéalïsta 2LP Gatefold", doubt: "format and sleeve, no full contents"}
+  monkeytown:
+    pages: ["Home", "Record"]
+    any_item: {step: 0, reason: R7, quote: "SIGNED • Szary", doubt: "a signed copy, but no other edition named beside it"}
+    sampled: {step: 1, reason: R4, quote: "tracklist, in a picture of the sleeve"}
+  cityslang:
+    pages: ["Home", "Vinyl", "Record"]
+    any_item: {step: 0, reason: R7, quote: "Dog Roses [Ltd SIGNED Pink LP]"}
+    sampled: {step: 1, reason: R7, quote: "Showtunes [Ltd. Orange Yolk LP]"}
+  rammstein:
+    pages: ["Home", "Vinyl", "Record"]
+    any_item: {step: 0, reason: R7, quote: "Ltd. Lucha Libre Head & Mask Edition Box Set"}
+    sampled: {step: 1, reason: R7, quote: "4 LP Coloured Edition"}
+  weverse:
+    pages: ["Home", "Artist (BTS)", "Record"]
+    any_item: {step: 0, reason: R7, quote: "'Indigo' (Book Edition)"}
+    sampled: {step: 1, reason: R7, quote: "(Deluxe Vinyl)", doubt: "seen in Chrome, no saved page"}
+    breaks: not compared
+second_starts:                  # from the label's or band's own site
+  dg:
+    pages: ["Label site", "Shop home", "Record"]
+    break_at: 1
+    kinds: [domain, identity, language]
+    note: "The language change is partly ours: we started on the English address."
+  aerzte:
+    pages: ["Band site", "Shop page", "Shop home"]
+    break_at: 2
+    kinds: [domain, identity]
+    ends: "no record on sale"
+    note: "Desktop only; the shop page timed out on the phone. The shop's music collection listed 0 products."
+not_read: {hosen: "refused the script (403)"}
+not_looked_at: [swift, warner, bandcamp]
+stream: not looked at

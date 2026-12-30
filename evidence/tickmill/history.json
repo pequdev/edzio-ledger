@@ -1,0 +1,882 @@
+{
+ "study": "tickmill",
+ "generated_at": "2026-12-05T05:54:24+00:00",
+ "source": "Internet Archive CDX API",
+ "note": "One snapshot per year with distinct content; what a snapshot says is true of its date only. The archive's crawler location decides which entity's page it saw.",
+ "items": [
+  {
+   "page": "home",
+   "url": "tickmill.com/",
+   "snapshots": [
+    {
+     "timestamp": "20150104141106",
+     "original": "http://www.tickmill.com/",
+     "status": "200",
+     "digest": "ENO23M7LGYJEVBHNAWOAFFJNTWHB6UW7",
+     "instant": "2015-01-04T14:11:06Z",
+     "read": true,
+     "title": "Tickmill",
+     "description": "",
+     "h1": [
+      "Trade Securities, Commodities and FX",
+      "Reliable, secure and transparent",
+      "Let’s get started!"
+     ],
+     "h2": [
+      "Open Account",
+      "Choose a Platform",
+      "Deposit funds"
+     ],
+     "loss": [],
+     "spreads_from": [
+      "0",
+      "0.0",
+      "1.2"
+     ],
+     "entities": [
+      "Tickmill Ltd"
+     ]
+    },
+    {
+     "timestamp": "20160125090831",
+     "original": "http://www.tickmill.com/",
+     "status": "200",
+     "digest": "7TU4DHO55GROFWJITALIDMQWJBNISPBN",
+     "instant": "2016-01-25T09:08:31Z",
+     "read": true,
+     "title": "Forex Broker. Live Trading. Make Your Money Work! | Tickmill",
+     "description": "Make your money work with online forex trading. FX,CFDs, precious metals and commodities. Low spreads and no requotes!Scalping,EAs and all forex strategies.",
+     "h1": [
+      "We want tradersto succeed"
+     ],
+     "h2": [
+      "Account Types",
+      "Classic",
+      "ECN PRO",
+      "VIP",
+      "FOCUS ON TRADING QUALITY",
+      "UNBEATABLE TRADING CONDITIONS"
+     ],
+     "loss": [],
+     "spreads_from": [],
+     "entities": [
+      "Tickmill Ltd"
+     ]
+    },
+    {
+     "timestamp": "20170120154552",
+     "original": "https://tickmill.com/",
+     "status": "200",
+     "digest": "H27WIQZJYCPOQQUNCR2GO74X3G73HQFR",
+     "instant": "2017-01-20T15:45:52Z",
+     "read": true,
+     "title": "Home - Tickmill",
+     "description": "",
+     "h1": [
+      "Trade with an FCA UKRegulated BrokerForex. Stock Indices. Commodities. Precious Metals"
+     ],
+     "h2": [
+      "Account Types",
+      "Get your MetaTrader 4",
+      "Why trade with us",
+      "Our Path to Success"
+     ],
+     "loss": [],
+     "spreads_from": [],
+     "entities": [
+      "Tickmill Ltd"
+     ]
+    },
+    {
+     "timestamp": "20180101101844",
+     "original": "https://tickmill.com/",
+     "status": "200",
+     "digest": "VOJSMLLZUFCHQDLD3F2ZXHUJ2EMAUKWT",
+     "instant": "2018-01-01T10:18:44Z",
+     "read": true,
+     "title": "Tickmill: Trade Forex & CFDs with an FCA UK regulated Forex Broker",
+     "description": "Trade Forex, Stock Indices, Commodities and Precious Metals with low spreads and no commissions on CFDs. Enjoy supreme trading conditions with Tickmill",
+     "h1": [
+      "Trade with a First-Class BrokerForex. Stock Indices. Commodities. Bonds. Cryptocurrencies."
+     ],
+     "h2": [
+      "Account Types",
+      "Get your MetaTrader 4",
+      "Why trade with us",
+      "Why Tickmill"
+     ],
+     "loss": [],
+     "spreads_from": [],
+     "entities": [
+      "Tickmill Ltd"
+     ]
+    },
+    {
+     "timestamp": "20190102074359",
+     "original": "https://tickmill.com/",
+     "status": "200",
+     "digest": "KMAKZBT5UP2SLGC26TX7WU4LSOUADW7W",
+     "instant": "2019-01-02T07:43:59Z",
+     "read": true,
+     "title": "Global Forex & CFD Broker | Tickmill | FCA UK Regulated",
+     "description": "Trade Forex, CFDs, Precious Metals, Bonds and Cryptocurrencies. Enjoy superb trading conditions, spreads from 0.0 pips and ultra-fast execution.",
+     "h1": [
+      "Trade with a First-Class BrokerForex. Stock Indices. Commodities. Bonds."
+     ],
+     "h2": [
+      "Account Types",
+      "Get your MetaTrader 4",
+      "Why trade with us",
+      "Trading the Majors"
+     ],
+     "loss": [
+      "81"
+     ],
+     "spreads_from": [],
+     "entities": [
+      "Tickmill Europe Ltd",
+      "Tickmill Ltd",
+      "Tickmill UK Ltd"
+     ]
+    },
+    {
+     "timestamp": "20200208014219",
+     "original": "https://www.tickmill.com/",
+     "status": "200",
+     "digest": "RVFLDEDJYZUJRQEO57MJPJAG574NRFCA",
+     "instant": "2020-02-08T01:42:19Z",
+     "read": true,
+     "title": "Trade CFDs on Forex, Stock Indices, Metals and More\n                | Tickmill",
+     "description": "Access the global markets with a dynamic broker. Trade 80+ CFD products and enjoy ultra-competitive pricing with Tickmill. Start trading now!",
+     "h1": [
+      "In aFAST-MOVINGMarket, choose aSTABLE BROKER"
+     ],
+     "h2": [
+      "Access some of the mostPOPULAR INSTRUMENTSon the Market",
+      "EXCEPTIONALtrading conditionson all live accounts",
+      "TheULTIMATEPlatformsat your disposal",
+      "Check priceACTIONon the spot",
+      "SUPERIORITYproven in numbers",
+      "Become a TraderYou are onlya FEW STEPSaway"
+     ],
+     "loss": [],
+     "spreads_from": [],
+     "entities": [
+      "Tickmill Ltd"
+     ]
+    },
+    {
+     "timestamp": "20210101023115",
+     "original": "https://www.tickmill.com/",
+     "status": "200",
+     "digest": "G4BFGL372LXSQ5QCWB6GRF3ER2F4X7YZ",
+     "instant": "2021-01-01T02:31:15Z",
+     "read": true,
+     "title": "Trade CFDs on Forex, Stock Indices, Metals and More\n                | Tickmill",
+     "description": "Access the global markets with a dynamic broker. Trade 80+ CFD products and enjoy ultra-competitive pricing with Tickmill. Start trading now!",
+     "h1": [
+      "In aFAST-MOVINGMarket, choose aSTABLE BROKER"
+     ],
+     "h2": [
+      "Access some of the mostPOPULAR INSTRUMENTSon the Market",
+      "EXCEPTIONALtrading conditionson all live accounts",
+      "TheULTIMATEPlatformsat your disposal",
+      "Check priceACTIONon the spot",
+      "SUPERIORITYproven in numbers",
+      "Become a TraderYou are onlya FEW STEPSaway"
+     ],
+     "loss": [],
+     "spreads_from": [],
+     "entities": [
+      "Tickmill Asia Ltd",
+      "Tickmill Europe Ltd",
+      "Tickmill Ltd",
+      "Tickmill South Africa (Pty) Ltd",
+      "Tickmill UK Ltd"
+     ]
+    },
+    {
+     "timestamp": "20220113005722",
+     "original": "https://www.tickmill.com/",
+     "status": "200",
+     "digest": "B67V2Y4BDNKKKW7OHR54ZFFCPL4WVT6W",
+     "instant": "2022-01-13T00:57:22Z",
+     "read": true,
+     "title": "Forex Brokers | Low Spread High Leverage CFD Stock & Commodities Online Broker\n                | Tickmill",
+     "description": "Start forex trading with Tickmill and trade with low spreads & high leverage on CFD currencies, stock, commodities, indices, bonds, options, metals & more",
+     "h1": [
+      "MetaTrader 5",
+      "Acuity Trading Tool",
+      "FUTURES"
+     ],
+     "h2": [
+      "Access some of the mostPOPULAR INSTRUMENTSon the Market",
+      "EXCEPTIONALtrading conditionson all live accounts",
+      "TheULTIMATEPlatformsat your disposal",
+      "Check priceACTIONon the spot",
+      "SUPERIORITYproven in numbers",
+      "Become a TraderYou are onlya FEW STEPSaway"
+     ],
+     "loss": [],
+     "spreads_from": [],
+     "entities": [
+      "Tickmill Asia Ltd",
+      "Tickmill Europe Ltd",
+      "Tickmill Ltd",
+      "Tickmill South Africa (Pty) Ltd",
+      "Tickmill UK Ltd"
+     ]
+    },
+    {
+     "timestamp": "20230103134931",
+     "original": "https://www.tickmill.com/",
+     "status": "200",
+     "digest": "UHVMJDJ3SN7J24HDKKOQHCK3LPWMRQOY",
+     "instant": "2023-01-03T13:49:31Z",
+     "read": true,
+     "title": "Forex Brokers | Low Spread High Leverage CFD Stock & Commodities Online Broker\n        \n        | Tickmill",
+     "description": "Start forex trading with Tickmill and trade with low spreads & high leverage on CFD currencies, stock, commodities, indices, bonds, options, metals & more",
+     "h1": [
+      "Signal Centre Tool",
+      "New CFD Stocks!",
+      "FUTURES"
+     ],
+     "h2": [
+      "Access some of the mostPOPULAR INSTRUMENTSon the Market",
+      "EXCEPTIONALtrading conditionson all live accounts",
+      "TheULTIMATEPlatformsat your disposal",
+      "Check priceACTIONon the spot",
+      "SUPERIORITYproven in numbers",
+      "Become a TraderIt only takes3 stepsto join the actionCreate an account, fund & trade!"
+     ],
+     "loss": [],
+     "spreads_from": [],
+     "entities": [
+      "Tickmill Asia Ltd",
+      "Tickmill Europe Ltd",
+      "Tickmill Ltd",
+      "Tickmill South Africa (Pty) Ltd",
+      "Tickmill UK Ltd"
+     ]
+    },
+    {
+     "timestamp": "20240106130807",
+     "original": "https://www.tickmill.com/",
+     "status": "200",
+     "digest": "ABM7XK27DNPH6T3AVAO4RAUPSYA6F2HT",
+     "instant": "2024-01-06T13:08:07Z",
+     "read": true,
+     "title": "Forex Brokers | Low Spread High Leverage CFD Stock & Commodities Online Broker | Tickmill",
+     "description": "Start forex trading with Tickmill and trade with low spreads & high leverage on CFD currencies, stock, commodities, indices, bonds, options, metals & more",
+     "h1": [
+      "NEW Assets!",
+      "Trade More, Get More",
+      "Tickmill Social Trading"
+     ],
+     "h2": [
+      "Tickmill’sAsset Classes",
+      "EXCEPTIONALtrading conditionson all live accounts",
+      "TheULTIMATEPlatformsat your disposal",
+      "Check priceACTIONon the spot",
+      "SUPERIORITYproven in numbers",
+      "Become a TraderIt only takes3 stepsto join the actionCreate an account, fund & trade!"
+     ],
+     "loss": [],
+     "spreads_from": [],
+     "entities": [
+      "Tickmill Asia Ltd",
+      "Tickmill Europe Ltd",
+      "Tickmill Ltd",
+      "Tickmill South Africa (Pty) Ltd",
+      "Tickmill UK Ltd"
+     ]
+    },
+    {
+     "timestamp": "20250111163938",
+     "original": "https://www.tickmill.com/",
+     "status": "200",
+     "digest": "SCOZ7ORPS5PBJ5BHIKGOGV5TZ3C3HWQW",
+     "instant": "2025-01-11T16:39:38Z",
+     "read": true,
+     "title": "Forex Brokers | Low Spread High Leverage CFD Stock & Commodities Online Broker | Tickmill",
+     "description": "Start forex trading with Tickmill and trade with low spreads & high leverage on CFD currencies, stock, commodities, indices, bonds, options, metals & more",
+     "h1": [
+      "IB Grand Prix",
+      "NEW Trading Platform: Tickmill Trader!",
+      "Your funds are insured!"
+     ],
+     "h2": [
+      "Tickmill’sAsset Classes",
+      "EXCEPTIONALtrading conditionson all live accounts",
+      "TheULTIMATEPlatformsat your disposal",
+      "Check priceACTIONon the spot",
+      "SUPERIORITYproven in numbers",
+      "Become a TraderIt only takes3 stepsto join the actionCreate an account, fund & trade!"
+     ],
+     "loss": [],
+     "spreads_from": [],
+     "entities": [
+      "Tickmill Europe Ltd",
+      "Tickmill Ltd",
+      "Tickmill South Africa (Pty) Ltd",
+      "Tickmill UK Ltd"
+     ]
+    },
+    {
+     "timestamp": "20260107034846",
+     "original": "https://www.tickmill.com/",
+     "status": "200",
+     "digest": "HW3SGYQC5KRF774CNKQZJKCMUOFFISNM",
+     "instant": "2026-01-07T03:48:46Z",
+     "read": true,
+     "title": "Trade with Tickmill | Multi-Asset Class Broker | CFDs on Forex, Stocks, Commodities, Indices and more | Tickmill",
+     "description": "Trade CFDs with forex broker Tickmill. Tight spreads, fast execution, and advanced platforms, backed by top-tier regulation and award-winning customer support.",
+     "h1": [
+      "Tickmill | Low Spread Forex Broker. Trade FX and OTC",
+      "Welcome to thenewTickmill"
+     ],
+     "h2": [
+      "Exceptional conditions on all CFD trading accounts",
+      "Results-driven performance in Forex and CFD trading",
+      "The ultimate Forex and CFD trading platforms at your disposal",
+      "TradingView",
+      "MT5",
+      "MT4"
+     ],
+     "loss": [],
+     "spreads_from": [
+      "0.0"
+     ],
+     "entities": [
+      "Tickmill Europe Ltd",
+      "Tickmill Ltd",
+      "Tickmill South Africa (Pty) Ltd",
+      "Tickmill UK Ltd"
+     ]
+    }
+   ]
+  },
+  {
+   "page": "eu",
+   "url": "tickmill.com/eu",
+   "snapshots": [
+    {
+     "timestamp": "20240617222120",
+     "original": "https://www.tickmill.com/eu",
+     "status": "200",
+     "digest": "WXMB3ZMC336NBXUDE7Y3Q4MJOVV72SGS",
+     "instant": "2024-06-17T22:21:20Z",
+     "read": true,
+     "title": "Forex Brokers | Low Spread High Leverage CFD Stock & Commodities Online Broker | Tickmill",
+     "description": "Start forex trading with Tickmill and trade with low spreads & high leverage on CFD currencies, stock, commodities, indices, bonds, options, metals & more",
+     "h1": [
+      "NEW Assets!",
+      "Signal Centre Tool",
+      "MetaTrader 5"
+     ],
+     "h2": [
+      "Tickmill’sAsset Classes",
+      "EXCEPTIONALtrading conditionson all live accounts",
+      "TheULTIMATEPlatformsat your disposal",
+      "Check priceACTIONon the spot",
+      "SUPERIORITYproven in numbers",
+      "Become a TraderIt only takes3 stepsto join the actionCreate an account, fund & trade!"
+     ],
+     "loss": [
+      "70"
+     ],
+     "spreads_from": [],
+     "entities": [
+      "Tickmill Europe Ltd",
+      "Tickmill UK Ltd"
+     ]
+    },
+    {
+     "timestamp": "20250127232551",
+     "original": "https://www.tickmill.com/eu",
+     "status": "200",
+     "digest": "L6LEQHYJOEEZXWMP2QNXZOZQJO4OROHC",
+     "instant": "2025-01-27T23:25:51Z",
+     "read": true,
+     "title": "Forex Brokers | Low Spread High Leverage CFD Stock & Commodities Online Broker | Tickmill",
+     "description": "Start forex trading with Tickmill and trade with low spreads & high leverage on CFD currencies, stock, commodities, indices, bonds, options, metals & more",
+     "h1": [
+      "Tickmill | Low Spread Forex Broker. Trade FX and CFDs"
+     ],
+     "h2": [
+      "Tickmill’sAsset Classes",
+      "EXCEPTIONALtrading conditionson all live accounts",
+      "TheULTIMATEPlatformsat your disposal",
+      "Check priceACTIONon the spot",
+      "SUPERIORITYproven in numbers",
+      "Become a TraderIt only takes3 stepsto join the actionCreate an account, fund & trade!"
+     ],
+     "loss": [
+      "71"
+     ],
+     "spreads_from": [],
+     "entities": [
+      "Tickmill Europe Ltd",
+      "Tickmill UK Ltd"
+     ]
+    },
+    {
+     "timestamp": "20260114015915",
+     "original": "https://www.tickmill.com/eu",
+     "status": "200",
+     "digest": "P42GCB7ZQOZ3MEFDBG2UNAM2UTNIWPHP",
+     "instant": "2026-01-14T01:59:15Z",
+     "read": true,
+     "title": "Trade with Tickmill | Multi-Asset Class Broker | CFDs on Forex, Stocks, Commodities, Indices and more | Tickmill",
+     "description": "Trade CFDs with forex broker Tickmill. Tight spreads, fast execution, and advanced platforms, backed by top-tier regulation and award-winning customer support.",
+     "h1": [
+      "Tickmill | Low Spread Forex Broker. Trade FX and OTC",
+      "Welcome to thenewTickmill"
+     ],
+     "h2": [
+      "Exceptional conditions on all CFD trading accounts",
+      "Results-driven performance in Forex and CFD trading",
+      "The ultimate Forex and CFD trading platforms at your disposal",
+      "MT5",
+      "MT4",
+      "MT5"
+     ],
+     "loss": [
+      "73"
+     ],
+     "spreads_from": [
+      "0.0"
+     ],
+     "entities": [
+      "Tickmill Europe Ltd",
+      "Tickmill Ltd",
+      "Tickmill South Africa (Pty) Ltd",
+      "Tickmill UK Ltd"
+     ]
+    }
+   ]
+  },
+  {
+   "page": "uk",
+   "url": "tickmill.com/uk",
+   "snapshots": [
+    {
+     "timestamp": "20240617225815",
+     "original": "https://www.tickmill.com/uk",
+     "status": "200",
+     "digest": "7IDXHS277G7SGCYVGWPHWYBLOADEX5HD",
+     "instant": "2024-06-17T22:58:15Z",
+     "read": true,
+     "title": "Forex Brokers | Low Spread High Leverage CFD Stock & Commodities Online Broker | Tickmill",
+     "description": "Start forex trading with Tickmill and trade with low spreads & high leverage on CFD currencies, stock, commodities, indices, bonds, options, metals & more",
+     "h1": [
+      "NEW Assets!",
+      "Signal Centre Tool",
+      "MetaTrader 5"
+     ],
+     "h2": [
+      "Tickmill’sAsset Classes",
+      "EXCEPTIONALtrading conditionson all live accounts",
+      "TheULTIMATEPlatformsat your disposal",
+      "Check priceACTIONon the spot",
+      "SUPERIORITYproven in numbers",
+      "Become a TraderIt only takes3 stepsto join the actionCreate an account, fund & trade!"
+     ],
+     "loss": [
+      "71"
+     ],
+     "spreads_from": [
+      "0.0"
+     ],
+     "entities": [
+      "Tickmill UK Ltd"
+     ]
+    },
+    {
+     "timestamp": "20250114192345",
+     "original": "https://www.tickmill.com/uk",
+     "status": "200",
+     "digest": "OSBJGVTTLCG3PFK5LXJSW2AYKDEGLEHS",
+     "instant": "2025-01-14T19:23:45Z",
+     "read": true,
+     "title": "Forex Brokers | Low Spread High Leverage CFD Stock & Commodities Online Broker | Tickmill",
+     "description": "Start forex trading with Tickmill and trade with low spreads & high leverage on CFD currencies, stock, commodities, indices, bonds, options, metals & more",
+     "h1": [
+      "Agena Trader",
+      "MetaTrader 5",
+      "FUTURES"
+     ],
+     "h2": [
+      "Tickmill’sAsset Classes",
+      "EXCEPTIONALtrading conditionson all live accounts",
+      "TheULTIMATEPlatformsat your disposal",
+      "Check priceACTIONon the spot",
+      "SUPERIORITYproven in numbers",
+      "Become a TraderIt only takes3 stepsto join the actionCreate an account, fund & trade!"
+     ],
+     "loss": [
+      "72"
+     ],
+     "spreads_from": [],
+     "entities": [
+      "Tickmill UK Ltd"
+     ]
+    },
+    {
+     "timestamp": "20260202113332",
+     "original": "https://www.tickmill.com/uk",
+     "status": "200",
+     "digest": "PQMWETXOEJB535O77EJ6A47QF3EDYZY3",
+     "instant": "2026-02-02T11:33:32Z",
+     "read": true,
+     "title": "Trade with Tickmill | Multi-Asset Class Broker | CFDs on Forex, Stocks, Commodities, Indices and more | Tickmill",
+     "description": "Trade CFDs with forex broker Tickmill. Tight spreads, fast execution, and advanced platforms, backed by top-tier regulation and award-winning customer support.",
+     "h1": [
+      "Tickmill | Low Spread Forex Broker. Trade FX and OTC",
+      "Welcome to thenewTickmill"
+     ],
+     "h2": [
+      "Exceptional conditions on all trading accounts",
+      "Results-driven performance in Forex and CFD trading",
+      "The ultimate trading platforms at your disposal",
+      "MT5",
+      "MT4",
+      "CQG"
+     ],
+     "loss": [
+      "72"
+     ],
+     "spreads_from": [
+      "0.0"
+     ],
+     "entities": [
+      "Tickmill Europe Ltd",
+      "Tickmill Ltd",
+      "Tickmill South Africa (Pty) Ltd",
+      "Tickmill UK Ltd"
+     ]
+    }
+   ]
+  },
+  {
+   "page": "spreads",
+   "url": "tickmill.com/conditions/spreads-swaps",
+   "snapshots": [
+    {
+     "timestamp": "20191112210858",
+     "original": "https://www.tickmill.com/conditions/spreads-swaps",
+     "status": "200",
+     "digest": "P6CDT2UOEVOY7C5UDJHLLTGBS6PT4665",
+     "instant": "2019-11-12T21:08:58Z",
+     "read": true,
+     "title": "Spreads & Swaps         | Tickmill",
+     "description": "Trade with ultimate transparency by knowing all your trading costs in advance. Check out our spreads and swaps!",
+     "h1": [
+      "Spreads & Swaps",
+      "How do you calculate yourtransaction cost?",
+      "What areSwaps?"
+     ],
+     "h2": [],
+     "loss": [],
+     "spreads_from": [],
+     "entities": [
+      "Tickmill Ltd"
+     ]
+    },
+    {
+     "timestamp": "20200220234456",
+     "original": "https://www.tickmill.com/conditions/spreads-swaps",
+     "status": "200",
+     "digest": "24GR2UJWSNVCXPQDWMZPTOI3UZCQQXWK",
+     "instant": "2020-02-20T23:44:56Z",
+     "read": true,
+     "title": "Spreads & Swaps | Know Your Transaction Costs\n                | Tickmill",
+     "description": "Trade with ultimate transparency by knowing all your trading costs in advance. Check out our sublime spreads and swaps – we want traders to succeed.",
+     "h1": [
+      "Spreads & Swaps"
+     ],
+     "h2": [
+      "Trading CostsWith Ultimate Transparency",
+      "What areforex spreads?",
+      "How do youcalculate the spread?",
+      "How do you calculate yourtransaction cost?",
+      "What areSwaps?",
+      "ImportantSwap/Rollover Rate Facts"
+     ],
+     "loss": [],
+     "spreads_from": [],
+     "entities": [
+      "Tickmill Ltd"
+     ]
+    },
+    {
+     "timestamp": "20210126054959",
+     "original": "https://www.tickmill.com/conditions/spreads-swaps",
+     "status": "200",
+     "digest": "NJSLJ2PUAS7VCRWNIBV77L2VZ2EYAMBT",
+     "instant": "2021-01-26T05:49:59Z",
+     "read": true,
+     "title": "Spreads & Swaps | Know Your Transaction Costs\n                | Tickmill",
+     "description": "Trade with ultimate transparency by knowing all your trading costs in advance. Check out our sublime spreads and swaps – we want traders to succeed.",
+     "h1": [
+      "Spreads & Swaps"
+     ],
+     "h2": [
+      "Trading CostsWith Ultimate Transparency",
+      "What areforex spreads?",
+      "How do youcalculate the spread?",
+      "How do you calculate yourtransaction cost?",
+      "What areSwaps?",
+      "ImportantSwap/Rollover Rate Facts"
+     ],
+     "loss": [],
+     "spreads_from": [],
+     "entities": [
+      "Tickmill Asia Ltd",
+      "Tickmill Europe Ltd",
+      "Tickmill Ltd",
+      "Tickmill South Africa (Pty) Ltd",
+      "Tickmill UK Ltd"
+     ]
+    },
+    {
+     "timestamp": "20220520032054",
+     "original": "https://www.tickmill.com/conditions/spreads-swaps",
+     "status": "200",
+     "digest": "ABTKIEQK6WMAPBAL5AK7VO3MAQ4BMWMZ",
+     "instant": "2022-05-20T03:20:54Z",
+     "read": true,
+     "title": "FX Rates | Historic & Live Forex Prices Daily\n                | Tickmill",
+     "description": "Access currency pairs, commodities, indices and futures with Tickmill. Trade with low spreads, competitive leverage and fast execution",
+     "h1": [
+      "Live FX Rates"
+     ],
+     "h2": [
+      "Trading CostsWith Ultimate Transparency",
+      "What areforex spreads?",
+      "How do youcalculate the spread?",
+      "How do you calculate yourtransaction cost?",
+      "What areSwaps?",
+      "ImportantSwap/Rollover Rate Facts"
+     ],
+     "loss": [],
+     "spreads_from": [],
+     "entities": [
+      "Tickmill Asia Ltd",
+      "Tickmill Europe Ltd",
+      "Tickmill Ltd",
+      "Tickmill South Africa (Pty) Ltd",
+      "Tickmill UK Ltd"
+     ]
+    },
+    {
+     "timestamp": "20230220161020",
+     "original": "https://www.tickmill.com/conditions/spreads-swaps",
+     "status": "200",
+     "digest": "PJQ2D4HKUJQFDO4YV5MXW5MBFAYMNM4Y",
+     "instant": "2023-02-20T16:10:20Z",
+     "read": true,
+     "title": "FX Rates | Historic & Live Forex Prices Daily\n        \n        | Tickmill",
+     "description": "Access currency pairs, commodities, indices and futures with Tickmill. Trade with low spreads, competitive leverage and fast execution",
+     "h1": [
+      "Live FX Rates"
+     ],
+     "h2": [
+      "Trading CostsWith Ultimate Transparency",
+      "What areforex spreads?",
+      "How do youcalculate the spread?",
+      "How do you calculate yourtransaction cost?",
+      "What areSwaps?",
+      "ImportantSwap/Rollover Rate Facts"
+     ],
+     "loss": [],
+     "spreads_from": [],
+     "entities": [
+      "Tickmill Asia Ltd",
+      "Tickmill Europe Ltd",
+      "Tickmill Ltd",
+      "Tickmill South Africa (Pty) Ltd",
+      "Tickmill UK Ltd"
+     ]
+    },
+    {
+     "timestamp": "20240329043904",
+     "original": "https://www.tickmill.com/conditions/spreads-swaps",
+     "status": "200",
+     "digest": "647GCYN44HPZZWJMAYNGNK7WDTEGA74Q",
+     "instant": "2024-03-29T04:39:04Z",
+     "read": true,
+     "title": "FX Rates | Historic & Live Forex Prices Daily | Tickmill",
+     "description": "Access currency pairs, commodities, indices and futures with Tickmill. Trade with low spreads, competitive leverage and fast execution",
+     "h1": [
+      "Live FX Rates"
+     ],
+     "h2": [
+      "Trading CostsWith Ultimate Transparency",
+      "What areforex spreads?",
+      "How do youcalculate the spread?",
+      "How do you calculate yourtransaction cost?",
+      "What areSwaps?",
+      "ImportantSwap/Rollover Rate Facts"
+     ],
+     "loss": [],
+     "spreads_from": [],
+     "entities": [
+      "Tickmill Asia Ltd",
+      "Tickmill Europe Ltd",
+      "Tickmill Ltd",
+      "Tickmill South Africa (Pty) Ltd",
+      "Tickmill UK Ltd"
+     ]
+    },
+    {
+     "timestamp": "20250607142310",
+     "original": "https://www.tickmill.com/conditions/spreads-swaps",
+     "status": "200",
+     "digest": "7JYSRJMEZR7NDLYL3CLSY55FC4ONYRBZ",
+     "instant": "2025-06-07T14:23:10Z",
+     "read": true,
+     "title": "Tight Spread Forex Broker: Spreads from 0.0 pips & low swaps | Tickmill",
+     "description": "Discover ultra-low spreads and competitive swaps with Tickmill. Trade CFDs on Forex pairs, commodities, indices with low costs & transparent pricing. Start now!",
+     "h1": [
+      "Tickmill | Low Spread Forex Broker. Trade FX and CFDs"
+     ],
+     "h2": [],
+     "loss": [],
+     "spreads_from": [],
+     "entities": [
+      "Tickmill Europe Ltd",
+      "Tickmill Ltd",
+      "Tickmill South Africa (Pty) Ltd",
+      "Tickmill UK Ltd"
+     ]
+    },
+    {
+     "timestamp": "20260107035108",
+     "original": "https://www.tickmill.com/conditions/spreads-swaps",
+     "status": "200",
+     "digest": "WMXBL23VHNIMGY6YWMOE23ADHHBJ3F2B",
+     "instant": "2026-01-07T03:51:08Z",
+     "read": true,
+     "title": "Tight Spread Forex Broker: Spreads from 0.0 pips & low swaps | Tickmill",
+     "description": "Discover ultra-low spreads and competitive swaps with Tickmill. Trade CFDs on Forex pairs, commodities, indices with low costs & transparent pricing. Start now!",
+     "h1": [
+      "Tickmill | Low Spread Forex Broker. Trade FX and OTC",
+      "Discover our Competitive ForexSwaps and Spreads"
+     ],
+     "h2": [
+      "Trading CostsWith Ultimate Transparency",
+      "What areforex spreads?",
+      "How do youcalculate the spread?",
+      "How do you calculate yourtransaction cost?",
+      "What areSwaps?",
+      "ImportantSwap/Rollover Rate Facts"
+     ],
+     "loss": [],
+     "spreads_from": [],
+     "entities": [
+      "Tickmill Europe Ltd",
+      "Tickmill Ltd",
+      "Tickmill South Africa (Pty) Ltd",
+      "Tickmill UK Ltd"
+     ]
+    }
+   ]
+  },
+  {
+   "page": "spreads-eu",
+   "url": "tickmill.com/eu/conditions/spreads-swaps",
+   "snapshots": [
+    {
+     "timestamp": "20240801230828",
+     "original": "https://www.tickmill.com/eu/conditions/spreads-swaps",
+     "status": "200",
+     "digest": "K54IBXJOLWIMQGSDHHDZRVOP7ZA6LEKQ",
+     "instant": "2024-08-01T23:08:28Z",
+     "read": true,
+     "title": "FX Rates | Historic & Live Forex Prices Daily | Tickmill",
+     "description": "Access currency pairs, commodities, indices and futures with Tickmill. Trade with low spreads, competitive leverage and fast execution",
+     "h1": [
+      "Live FX Rates"
+     ],
+     "h2": [
+      "Trading CostsWith Ultimate Transparency",
+      "What areforex spreads?",
+      "How do youcalculate the spread?",
+      "How do you calculate yourtransaction cost?",
+      "What areSwaps?",
+      "ImportantSwap/Rollover Rate Facts"
+     ],
+     "loss": [
+      "69"
+     ],
+     "spreads_from": [],
+     "entities": [
+      "Tickmill Europe Ltd",
+      "Tickmill UK Ltd"
+     ]
+    },
+    {
+     "timestamp": "20250214125813",
+     "original": "https://www.tickmill.com/eu/conditions/spreads-swaps",
+     "status": "200",
+     "digest": "KL2WQDMJLONXUZFJPXUQV5323RIWFVA6",
+     "instant": "2025-02-14T12:58:13Z",
+     "read": true,
+     "title": "FX Rates | Historic & Live Forex Prices Daily | Tickmill",
+     "description": "Access currency pairs, commodities, indices and futures with Tickmill. Trade with low spreads, competitive leverage and fast execution",
+     "h1": [
+      "Tickmill | Low Spread Forex Broker. Trade FX and CFDs",
+      "Live FX Rates"
+     ],
+     "h2": [
+      "Trading CostsWith Ultimate Transparency",
+      "What areforex spreads?",
+      "How do youcalculate the spread?",
+      "How do you calculate yourtransaction cost?",
+      "What areSwaps?",
+      "ImportantSwap/Rollover Rate Facts"
+     ],
+     "loss": [
+      "71"
+     ],
+     "spreads_from": [],
+     "entities": [
+      "Tickmill Europe Ltd",
+      "Tickmill UK Ltd"
+     ]
+    },
+    {
+     "timestamp": "20260202102305",
+     "original": "https://www.tickmill.com/eu/conditions/spreads-swaps",
+     "status": "200",
+     "digest": "QG47NBBHNKHWEI73Q73DA4JZZIYCART2",
+     "instant": "2026-02-02T10:23:05Z",
+     "read": true,
+     "title": "Tight Spread Forex Broker: Spreads from 0.0 pips & low swaps | Tickmill",
+     "description": "Discover ultra-low spreads and competitive swaps with Tickmill. Trade CFDs on Forex pairs, commodities, indices with low costs & transparent pricing. Start now!",
+     "h1": [
+      "Tickmill | Low Spread Forex Broker. Trade FX and OTC",
+      "Discover our Competitive ForexSwaps and Spreads"
+     ],
+     "h2": [
+      "Trading CostsWith Ultimate Transparency",
+      "What areforex spreads?",
+      "How do youcalculate the spread?",
+      "How do you calculate yourtransaction cost?",
+      "What areSwaps?",
+      "ImportantSwap/Rollover Rate Facts"
+     ],
+     "loss": [
+      "73"
+     ],
+     "spreads_from": [],
+     "entities": [
+      "Tickmill Europe Ltd",
+      "Tickmill UK Ltd"
+     ]
+    }
+   ]
+  }
+ ]
+}

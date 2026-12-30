@@ -1,0 +1,733 @@
+{
+ "study": "zalando",
+ "generated_at": "2026-12-04T12:00:00Z",
+ "scope": "Component kinds and UI-copy register per public surface, read from the saved home-page HTML. Variants are distinct markup fingerprints, not design names; the copy is the company's own labels only.",
+ "surfaces": [
+  {
+   "id": "partner-zalando-com-desktop",
+   "brand": "partner",
+   "url": "https://partner.zalando.com/",
+   "viewport": "desktop",
+   "class_scheme": "semantic",
+   "components": {
+    "button": {
+     "count": 39,
+     "variants": 8
+    },
+    "product-card": {
+     "count": 0,
+     "variants": 0
+    },
+    "filter": {
+     "count": 0,
+     "variants": 0
+    },
+    "header": {
+     "count": 1,
+     "variants": 1
+    },
+    "tile": {
+     "count": 0,
+     "variants": 0
+    }
+   },
+   "copy": {
+    "lang": "en",
+    "labels": 265,
+    "words_per_label": 2.3,
+    "address": "you",
+    "address_counts": {
+     "du": 0,
+     "Sie": 0,
+     "you": 10
+    },
+    "upper_case_share": 0.008,
+    "exclamations": 0,
+    "top_labels": [
+     "Partner Program",
+     "Connected Retail",
+     "Logistics",
+     "Marketing",
+     "Our strategy",
+     "Partnership models",
+     "Partner stories",
+     "Case studies"
+    ]
+   },
+   "decalogue": [
+    {
+     "id": "D4",
+     "check": "Identity uniqueness: one component or value per purpose",
+     "state": "UNKNOWN",
+     "why": "8 button fingerprints: designed variants or duplicates, not decidable from markup"
+    },
+    {
+     "id": "D8",
+     "check": "Regulatory compliance: WCAG 2.2 AA per component, statement reachable",
+     "state": "FAIL",
+     "why": "no accessibility statement linked"
+    }
+   ]
+  },
+  {
+   "id": "partner-zalando-com-mobile",
+   "brand": "partner",
+   "url": "https://partner.zalando.com/",
+   "viewport": "mobile",
+   "class_scheme": "semantic",
+   "components": {
+    "button": {
+     "count": 37,
+     "variants": 8
+    },
+    "product-card": {
+     "count": 0,
+     "variants": 0
+    },
+    "filter": {
+     "count": 0,
+     "variants": 0
+    },
+    "header": {
+     "count": 1,
+     "variants": 1
+    },
+    "tile": {
+     "count": 0,
+     "variants": 0
+    }
+   },
+   "copy": {
+    "lang": "en",
+    "labels": 179,
+    "words_per_label": 2.4,
+    "address": "you",
+    "address_counts": {
+     "du": 0,
+     "Sie": 0,
+     "you": 8
+    },
+    "upper_case_share": 0.006,
+    "exclamations": 0,
+    "top_labels": [
+     "Partner Program",
+     "Connected Retail",
+     "Logistics",
+     "Marketing",
+     "Overview",
+     "Our strategy",
+     "Partnership models",
+     "Partner stories"
+    ]
+   },
+   "decalogue": [
+    {
+     "id": "D4",
+     "check": "Identity uniqueness: one component or value per purpose",
+     "state": "UNKNOWN",
+     "why": "8 button fingerprints: designed variants or duplicates, not decidable from markup"
+    },
+    {
+     "id": "D8",
+     "check": "Regulatory compliance: WCAG 2.2 AA per component, statement reachable",
+     "state": "FAIL",
+     "why": "no accessibility statement linked"
+    }
+   ]
+  },
+  {
+   "id": "www-aboutyou-de-desktop",
+   "brand": "aboutyou",
+   "url": "https://www.aboutyou.de/",
+   "viewport": "desktop",
+   "class_scheme": "hashed",
+   "components": {
+    "button": {
+     "count": 79,
+     "variants": 2
+    },
+    "product-card": {
+     "count": 128,
+     "variants": 4
+    },
+    "filter": {
+     "count": 0,
+     "variants": 0
+    },
+    "header": {
+     "count": 2,
+     "variants": 1
+    },
+    "tile": {
+     "count": 1,
+     "variants": 1
+    }
+   },
+   "copy": {
+    "lang": "de",
+    "labels": 386,
+    "words_per_label": 2.06,
+    "address": "du",
+    "address_counts": {
+     "du": 8,
+     "Sie": 0,
+     "you": 6
+    },
+    "upper_case_share": 0.106,
+    "exclamations": 0,
+    "top_labels": [
+     "In den Warenkorb",
+     "Entdecke alles",
+     "ABOUT YOU",
+     "Schuhe",
+     "Accessoires",
+     "Kleider",
+     "Shirts & Tops",
+     "Neu"
+    ]
+   },
+   "decalogue": [
+    {
+     "id": "D4",
+     "check": "Identity uniqueness: one component or value per purpose",
+     "state": "UNKNOWN",
+     "why": "2 button fingerprints; 4 product-card fingerprints: designed variants or duplicates, not decidable from markup"
+    },
+    {
+     "id": "D8",
+     "check": "Regulatory compliance: WCAG 2.2 AA per component, statement reachable",
+     "state": "UNKNOWN",
+     "why": "no breach seen; axe covers part of WCAG only"
+    }
+   ]
+  },
+  {
+   "id": "www-aboutyou-de-mobile",
+   "brand": "aboutyou",
+   "url": "https://www.aboutyou.de/",
+   "viewport": "mobile",
+   "class_scheme": "hashed",
+   "components": {
+    "button": {
+     "count": 11,
+     "variants": 2
+    },
+    "product-card": {
+     "count": 24,
+     "variants": 2
+    },
+    "filter": {
+     "count": 0,
+     "variants": 0
+    },
+    "header": {
+     "count": 1,
+     "variants": 1
+    },
+    "tile": {
+     "count": 1,
+     "variants": 1
+    }
+   },
+   "copy": {
+    "lang": "de",
+    "labels": 224,
+    "words_per_label": 1.76,
+    "address": "du",
+    "address_counts": {
+     "du": 4,
+     "Sie": 0,
+     "you": 2
+    },
+    "upper_case_share": 0.08,
+    "exclamations": 0,
+    "top_labels": [
+     "Schuhe",
+     "Accessoires",
+     "Neu",
+     "Sport",
+     "Premium",
+     "Jacken",
+     "Mäntel",
+     "Kleider"
+    ]
+   },
+   "decalogue": [
+    {
+     "id": "D4",
+     "check": "Identity uniqueness: one component or value per purpose",
+     "state": "UNKNOWN",
+     "why": "2 button fingerprints; 2 product-card fingerprints: designed variants or duplicates, not decidable from markup"
+    },
+    {
+     "id": "D8",
+     "check": "Regulatory compliance: WCAG 2.2 AA per component, statement reachable",
+     "state": "UNKNOWN",
+     "why": "no breach seen; axe covers part of WCAG only"
+    }
+   ]
+  },
+  {
+   "id": "www-zalando-de-mobile",
+   "brand": "zalando",
+   "url": "https://www.zalando.de/",
+   "viewport": "mobile",
+   "class_scheme": "semantic",
+   "components": {
+    "button": {
+     "count": 31,
+     "variants": 10
+    },
+    "product-card": {
+     "count": 0,
+     "variants": 0
+    },
+    "filter": {
+     "count": 1,
+     "variants": 1
+    },
+    "header": {
+     "count": 1,
+     "variants": 1
+    },
+    "tile": {
+     "count": 0,
+     "variants": 0
+    }
+   },
+   "copy": {
+    "lang": "de",
+    "labels": 176,
+    "words_per_label": 1.97,
+    "address": "du",
+    "address_counts": {
+     "du": 5,
+     "Sie": 0,
+     "you": 1
+    },
+    "upper_case_share": 0.04,
+    "exclamations": 0,
+    "top_labels": [
+     "Damen",
+     "Herren",
+     "Kinder",
+     "Inhalte",
+     "30 Tage Rückgaberecht",
+     "Dateneinstellungen",
+     "Einfache Zahlungsabwicklung Mehr Optionen, weniger Aufwand",
+     "Zur App"
+    ]
+   },
+   "decalogue": [
+    {
+     "id": "D4",
+     "check": "Identity uniqueness: one component or value per purpose",
+     "state": "FAIL",
+     "why": "2 pill radii (9984px, 9999px); 10 button fingerprints"
+    },
+    {
+     "id": "D8",
+     "check": "Regulatory compliance: WCAG 2.2 AA per component, statement reachable",
+     "state": "FAIL",
+     "why": "1 critical axe nodes"
+    }
+   ]
+  },
+  {
+   "id": "www-zalando-lounge-de-desktop",
+   "brand": "lounge",
+   "url": "https://www.zalando-lounge.de/",
+   "viewport": "desktop",
+   "class_scheme": "utility",
+   "components": {
+    "button": {
+     "count": 11,
+     "variants": 5
+    },
+    "product-card": {
+     "count": 0,
+     "variants": 0
+    },
+    "filter": {
+     "count": 0,
+     "variants": 0
+    },
+    "header": {
+     "count": 2,
+     "variants": 1
+    },
+    "tile": {
+     "count": 12,
+     "variants": 1
+    }
+   },
+   "copy": {
+    "lang": "de",
+    "labels": 135,
+    "words_per_label": 1.84,
+    "address": "du",
+    "address_counts": {
+     "du": 2,
+     "Sie": 0,
+     "you": 1
+    },
+    "upper_case_share": 0.03,
+    "exclamations": 0,
+    "top_labels": [
+     "Entdecke die Looks",
+     "Wohnen",
+     "Schuhe",
+     "Accessoires",
+     "Mehr sehen",
+     "New Balance",
+     "Online Outlet",
+     "Schließen"
+    ]
+   },
+   "decalogue": [
+    {
+     "id": "D4",
+     "check": "Identity uniqueness: one component or value per purpose",
+     "state": "UNKNOWN",
+     "why": "5 button fingerprints: designed variants or duplicates, not decidable from markup"
+    },
+    {
+     "id": "D8",
+     "check": "Regulatory compliance: WCAG 2.2 AA per component, statement reachable",
+     "state": "UNKNOWN",
+     "why": "no breach seen; axe covers part of WCAG only"
+    }
+   ]
+  },
+  {
+   "id": "www-zalando-lounge-de-mobile",
+   "brand": "lounge",
+   "url": "https://www.zalando-lounge.de/",
+   "viewport": "mobile",
+   "class_scheme": "utility",
+   "components": {
+    "button": {
+     "count": 11,
+     "variants": 5
+    },
+    "product-card": {
+     "count": 0,
+     "variants": 0
+    },
+    "filter": {
+     "count": 0,
+     "variants": 0
+    },
+    "header": {
+     "count": 2,
+     "variants": 1
+    },
+    "tile": {
+     "count": 12,
+     "variants": 1
+    }
+   },
+   "copy": {
+    "lang": "de",
+    "labels": 135,
+    "words_per_label": 1.84,
+    "address": "du",
+    "address_counts": {
+     "du": 2,
+     "Sie": 0,
+     "you": 1
+    },
+    "upper_case_share": 0.03,
+    "exclamations": 0,
+    "top_labels": [
+     "Entdecke die Looks",
+     "Wohnen",
+     "Schuhe",
+     "Accessoires",
+     "Mehr sehen",
+     "New Balance",
+     "Online Outlet",
+     "Schließen"
+    ]
+   },
+   "decalogue": [
+    {
+     "id": "D4",
+     "check": "Identity uniqueness: one component or value per purpose",
+     "state": "UNKNOWN",
+     "why": "5 button fingerprints: designed variants or duplicates, not decidable from markup"
+    },
+    {
+     "id": "D8",
+     "check": "Regulatory compliance: WCAG 2.2 AA per component, statement reachable",
+     "state": "UNKNOWN",
+     "why": "no breach seen; axe covers part of WCAG only"
+    }
+   ]
+  },
+  {
+   "id": "zeos-eu-desktop",
+   "brand": "zeos",
+   "url": "https://zeos.eu/",
+   "viewport": "desktop",
+   "class_scheme": "utility",
+   "components": {
+    "button": {
+     "count": 39,
+     "variants": 8
+    },
+    "product-card": {
+     "count": 0,
+     "variants": 0
+    },
+    "filter": {
+     "count": 0,
+     "variants": 0
+    },
+    "header": {
+     "count": 4,
+     "variants": 2
+    },
+    "tile": {
+     "count": 0,
+     "variants": 0
+    }
+   },
+   "copy": {
+    "lang": "en",
+    "labels": 112,
+    "words_per_label": 2.85,
+    "address": "you",
+    "address_counts": {
+     "du": 0,
+     "Sie": 0,
+     "you": 7
+    },
+    "upper_case_share": 0.018,
+    "exclamations": 0,
+    "top_labels": [
+     "Get in touch",
+     "Read more",
+     "Read case study",
+     "Ecosystem",
+     "Main menu",
+     "Services",
+     "Case studies",
+     "Our story"
+    ]
+   },
+   "decalogue": [
+    {
+     "id": "D4",
+     "check": "Identity uniqueness: one component or value per purpose",
+     "state": "UNKNOWN",
+     "why": "8 button fingerprints; 2 header fingerprints: designed variants or duplicates, not decidable from markup"
+    },
+    {
+     "id": "D8",
+     "check": "Regulatory compliance: WCAG 2.2 AA per component, statement reachable",
+     "state": "FAIL",
+     "why": "7 critical axe nodes; no accessibility statement linked"
+    }
+   ]
+  },
+  {
+   "id": "zeos-eu-mobile",
+   "brand": "zeos",
+   "url": "https://zeos.eu/",
+   "viewport": "mobile",
+   "class_scheme": "utility",
+   "components": {
+    "button": {
+     "count": 39,
+     "variants": 8
+    },
+    "product-card": {
+     "count": 0,
+     "variants": 0
+    },
+    "filter": {
+     "count": 0,
+     "variants": 0
+    },
+    "header": {
+     "count": 4,
+     "variants": 2
+    },
+    "tile": {
+     "count": 0,
+     "variants": 0
+    }
+   },
+   "copy": {
+    "lang": "en",
+    "labels": 92,
+    "words_per_label": 3.09,
+    "address": "you",
+    "address_counts": {
+     "du": 0,
+     "Sie": 0,
+     "you": 7
+    },
+    "upper_case_share": 0.011,
+    "exclamations": 0,
+    "top_labels": [
+     "Get in touch",
+     "Read more",
+     "Read case study",
+     "Main menu",
+     "Services",
+     "Ecosystem",
+     "Use cases",
+     "Create"
+    ]
+   },
+   "decalogue": [
+    {
+     "id": "D4",
+     "check": "Identity uniqueness: one component or value per purpose",
+     "state": "UNKNOWN",
+     "why": "8 button fingerprints; 2 header fingerprints: designed variants or duplicates, not decidable from markup"
+    },
+    {
+     "id": "D8",
+     "check": "Regulatory compliance: WCAG 2.2 AA per component, statement reachable",
+     "state": "FAIL",
+     "why": "7 critical axe nodes; no accessibility statement linked"
+    }
+   ]
+  },
+  {
+   "id": "zeos-eu-zeos-one-desktop",
+   "brand": "zeos",
+   "url": "https://zeos.eu/zeos-one",
+   "viewport": "desktop",
+   "class_scheme": "utility",
+   "components": {
+    "button": {
+     "count": 12,
+     "variants": 3
+    },
+    "product-card": {
+     "count": 0,
+     "variants": 0
+    },
+    "filter": {
+     "count": 0,
+     "variants": 0
+    },
+    "header": {
+     "count": 2,
+     "variants": 2
+    },
+    "tile": {
+     "count": 0,
+     "variants": 0
+    }
+   },
+   "copy": {
+    "lang": "en",
+    "labels": 70,
+    "words_per_label": 3.06,
+    "address": "you",
+    "address_counts": {
+     "du": 0,
+     "Sie": 0,
+     "you": 6
+    },
+    "upper_case_share": 0.014,
+    "exclamations": 0,
+    "top_labels": [
+     "Get in touch",
+     "Ecosystem",
+     "Main menu",
+     "Services",
+     "Case studies",
+     "Our story",
+     "Blog",
+     "Shopify"
+    ]
+   },
+   "decalogue": [
+    {
+     "id": "D4",
+     "check": "Identity uniqueness: one component or value per purpose",
+     "state": "UNKNOWN",
+     "why": "3 button fingerprints; 2 header fingerprints: designed variants or duplicates, not decidable from markup"
+    },
+    {
+     "id": "D8",
+     "check": "Regulatory compliance: WCAG 2.2 AA per component, statement reachable",
+     "state": "FAIL",
+     "why": "no accessibility statement linked"
+    }
+   ]
+  },
+  {
+   "id": "zeos-eu-zeos-one-mobile",
+   "brand": "zeos",
+   "url": "https://zeos.eu/zeos-one",
+   "viewport": "mobile",
+   "class_scheme": "utility",
+   "components": {
+    "button": {
+     "count": 12,
+     "variants": 3
+    },
+    "product-card": {
+     "count": 0,
+     "variants": 0
+    },
+    "filter": {
+     "count": 0,
+     "variants": 0
+    },
+    "header": {
+     "count": 2,
+     "variants": 2
+    },
+    "tile": {
+     "count": 0,
+     "variants": 0
+    }
+   },
+   "copy": {
+    "lang": "en",
+    "labels": 50,
+    "words_per_label": 3.58,
+    "address": "you",
+    "address_counts": {
+     "du": 0,
+     "Sie": 0,
+     "you": 6
+    },
+    "upper_case_share": 0.0,
+    "exclamations": 0,
+    "top_labels": [
+     "Get in touch",
+     "Main menu",
+     "Services",
+     "Ecosystem",
+     "Use cases",
+     "About",
+     "Data preferences",
+     "Skip to main content"
+    ]
+   },
+   "decalogue": [
+    {
+     "id": "D4",
+     "check": "Identity uniqueness: one component or value per purpose",
+     "state": "UNKNOWN",
+     "why": "3 button fingerprints; 2 header fingerprints: designed variants or duplicates, not decidable from markup"
+    },
+    {
+     "id": "D8",
+     "check": "Regulatory compliance: WCAG 2.2 AA per component, statement reachable",
+     "state": "FAIL",
+     "why": "no accessibility statement linked"
+    }
+   ]
+  }
+ ]
+}

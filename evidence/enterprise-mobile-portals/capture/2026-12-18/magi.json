@@ -1,0 +1,41 @@
+{
+ "study": "1global",
+ "wave": "2026-12-18",
+ "model": "sonnet",
+ "origin": "inferred",
+ "note": "One model in the three MAGI readings over rubric-scores.json and panel.json; proposals for the owner, never applied automatically; model work, never people.",
+ "objections": [
+  {
+   "reader": "Casper",
+   "provider": "BetterRoaming",
+   "check": "EP3",
+   "objection": "EP3 is FAIL because alert is 'only through people'. EP4 is PASS because alerts are 'documented in help' for the same provider. Both can be true only if the help page describes alerts as a request to the provider. The detail does not say which page or wording supports that. The persona panel also marks the spend-warning question unclear.",
+   "settle": "Quote the help page wording for alerts. It should show whether alerts are set up self-service or only by contacting the provider. Then show EP3 and EP4 are read from the same text.",
+   "status": "proposed"
+  },
+  {
+   "reader": "Casper",
+   "provider": "emnify",
+   "check": "EP9",
+   "objection": "EP9 is PASS, but the finance persona answered 'unclear' on whether prices are visible before talking to sales. No price, tariff or 'from' figure is quoted for emnify.",
+   "settle": "Give the public emnify page URL and the price text that shows business prices, or change EP9 to FAIL or UNKNOWN.",
+   "status": "proposed"
+  },
+  {
+   "reader": "Casper",
+   "provider": "Ubigi Business",
+   "check": "EP9",
+   "objection": "EP9 is PASS, but the persona found nothing on prices (unclear). The scores give no price figure. Ubigi's quoted copy only says 'prepaid or pay-per-use plan' and 'tailored to your needs'.",
+   "settle": "Quote the public Ubigi Business page showing an actual price or rate card. Without it the PASS has no evidence.",
+   "status": "proposed"
+  },
+  {
+   "reader": "Casper",
+   "provider": "1GLOBAL",
+   "check": "EP1",
+   "objection": "The EP1 detail reads 'pass (release notes)' but the score is FAIL. The rubric says release notes alone are not enough. The persona quotes a 'connectivity dashboards' line, but the scores don't say whether it comes from a business sales page. The label and the evidence don't line up.",
+   "settle": "Say whether the dashboard quote comes from a business sales page. If it does, EP1 should pass. If only release notes show the portal, change the detail text to match FAIL.",
+   "status": "proposed"
+  }
+ ]
+}

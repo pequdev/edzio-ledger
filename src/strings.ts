@@ -1,6 +1,6 @@
 // src/strings.ts: interface text, English and Polish. Accessible names come from here, never hard-coded. The verdict
 // column reads as evidence (is the number backed by its source?), not as a score a company passed or failed.
-import type { Locale, Study, Verdict } from './types';
+import type { EvidenceTier, LedgerItem, Locale, Study, Verdict } from './types';
 
 export const strings = {
   en: {
@@ -35,32 +35,31 @@ export const strings = {
       'piernikowski-method': 'The Piernikowski Method',
       'fan-commerce': 'A reason to own',
     } satisfies Record<Study, string>,
-    evidence: {
-      heading: 'Evidence log',
-      caption: 'Research files behind the studies: open files with their public edition, held files by hash and reason',
-      summary: (total: string, open: string, held: string, date: string, commit: string) =>
-        `${total} files: ${open} open, ${held} held. Generated ${date} from commit ${commit}.`,
-      file: 'File',
-      study: 'Study',
-      tier: 'Tier',
-      kind: 'Kind',
-      rows: 'Rows',
-      size: 'Size',
-      hash: 'SHA-256',
-      terms: 'Licence or reason',
-      filters: 'Filter files',
-      shown: (shown: string, total: string) => `Showing ${shown} of ${total} files`,
-      noMatch: 'No files match these filters.',
-      empty: 'No files to show.',
-      region: 'Evidence files, scrollable',
-      manifest: 'Manifest (JSON)',
-      licence: (l: string) => `Open data, ${l.replace(/-/g, ' ')}`,
-      tiers: { open: 'Open', held: 'Held' },
-      studies: {
-        'enterprise-mobile-portals': 'Enterprise mobile portals',
-        'tickmill-ai': 'TM Mob assistant',
-      } as Record<string, string>,
-      // BRO-311: file kinds and held reasons in the reader's language; the manifest keeps English, a missing term shows it
+    ledger: {
+      heading: 'Evidence ledger',
+      caption: 'Claims and research files, each with its source, date and status',
+      item: 'Claim or file',
+      type: 'Type',
+      kind: 'Check or kind',
+      source: 'Source or hash',
+      date: 'Date',
+      status: 'Status',
+      types: { claim: 'Claim', file: 'File' } satisfies Record<LedgerItem, string>,
+      tiers: { open: 'Open', held: 'Held' } satisfies Record<EvidenceTier, string>,
+      filters: 'Filter the ledger',
+      shown: (shown: string, total: string) => `Showing ${shown} of ${total} entries`,
+      noMatch: 'No entries match these filters.',
+      empty: 'No entries to show.',
+      region: 'Evidence ledger, scrollable',
+      summary: (claims: string, open: string, held: string) =>
+        `Claims: ${claims}. Open files: ${open}. Held files, listed by hash and reason: ${held}.`,
+      made: (licence: string, date: string) => `Open data is ${licence.replace(/-/g, ' ')}. Latest file: ${date}.`,
+      manifest: 'File list (JSON)',
+      rows: (n: string) => `${n} rows`,
+      private: 'Private',
+      privateNote: 'The evidence behind this study is private. Its claims and files are not shown here.',
+      studies: { 'tickmill-ai': 'TM Mob assistant' } as Record<string, string>,
+      // File kinds and held reasons in the reader's language; the manifest keeps English, a missing term shows it
       kinds: {} as Record<string, string>,
       reasons: {} as Record<string, string>,
     },
@@ -97,31 +96,31 @@ export const strings = {
       'piernikowski-method': 'Metoda Piernikowskiego',
       'fan-commerce': 'Powód, żeby mieć',
     } satisfies Record<Study, string>,
-    evidence: {
+    ledger: {
       heading: 'Rejestr dowodów',
-      caption: 'Pliki badań: otwarte z wydaniem publicznym, zastrzeżone ze skrótem i powodem',
-      summary: (total: string, open: string, held: string, date: string, commit: string) =>
-        `Plików: ${total}, otwarte: ${open}, zastrzeżone: ${held}. Wygenerowano ${date} z commitu ${commit}.`,
-      file: 'Plik',
-      study: 'Badanie',
-      tier: 'Dostęp',
-      kind: 'Rodzaj',
-      rows: 'Wiersze',
-      size: 'Rozmiar',
-      hash: 'SHA-256',
-      terms: 'Licencja lub powód',
-      filters: 'Filtruj pliki',
-      shown: (shown: string, total: string) => `Widoczne: ${shown} z ${total}`,
-      noMatch: 'Żaden plik nie pasuje do tych filtrów.',
-      empty: 'Brak plików do pokazania.',
-      region: 'Pliki dowodów, przewijana lista',
-      manifest: 'Manifest (JSON)',
-      licence: (l: string) => `Dane otwarte, ${l.replace(/-/g, ' ')}`,
-      tiers: { open: 'Otwarty', held: 'Zastrzeżony' },
-      studies: {
-        'enterprise-mobile-portals': 'Portale mobilne dla firm',
-        'tickmill-ai': 'Asystent TM Mob',
-      } as Record<string, string>,
+      caption: 'Twierdzenia i pliki badawcze, każde ze źródłem, datą i statusem',
+      item: 'Twierdzenie lub plik',
+      type: 'Typ',
+      kind: 'Kontrola lub rodzaj',
+      source: 'Źródło lub skrót',
+      date: 'Data',
+      status: 'Status',
+      types: { claim: 'Twierdzenie', file: 'Plik' } satisfies Record<LedgerItem, string>,
+      tiers: { open: 'Otwarty', held: 'Zastrzeżony' } satisfies Record<EvidenceTier, string>,
+      filters: 'Filtruj rejestr',
+      shown: (shown: string, total: string) => `Widoczne wpisy: ${shown} z ${total}`,
+      noMatch: 'Żaden wpis nie pasuje do tych filtrów.',
+      empty: 'Brak wpisów do pokazania.',
+      region: 'Rejestr dowodów, przewijana lista',
+      summary: (claims: string, open: string, held: string) =>
+        `Twierdzenia: ${claims}. Pliki otwarte: ${open}. Pliki zastrzeżone, podane ze skrótem i powodem: ${held}.`,
+      made: (licence: string, date: string) =>
+        `Licencja danych: ${licence.replace(/-/g, ' ')}. Najnowszy plik: ${date}.`,
+      manifest: 'Lista plików (JSON)',
+      rows: (n: string) => `wiersze: ${n}`,
+      private: 'Prywatne',
+      privateNote: 'Dowody tego badania są prywatne. Jego twierdzeń i plików tu nie pokazuję.',
+      studies: { 'tickmill-ai': 'Asystent TM Mob' } as Record<string, string>,
       // BRO-311: the terms chapter 11 of the Piernikowski Method uses (bro 23_data_chapter.py KIND_PL, REASON_PL)
       kinds: {
         corpus: 'korpus',
@@ -137,6 +136,10 @@ export const strings = {
         'working notes': 'notatki robocze',
       } as Record<string, string>,
       reasons: {
+        'a personal plan, not part of the study': 'osobisty plan — nie należy do badania',
+        'export settings; the claims themselves are public': 'ustawienia eksportu — same twierdzenia są publiczne',
+        'personal working notes, not part of the study': 'osobiste notatki robocze — nie należą do badania',
+        'private study': 'badanie prywatne',
         'draft; the published edition replaces it': 'szkic — zastępuje go opublikowane wydanie',
         'raw site logs': 'surowe logi strony',
         'refers to private tickets and a private lens throughout':

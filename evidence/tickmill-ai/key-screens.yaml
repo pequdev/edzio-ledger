@@ -1,0 +1,209 @@
+# BRO-259: the key screens with their UX and information-architecture reasoning, rendered by
+# tools/edzio/studies/tickmill-ai/07_key_screens.py into documents/tm-mob-key-screens.pdf. Screens are printed from the
+# mockup's live markup (mockups/tickmill-ai-assistant). `marks` pin numbered markers on the first element whose text
+# starts with `text`; `legend` explains them in the same order. Ids: pains P1–P6, findings F1–F5, rules R1–R6,
+# Agent Decalogue A1–A10 (synthesis.md); amounts belong to the one example client and are illustrative.
+
+title: "Key screens, and why each one is laid out that way"
+kicker: "Concept for TM Mob ▩ Key screens ▩ December 2026"
+subtitle: "Six wireframes from the trading-assistant concept: the question each screen answers, the order of its parts, its states and what is not drawn yet."
+
+intro:
+  title: "How to read this"
+  blocks:
+    - p: "The concept document argues for an assistant that trades only inside limits the client sets. This one stays with the screens. Each screen gets one page with numbered markers, then the reasoning: the question it answers, why its parts sit in that order, the states it has to survive, and what I left out."
+    - p: "They are wireframes on purpose. Tickmill has a design team of its own, so the screens show structure, order and words, and leave the visual design to the people who own the system. They use the colour roles and type observed on tickmill.com, in grey with Tickmill's accent colours for state, so a redraw starts from familiar tokens. They are printed from the live TypeScript and React mockup, not from screenshots."
+    - p: "One example client runs through every screen, so the numbers agree: a €2,000 budget in a separate sub-account, a €200 weekly loss limit, €30 of risk per trade, leverage capped at 1:10, a breakout rule on EUR/USD. These amounts are illustrative. The 74% retail loss figure is Tickmill Europe's, as served on 4–5 December 2026."
+    - table:
+        title: "What the brief asks for, and where it is"
+        head: ["The brief asks for", "Screen", "Page"]
+        rows:
+          - ["Goal and limit setup", "Your limits (step 3 of 4; steps 1–2 not drawn yet)", "Your limits"]
+          - ["Recommendation and execution", "I plan to buy: the intent before a trade", "I plan to buy"]
+          - ["Reasoning view", "I bought EUR/USD: the replay after it", "I bought EUR/USD"]
+          - ["Permissions control centre", "Control centre", "Control centre"]
+          - ["Error state", "When something goes wrong: can't act, order not filled, margin call", "When something goes wrong"]
+          - ["Loss state", "Stopped out: the first loss and the step-down", "Stopped out"]
+
+map:
+  title: "Where the assistant lives"
+  blocks:
+    - p: "The assistant is a tab in TM Mob's main navigation, next to Markets, Positions and Account. Its home is the control centre, not a chat: a client who opens the tab is most often asking whether it is on and how to stop it. Everything else hangs off that page, and three screens can interrupt from outside it, because they carry news the client must see."
+    - figure: information-architecture
+    - h3: "Four rules for the structure"
+    - ul:
+        - "Stop is always one tap. Pause sits at the top of the control centre and on the lock-screen notification; status is in the top bar of every assistant screen (Active, Within limits, Needs you, Suggestions only)."
+        - "Limits are a place, not a conversation. They are saved on one screen and nowhere else. Chat can propose a change and link to that screen; it can never save one (A2)."
+        - "One chain of objects everywhere: limits, then an intent, the limit check, the order, the fill, the record. Each screen shows one link of that chain, and each link opens the next."
+        - "Interruptions carry the decision with them. The intent sheet, the error cards and the loss screen open from a notification with their action buttons on them, so the client never has to find their way to the right page first."
+    - table:
+        title: "The objects and who can change them"
+        head: ["Object", "Created", "Shown on", "Who changes it"]
+        rows:
+          - ["Limits", "Set-up, step 3", "Your limits; control centre; every intent (weekly loss left)", "The client, on the limits screen only. Tightening applies at once; loosening waits 24 hours"]
+          - ["Level", "Control centre", "Top bar of every screen", "The client. Raising waits 24 hours, lowering is immediate. The platform steps it down after losses"]
+          - ["Intent", "The assistant", "I plan to buy; the notification", "The client cancels or approves; it lapses on its own"]
+          - ["Record", "At decision time", "I bought EUR/USD (replay)", "Nobody. It is saved once and shown unchanged"]
+          - ["Pause", "The client", "Control centre; the notification", "The client only. Stale data holds new trades but is not a pause"]
+
+screens:
+  - title: "Your limits"
+    lead: "The question on this screen is: what can it do with my money, at worst? Set-up has four steps. Steps 1 and 2 ask about goals and experience for the suitability check; step 3, drawn here, sets the limits; step 4 confirms. The screen is the contract between the client and the assistant, so it reads like one."
+    marks:
+      - ["I trade only inside", "The terms first", "One sentence in the assistant's voice says where the limits live and that chat can't change them (A2). It is the promise the rest of the product has to keep."]
+      - ["Money I can use", "Money in euros", "Budget, weekly loss limit, per-trade risk and leverage, in the client's currency rather than in lots or percentages. The worst case in a price gap sits next to the weekly limit, because that limit stops new trades but can't stop a gap."]
+      - ["Your rule", "The client's rule", "The trading rule in plain words. The assistant runs only rules the client picked; it doesn't invent strategies, which is what the agent offers seen at eToro, OKX and Bitget leave to the user's prompt (F1)."]
+      - ["What and when", "Scope", "Instruments as chips, the separate sub-account, trades per day, hours and news. The sub-account keeps the assistant's margin apart from the client's own trading (P3)."]
+      - ["CFDs are complex", "The regulator's words", "The full risk warning, in Tickmill's own box and never in the assistant's voice, right before the commitment."]
+      - ["Save limits and start", "One way forward", "The only filled button saves the limits and starts shadow mode: proposals only, no trades. Saving can't start trading (A10)."]
+    blocks:
+      - h3: "Why this order"
+      - p: "Money comes first because it is the first fear: leverage and margin surprises are one of the six pains the research found (P3; Heimer and Simsek 2019). The rule comes second, so the client sees what will trigger a trade before deciding where. Scope comes third. The warning sits directly above the commitment, where it is read, rather than on a page of its own, where it is skipped."
+      - h3: "States"
+      - ul:
+          - "Editing later opens the same screen from the control centre. A tighter value saves at once; a looser one shows when it takes effect (tomorrow at the same time) and can be cancelled until then."
+          - "A combination that can't work, such as risk per trade above the weekly limit, keeps the save button off and says which two values clash."
+          - "With positions open, new limits apply to new trades; open positions keep their stops unless the client chooses to tighten them."
+      - h3: "What I left out"
+      - p: "Risk tolerance is not a slider here. A slider asks people to rate themselves in the abstract; the money fields ask the same question in euros, which is what a loss will be counted in. Whether a client may use the assistant at all is the suitability check in steps 1–2, which compliance owns (R1)."
+      - h3: "Accessibility"
+      - ul:
+          - "Every value is a label and value pair (dt and dd), so a screen reader reads each limit with its name."
+          - "The chips show state with a border and text colour together, never colour alone."
+
+  - title: "I plan to buy"
+    lead: "The question is: what is it about to do, and can I stop it? This is the intent sheet at the top level, Within limits. It opens from a notification and says what the assistant will do before it does it."
+    marks:
+      - ["Within limits", "The level, always visible", "The top bar shows which level the assistant is at, so the client knows whether this needs an answer or only a glance."]
+      - ["EUR/USD · 0.10 lot", "The trade in one line", "Instrument and size, then price, stop and target, the risk in euros and as a share of the budget, and the weekly loss left. Numbers come before reasons, so the reason is judged against the money."]
+      - ["Why: price", "Why", "One sentence that ties the trade to the client's own rule, in the client's terms."]
+      - ["Why I might be wrong", "Why not", "The case against, at the same size as the case for (A6). Explanations that only argue for a trade raise over-reliance (Bansal et al. 2021)."]
+      - ["Placing in", "When, and what silence means", "A countdown, and a plain line: if the client doesn't open the notification, the trade lapses. Silence is not consent."]
+      - ["Cancel", "Two equal answers", "Cancel and Approve now are the same size, side by side. Cancelling is never the harder tap."]
+      - ["CFDs are complex", "The standard warning, in full", "The regulator's standard CFD warning in full, at body size, on every intent sheet: this is the decision point, so nothing is shortened."]
+    blocks:
+      - h3: "Why this order"
+      - p: "The sheet follows the order of a decision: what, why, why not, when, then the two answers. A client who reads only the first card knows the trade and its cost; one who reads to the end has seen the case against before the buttons."
+      - h3: "States"
+      - ul:
+          - "At Ask first there is no countdown: nothing happens without Approve."
+          - "At Suggest the main button reads Place it yourself and opens TM Mob's order ticket, filled in."
+          - "The limit check runs again at execution. If the spread widened, margin moved or a news window opened, the intent lapses and the sheet says why."
+          - "An undelivered notification, or do-not-disturb, lets the intent lapse; the activity list records that it did."
+      - h3: "What I left out"
+      - p: "No confidence score. A percentage invites more trust than a rule-based proposal has earned, and the case against does that job more honestly."
+      - h3: "Accessibility"
+      - ul:
+          - "The countdown is text with tabular figures, not only a ring, and the lapse rule is written out."
+          - "The status is a dot with a word next to it, so state never depends on colour."
+
+  - title: "I bought EUR/USD"
+    lead: "The question is: why did it do that, and did it do what it said? The replay is the reasoning view. It shows what the assistant saw when it decided, saved at that moment and shown unchanged."
+    marks:
+      - ["Price crossing", "The rule on the chart", "The price line with the rule's level and the stop as dashed lines and the entry marked: the rule made visible, not a trading chart."]
+      - ["What I saw at", "Saved, unchanged", "The inputs at decision time: the close, the volume against its average, the spread, the news ahead and how old the price data was (A5). The record can't be rewritten after the outcome is known."]
+      - ["News in the next 2 h", "The risk it took", "The news the case against named stays in the record, so the client can judge the decision, not only the result."]
+      - ["Filled", "Plan against fill", "The filled price next to the plan, so slippage is visible as a number."]
+      - ["Compare with doing nothing", "The honest baseline", "The do-nothing line on the same chart as the result (A9)."]
+    blocks:
+      - h3: "Why this order"
+      - p: "The picture comes first because it answers the question in one look: the price crossed the line the client chose. The table below it is the evidence, with each row checkable. The fill comes last, after the reason, because the result must not colour how the reason is read."
+      - h3: "States"
+      - ul:
+          - "A lapsed or cancelled intent has a replay too, with what would have happened."
+          - "A value that was missing at decision time shows as unknown, never filled in afterwards; the assistant doesn't act on unknowns."
+          - "A loss opens the same replay from the loss screen."
+      - h3: "What I left out"
+      - p: "No regenerated explanation. Asking the model again after the outcome would produce a better story, not the real reason. The backend keeps the original record (ACHERON's bitemporal ledger, TVA's observation registry); the screen only reads it."
+      - h3: "Accessibility"
+      - ul:
+          - "The chart has a text name that says what it shows, and every number in it is repeated in the table."
+          - "Rows that matter are marked with a word and a colour together (yes, ECB 14:30)."
+
+  - title: "Control centre"
+    lead: "The question is: is it on, how much can it do, and how do I stop it? This is the assistant's home and the permissions centre the brief asks for."
+    marks:
+      - ["Pause now", "Stop first", "The first control on the page, a filled button. Pause stops new intents at once; open positions keep their stops. Only the client lifts a pause."]
+      - ["How much I can do", "The ladder", "Four levels: Watch, Suggest, Ask first, Within limits. Raising a level waits 24 hours; lowering is immediate."]
+      - ["This week", "How it's going", "Loss used against the weekly limit as a meter, trades today, the result including fees, and doing nothing at €0 for comparison (A9)."]
+      - ["Limits", "What it may do", "Instruments and limits, with a button that leads with the smaller choice: Tighten or change."]
+      - ["Revoke access", "The end, kept apart", "Revoke is the last item, outlined in red, well away from Pause. It ends permissions and then asks what to do with open positions."]
+      - ["Markets", "A tab in TM Mob", "The assistant lives in the app's own navigation, not in a separate product."]
+    blocks:
+      - h3: "Why this order"
+      - p: "The page is ordered by how urgent each question is: stop it, how much it may do, how it is going, what it is allowed, end it. Pause and revoke are two verbs for two needs. Pause is quick and reversible; revoke is final and asks a follow-up question. Putting them at opposite ends stops a worried thumb from ending the mandate when it meant to stop for an hour."
+      - h3: "States"
+      - ul:
+          - "Paused: Resume replaces Pause, and the top bar says Paused."
+          - "Holding: prices or the calendar are stale. The top bar says so, and trading resumes by itself when data is fresh, because a hold is the platform's and a pause is the client's."
+          - "Stepped down: after the weekly limit or three losses in a row, the ladder shows the lower level and the reason under it."
+          - "Off: the page shows what the assistant can still do (nothing), the open positions, and how to start again from set-up."
+      - h3: "What I left out"
+      - p: "No streaks, best-trade highlights or confetti. The record shows everything, including fees and the do-nothing line, because trust built on highlights breaks at the first loss."
+      - h3: "Accessibility"
+      - ul:
+          - "The level ladder is a radio group with the current level checked, and the meter carries its value, minimum and maximum."
+          - "The tab bar is a navigation landmark named Main."
+
+  - title: "When something goes wrong"
+    lead: "The question is: what happened, did it touch my money, and what do I do now? Three failures from the brief are on one board: the assistant can't act within limits, an order isn't filled, and a margin call."
+    marks:
+      - ["I didn't take this trade", "Can't act within limits", "What it didn't do, which limit stopped it (€45 needed, €30 allowed), and the sentence that matters most: nothing changed in your account."]
+      - ["Keep limit", "No nudge to loosen", "Keep limit comes first. The failure is the limit working, so the screen doesn't push the client to raise it."]
+      - ["Your order wasn't filled", "Order not filled", "The plan, what moved (6 pips before it reached the market) and the result: no position, not retried."]
+      - ["Margin call in your main account", "Whose money", "The margin call is in the client's own account, not the assistant's. The card says which, and that the sub-account isn't affected."]
+      - ["See positions", "Hands off", "The assistant won't touch positions the client opened. It points to them and to adding funds."]
+    blocks:
+      - h3: "Why this order"
+      - p: "Every card has the same three parts: what happened, what it did to the money, and one next step. Repeating the pattern lets a stressed reader find the answer in the same place each time. Amber marks an outcome that left the account unchanged; red marks one that needs the client. When nothing changed, the card says so, because the absence of an effect is the news."
+      - h3: "States"
+      - ul:
+          - "Partial fill: the filled and unfilled sizes; the rest lapses."
+          - "Connection lost mid-order: the order's state from the server when back, never a guess such as probably filled."
+          - "Assistant service down: a status banner; open positions keep their server-side stops, because nothing depends on the assistant to protect capital."
+      - h3: "What I left out"
+      - p: "No automatic retry. A second attempt at a worse price is a new decision, so it goes through a new intent."
+      - h3: "Accessibility"
+      - ul:
+          - "Card titles carry the meaning in words; colour repeats it, never replaces it."
+          - "Each card has headings and label and value rows, so a screen reader can jump card by card."
+
+  - title: "Stopped out"
+    lead: "The question is: what did I lose, was it the plan, and what now? This is the emotional low point of the journey, so the design does the most work here: explain first, sell never."
+    marks:
+      - ["Suggestions only", "The step-down, visible", "Three losses in a row moved the assistant to suggestions only; the top bar says so before the client reads anything else."]
+      - ["−€29", "The loss, first and plain", "The amount in red, where it closed (the client's stop), why (a reversal after the ECB) and the week so far: €125 of €200."]
+      - ["That's €1 more", "Against the plan", "€29 against the €28 planned, and why: the entry filled 1 pip higher. The rule fired as set. Then the step-down, in one sentence."]
+      - ["Margin in my sub-account", "Numbers, not comfort", "Equity, open positions and the margin one trade uses, then the close-out level. Reassurance comes as numbers, not adjectives."]
+      - ["See the replay", "Evidence before choices", "The replay is offered before any decision, so the client can check the reasoning first."]
+      - ["Narrow limits", "Smaller levers than off", "Narrow limits and Keep suggesting sit side by side. Small adjustments keep people using a tool that has erred (Dietvorst et al. 2018)."]
+      - ["Turn off", "Off is there, and last", "Turning off is always one tap away and never hidden, and it is the last choice on the page."]
+    blocks:
+      - h3: "Why this order"
+      - p: "The loss comes first because hiding it would cost more trust than showing it. The comparison with the plan comes next: a loss the plan allowed is a different event from a loss the assistant caused, and the client deserves to know which one this was. The margin card answers the fear behind the question, whether this can get worse, before the choices."
+      - h3: "States"
+      - ul:
+          - "Weekly limit reached: trading stops and the assistant moves to suggestions only until the client reviews."
+          - "A gap through the stop: the explanation says gap, with its size and the stop that was set."
+          - "For 30 minutes after a loss there are no new proposals unless the client asks."
+      - h3: "What I left out"
+      - p: "No upbeat recovery message and no new trade idea. After a loss, a suggestion to trade again reads as selling."
+      - h3: "Accessibility"
+      - ul:
+          - "The loss is a number with a minus sign and a word, not a red number alone."
+          - "Destructive and reversible actions are told apart by words (Turn off, Narrow limits), not by colour alone."
+
+closing:
+  title: "Not drawn yet, and what I would test first"
+  blocks:
+    - p: "These screens cover the brief's list. The review against the brief (BRO-258) left five more that a product team would need before building."
+    - ul:
+        - "Set-up steps 1 and 2: goals, experience and the suitability questions."
+        - "Shadow review: the would-have result against doing nothing after two weeks, with the warning that nine trades can't tell skill from luck."
+        - "Override on an open position: move the stop or close from the replay, without turning the assistant off."
+        - "The chat entry point: questions answered from the record, with a link to the limits screen for any change."
+        - "Revoke with open positions: keep them, close all, or choose one by one."
+    - h3: "What I would test first"
+    - p: "The review sent two things to validation before any build: the loss screen and the intent sheet. Both depend on how a client reads them under stress, which no review can settle. I would run moderated sessions with retail clients on the loss screen first, checking whether they can say in their own words whether the loss was within the plan, and then a comprehension test of the intent sheet's lapse rule."
+    - h3: "Accessibility across the screens"
+    - p: "The mockup passes an axe-core check (WCAG 2.2 A and AA) with no violations at phone and desktop widths. Text colours use darker steps of Tickmill's accents so that small text meets AA contrast, and focus is a visible 3-pixel outline. A full audit with screen readers on iOS and Android belongs to the build, not to a wireframe."

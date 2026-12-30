@@ -1,0 +1,113 @@
+{
+ "study": "euro",
+ "generated_at": "2026-12-01",
+ "note": "Likelihood ratios are declared judgments; one source family counts once.",
+ "items": [
+  {
+   "id": "HY1",
+   "statement": {
+    "pl": "Wybór na liście (filtry, wymiary) to największa bariera dużego AGD",
+    "en": "Choosing on the list is the biggest barrier for large appliances"
+   },
+   "prior_odds": 1.0,
+   "evidence": [
+    {
+     "ref": "IA-4: 34 grupy filtrów, wymiary na pozycji 7–9",
+     "source_family": "audit-chrome",
+     "likelihood_ratio": 2.0,
+     "basis": "pomiar strony"
+    },
+    {
+     "ref": "Symulacja: szczyt niepokoju na kroku wyboru",
+     "source_family": "simulation",
+     "likelihood_ratio": 1.2,
+     "basis": "model, nie dowód: słaba waga"
+    },
+    {
+     "ref": "Media Expert i Morele: mniej grup filtrów",
+     "source_family": "audit-chrome",
+     "likelihood_ratio": 1.5,
+     "basis": "ta sama rodzina co IA-4: liczy się raz"
+    }
+   ],
+   "log_odds": 0.8755,
+   "probability": 0.7059,
+   "next_action": "test użyteczności listy + A/B bloku wymiarów"
+  },
+  {
+   "id": "HY2",
+   "statement": {
+    "pl": "Po zakupie brakuje samoobsługi (status, termin, reklamacja)",
+    "en": "Post-purchase self-service is missing"
+   },
+   "prior_odds": 0.8,
+   "evidence": [
+    {
+     "ref": "Symulacja: 61% odpływu w ścieżce po zakupie",
+     "source_family": "simulation",
+     "likelihood_ratio": 1.3,
+     "basis": "model"
+    },
+    {
+     "ref": "Brak czatu na stronach (H-5)",
+     "source_family": "audit-chrome",
+     "likelihood_ratio": 1.4,
+     "basis": "pomiar"
+    }
+   ],
+   "log_odds": 0.3757,
+   "probability": 0.5928,
+   "next_action": "badanie dzienniczkowe po zakupie + analiza kontaktów"
+  },
+  {
+   "id": "HY3",
+   "statement": {
+    "pl": "Cena z kodem budzi nieufność przy koszyku",
+    "en": "The code price erodes trust at the cart"
+   },
+   "prior_odds": 0.7,
+   "evidence": [
+    {
+     "ref": "H-3: cena główna z kodem, JSON-LD z ceną z kodem",
+     "source_family": "audit-chrome",
+     "likelihood_ratio": 1.8,
+     "basis": "pomiar"
+    },
+    {
+     "ref": "Asmodeus: kod jest publiczny i widoczny",
+     "source_family": "adversary",
+     "likelihood_ratio": 0.7,
+     "basis": "kontrargument"
+    }
+   ],
+   "log_odds": -0.1256,
+   "probability": 0.4687,
+   "next_action": "test A/B prezentacji ceny"
+  },
+  {
+   "id": "HY4",
+   "statement": {
+    "pl": "Nowa aplikacja potrzebuje wejść z webu, by zbudować bazę",
+    "en": "The new app needs entry points from the web"
+   },
+   "prior_odds": 1.0,
+   "evidence": [
+    {
+     "ref": "140 ocen wobec 122 992 u Media Expert",
+     "source_family": "store-listings",
+     "likelihood_ratio": 2.5,
+     "basis": "App Store, Google Play"
+    },
+    {
+     "ref": "Brak zachęty na 3 szablonach (H-6)",
+     "source_family": "audit-chrome",
+     "likelihood_ratio": 1.5,
+     "basis": "pomiar"
+    }
+   ],
+   "log_odds": 1.3218,
+   "probability": 0.7895,
+   "next_action": "wywiady z użytkownikami aplikacji + A/B zachęty"
+  }
+ ]
+}

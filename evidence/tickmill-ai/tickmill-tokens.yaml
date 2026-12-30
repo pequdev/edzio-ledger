@@ -1,0 +1,185 @@
+# Tickmill observed design tokens (BRO-253); see design-system-map.md
+source: https://www.tickmill.com/eu
+read_at: '2026-12-08'
+stack: Tailwind CSS v4 custom properties with daisyUI-style semantic roles (inferred from token names); hex converted from OKLCH (sRGB, clipped)
+semantic:
+  accent:
+    oklch: oklch(56% .1536 149.41)
+    hex: '#0a8c3e'
+  accent-content:
+    oklch: oklch(98% .0154 67.65)
+    hex: '#fff7ee'
+  base-100:
+    oklch: oklch(22.76% .0804 10.73)
+    hex: '#390513'
+  base-200:
+    oklch: oklch(27% .0968 11.36)
+    hex: '#4a071a'
+  base-300:
+    oklch: oklch(18% .0618 6.54)
+    hex: '#26030d'
+  base-content:
+    oklch: oklch(98% .0154 67.65)
+    hex: '#fff7ee'
+  error:
+    oklch: oklch(64% .2301 34.09)
+    hex: '#f83b00'
+  error-content:
+    oklch: oklch(98% .0154 67.65)
+    hex: '#fff7ee'
+  info:
+    oklch: oklch(58% .2433 284.43)
+    hex: '#7353ff'
+  info-content:
+    oklch: oklch(98% .0154 67.65)
+    hex: '#fff7ee'
+  neutral:
+    oklch: oklch(24.39% .0368 233.85)
+    hex: '#0c232f'
+  neutral-content:
+    oklch: oklch(98% .0154 67.65)
+    hex: '#fff7ee'
+  primary:
+    oklch: oklch(63% .254 19.9)
+    hex: '#fe0043'
+  primary-content:
+    oklch: oklch(98% .0154 67.65)
+    hex: '#fff7ee'
+  secondary:
+    oklch: oklch(82% .0965 8.06)
+    hex: '#fbaab8'
+  secondary-content:
+    oklch: oklch(31% 0 0)
+    hex: '#303030'
+  success:
+    oklch: oklch(86% .2231 151.17)
+    hex: '#26f880'
+  success-content:
+    oklch: oklch(31% 0 0)
+    hex: '#303030'
+  warning:
+    oklch: oklch(74% .1586 70.61)
+    hex: '#e99607'
+  warning-content:
+    oklch: oklch(31% 0 0)
+    hex: '#303030'
+brand:
+  beige-100:
+    oklch: oklch(96% .0182 70.24)
+    hex: '#faf0e5'
+  beige-200:
+    oklch: oklch(94% .0183 70.24)
+    hex: '#f3e9de'
+  beige-50:
+    oklch: oklch(98% .0154 67.65)
+    hex: '#fff7ee'
+  brand-green-400:
+    oklch: oklch(86% .2231 151.17)
+    hex: '#26f880'
+  brand-green-600:
+    oklch: oklch(66% .1683 151.45)
+    hex: '#1cae5a'
+  brand-green-800:
+    oklch: oklch(52% .1304 151.61)
+    hex: '#157d40'
+  brand-green-900:
+    oklch: oklch(36% .0868 152.79)
+    hex: '#0a4a26'
+  brand-red-300:
+    oklch: oklch(68% .2155 9.16)
+    hex: '#ff4c7c'
+  brand-red-400:
+    oklch: oklch(63% .254 19.9)
+    hex: '#fe0043'
+  brand-red-500:
+    oklch: oklch(56% .224861 19.4511)
+    hex: '#d9003a'
+  brand-red-700:
+    oklch: oklch(43% .1734 18.25)
+    hex: '#980028'
+  brand-red-800:
+    oklch: oklch(38% .1523 17.64)
+    hex: '#800022'
+  brand-red-900:
+    oklch: oklch(27% .1068 15.03)
+    hex: '#4e0115'
+  brand-red-950:
+    oklch: oklch(21% .082 10.53)
+    hex: '#34010f'
+  burgundy-800:
+    oklch: oklch(27% .0968 11.36)
+    hex: '#4a071a'
+  burgundy-900:
+    oklch: oklch(22.76% .0804 10.73)
+    hex: '#390513'
+  burgundy-950:
+    oklch: oklch(18% .0618 6.54)
+    hex: '#26030d'
+radius:
+  4xl: 2rem
+  sm: .25rem
+  2xl: 1rem
+  md: .375rem
+  lg: .5rem
+  field: .7rem
+  3xl: 1.5rem
+  box: 2rem
+  selector: .5rem
+  xl: .75rem
+text:
+  xl: 1.25rem
+  8xl: 6rem
+  sm: .875rem
+  2xl: 1.5rem
+  7xl: 4.5rem
+  lg: 1.125rem
+  6xl: 3.75rem
+  4xl: 2.25rem
+  5xl: 3rem
+  3xl: 1.875rem
+  xs: .75rem
+  base: 1rem
+spacing_unit: .25rem
+font_sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe
+  UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"
+observed:
+  font-family:
+  - - '"Noto Sans SC", Poppins, "Noto Sans", "Noto Sans TC", "Noto Sans KR", "Noto Sans Thai", "Noto Sans JP", Zain, sans-serif'
+    - 676
+  - - '"Noto Sans SC", Fraunces, "Noto Sans", "Noto Sans TC", "Noto Sans KR", "Noto Sans Thai", "Noto Sans JP", Zain, sans-serif'
+    - 14
+  font-weight:
+  - - '400'
+    - 575
+  - - '600'
+    - 64
+  - - '700'
+    - 48
+  - - '500'
+    - 3
+  font-size:
+  - - 16px
+    - 299
+  - - 18px
+    - 149
+  - - 14px
+    - 141
+  - - 12px
+    - 43
+  - - 24px
+    - 15
+  - - 22.5px
+    - 12
+  border-top-left-radius:
+  - - 32px
+    - 23
+  - - 3.35544e+07px
+    - 18
+  - - 8px
+    - 8
+  - - 50%
+    - 3
+  - - 13.2px
+    - 1
+  - - 2px
+    - 1

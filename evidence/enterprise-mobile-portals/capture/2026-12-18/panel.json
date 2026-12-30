@@ -1,0 +1,541 @@
+{
+ "study": "1global",
+ "wave": "2026-12-18",
+ "model": "sonnet",
+ "calls": 21,
+ "excerpt_chars": 12000,
+ "origin": "inferred",
+ "note": "One model in three buyer roles over the stored business-page capture; model work, never people. A yes or no needs a verbatim quote from the provider's own text, else it is unclear.",
+ "personas": {
+  "it-admin": {
+   "who": "an IT administrator who will run a fleet of company phones across countries",
+   "questions": [
+    "Can I manage SIMs and eSIMs for many users myself, without contacting the provider?",
+    "Does it work with our device management (MDM such as Jamf or Intune)?",
+    "Can I control who in my team can do what (roles, single sign-on)?"
+   ]
+  },
+  "finance": {
+   "who": "a finance controller who pays for the company's mobile connectivity",
+   "questions": [
+    "Will I be warned before usage or spend goes over a limit?",
+    "Do I get one clear invoice or billing view across countries?",
+    "Can I see prices before talking to sales?"
+   ]
+  },
+  "travel-manager": {
+   "who": "a travel manager who keeps travelling employees connected",
+   "questions": [
+    "Can a traveller get connected abroad without IT doing it by hand?",
+    "Is coverage in the countries we travel to stated clearly?",
+    "Can I see who used how much data, per trip or per person?"
+   ]
+  }
+ },
+ "answers": [
+  {
+   "provider": "1GLOBAL",
+   "persona": "it-admin",
+   "question": "Can I manage SIMs and eSIMs for many users myself, without contacting the provider?",
+   "answer": "yes",
+   "quote": "Oversee eSIMs, users, administrators, and alerts worldwide with ease.",
+   "status": "kept"
+  },
+  {
+   "provider": "1GLOBAL",
+   "persona": "it-admin",
+   "question": "Does it work with our device management (MDM such as Jamf or Intune)?",
+   "answer": "yes",
+   "quote": "Advanced upload of Embedded Identity Document (EID), with full subscriber information preloaded, then pushed to each device (eSIM) using MDM solutions (We support all major […] [33 words]",
+   "status": "kept"
+  },
+  {
+   "provider": "1GLOBAL",
+   "persona": "it-admin",
+   "question": "Can I control who in my team can do what (roles, single sign-on)?",
+   "answer": "unclear",
+   "quote": "",
+   "status": "kept"
+  },
+  {
+   "provider": "1GLOBAL",
+   "persona": "finance",
+   "question": "Will I be warned before usage or spend goes over a limit?",
+   "answer": "unclear",
+   "quote": "",
+   "status": "kept"
+  },
+  {
+   "provider": "1GLOBAL",
+   "persona": "finance",
+   "question": "Do I get one clear invoice or billing view across countries?",
+   "answer": "unclear",
+   "quote": "",
+   "status": "kept"
+  },
+  {
+   "provider": "1GLOBAL",
+   "persona": "finance",
+   "question": "Can I see prices before talking to sales?",
+   "answer": "no",
+   "quote": "Request plan",
+   "status": "kept"
+  },
+  {
+   "provider": "1GLOBAL",
+   "persona": "travel-manager",
+   "question": "Can a traveller get connected abroad without IT doing it by hand?",
+   "answer": "yes",
+   "quote": "Connect and administer users on corporate or BYOD devices, globally and on demand, with one-touch remote onboarding.",
+   "status": "kept"
+  },
+  {
+   "provider": "1GLOBAL",
+   "persona": "travel-manager",
+   "question": "Is coverage in the countries we travel to stated clearly?",
+   "answer": "yes",
+   "quote": "Your employees can roam seamlessly throughout 160+ countries on a single plan.",
+   "status": "kept"
+  },
+  {
+   "provider": "1GLOBAL",
+   "persona": "travel-manager",
+   "question": "Can I see who used how much data, per trip or per person?",
+   "answer": "yes",
+   "quote": "Our connectivity dashboards gives you a perfect overview of your employee usage so you can manage your contract with ease.",
+   "status": "kept"
+  },
+  {
+   "provider": "BetterRoaming",
+   "persona": "it-admin",
+   "question": "Can I manage SIMs and eSIMs for many users myself, without contacting the provider?",
+   "answer": "unclear",
+   "quote": "",
+   "status": "kept"
+  },
+  {
+   "provider": "BetterRoaming",
+   "persona": "it-admin",
+   "question": "Does it work with our device management (MDM such as Jamf or Intune)?",
+   "answer": "yes",
+   "quote": "That’s why we developed an eSIM solution that seamlessly integrates with existing device management platforms like Intune and JAMF to provide a convenient and efficient […] [28 words]",
+   "status": "kept"
+  },
+  {
+   "provider": "BetterRoaming",
+   "persona": "it-admin",
+   "question": "Can I control who in my team can do what (roles, single sign-on)?",
+   "answer": "unclear",
+   "quote": "",
+   "status": "kept"
+  },
+  {
+   "provider": "BetterRoaming",
+   "persona": "finance",
+   "question": "Will I be warned before usage or spend goes over a limit?",
+   "answer": "unclear",
+   "quote": "",
+   "status": "kept"
+  },
+  {
+   "provider": "BetterRoaming",
+   "persona": "finance",
+   "question": "Do I get one clear invoice or billing view across countries?",
+   "answer": "yes",
+   "quote": "Our straightforward invoicing process means that you are notified of all services in one single monthly invoice.",
+   "status": "kept"
+  },
+  {
+   "provider": "BetterRoaming",
+   "persona": "finance",
+   "question": "Can I see prices before talking to sales?",
+   "answer": "unclear",
+   "quote": "",
+   "status": "kept"
+  },
+  {
+   "provider": "BetterRoaming",
+   "persona": "travel-manager",
+   "question": "Can a traveller get connected abroad without IT doing it by hand?",
+   "answer": "yes",
+   "quote": "That’s why we developed an eSIM solution that seamlessly integrates with existing device management platforms like Intune and JAMF to provide a convenient and efficient […] [28 words]",
+   "status": "kept"
+  },
+  {
+   "provider": "BetterRoaming",
+   "persona": "travel-manager",
+   "question": "Is coverage in the countries we travel to stated clearly?",
+   "answer": "unclear",
+   "quote": "",
+   "status": "kept"
+  },
+  {
+   "provider": "BetterRoaming",
+   "persona": "travel-manager",
+   "question": "Can I see who used how much data, per trip or per person?",
+   "answer": "unclear",
+   "quote": "",
+   "status": "kept"
+  },
+  {
+   "provider": "emnify",
+   "persona": "it-admin",
+   "question": "Can I manage SIMs and eSIMs for many users myself, without contacting the provider?",
+   "answer": "yes",
+   "quote": "No more lengthy change requests to make simple changes to your loT connectivity.",
+   "status": "kept"
+  },
+  {
+   "provider": "emnify",
+   "persona": "it-admin",
+   "question": "Does it work with our device management (MDM such as Jamf or Intune)?",
+   "answer": "unclear",
+   "quote": "",
+   "status": "kept"
+  },
+  {
+   "provider": "emnify",
+   "persona": "it-admin",
+   "question": "Can I control who in my team can do what (roles, single sign-on)?",
+   "answer": "unclear",
+   "quote": "",
+   "status": "kept"
+  },
+  {
+   "provider": "emnify",
+   "persona": "finance",
+   "question": "Will I be warned before usage or spend goes over a limit?",
+   "answer": "yes",
+   "quote": "Data Streamer enables you to monitor and setup alerts for everything from network connection failures to data limits so that you can take action to […] [29 words]",
+   "status": "kept"
+  },
+  {
+   "provider": "emnify",
+   "persona": "finance",
+   "question": "Do I get one clear invoice or billing view across countries?",
+   "answer": "unclear",
+   "quote": "",
+   "status": "kept"
+  },
+  {
+   "provider": "emnify",
+   "persona": "finance",
+   "question": "Can I see prices before talking to sales?",
+   "answer": "unclear",
+   "quote": "",
+   "status": "kept"
+  },
+  {
+   "provider": "emnify",
+   "persona": "travel-manager",
+   "question": "Can a traveller get connected abroad without IT doing it by hand?",
+   "answer": "yes",
+   "quote": "Airlines\n1700\n1800\n+\n\n'zero-touch' consumer eSIMs deployed to their iPad fleet",
+   "status": "kept"
+  },
+  {
+   "provider": "emnify",
+   "persona": "travel-manager",
+   "question": "Is coverage in the countries we travel to stated clearly?",
+   "answer": "yes",
+   "quote": "emnify’s SuperNetwork coverage\nspans over 190 countries, including key regions like Europe, North America, South America, Asia, and Africa.",
+   "status": "kept"
+  },
+  {
+   "provider": "emnify",
+   "persona": "travel-manager",
+   "question": "Can I see who used how much data, per trip or per person?",
+   "answer": "unclear",
+   "quote": "",
+   "status": "kept"
+  },
+  {
+   "provider": "Airalo Partners",
+   "persona": "it-admin",
+   "question": "Can I manage SIMs and eSIMs for many users myself, without contacting the provider?",
+   "answer": "yes",
+   "quote": "Buy and assign eSIMs for your team, or let employees purchase them in the Airalo app and bill your organization or pay with their employee […] [26 words]",
+   "status": "kept"
+  },
+  {
+   "provider": "Airalo Partners",
+   "persona": "it-admin",
+   "question": "Does it work with our device management (MDM such as Jamf or Intune)?",
+   "answer": "unclear",
+   "quote": "",
+   "status": "kept"
+  },
+  {
+   "provider": "Airalo Partners",
+   "persona": "it-admin",
+   "question": "Can I control who in my team can do what (roles, single sign-on)?",
+   "answer": "yes",
+   "quote": "Automate employee onboarding and access with SSO and SCIM, enabling secure single sign-on on desktop and mobile for all your entities worldwide.",
+   "status": "kept"
+  },
+  {
+   "provider": "Airalo Partners",
+   "persona": "finance",
+   "question": "Will I be warned before usage or spend goes over a limit?",
+   "answer": "unclear",
+   "quote": "",
+   "status": "kept"
+  },
+  {
+   "provider": "Airalo Partners",
+   "persona": "finance",
+   "question": "Do I get one clear invoice or billing view across countries?",
+   "answer": "yes",
+   "quote": "Track all eSIM purchases in one place with a consolidated monthly invoice, or sync card payments with your expense system.",
+   "status": "kept"
+  },
+  {
+   "provider": "Airalo Partners",
+   "persona": "finance",
+   "question": "Can I see prices before talking to sales?",
+   "answer": "unclear",
+   "quote": "",
+   "status": "kept"
+  },
+  {
+   "provider": "Airalo Partners",
+   "persona": "travel-manager",
+   "question": "Can a traveller get connected abroad without IT doing it by hand?",
+   "answer": "yes",
+   "quote": "Automate employee onboarding and access with SSO and SCIM, enabling secure single sign-on on desktop and mobile for all your entities worldwide.",
+   "status": "kept"
+  },
+  {
+   "provider": "Airalo Partners",
+   "persona": "travel-manager",
+   "question": "Is coverage in the countries we travel to stated clearly?",
+   "answer": "yes",
+   "quote": "Install once and stay connected in 130+ countries with your own universal phone number - or choose local/regional eSIMs in 200+ destinations, with automatic top-ups […] [28 words]",
+   "status": "kept"
+  },
+  {
+   "provider": "Airalo Partners",
+   "persona": "travel-manager",
+   "question": "Can I see who used how much data, per trip or per person?",
+   "answer": "unclear",
+   "quote": "",
+   "status": "kept"
+  },
+  {
+   "provider": "Holafly Business",
+   "persona": "it-admin",
+   "question": "Can I manage SIMs and eSIMs for many users myself, without contacting the provider?",
+   "answer": "unclear",
+   "quote": "",
+   "status": "kept"
+  },
+  {
+   "provider": "Holafly Business",
+   "persona": "it-admin",
+   "question": "Does it work with our device management (MDM such as Jamf or Intune)?",
+   "answer": "unclear",
+   "quote": "",
+   "status": "kept"
+  },
+  {
+   "provider": "Holafly Business",
+   "persona": "it-admin",
+   "question": "Can I control who in my team can do what (roles, single sign-on)?",
+   "answer": "unclear",
+   "quote": "",
+   "status": "kept"
+  },
+  {
+   "provider": "Holafly Business",
+   "persona": "finance",
+   "question": "Will I be warned before usage or spend goes over a limit?",
+   "answer": "unclear",
+   "quote": "",
+   "status": "kept"
+  },
+  {
+   "provider": "Holafly Business",
+   "persona": "finance",
+   "question": "Do I get one clear invoice or billing view across countries?",
+   "answer": "unclear",
+   "quote": "",
+   "status": "kept"
+  },
+  {
+   "provider": "Holafly Business",
+   "persona": "finance",
+   "question": "Can I see prices before talking to sales?",
+   "answer": "yes",
+   "quote": "Monthly global data plans that keep you connected anywhere, anytime. Starting from zł198.95/month, cancel anytime.",
+   "status": "kept"
+  },
+  {
+   "provider": "Holafly Business",
+   "persona": "travel-manager",
+   "question": "Can a traveller get connected abroad without IT doing it by hand?",
+   "answer": "yes",
+   "quote": "One eSIM for multiple destinations. Connect automatically when crossing borders without changing anything.",
+   "status": "kept"
+  },
+  {
+   "provider": "Holafly Business",
+   "persona": "travel-manager",
+   "question": "Is coverage in the countries we travel to stated clearly?",
+   "answer": "unclear",
+   "quote": "",
+   "status": "kept"
+  },
+  {
+   "provider": "Holafly Business",
+   "persona": "travel-manager",
+   "question": "Can I see who used how much data, per trip or per person?",
+   "answer": "unclear",
+   "quote": "",
+   "status": "kept"
+  },
+  {
+   "provider": "Ubigi Business",
+   "persona": "it-admin",
+   "question": "Can I manage SIMs and eSIMs for many users myself, without contacting the provider?",
+   "answer": "yes",
+   "quote": "Set up SIMs for new staff in just a few clicks, and suspend or deactivate them when needed",
+   "status": "kept"
+  },
+  {
+   "provider": "Ubigi Business",
+   "persona": "it-admin",
+   "question": "Does it work with our device management (MDM such as Jamf or Intune)?",
+   "answer": "unclear",
+   "quote": "",
+   "status": "kept"
+  },
+  {
+   "provider": "Ubigi Business",
+   "persona": "it-admin",
+   "question": "Can I control who in my team can do what (roles, single sign-on)?",
+   "answer": "unclear",
+   "quote": "",
+   "status": "kept"
+  },
+  {
+   "provider": "Ubigi Business",
+   "persona": "finance",
+   "question": "Will I be warned before usage or spend goes over a limit?",
+   "answer": "unclear",
+   "quote": "",
+   "status": "kept"
+  },
+  {
+   "provider": "Ubigi Business",
+   "persona": "finance",
+   "question": "Do I get one clear invoice or billing view across countries?",
+   "answer": "unclear",
+   "quote": "",
+   "status": "kept"
+  },
+  {
+   "provider": "Ubigi Business",
+   "persona": "finance",
+   "question": "Can I see prices before talking to sales?",
+   "answer": "unclear",
+   "quote": "",
+   "status": "kept"
+  },
+  {
+   "provider": "Ubigi Business",
+   "persona": "travel-manager",
+   "question": "Can a traveller get connected abroad without IT doing it by hand?",
+   "answer": "yes",
+   "quote": "Whether eSIM or physical SIM, Ubigi for Business works instantly on smartphones, tablets, laptops, and routers.",
+   "status": "kept"
+  },
+  {
+   "provider": "Ubigi Business",
+   "persona": "travel-manager",
+   "question": "Is coverage in the countries we travel to stated clearly?",
+   "answer": "yes",
+   "quote": "Whether you choose a prepaid or pay-per-use plan, Ubigi for Business connects you in over 200 destinations with a solution tailored to your needs.",
+   "status": "kept"
+  },
+  {
+   "provider": "Ubigi Business",
+   "persona": "travel-manager",
+   "question": "Can I see who used how much data, per trip or per person?",
+   "answer": "unclear",
+   "quote": "",
+   "status": "kept"
+  },
+  {
+   "provider": "Vodafone Business",
+   "persona": "it-admin",
+   "question": "Can I manage SIMs and eSIMs for many users myself, without contacting the provider?",
+   "answer": "unclear",
+   "quote": "",
+   "status": "kept"
+  },
+  {
+   "provider": "Vodafone Business",
+   "persona": "it-admin",
+   "question": "Does it work with our device management (MDM such as Jamf or Intune)?",
+   "answer": "unclear",
+   "quote": "",
+   "status": "kept"
+  },
+  {
+   "provider": "Vodafone Business",
+   "persona": "it-admin",
+   "question": "Can I control who in my team can do what (roles, single sign-on)?",
+   "answer": "unclear",
+   "quote": "",
+   "status": "kept"
+  },
+  {
+   "provider": "Vodafone Business",
+   "persona": "finance",
+   "question": "Will I be warned before usage or spend goes over a limit?",
+   "answer": "unclear",
+   "quote": "",
+   "status": "kept"
+  },
+  {
+   "provider": "Vodafone Business",
+   "persona": "finance",
+   "question": "Do I get one clear invoice or billing view across countries?",
+   "answer": "unclear",
+   "quote": "",
+   "status": "kept"
+  },
+  {
+   "provider": "Vodafone Business",
+   "persona": "finance",
+   "question": "Can I see prices before talking to sales?",
+   "answer": "unclear",
+   "quote": "",
+   "status": "kept"
+  },
+  {
+   "provider": "Vodafone Business",
+   "persona": "travel-manager",
+   "question": "Can a traveller get connected abroad without IT doing it by hand?",
+   "answer": "unclear",
+   "quote": "",
+   "status": "kept"
+  },
+  {
+   "provider": "Vodafone Business",
+   "persona": "travel-manager",
+   "question": "Is coverage in the countries we travel to stated clearly?",
+   "answer": "unclear",
+   "quote": "",
+   "status": "kept"
+  },
+  {
+   "provider": "Vodafone Business",
+   "persona": "travel-manager",
+   "question": "Can I see who used how much data, per trip or per person?",
+   "answer": "unclear",
+   "quote": "",
+   "status": "kept"
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "study": "1global",
+ "generated_at": "2026-12-18",
+ "from": [
+  "capture/2026-12-15/competitors.json",
+  "capture/2026-12-15/api.json",
+  "capture/2026-12-18/api.json",
+  "capture/2026-12-15/surface.json",
+  "capture/2026-12-18/tasks.json",
+  "rubric-scores.json",
+  "capture/2026-12-18/readiness.json",
+  "capture/2026-12-18/a11y.json",
+  "capture/2026-12-18/funnel.json",
+  "stylometry.json"
+ ],
+ "providers": 7,
+ "capabilities": 14,
+ "pages_read": 29,
+ "api_pages": 22,
+ "api_recipes": 12,
+ "usage_threshold_pct": 80,
+ "audit_pages": 12,
+ "audit_loads": 24,
+ "audit_answered": 23,
+ "target_size_pages": 11,
+ "color_contrast_pages": 3,
+ "lcp_median_ms": 328,
+ "misspelt_event": 1,
+ "spelt_event": 4,
+ "z_1global": {
+  "scale": 2.4,
+  "technical": 1.7,
+  "superlative": 1.5,
+  "control": -0.6,
+  "cost": -0.5
+ },
+ "w2_tasks_coded": 9,
+ "w2_help_pages": {
+  "1GLOBAL": 26,
+  "BetterRoaming": 26,
+  "emnify": 26,
+  "Airalo Partners": 4,
+  "Holafly Business": 12,
+  "Ubigi Business": 23,
+  "Vodafone Business": 1
+ },
+ "w2_tasks_documented": {
+  "1GLOBAL": 5,
+  "BetterRoaming": 4,
+  "emnify": 7,
+  "Airalo Partners": 1,
+  "Holafly Business": 3,
+  "Ubigi Business": 7,
+  "Vodafone Business": 0
+ },
+ "w2_decalogue_pass": {
+  "1GLOBAL": 7,
+  "BetterRoaming": 3,
+  "emnify": 8,
+  "Airalo Partners": 3,
+  "Holafly Business": 4,
+  "Ubigi Business": 6,
+  "Vodafone Business": 1
+ },
+ "w2_decalogue_fail": {
+  "1GLOBAL": 3,
+  "BetterRoaming": 6,
+  "emnify": 1,
+  "Airalo Partners": 6,
+  "Holafly Business": 5,
+  "Ubigi Business": 3,
+  "Vodafone Business": 7
+ },
+ "w2_decalogue_unknown": {
+  "1GLOBAL": 0,
+  "BetterRoaming": 1,
+  "emnify": 1,
+  "Airalo Partners": 1,
+  "Holafly Business": 1,
+  "Ubigi Business": 1,
+  "Vodafone Business": 2
+ },
+ "w2_readiness_checks": 9,
+ "w2_readiness_review_failed": 8,
+ "w2_iso_27001": {
+  "standard": 27001,
+  "providers": 3
+ },
+ "w2_status_pages": 4,
+ "w2_a11y": {
+  "loads": 24,
+  "answered": 24,
+  "statements": 2
+ },
+ "w2_a11y_rules_pages": {
+  "target-size": 12,
+  "color-contrast": 3,
+  "scrollable-region-focusable": 1
+ },
+ "w2_funnel_clicks": {
+  "1GLOBAL": 0,
+  "BetterRoaming": 0,
+  "emnify": 1,
+  "Airalo Partners": 1,
+  "Holafly Business": 1,
+  "Ubigi Business": 1,
+  "Vodafone Business": 2
+ },
+ "w2_funnel_fields": {
+  "1GLOBAL": 6,
+  "emnify": 10,
+  "Airalo Partners": 7,
+  "Holafly Business": 9,
+  "Ubigi Business": 9,
+  "Vodafone Business": 6
+ },
+ "w2_funnel_required": {
+  "1GLOBAL": 6,
+  "emnify": 8,
+  "Airalo Partners": 0,
+  "Holafly Business": 7,
+  "Ubigi Business": 9,
+  "Vodafone Business": 6
+ }
+}

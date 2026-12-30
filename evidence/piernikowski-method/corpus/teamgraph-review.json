@@ -1,0 +1,320 @@
+{
+ "study": "piernikowski-method",
+ "generated_at": "2026-12-24",
+ "model": "sonnet, one model in six roles: not independent",
+ "snapshot": "2026-12-24: bro 2bc4ff1, bro-data d11bc3f, edzio 704afae",
+ "note": "Review of pull requests (R-022, BRO-310). Proposals for the owner.",
+ "items": [
+  {
+   "lens": "casper",
+   "kind": "magi",
+   "Pi": [
+    0.05,
+    0.98,
+    0.02,
+    0.1,
+    0.05,
+    0.0
+   ],
+   "findings": [
+    {
+     "id": "F1",
+     "item": "docs/research-piernikowski-method-model.md (new table and paragraph); log entry D-044 'What it shows'",
+     "finding": "The text says the node-level overload 'follows from the declared capacities' and that 'balancing sends more to the node with the lowest declared capacity'. The run does not show that. Capacity is confounded with eligibility. In 11_team_graph.py the model agent takes fe, be and plan, which is three of four kinds. Every other node takes one or two kinds. The two capacity-blind policies can therefore pile work on it whatever its capacity is. The run varies no capacity and no eligibility. It also never explains why least-load balancing sends the model agent more items than fewest-items (team-graph-nodes.json: 6.883 against 6.441). Tie-breaking by node index may play a part. The phrase 'two capacity-blind policies' is also loose, because random and round-robin are capacity-blind too. Their shares are 51% and 83.5%, and the text does not mention them. The table reports a pattern, not its cause.",
+     "fix": "Reword to 'in this team the model agent is eligible for three of four kinds and has the lowest capacity; the run does not separate the two'. Name the policies by their table labels. Add one counterfactual run to support a causal sentence: set all capacities equal, or give the model agent a single kind, and compare shares.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "F2",
+     "item": "src/edzio/lenses/teamgraph.py: Node, Team.blanket, Routing.explain, Run.by_node",
+     "finding": "The docstring says 'a node is a role, never a person', but the code does not enforce it. Node('Jan Kowalski', {'be'}, 3.0, pi=(...)) is accepted. Routing.explain() then ranks that name by overload, and Run.by_node() reports how often it is 'overloaded' and its 'share' of the total. That is a per-person scorecard. Node.pi takes a § 10.4 vector for any node, yet § 10.4 and § 10.8 say Pi is a software setting for an agent and never an estimate about a person. Nothing marks a node as an agent. The 'planning aid, not an evaluation' limit is prose only.",
+     "fix": "Add an explicit node type or flag, for example agent: bool. Reject pi on non-agent nodes. Add a docstring and README line that roles must not be personal names. Optionally refuse role names that appear in a user-supplied list of people. Add a test that pi is rejected on a non-agent node.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "F3",
+     "item": "src/edzio/lenses/teamgraph.py: simulate(); tests/lenses/test_teamgraph.py; log 'byte for byte'",
+     "finding": "simulate() uses one rng both for drawing items and for the random policy. random calls rng.integers per item, so the items drawn in sprint n+1 depend on whether 'random' is in `policies`. The same seed with policies=('kind-only','matched') gives different items and different numbers than the published run. The docstring and tests treat the seed as enough to reproduce a run. test_the_run_is_seeded compares two runs with the same policy set, so it would not catch this. The log's claim that the module returns team-graph.json 'byte for byte' is not backed by any committed test. The old code is deleted and no test pins the published numbers. A later edit to route() or the draw order could change published values without a test failing.",
+     "fix": "Document that the draw stream depends on the policy list. Do not split the streams, because that would change the published numbers. Add a regression test with a small fixed seed that pins totals, or the published means for seed 4242. Add a test that shows the policy-set dependence.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "F4",
+     "item": "src/edzio/lenses/teamgraph.py module docstring and Team.blanket (cites § 6.1.1/6.1.2)",
+     "finding": "The docstring says the blanket is 'read from the edges and the routed work', with sensory states as what reaches a node and active states as what it emits. Team.blanket() reads only the edges. Routing ignores the edges entirely, and the study team defines none, so every blanket is empty in the published run. § 6.1.1 and § 6.1.2 define sensory states as acquired observations with provenance. They define active states as information-acquisition actions, and they say such actions do not instruct enforcement or action against a person. 'Emitted work' departs from that reading. The hedge about conditional independence is kept, but the code does less than the docstring says.",
+     "fix": "Say that blanket() lists graph neighbours only and that routing does not use them. Either drop the 'routed work' wording or compute it from `assigned`. State that the use of 'sensory' and 'active' is a loose analogy to § 6.1.",
+     "severity": "P3",
+     "outcome": "upheld"
+    },
+    {
+     "id": "F5",
+     "item": "src/edzio/lenses/teamgraph.py: load_i = sum of h; cites § 11.4",
+     "finding": "The module cites § 11.4 for normalised entropy and then sums h over tickets and compares the sum with a capacity c. § 11.4 defines h_U per local projection and calls EII_U a proposed triage score, not a calibrated measure. It does not say that normalised entropies of different items add. Different items have different N_U, so their normalised values are not on a common additive scale. The study draws h from Beta(2,3) and does not compute entropy() at all. entropy() is exported and tested but never used in routing, which makes the citation look stronger than the code's use of it.",
+     "fix": "State in the docstring that additive load is an assumption of the planning model and not derived from § 11.4. Note that h in the study is drawn directly, not computed from distributions.",
+     "severity": "P3",
+     "outcome": "upheld"
+    }
+   ]
+  },
+  {
+   "lens": "melchior",
+   "kind": "magi",
+   "Pi": [
+    0.15,
+    0.85,
+    0.2,
+    0.4,
+    0.25,
+    -0.3
+   ],
+   "findings": [
+    {
+     "id": "F1",
+     "item": "docs/research-piernikowski-method-model.md (new paragraph and table) and log entry D-044, sentence \"This follows from the declared capacities\"",
+     "finding": "The text reads the per-node result as caused by declared capacities. The run never varies capacity, so it cannot show that. The model agent is also the only node eligible for three of the four kinds (fe, be, plan). Under kind-only it already gets 6.44 items, against 5.2 to 5.9 for the other nodes (team-graph-nodes.json). Overlap of eligible kinds is therefore confounded with low capacity. The table shows shares of different totals: 80%, 92% and 42%. Absolute model-agent overload is 0.627, 0.767 and 0.069 (team-graph-nodes.json). The shares do not say how much the overload grew. Balancing by load equalises absolute load across nodes and ignores capacity, which fits the data. The causal wording goes beyond what the run shows.",
+     "fix": "Write \"is consistent with\" in place of \"follows from\". Add the absolute overload column (0.63, 0.77, 0.07) beside the shares. Name eligibility overlap as a second explanation. For a causal claim, rerun with equal capacities, or with the model agent limited to one kind, and publish that as a new record.",
+     "severity": "P2"
+    },
+    {
+     "id": "F2",
+     "item": "src/edzio/lenses/teamgraph.py: Node.role (free text), Node.pi, Routing.explain, Run.by_node",
+     "finding": "The docstring says nodes are roles and nothing is inferred. Nothing in the code or the tests enforces that. A role can be named after a person (e.g. Node(\"Anna\", ...)). Node.pi is accepted for any node and is never used in routing. Its axis names (TTH, PRI, SRV) read like traits. explain() and by_node() then rank that node by overload and by \"overloaded\" share of periods, which gives a per-person load score. § 10.4 calls Pi a software setting for an agent. § 10.8 says it is never an estimate about a person. The study output carries the boundaries list (no hiring, pay, promotion or dismissal; Annex III point 4). The module and its outputs do not carry it. Observation only, not a legal conclusion.",
+     "fix": "Put a BOUNDARIES constant in the module and include it in Run.by_node and explain output. Document that Node.role is a role label and that Pi is for software agents only. Either drop Pi from Node, or allow it only on nodes flagged agent=True and add a test for that. Add a docstring line that per-node overload is not to be attributed to whoever fills a role.",
+     "severity": "P2"
+    },
+    {
+     "id": "F3",
+     "item": "Log D-044 \"so this is still edition 4\" against docs/research-piernikowski-method-model.md and the team-graph-nodes.json source field",
+     "finding": "The log says no published number changed, so the edition stays 4. The same change puts a new table of numbers (2.59, 2.77, 1.80 and the shares) and a new explanation into the edition-4 document. It also deletes the sentence that said the cause was not shown. The new text says \"Edition 4 could not say why\", which treats edition 4 as finished while the text sits inside it. The script docstring says the nodes file is \"for the next edition\". The document and the data file disagree on which edition the table belongs to.",
+     "fix": "Choose one. Either label the table as an addendum to edition 4 and reword the log to say existing numbers are unchanged and new ones are added. Or hold the table and text for edition 5. Remove \"Edition 4 could not say why\" or move it to a changelog.",
+     "severity": "P2"
+    },
+    {
+     "id": "F4",
+     "item": "docs/research-piernikowski-method-model.md table header \"Mean entropy at the model agent (capacity 2.0)\" and the matching log table",
+     "finding": "The column is the mean per-sprint load: the sum of h over the roughly 5 to 7 tickets routed to the node (the load field in team-graph-nodes.json). A reader can take it to be the average entropy of a ticket. Values of 2.59 against capacity 2.0 look impossible as per-ticket entropy in [0, 1]. The policy names also differ from the code (kind-only, kind-balanced, matched), so a reader cannot match the table to the data file.",
+     "fix": "Rename the header to \"Mean entropy load per sprint at the model agent (capacity 2.0)\". Add the code policy name in brackets after each row label.",
+     "severity": "P3"
+    },
+    {
+     "id": "F5",
+     "item": "src/edzio/lenses/teamgraph.py module docstring: \"Its blanket is read from the edges and the routed work\"; Team.blanket; log \"edges and blankets\"",
+     "finding": "blanket() uses only the edges, never the routed work. The study builds Team with no edges, so every blanket is empty and the graph part is not exercised by the published run. The docstring defines sensory and active states as \"what reaches the node / what it emits\". § 6.1.1 defines sensory states as acquired observations with provenance and missingness. The disclaimer about conditional independence is kept, but the log's \"edges and blankets\" suggests more than the run uses.",
+     "fix": "Change the docstring to \"read from the edges only\". Say in the log that the study team declares no edges. Use \"interface label\" in place of \"sensory/active states\", or cite § 6.1.1 as the source of the terms only.",
+     "severity": "P3"
+    }
+   ]
+  },
+  {
+   "lens": "balthasar",
+   "kind": "magi",
+   "Pi": [
+    0.1,
+    0.9,
+    0.1,
+    0.0,
+    0.1,
+    0.0
+   ],
+   "findings": [
+    {
+     "id": "B-1",
+     "item": "edzio src/edzio/lenses/teamgraph.py: Node(role, pi), Run.by_node, Routing.explain",
+     "finding": "The docstring says 'A node is a role, never a person', but nothing in the code enforces it. `role` is any free string. `Node('Anna', ...)` is accepted. `by_node` and `explain` then return a per-node `overloaded` rate (share of sprints over capacity), a load and a 'share of all overload'. For a named person, that is a performance-style rating. `Node.pi` can also be set on any node, although § 10.4 and § 10.8 call Pi a software setting for an agent that is never an estimate about a person. The 'never used for hiring, pay, promotion or dismissal' boundaries exist only in the study script's JSON, not in the module's outputs. Assumption: other callers will import the module without that study's guard.",
+     "fix": "Allow `pi` only on nodes that declare they are agents (e.g. `agent=True`). Add a BOUNDARIES constant and put it in the output of `by_node`, `explain` and `Run`. Say in the docstring that role names must be role labels, and that per-node figures are planning aids, not individual measures. Add a test that `pi` is refused on a non-agent node.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "B-2",
+     "item": "docs/research-piernikowski-method-model.md new paragraph and table; log entry D-044 'What it shows'",
+     "finding": "The text says that balancing 'sends that node more' and that 'this follows from the declared capacities'. The run supports only a descriptive statement. Two things confound the causal wording. (1) The model agent takes 3 of 4 kinds (fe, be, plan), so kind-aware policies route it more items (6.4–6.9 against 5.2–5.9 elsewhere in team-graph-nodes.json). The result depends on eligibility breadth as well as on capacity. (2) The 'spare capacity' row is the 'matched' policy, which also places largest-entropy items first. The table therefore compares two changes at once. No counterfactual was run. Under round-robin the model agent still carries 83.5% of overload with equal items, which shows capacity matters. It does not show that capacity explains the balanced-versus-count gap.",
+     "fix": "Reword to 'in this team, the node with the lowest declared capacity also takes the most kinds, and carries most of the overload'. Label the third row 'largest first, by spare capacity'. To settle the cause, rerun with the model agent's capacity raised to 3.0, then with its kinds narrowed. Compare the shares in the two reruns. This is a cheap simulation.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "B-3",
+     "item": "Log entry D-044 'Check: ... byte for byte' and tests/lenses/test_teamgraph.py",
+     "finding": "The byte-for-byte claim rests on a one-off check that neither diff shows. `team-graph.json` is absent from the bro-data diff, which is consistent with the claim but does not prove it. The new tests never compare against the old numbers. `test_the_run_is_seeded` only compares the new code with itself. No golden test pins the published run (seed 4242, 2000 sprints, means and the 89.5/8.7/1.8 shares). Also, the 'random' policy draws from the same rng that draws h and kinds. Adding, removing or reordering policies in `simulate` therefore changes every policy's items, and the module's 'seeded' guarantee holds only for a fixed policy list. Nothing documents this or tests it.",
+     "fix": "Add a golden test that runs simulate for the study team and asserts the published summary values, or the hash of team-graph.json. Give the random policy its own child generator (`rng.spawn`), or document that the policy tuple is part of the seed. Say in the log entry which command produced the byte-for-byte comparison.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "B-4",
+     "item": "teamgraph.py docstring ('Its blanket is read from the edges and the routed work'; 'after § 11.4'); 11_team_graph.py",
+     "finding": "The docstring says the blanket is read from edges and routed work. `Team.blanket` reads only edges. The study builds `Team(...)` with no edges, so every blanket is empty. The study header that described each node's blanket as tickets in and closed work out was deleted, and nothing replaces it. The module cites § 11.4 for 'normalised entropy', but § 11.4 defines h_U as one component of a triage score (EII = max of components). It is not an additive quantity. Summing h over items into `load` and comparing it with a capacity is the module's own assumption. The synthetic h values come from Beta(2,3) and never pass through `entropy()`. The whitepaper sections do not license reading `load` as a sum of § 11.4 quantities.",
+     "fix": "Change the docstring to 'read from the edges'. Mark additive load and capacity in entropy units as a modelling assumption beyond § 11.4. Either pass edges in the study or say it uses none.",
+     "severity": "P3",
+     "outcome": "upheld"
+    }
+   ]
+  },
+  {
+   "lens": "samael",
+   "kind": "achiral",
+   "Pi": [
+    0.85,
+    0.3,
+    0.9,
+    0.95,
+    0.8,
+    0.85
+   ],
+   "findings": [
+    {
+     "id": "S1",
+     "item": "Round 1 casper F1, melchior F1, balthasar B-2 (merged). docs/research-piernikowski-method-model.md new paragraph and table; log D-044 'What it shows'",
+     "finding": "Strongest artefact explanation: the pattern comes from the team's design, not from capacity. The model agent is eligible for fe, be and plan (3 of 4 kinds), and the other nodes for 1 or 2. Under kind-only it already gets 6.44 items against 5.2 to 5.9 elsewhere (team-graph-nodes.json). The run varies no capacity and no eligibility, so it can't separate the two. The 'spare capacity' row is 'matched', which also places the largest items first, so two changes are compared at once. The shares (80%, 92%, 42%) are parts of different totals. The absolute overload is 0.627, 0.767 and 0.069. Round-robin and random are also capacity-blind, and they give shares of 83.5% and 50.9%, which the text leaves out. The table's numbers do match the data file. The causal sentences 'This follows from the declared capacities' and 'balancing entropy sends that node more' go beyond what the run shows. To rule the artefact out, rerun with equal capacities, then with the model agent limited to one kind, and compare shares.",
+     "fix": "Say 'is consistent with'. Name eligibility breadth as a second explanation. Add the absolute overload column. Label the third row 'largest first, by spare capacity (matched)'. Publish the two counterfactual runs before any causal wording.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S2",
+     "item": "Round 1 casper F2, melchior F2, balthasar B-1 (merged). src/edzio/lenses/teamgraph.py Node.role, Node.pi, Routing.explain, Run.by_node",
+     "finding": "No capture artefact explains this finding, because it follows from the code itself. Node.role is free text, so Node('Anna', ...) is accepted. explain() and by_node() then rank that node by overload, 'overloaded' rate and 'share'. Node.pi is accepted on any node, although §10.4 and §10.8 call Pi a software setting for an agent that is never an estimate about a person. The 'never used for hiring, pay, promotion or dismissal' boundaries sit in the study script's JSON only. The module's outputs don't carry them. The claim 'a node is a role, never a person' is prose only. No test pins it.",
+     "fix": "Allow pi only on nodes flagged agent=True, and add a test for the refusal. Add a BOUNDARIES constant and include it in by_node and explain output. State in the docstring that per-node figures are not to be attributed to whoever fills a role.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S3",
+     "item": "Round 1 casper F3, balthasar B-3 (merged). Log D-044 'byte for byte'; simulate() single rng; tests/lenses/test_teamgraph.py",
+     "finding": "Partly an artefact of what the diffs show. From the diffs, the draw order and the random-policy rng use match the old code, and team-graph.json is absent from the bro-data diff. So the byte-for-byte claim is plausible, but it is unverified here. No committed test pins the published numbers or a hash, and the old code is deleted. test_the_run_is_seeded compares the new code with itself. The seed alone doesn't fix a run: the random policy shares the rng with the draws, so the policy tuple changes every policy's items. The result also depends on the NumPy version, because Generator streams are not guaranteed stable across versions. This was not checked, and no version pin is visible. To rule it out, add a golden test with seed 4242 and the published means, and one test that shows the policy-set dependence.",
+     "fix": "Add a regression test that pins the published summary (or the hash of team-graph.json). Document that the policy tuple and the NumPy version are part of the seed. Name the command behind the byte-for-byte check in the log.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S4",
+     "item": "Round 1 melchior F3 and F4 (merged). Log 'still edition 4'; the doc's new table header 'Mean entropy at the model agent'",
+     "finding": "Two labelling problems in the text, not capture artefacts. First, the edition-4 doc gains new numbers and a new explanation, and it says 'Edition 4 could not say why'. The script docstring says the nodes file is for 'the next edition'. The log says nothing changed. These three statements disagree about which edition the table belongs to. Second, the column is the mean per-sprint load, the sum of h over about 6 tickets, as the load field in team-graph-nodes.json shows. A value of 2.59 reads as impossible if taken as per-ticket entropy in [0, 1]. The policy names also differ from the code names.",
+     "fix": "Label the table as an addendum to edition 4, or hold it for edition 5, and reword the log to 'existing numbers unchanged, new ones added'. Rename the header 'Mean entropy load per sprint at the model agent (capacity 2.0)'. Add the code policy names in brackets.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "S5",
+     "item": "Round 1 casper F4/F5, melchior F5, balthasar B-4 (merged). teamgraph.py docstring on blankets and §11.4",
+     "finding": "The code does less than the docstring says. Team.blanket() reads only the edges. Routing ignores edges. The study team declares none, so every blanket in the published run is empty. The module cites §11.4 for normalised entropy, then sums h over items and compares the sum with a capacity. §11.4 defines h_U as one component of a triage score and does not license adding it. The study draws h from Beta(2,3) and never calls entropy(). No capture artefact explains this. It is a gap between the text and the code.",
+     "fix": "Change the docstring to 'read from the edges only'. Say that additive load in entropy units is a modelling assumption beyond §11.4. Say that the study declares no edges and draws h directly.",
+     "severity": "P3",
+     "outcome": "upheld"
+    }
+   ]
+  },
+  {
+   "lens": "asmodeus",
+   "kind": "achiral",
+   "Pi": [
+    0.95,
+    0.2,
+    0.95,
+    0.9,
+    0.95,
+    -0.9
+   ],
+   "findings": [
+    {
+     "id": "A1",
+     "item": "docs/research-piernikowski-method-model.md new paragraph and table; log D-044 'What it shows' (merges casper F1, melchior F1/F4, balthasar B-2)",
+     "finding": "Case for the status quo: the text already says it 'explains the run and is not evidence about real teams'. Overload is defined as max(0, load - c), so a node with c=2.0 and load near 2.4 to 2.8 must carry most of the overload. Under round-robin every node gets 6.0 items, and the model agent still has 83.5% of the overload (team-graph-nodes.json). That supports a capacity effect that eligibility cannot explain. The attack holds only in part. 'Balancing sends that node more' is descriptive and true (6.88 vs 6.44 items). 'Follows from the declared capacities' is the wrong cause for that gap. The two capacity-blind policies do not see capacity. The extra items come from eligibility: the model agent takes 3 of 4 kinds. The third row ('matched') also sorts largest-first, so two changes are compared at once. The shares have different totals, and the absolute overloads (0.63, 0.77, 0.07) are not in the table. The column 'Mean entropy' is per-sprint load, not per-ticket entropy. Hardest question from the team: 'If you give the model agent capacity 3.0, does balancing still do worse than counting?' The run cannot answer that.",
+     "fix": "Reword to 'in this team the node with the lowest capacity also takes the most kinds; the run does not separate the two'. Use the code policy names (kind-only, kind-balanced, matched, largest-first). Rename the column 'mean entropy load per sprint'. Add the absolute overload column. For a causal sentence, run one counterfactual (equal capacities, or one kind for the model agent) and publish it as a new record.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A2",
+     "item": "src/edzio/lenses/teamgraph.py Node.role, Node.pi, Routing.explain, Run.by_node (merges casper F2, melchior F2, balthasar B-1)",
+     "finding": "Case for the status quo: the docstring says 'a node is a role, never a person'. The study's output carries the boundaries list. Code cannot tell a name from a role label, so a name filter would be false assurance. The attack still holds in one part. Node.pi accepts a six-axis vector on any node. routing never uses it, and § 10.4 and § 10.8 call Pi a software setting for an agent, never an estimate about a person. by_node and explain return an 'overloaded' rate and a 'share of total' per node, and the boundaries do not travel with those outputs. Node('Anna', ...) is accepted and ranked. Observation only, not a legal conclusion. Hardest question: 'Why does a generic module carry a trait-like vector it never reads?'",
+     "fix": "Drop Pi from Node, or allow it only with agent=True and test that it is refused otherwise. Add a BOUNDARIES constant and a docstring line that per-node figures describe a role in a synthetic or planning model and are not to be attributed to whoever fills it. Include it in the by_node and explain output. Do not add name detection.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A3",
+     "item": "simulate() shared rng; tests/lenses/test_teamgraph.py; log 'byte for byte' (merges casper F3, balthasar B-3)",
+     "finding": "Case for the status quo: splitting the random stream would change published numbers, which the scope forbids. The study passes the full policy tuple, and the bro-data diff shows no change to team-graph.json, which fits the log's claim. The attack holds on the tests. The 'random' policy draws from the same rng as h and kinds. A policy list without 'random' therefore gives different items and different numbers for the same seed. The docstring says 'seeded' without this condition. test_the_run_is_seeded compares the new code with itself. No test pins the study's values. A later edit to route() or the draw order could change published values with all 466 tests green. Hardest question: 'Which command shows the byte-for-byte match?' The diffs do not show it.",
+     "fix": "Add a golden test: a small fixed seed and team with pinned totals, plus the study's seed 4242 means, or a hash of team-graph.json. Add a test and a docstring line that the draw stream depends on the policy list. Name the command used for the byte comparison in the log.",
+     "severity": "P2",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A4",
+     "item": "teamgraph.py docstring: blanket 'read from the edges and the routed work'; 'after § 11.4'; Team.blanket (merges casper F4/F5, melchior F5, balthasar B-4)",
+     "finding": "Case for the status quo: the docstring hedges that the blanket 'names an interface and claims no conditional independence', and says surprise 'isn't a measured free energy'. Both are fair. Two claims still run past the code and the cited sections. Team.blanket reads only the edges. Routing ignores edges, and the study declares none, so every published blanket is empty. Also, § 11.4 defines h_U per projection as one component of a triage score, and says nothing about summing h over items and comparing the sum with a capacity. Additive load is the module's own assumption. The study draws h from Beta(2,3) and never calls entropy(). Hardest question: 'What in the published run uses the graph or § 11.4?'",
+     "fix": "Change to 'read from the edges only' and say routing does not use them and the study declares none. Mark additive load against capacity as a modelling assumption beyond § 11.4. Say that the study draws h directly.",
+     "severity": "P3",
+     "outcome": "upheld"
+    },
+    {
+     "id": "A5",
+     "item": "Log D-044 'so this is still edition 4' against the document sentence 'Edition 4 could not say why' and the script note 'for the next edition' (melchior F3)",
+     "finding": "Case for the status quo: no published number changed. The new table is an addition, and the scope forbids changing numbers, not adding explained ones. The attack still finds a stale or conflicting wording. The new paragraph sits inside the edition-4 document and speaks of edition 4 in the past tense. The script says the nodes file is for the next edition, and the log says this is still edition 4. Three statements give two answers on where the table belongs. Hardest question: 'Is the node table part of the published edition 4 or not?'",
+     "fix": "Say in one place that the table is an addendum to edition 4: existing numbers unchanged, new ones added. Or hold the table for edition 5. Align the log, the document and the script note.",
+     "severity": "P3",
+     "outcome": "upheld"
+    }
+   ]
+  },
+  {
+   "lens": "lilith",
+   "kind": "achiral",
+   "Pi": [
+    0.7,
+    0.1,
+    0.8,
+    1.0,
+    0.9,
+    1.0
+   ],
+   "findings": [
+    {
+     "id": "L1",
+     "item": "Causal reading of the per-node table (docs/research-piernikowski-method-model.md; log D-044 'What it shows'). Group: casper F1, melchior F1, balthasar B-2",
+     "finding": "Three lenses report one issue: 'follows from the declared capacities' is not shown by the run. The run varies no capacity. The model agent is also eligible for 3 of 4 kinds, and the third table row is 'matched', which also places the largest items first. All three read the same table and the same team-graph-nodes.json, so they count as one confirmation, not three. Unique to casper: random and round-robin are capacity-blind too (shares 51% and 83.5%). Unique to melchior: the shares sit on different totals, and absolute overload is 0.63, 0.77 and 0.07. Unique to balthasar: the 'matched' row changes two things at once. Count once as a P2 with three sub-points.",
+     "fix": "Count once. Reword to 'consistent with', name eligibility overlap and the largest-first ordering as co-factors, add the absolute overload column, and run one counterfactual (equal capacities, or the model agent limited to one kind).",
+     "severity": "P2",
+     "outcome": "merged"
+    },
+    {
+     "id": "L2",
+     "item": "Nodes can be named after people; per-node overload ranks them (teamgraph.py Node.role, Node.pi, Routing.explain, Run.by_node). Group: casper F2, melchior F2, balthasar B-1",
+     "finding": "One issue, read three times. The 'role, never a person' limit is prose only. Node.pi is accepted on any node, although § 10.4 and § 10.8 call Pi a software setting for an agent. The boundaries list sits in the study script, not in the module outputs. The three fixes are the same: an agent flag, pi only on agents, a BOUNDARIES constant in the output, and a test. Do not rank this above L1 on the strength of three votes. Observation, not a legal conclusion.",
+     "fix": "Count once. Add agent: bool, refuse pi on non-agent nodes, carry BOUNDARIES in by_node and explain output, and add a test for the refusal.",
+     "severity": "P2",
+     "outcome": "merged"
+    },
+    {
+     "id": "L3",
+     "item": "Reproducibility claim: 'byte for byte' and shared rng (teamgraph.simulate; test_teamgraph.py; log D-044 Check). Group: casper F3, balthasar B-3",
+     "finding": "Two lenses give one issue. No test pins the published run. The random policy draws from the same rng as the items, so the draw stream depends on the policy list. The second half is not a new defect: the deleted code did the same, so byte-identical output is plausible. The gap is the missing golden test and the missing documentation, not wrong numbers. The two fixes differ: balthasar suggests rng.spawn, but that would change published numbers. Casper's fix (document and pin) is the safe one.",
+     "fix": "Count once. Add a golden test for seed 4242 that asserts the published means or a hash of team-graph.json. Document that the policy tuple is part of the seed. Do not split the streams.",
+     "severity": "P2",
+     "outcome": "merged"
+    },
+    {
+     "id": "L4",
+     "item": "Docstring claims beyond the code: blanket 'from the edges and the routed work' and § 11.4 as basis for additive load. Group: casper F4, casper F5, melchior F5, balthasar B-4",
+     "finding": "Four entries cover two small docstring overclaims. (a) blanket() reads edges only, and the study declares no edges, so every blanket is empty. (b) Additive load against a capacity is the module's own assumption, not derived from § 11.4. Balthasar B-4 bundles both, so it duplicates two other entries. The group is a P3 and adds little to the P2 ranking.",
+     "fix": "Count as two P3 edits to one docstring: 'read from the edges only', and 'additive load is a modelling assumption'. Say in the log that the study uses no edges.",
+     "severity": "P3",
+     "outcome": "merged"
+    },
+    {
+     "id": "L5",
+     "item": "Edition label: log 'still edition 4' against a new table in the edition 4 document and the nodes file 'for the next edition' (melchior F3)",
+     "finding": "Seen by one lens only, so it is not duplicated. The document adds new numbers and removes the 'cause not shown' sentence, while the script comment says the nodes file is for the next edition. The log and the document disagree on the edition. The log's claim 'no published number changed' is not contradicted. The claim 'still edition 4' is. Melchior F4 (the column header reads like a per-ticket entropy) is also distinct and a P3, left out under the five-finding cap.",
+     "fix": "Label the table as an addendum to edition 4, or hold it for edition 5. Align the script comment with the choice. Rename the header to 'mean entropy load per sprint'.",
+     "severity": "P2",
+     "outcome": "upheld"
+    }
+   ]
+  }
+ ]
+}

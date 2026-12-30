@@ -1,0 +1,626 @@
+{
+ "study": "s3",
+ "generated_at": "2026-12-02T00:00:00+0000",
+ "note": "Graded register of the practices the S3 report relies on (BRO-211). Columns after ACHERON Appendix H: claim, source, grade, use, status. Findings are paraphrased. No criterion enters the report without an entry here.",
+ "grades": {
+  "A": "meta-analysis, or a large randomised field experiment",
+  "B": "preregistered or replicated experiments, or a large observational study with a strong design",
+  "C": "a single experiment, a correlational or development study, or a review without new data",
+  "WP": "working paper, not yet peer-reviewed",
+  "N": "normative: a standard, law or regulator's guidance; states a requirement, not evidence of effect",
+  "P": "practice: an expert method, book or industry survey without a published method",
+  "M": "the owner's own method (ACHERON); never cited as evidence"
+ },
+ "statuses": {
+  "record": "the bibliographic record and abstract (or the official page) were read and match",
+  "catalogue": "a paywalled standard checked at its catalogue page (scope, edition), not the full text",
+  "secondary": "part of the entry rests on a secondary source; the caveat says which part",
+  "to-verify": "not yet checked; cannot be cited in the report"
+ },
+ "items": [
+  {
+   "id": "nielsen-1994",
+   "practice": "Heuristic inspection with a small set of broad usability principles",
+   "source": {
+    "authors": "Nielsen J",
+    "year": 1994,
+    "title": "Enhancing the explanatory power of usability heuristics",
+    "venue": "CHI '94 Proceedings, ACM, 152–158",
+    "doi": "10.1145/191666.191729",
+    "url": "https://doi.org/10.1145/191666.191729"
+   },
+   "kind": "empirical",
+   "grade": "C",
+   "grade_reason": "One study: a factor analysis of 249 usability problems from 11 projects against seven published heuristic sets.",
+   "finding": "Derived a compact heuristic set that explains most of the problems in the database; the paper reports nine factors, later published as the ten heuristics.",
+   "rubrics": [
+    "nielsen"
+   ],
+   "status": "record",
+   "checked_at": "2026-12-02",
+   "checked_via": [
+    "https://dblp.uni-trier.de/rec/conf/chi/Nielsen94b.html"
+   ],
+   "caveats": [
+    "The paper reports nine heuristics; the familiar list of ten is NN/g's later framing."
+   ]
+  },
+  {
+   "id": "nielsen-severity",
+   "practice": "Severity 0–4 per finding, rated by several evaluators and averaged",
+   "source": {
+    "authors": "Nielsen J",
+    "year": 1994,
+    "title": "Severity ratings for usability problems",
+    "venue": "Nielsen Norman Group",
+    "doi": null,
+    "url": "https://www.nngroup.com/articles/how-to-rate-the-severity-of-usability-problems/"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "Practitioner guidance without a published validation; widely used and the most documented severity scale.",
+   "finding": "Severity combines frequency, impact and persistence; one evaluator's ratings are unreliable, the mean of about three evaluators is adequate for practice.",
+   "rubrics": [
+    "nielsen",
+    "zhang"
+   ],
+   "status": "record",
+   "checked_at": "2026-12-02",
+   "checked_via": [
+    "https://www.nngroup.com/articles/how-to-rate-the-severity-of-usability-problems/"
+   ]
+  },
+  {
+   "id": "zhang-2003",
+   "practice": "Usability heuristics adapted to medical devices and patient safety",
+   "source": {
+    "authors": "Zhang J, Johnson TR, Patel VL, Paige DL, Kubose T",
+    "year": 2003,
+    "title": "Using usability heuristics to evaluate patient safety of medical devices",
+    "venue": "J Biomed Inform 36(1–2):23–30",
+    "doi": "10.1016/S1532-0464(03)00060-1",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/14552844/"
+   },
+   "kind": "empirical",
+   "grade": "C",
+   "grade_reason": "One comparative evaluation of two volumetric infusion pumps.",
+   "finding": "A heuristic evaluation modified for medical devices (14 heuristics) found more high-severity problems in one pump than the other, at low cost.",
+   "rubrics": [
+    "zhang"
+   ],
+   "status": "record",
+   "checked_at": "2026-12-02",
+   "checked_via": [
+    "https://pubmed.ncbi.nlm.nih.gov/14552844/"
+   ],
+   "caveats": [
+    "Applied to infusion pumps; transfer to patient apps is by argument (Graham et al. 2004 repeated it on ICU pumps)."
+   ]
+  },
+  {
+   "id": "stoyanov-2015",
+   "practice": "Expert rating of health app quality on engagement, functionality, aesthetics, information and subjective quality",
+   "source": {
+    "authors": "Stoyanov SR, Hides L, Kavanagh DJ, Zelenko O, Tjondronegoro D, Mani M",
+    "year": 2015,
+    "title": "Mobile App Rating Scale: a new tool for assessing the quality of health mobile apps",
+    "venue": "JMIR mHealth uHealth 3(1):e27",
+    "doi": "10.2196/mhealth.3422",
+    "url": "https://mhealth.jmir.org/2015/1/e27/"
+   },
+   "kind": "empirical",
+   "grade": "C",
+   "grade_reason": "One development and validation study.",
+   "finding": "The 23-item MARS showed high internal consistency (α .90) and interrater reliability (ICC .79).",
+   "rubrics": [
+    "mars"
+   ],
+   "status": "record",
+   "checked_at": "2026-12-02",
+   "checked_via": [
+    "https://mhealth.jmir.org/2015/1/e27/",
+    "https://doaj.org/article/8988fd1a4263420e82de5a7608bfcaf1"
+   ],
+   "caveats": [
+    "Rated here on public screens and store listings only, without using the apps: the information and functionality sections are partly UNKNOWN."
+   ]
+  },
+  {
+   "id": "stoyanov-2016",
+   "practice": "A user version of MARS for lay raters",
+   "source": {
+    "authors": "Stoyanov SR, Hides L, Kavanagh DJ, Wilson H",
+    "year": 2016,
+    "title": "Development and validation of the user version of the Mobile Application Rating Scale (uMARS)",
+    "venue": "JMIR mHealth uHealth 4(2):e72",
+    "doi": "10.2196/mhealth.5849",
+    "url": "https://mhealth.jmir.org/2016/2/e72/"
+   },
+   "kind": "empirical",
+   "grade": "C",
+   "grade_reason": "One development study with a test-retest sample of 164 young people.",
+   "finding": "The 20-item uMARS kept high internal consistency (α .90) and good test-retest reliability, and reads more easily than MARS.",
+   "rubrics": [],
+   "status": "record",
+   "checked_at": "2026-12-02",
+   "checked_via": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4920963"
+   ],
+   "caveats": [
+    "A 2017 response (Baptista et al.) asks for clearer construct definitions."
+   ]
+  },
+  {
+   "id": "iec-62366-1",
+   "practice": "Usability engineering for medical devices: use specification, use-related risk analysis, formative and summative evaluation, a usability engineering file",
+   "source": {
+    "authors": "IEC",
+    "year": 2020,
+    "title": "IEC 62366-1:2015+AMD1:2020 Medical devices — Part 1: Application of usability engineering to medical devices",
+    "venue": "International Electrotechnical Commission",
+    "doi": null,
+    "url": "https://webstore.iec.ch/publication/67220",
+    "edition": "consolidated 1.1, 2020"
+   },
+   "kind": "normative",
+   "grade": "N",
+   "grade_reason": "Harmonised international standard; states what a manufacturer must do, not evidence of effect.",
+   "finding": "A manufacturer analyses, specifies, develops and evaluates usability as it relates to safety, linked to risk management under ISO 14971.",
+   "rubrics": [],
+   "status": "catalogue",
+   "checked_at": "2026-12-02",
+   "checked_via": [
+    "https://webstore.iec.ch/publication/67220",
+    "https://webstore.iec.ch/publication/59980"
+   ],
+   "caveats": [
+    "Paywalled: checked at the catalogue (scope and edition), not the full text."
+   ]
+  },
+  {
+   "id": "fda-hf-2016",
+   "practice": "Human factors engineering for devices: critical tasks, formative work, validation testing",
+   "source": {
+    "authors": "US Food and Drug Administration",
+    "year": 2016,
+    "title": "Applying Human Factors and Usability Engineering to Medical Devices: guidance for industry and FDA staff",
+    "venue": "FDA guidance, docket FDA-2011-D-0469",
+    "doi": null,
+    "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/applying-human-factors-and-usability-engineering-medical-devices"
+   },
+   "kind": "normative",
+   "grade": "N",
+   "grade_reason": "Regulator guidance (non-binding) for the US market.",
+   "finding": "Manufacturers follow a human factors process so that devices are safe and effective for intended users, uses and environments; issued 3 February 2016.",
+   "rubrics": [],
+   "status": "record",
+   "checked_at": "2026-12-02",
+   "checked_via": [
+    "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/applying-human-factors-and-usability-engineering-medical-devices",
+    "https://www.govinfo.gov/content/pkg/FR-2016-02-03/html/2016-01887.htm"
+   ]
+  },
+  {
+   "id": "greenhalgh-2017",
+   "practice": "Non-adoption and abandonment are predicted by complexity across seven domains (NASSS)",
+   "source": {
+    "authors": "Greenhalgh T, Wherton J, Papoutsi C, Lynch J, Hughes G, A'Court C, Hinder S, Fahy N, Procter R, Shaw S",
+    "year": 2017,
+    "title": "Beyond adoption: a new framework for theorizing and evaluating nonadoption, abandonment, and challenges to the scale-up, spread, and sustainability of health and care technologies",
+    "venue": "J Med Internet Res 19(11):e367",
+    "doi": "10.2196/jmir.8775",
+    "url": "https://www.jmir.org/2017/11/e367"
+   },
+   "kind": "review",
+   "grade": "C",
+   "grade_reason": "A hermeneutic systematic review with six case studies; the framework awaits further empirical testing.",
+   "finding": "Programmes complicated in a few domains can be implemented; those complex in several domains rarely become mainstream.",
+   "rubrics": [
+    "nasss"
+   ],
+   "status": "record",
+   "checked_at": "2026-12-02",
+   "checked_via": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5688245"
+   ]
+  },
+  {
+   "id": "nice-esf-2022",
+   "practice": "Evidence a digital health technology must show, scaled to its tier of risk",
+   "source": {
+    "authors": "National Institute for Health and Care Excellence",
+    "year": 2022,
+    "title": "Evidence standards framework for digital health technologies (ECD7)",
+    "venue": "NICE corporate document",
+    "doi": null,
+    "url": "https://www.nice.org.uk/corporate/ecd7"
+   },
+   "kind": "normative",
+   "grade": "N",
+   "grade_reason": "National evaluation framework; states what buyers in England expect, not evidence of effect.",
+   "finding": "Technologies are classed by intended purpose into tiers; most of the 21 standards apply to every tier, and usability can be shown through IEC 62366-1.",
+   "rubrics": [
+    "nice-tier"
+   ],
+   "status": "record",
+   "checked_at": "2026-12-02",
+   "checked_via": [
+    "https://nice.org.uk/corporate/ecd7/chapter/section-c-evidence-standards-tables",
+    "https://www.nice.org.uk/news/blogs/a-refreshed-evidence-standards-framework-for-digital-health-technologies"
+   ],
+   "caveats": [
+    "Last updated 9 August 2022 on the document; the refresh renamed the tiers, so the rubric's tier labels must follow the current text."
+   ]
+  },
+  {
+   "id": "nhs-dtac",
+   "practice": "Assurance criteria NHS buyers apply: clinical safety, data protection, technical security, interoperability, usability and accessibility",
+   "source": {
+    "authors": "NHS England",
+    "year": 2021,
+    "title": "Digital Technology Assessment Criteria for health and social care (DTAC)",
+    "venue": "NHS England Transformation Directorate",
+    "doi": null,
+    "url": "https://transform.england.nhs.uk/key-tools-and-info/digital-technology-assessment-criteria-dtac"
+   },
+   "kind": "normative",
+   "grade": "N",
+   "grade_reason": "Procurement criteria of a national buyer.",
+   "finding": "Usability and accessibility receive a conformity rating against good practice and the NHS service standard, apart from the four assessed areas.",
+   "rubrics": [],
+   "status": "record",
+   "checked_at": "2026-12-02",
+   "checked_via": [
+    "https://transform.england.nhs.uk/key-tools-and-info/digital-technology-assessment-criteria-dtac"
+   ],
+   "caveats": [
+    "NHS England revised its approach in 2024 and the page is no longer updated after 31 March 2026: check the current guidance before citing in the offer."
+   ]
+  },
+  {
+   "id": "bfarm-diga",
+   "practice": "Germany's fast track: a reimbursed digital health application must show a positive care effect",
+   "source": {
+    "authors": "Bundesinstitut für Arzneimittel und Medizinprodukte (BfArM)",
+    "year": 2020,
+    "title": "Digital health applications (DiGA): the fast-track procedure (DiGAV)",
+    "venue": "BfArM",
+    "doi": null,
+    "url": "https://www.bfarm.de/EN/Medical-devices/Tasks/DiGA-and-DiPA/Digital-Health-Applications/Interesting-facts/_node.html"
+   },
+   "kind": "normative",
+   "grade": "N",
+   "grade_reason": "Statutory procedure of a national regulator.",
+   "finding": "Class I and IIa applications can be listed provisionally for up to 12 months on preliminary evidence; permanent listing needs evidence of a medical benefit or a patient-relevant improvement in structures and processes.",
+   "rubrics": [],
+   "status": "record",
+   "checked_at": "2026-12-02",
+   "checked_via": [
+    "https://www.bfarm.de/EN/Medical-devices/Tasks/DiGA-and-DiPA/Digital-Health-Applications/Interesting-facts/_node.html"
+   ],
+   "caveats": [
+    "Risk classes extended under later reforms; the current rules are checked before the offer cites them."
+   ]
+  },
+  {
+   "id": "wcag-22",
+   "practice": "Web content accessibility at level AA",
+   "source": {
+    "authors": "W3C",
+    "year": 2023,
+    "title": "Web Content Accessibility Guidelines (WCAG) 2.2",
+    "venue": "W3C Recommendation, 5 October 2023, updated 12 December 2024",
+    "doi": null,
+    "url": "https://www.w3.org/TR/WCAG22/"
+   },
+   "kind": "normative",
+   "grade": "N",
+   "grade_reason": "International technical standard.",
+   "finding": "Testable success criteria at levels A, AA and AAA; 2.2 adds criteria on focus, dragging, target size, consistent help, redundant entry and accessible authentication.",
+   "rubrics": [],
+   "status": "record",
+   "checked_at": "2026-12-02",
+   "checked_via": [
+    "https://www.w3.org/WAI/standards-guidelines/wcag/",
+    "https://www.w3.org/WAI/news/2024-12-12/wcag2updates/"
+   ]
+  },
+  {
+   "id": "eaa-2019",
+   "practice": "The European Accessibility Act: accessibility duties for listed products and services",
+   "source": {
+    "authors": "European Parliament and Council",
+    "year": 2019,
+    "title": "Directive (EU) 2019/882 on the accessibility requirements for products and services",
+    "venue": "Official Journal of the European Union L 151",
+    "doi": null,
+    "url": "https://eur-lex.europa.eu/eli/dir/2019/882/oj"
+   },
+   "kind": "normative",
+   "grade": "N",
+   "grade_reason": "EU law, applicable since 28 June 2025.",
+   "finding": "Listed products and services must be accessible; the harmonised standard EN 301 549 gives presumption of conformity.",
+   "rubrics": [],
+   "status": "secondary",
+   "checked_at": "2026-12-02",
+   "checked_via": [
+    "https://www.dwt.com/insights/2026/09/european-accessibility-act-ict-standards-update"
+   ],
+   "caveats": [
+    "Checked through secondary sources; read the Official Journal text before the offer cites it.",
+    "Whether patient apps of a medical device are in scope is debated; the report states it as a question, not a duty.",
+    "EN 301 549 V3.2.1 maps to WCAG 2.1 AA; V4.1.1 moves to WCAG 2.2 AA, and its citation in the Official Journal is unconfirmed."
+   ]
+  },
+  {
+   "id": "baur-2014",
+   "practice": "Clear communication of health information, scored with the CDC Clear Communication Index",
+   "source": {
+    "authors": "Baur C, Prue C",
+    "year": 2014,
+    "title": "The CDC Clear Communication Index is a new evidence-based tool to prepare and review health information",
+    "venue": "Health Promot Pract 15(5):629–637",
+    "doi": "10.1177/1524839914538969",
+    "url": "https://doi.org/10.1177/1524839914538969"
+   },
+   "kind": "empirical",
+   "grade": "C",
+   "grade_reason": "One development study.",
+   "finding": "A 20-item index scored 0 or 1 across main message, calls to action, risk language and behavioural recommendations.",
+   "rubrics": [],
+   "status": "secondary",
+   "checked_at": "2026-12-02",
+   "checked_via": [
+    "https://www.cdc.gov/ccindex/widget.html",
+    "https://nccmt.ca/resources/search/247"
+   ],
+   "caveats": [
+    "Citation confirmed; the effect reported for revised materials comes from a secondary summary and is not cited."
+   ]
+  },
+  {
+   "id": "shoemaker-2014",
+   "practice": "Understandability and actionability of patient education materials (PEMAT)",
+   "source": {
+    "authors": "Shoemaker SJ, Wolf MS, Brach C",
+    "year": 2014,
+    "title": "Development of the Patient Education Materials Assessment Tool (PEMAT): a new measure of understandability and actionability for print and audiovisual patient information",
+    "venue": "Patient Educ Couns 96(3):395–403",
+    "doi": null,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5085258"
+   },
+   "kind": "empirical",
+   "grade": "C",
+   "grade_reason": "One development and reliability study.",
+   "finding": "Moderate agreement by kappa (0.57) and strong by Gwet's AC1 (0.74); usable by lay raters and professionals.",
+   "rubrics": [],
+   "status": "record",
+   "checked_at": "2026-12-02",
+   "checked_via": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5085258",
+    "https://www.ahrq.gov/health-literacy/patient-education/pemat.html"
+   ],
+   "caveats": [
+    "DOI not confirmed in the records read; cited by PMC id."
+   ]
+  },
+  {
+   "id": "michie-2011",
+   "practice": "Behaviour as capability, opportunity and motivation (COM-B) and the behaviour change wheel",
+   "source": {
+    "authors": "Michie S, van Stralen MM, West R",
+    "year": 2011,
+    "title": "The behaviour change wheel: a new method for characterising and designing behaviour change interventions",
+    "venue": "Implement Sci 6:42",
+    "doi": "10.1186/1748-5908-6-42",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3096582"
+   },
+   "kind": "review",
+   "grade": "C",
+   "grade_reason": "A synthesis of 19 frameworks, with reliability checked on two policy areas.",
+   "finding": "Behaviour sits in a system of capability, opportunity and motivation, surrounded by nine intervention functions and seven policy categories.",
+   "rubrics": [
+    "bct"
+   ],
+   "status": "record",
+   "checked_at": "2026-12-02",
+   "checked_via": [
+    "https://pubmed.ncbi.nlm.nih.gov/21513547/"
+   ]
+  },
+  {
+   "id": "michie-2013",
+   "practice": "A shared taxonomy of 93 behaviour change techniques (BCTTv1)",
+   "source": {
+    "authors": "Michie S, Richardson M, Johnston M, Abraham C, Francis J, Hardeman W, Eccles MP, Cane J, Wood CE",
+    "year": 2013,
+    "title": "The behavior change technique taxonomy (v1) of 93 hierarchically clustered techniques",
+    "venue": "Ann Behav Med 46(1):81–95",
+    "doi": "10.1007/s12160-013-9486-6",
+    "url": "https://link.springer.com/doi/10.1007/s12160-013-9486-6"
+   },
+   "kind": "empirical",
+   "grade": "C",
+   "grade_reason": "A Delphi consensus and a sorting task; reliability of coding, not effect of the techniques.",
+   "finding": "93 techniques in 16 groups; 23 of the 26 techniques seen at least five times reached adjusted kappa of 0.60 or more.",
+   "rubrics": [
+    "bct"
+   ],
+   "status": "record",
+   "checked_at": "2026-12-02",
+   "checked_via": [
+    "https://pubmed.ncbi.nlm.nih.gov/23512568/"
+   ]
+  },
+  {
+   "id": "oinas-kukkonen-2009",
+   "practice": "Persuasive systems design: 28 principles in four groups",
+   "source": {
+    "authors": "Oinas-Kukkonen H, Harjumaa M",
+    "year": 2009,
+    "title": "Persuasive systems design: key issues, process model, and system features",
+    "venue": "Commun Assoc Inf Syst 24:28",
+    "doi": "10.17705/1CAIS.02428",
+    "url": "https://aisel.aisnet.org/cais/vol24/iss1/28/"
+   },
+   "kind": "review",
+   "grade": "C",
+   "grade_reason": "A conceptual paper without new data.",
+   "finding": "Principles for primary task, dialogue, system credibility and social support, with example requirements.",
+   "rubrics": [
+    "psd"
+   ],
+   "status": "record",
+   "checked_at": "2026-12-02",
+   "checked_via": [
+    "https://aisel.aisnet.org/cais/vol24/iss1/28/"
+   ]
+  },
+  {
+   "id": "perski-2017",
+   "practice": "Engagement with digital behaviour change interventions: what drives it and what it moderates",
+   "source": {
+    "authors": "Perski O, Blandford A, West R, Michie S",
+    "year": 2017,
+    "title": "Conceptualising engagement with digital behaviour change interventions: a systematic review using principles from critical interpretive synthesis",
+    "venue": "Transl Behav Med 7(2):254–267",
+    "doi": "10.1007/s13142-016-0453-1",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5526809"
+   },
+   "kind": "review",
+   "grade": "C",
+   "grade_reason": "A systematic review with interpretive synthesis.",
+   "finding": "Engagement depends on the intervention, its context and the target behaviour, and in turn moderates the intervention's effect.",
+   "rubrics": [],
+   "status": "record",
+   "checked_at": "2026-12-02",
+   "checked_via": [
+    "https://pubmed.ncbi.nlm.nih.gov/27966189/"
+   ]
+  },
+  {
+   "id": "yardley-2016",
+   "practice": "Effective engagement: enough engagement to reach the outcome, not maximal use",
+   "source": {
+    "authors": "Yardley L, Spring BJ, Riper H, Morrison LG, Crane DH, Curtis K, Merchant GC, Naughton F, Blandford A",
+    "year": 2016,
+    "title": "Understanding and promoting effective engagement with digital behavior change interventions",
+    "venue": "Am J Prev Med 51(5):833–842",
+    "doi": "10.1016/j.amepre.2016.06.015",
+    "url": "https://doi.org/10.1016/j.amepre.2016.06.015"
+   },
+   "kind": "review",
+   "grade": "C",
+   "grade_reason": "An expert review without new data.",
+   "finding": "Engagement is a means: success is enough engagement to achieve the intended outcome, measured against it.",
+   "rubrics": [],
+   "status": "record",
+   "checked_at": "2026-12-02",
+   "checked_via": [
+    "https://discovery.ucl.ac.uk/id/eprint/1528600/"
+   ]
+  },
+  {
+   "id": "torres-2021",
+   "practice": "Continuous discovery: outcome, opportunities, solutions and assumption tests, weekly",
+   "source": {
+    "authors": "Torres T",
+    "year": 2021,
+    "title": "Continuous Discovery Habits",
+    "venue": "Product Talk LLC",
+    "doi": null,
+    "url": "https://www.producttalk.org/continuous-discovery-habits/"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "A practitioner book; no published evaluation.",
+   "finding": "A product trio maps one outcome to opportunities (the opportunity solution tree), compares solutions and tests assumptions every week.",
+   "rubrics": [],
+   "status": "record",
+   "checked_at": "2026-12-02",
+   "checked_via": [
+    "https://www.producttalk.org/2021/08/continuous-discovery-habits/"
+   ]
+  },
+  {
+   "id": "gartner-b2b-2018",
+   "practice": "B2B buying is committee-led and mostly done without suppliers",
+   "source": {
+    "authors": "Gartner",
+    "year": 2018,
+    "title": "The B2B buying journey",
+    "venue": "Gartner for Sales",
+    "doi": null,
+    "url": "https://www.gartner.com/en/sales/insights/b2b-buying-journey"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "An industry survey (750 buyers) without a published method.",
+   "finding": "Buyers of complex purchases spend about 17% of their buying time meeting suppliers; with three on a shortlist, each gets about 5%.",
+   "rubrics": [],
+   "status": "record",
+   "checked_at": "2026-12-02",
+   "checked_via": [
+    "https://www.gartner.com/en/sales/insights/b2b-buying-journey",
+    "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-sales-survey-finds-61-percent-of-b2b-buyers-prefer-a-rep-free-buying-experience"
+   ],
+   "caveats": [
+    "Dated 2018; a 2025 Gartner release (632 buyers) found 61% prefer a rep-free experience. Cite both with their years."
+   ]
+  },
+  {
+   "id": "hayes-krippendorff-2007",
+   "practice": "Agreement between coders reported as Krippendorff's α",
+   "source": {
+    "authors": "Hayes AF, Krippendorff K",
+    "year": 2007,
+    "title": "Answering the call for a standard reliability measure for coding data",
+    "venue": "Commun Methods Meas 1(1):77–89",
+    "doi": "10.1080/19312450709336664",
+    "url": "https://doi.org/10.1080/19312450709336664"
+   },
+   "kind": "practice",
+   "grade": "P",
+   "grade_reason": "A methods paper; the thresholds are conventions, not findings.",
+   "finding": "α handles any number of coders, missing ratings and any level of measurement; Krippendorff's convention is α ≥ .800 to rely on data and ≥ .667 for tentative conclusions.",
+   "rubrics": [],
+   "status": "secondary",
+   "checked_at": "2026-12-02",
+   "checked_via": [
+    "https://www.tandfonline.com/doi/10.1080/19312450709336664",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10173677/table/TAB1"
+   ],
+   "caveats": [
+    "Paper confirmed; the .800 and .667 thresholds were read in a secondary source, not in Krippendorff's text."
+   ]
+  },
+  {
+   "id": "acheron-v17",
+   "practice": "The ACHERON Decalogue: invariants over records that cannot all be true, UNKNOWN never PASS",
+   "source": {
+    "authors": "pequ.dev",
+    "year": 2026,
+    "title": "ACHERON whitepaper v17, § 11.3 and § 13.1",
+    "venue": "unpublished whitepaper",
+    "doi": null,
+    "url": "https://pequ.dev/"
+   },
+   "kind": "method",
+   "grade": "M",
+   "grade_reason": "The owner's own method; not external evidence, and never presented as such.",
+   "finding": "Typed consistency checks that report observations, not conclusions; a check without its input is UNKNOWN.",
+   "rubrics": [
+    "design-decalogue",
+    "vendor-decalogue"
+   ],
+   "status": "record",
+   "checked_at": "2026-12-02",
+   "checked_via": [
+    "https://pequ.dev/"
+   ],
+   "caveats": [
+    "Private whitepaper; Edzio credits it as the source of the method."
+   ]
+  }
+ ]
+}
