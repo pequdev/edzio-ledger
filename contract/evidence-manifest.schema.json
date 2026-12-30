@@ -2,7 +2,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://pequ.dev/schemas/research/evidence-manifest.schema.json",
   "title": "Evidence manifest: every research file of every study, by tier (open, held), for EDZIO Ledger's evidence log",
-  "description": "Open entries are public editions (a wording scrub or a field allow-list, numbers unchanged) with their path and licence. Held entries list a file without its content or path: study, neutral kind, hash, size and why it is held. Claims stay in public-claims.",
+  "description": "Open entries are public editions (a wording scrub or a field allow-list, numbers unchanged) with their path and licence; one marked `content: word-count` is the exception: its text is not kept, only a length and hash made from it. Held entries list a file without its content or path: study, neutral kind, hash, size and why it is held. Claims stay in public-claims.",
   "type": "object",
   "required": ["schema", "generated_at", "source_commit", "licence", "entries"],
   "additionalProperties": false,

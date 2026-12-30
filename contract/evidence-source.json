@@ -1,6 +1,6 @@
 {
   "repo": "https://github.com/pequdev/edzio",
-  "commit": "fdf16cf303ec71ebc57a508c9da5c4ace3af13ba",
+  "commit": "bfe02bbbe1220712f9fb1234afaff25d54e51c79",
   "path": "src/edzio/evidence/schemas/evidence-manifest.schema.json",
-  "sha256": "0cbf47dc453a505f8f99d4edc4e7bd3e993b76f77a95f171a511a278adb14ca0"
+  "sha256": "41ba7e1834a524a4eb524d943c8768c2141b0085634c8457e6c508a1a5d20d39"
 }

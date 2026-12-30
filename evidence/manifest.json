@@ -6,7 +6,7 @@
   "open_data": "CC-BY-4.0",
   "code": "MIT"
  },
- "note": "Open entries are public editions: a scrub of wording or an allow-list of fields, numbers unchanged. source_sha256 is the private file it was made from. Held entries list a file without its content or path; the hash lets a later reader check that the file cited is the file that existed. The fan-commerce entries were added on 2026-12-26 from commit c1c63f2. The other studies' entries were exported on 2026-12-30 from commit 17a7fb0.",
+ "note": "Open entries are public editions: a scrub of wording or an allow-list of fields, numbers unchanged. source_sha256 is the private file it was made from. Held entries list a file without its content or path; the hash lets a later reader check that the file cited is the file that existed. The fan-commerce entries were added on 2026-12-26 from commit c1c63f2. The other studies' entries were exported on 2026-12-30 from commit e41b92d.",
  "entries": [
   {
    "id": "piernikowski-method/corpus/charts-check.json",
@@ -3558,7 +3558,10 @@
    "bytes": 1695,
    "rows": 1,
    "date": "2026-12-02",
-   "licence": "CC-BY-4.0"
+   "licence": "CC-BY-4.0",
+   "empty_fields": [
+    "note"
+   ]
   },
   {
    "id": "s3/held/001",

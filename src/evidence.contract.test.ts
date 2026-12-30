@@ -29,7 +29,7 @@ function csvRows(text: string): string[][] {
 
 function lists(o: unknown, name = ''): [string, Record<string, unknown>[]][] {
   if (Array.isArray(o)) {
-    const rows = o.length > 1 && o.every((x) => x && typeof x === 'object' && !Array.isArray(x));
+    const rows = o.length > 0 && o.every((x) => x && typeof x === 'object' && !Array.isArray(x));
     return rows ? [[name, o as Record<string, unknown>[]]] : [];
   }
   return o && typeof o === 'object' ? Object.entries(o).flatMap(([k, v]) => lists(v, k)) : [];
