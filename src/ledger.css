@@ -237,7 +237,8 @@
   color: var(--edzio-paper);
 }
 
-.edzio-ledger__verdict[data-verdict="UNKNOWN"] {
+.edzio-ledger__verdict[data-verdict="UNKNOWN"],
+.edzio-ledger__verdict[data-verdict="blank"] {
   border-style: dashed;
   background: var(--edzio-paper);
   color: var(--edzio-ink);
@@ -332,6 +333,7 @@
   display: block;
   font-size: 0.875rem;
   color: var(--edzio-muted);
+  overflow-wrap: anywhere;
 }
 
 .edzio-ledger__hash {

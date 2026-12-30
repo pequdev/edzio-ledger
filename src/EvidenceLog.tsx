@@ -13,7 +13,11 @@ const NO_CLAIMS: never[] = [];
 export function EvidenceLog({ manifest, locale, study, baseUrl, onEvent }: EvidenceLogProps) {
   const id = useId();
   const forward = (e: LedgerEvent) =>
-    onEvent?.(e.type === 'filtered' ? { type: 'evidence-filtered', study: e.study, tier: e.tier, shown: e.shown } : e);
+    onEvent?.(
+      e.type === 'filtered'
+        ? { type: 'evidence-filtered', study: e.study, tier: e.tier, kind: e.check, shown: e.shown }
+        : e,
+    );
   return (
     <section aria-labelledby={id} lang={locale}>
       <h2 id={id}>{strings[locale].ledger.heading}</h2>

@@ -56,6 +56,39 @@ describe('the Evidence ledger', () => {
     }
   });
 
+  test('a form nobody filled in is not called open; a file names its empty fields', () => {
+    const onEvent = rs.fn();
+    const own = entriesOf(manifest, 'fan-commerce');
+    const blank = own.filter((e) => e.content === 'blank');
+    const opened = own.filter((e) => e.tier === 'open').length;
+    render(
+      <LedgerTable
+        claims={[]}
+        evidence={manifest}
+        locale="en"
+        study="fan-commerce"
+        evidenceBaseUrl={BASE}
+        onEvent={onEvent}
+      />,
+    );
+    expect(blank.map((e) => e.id.split('/').pop())).toEqual([
+      'stores-phone.csv',
+      'stores-reasons.csv',
+      'stores-route.csv',
+    ]);
+    expect(screen.getByText(new RegExp(`Open files: ${opened}, of which forms not filled in: 3\\.`))).toBeTruthy();
+    const row = screen.getByRole('link', { name: 'operator/stores-phone.csv' }).closest('tr') as HTMLElement;
+    expect(within(row).queryByText('Open')).toBeNull();
+    expect(within(row).getByText('Not filled in')).toBeTruthy();
+    expect(within(row).getByText(/never filled in/)).toBeTruthy();
+    const codes = screen.getByRole('link', { name: 'stores-codes.csv' }).closest('tr') as HTMLElement;
+    expect(within(codes).getByText('Left empty: operator_first')).toBeTruthy();
+    expect(within(codes).getByText('Open')).toBeTruthy();
+    fireEvent.change(screen.getByLabelText('Status'), { target: { value: 'blank' } });
+    expect(bodyRows()).toHaveLength(3);
+    expect(onEvent).toHaveBeenLastCalledWith({ type: 'filtered', study: 'fan-commerce', tier: 'open', shown: 3 });
+  });
+
   test('filters by type and status, with a live count and an event', () => {
     const onEvent = rs.fn();
     render(<LedgerTable claims={claims} evidence={manifest} locale="en" study="s3" onEvent={onEvent} />);

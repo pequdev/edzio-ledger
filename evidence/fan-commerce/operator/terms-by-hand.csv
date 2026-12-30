@@ -1,5 +1,5 @@
 service,terms_url,clause_known_from_a_keyword_read,clause_on_use_by_hand,clause_on_ai,read_on,ruling
-Spotify,https://www.spotify.com/us/legal/user-guidelines/,"""crawling"" or ""scraping"", whether manually or by automated means",,,2026-12-25,"ordinary viewing with my own notes (owner, in chat: ""yes, i've checked it""; clauses not pasted); clause text arrived later through Gemini, not verified, so not entered"
+Spotify,https://www.spotify.com/us/legal/user-guidelines/,"""crawling"" or ""scraping"", whether manually or by automated means",,,2026-12-25,"ordinary viewing with my own notes, confirmed by the author; the clauses are not copied here, and a text of them received later was not verified, so it is not entered"
 Apple Music,https://www.apple.com/legal/internet-services/itunes/,"the website terms, not the music service's, name robots and ""any similar or equivalent manual process""",,,,
 YouTube,https://www.youtube.com/static?template=terms,no access by automated means,,,,
 SoundCloud,https://soundcloud.com/terms-of-use,no scraping or similar techniques to aggregate or reuse content,,,,

@@ -6,7 +6,8 @@
 // log (BRO-311): the manifest types, the optional `evidence` prop of ./mount and the `evidence-filtered` event; 1.6.0
 // an evidence `file` may sit one folder below the study folder (D-038); 1.7.0 the `fan-commerce` study; 1.8.0 the
 // Evidence ledger: claims and files in one table (`evidence` on LedgerProps), `item` and `tier` on the `filtered`
-// event, and `visibility`, which marks a study private.
+// event, and `visibility`, which marks a study private; 1.9.0 `content` and `empty_fields` on an evidence entry, which
+// say what is empty in an open file, and `kind` on the `evidence-filtered` event.
 import type { PublicClaimRecord } from './generated/public-claims';
 
 export type Verdict = PublicClaimRecord['verdict'];
@@ -44,7 +45,7 @@ export type LedgerEvent =
       tier?: EvidenceTier;
       shown: number;
     }
-  | { type: 'evidence-filtered'; study?: string; tier?: EvidenceTier; shown: number }
+  | { type: 'evidence-filtered'; study?: string; tier?: EvidenceTier; kind?: string; shown: number }
   | { type: 'error'; message: string };
 
 // `ready` (default) renders the claims; `loading` and `error` let a host show the table's own states while it fetches.
@@ -88,6 +89,10 @@ export interface EvidenceEntry {
   source_sha256?: string;
   licence?: string;
   reason?: string;
+  // Contract 1.9.0: `blank` is a form nobody filled in, `word-count` another site's text replaced by its length and hash.
+  content?: 'blank' | 'word-count';
+  // Contract 1.9.0: columns or fields without a value in any row.
+  empty_fields?: string[];
 }
 export interface EvidenceManifest {
   schema: 'evidence-manifest/1';
