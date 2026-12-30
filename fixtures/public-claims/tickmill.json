@@ -1,13 +1,13 @@
 {
   "study": "tickmill",
-  "generated_at": "2026-12-06T21:23:16+00:00",
+  "generated_at": "2026-12-30T08:47:22+00:00",
   "publication": {
     "url": "https://pequ.dev/publications/tickmill/",
     "pdf": "cost-and-risk-before-money-moves.pdf"
   },
   "reviewed": {
     "by": "owner",
-    "at": "2026-12-06"
+    "at": "2026-12-30"
   },
   "items": [
     {
@@ -382,6 +382,94 @@
           "path": "items[firm=pepperstone].values.eurusd",
           "sha256": "f7f0ccf1e4923c02c7b9d935a489808fe9df9dd8cca570cb5dcf266062e0399f",
           "value": "Razor: minimum 0, average 0.1; Standard: minimum 1, average 1.1; Razor commission by account currency and lot size"
+        }
+      ]
+    },
+    {
+      "id": "tickmill:findings-n",
+      "study": "tickmill",
+      "check": "findings",
+      "claim": "10 findings, each with its evidence, the heuristic or rule it rests on, three lens votes and adversaries who argue Tickmill's side.",
+      "quote": "Findings 10 findings, each with its evidence, the heuristic or rule it rests on, three lens votes and adversaries who argue Tickmill's side.",
+      "value": 10,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/tickmill/",
+        "captured": "2026-12-05T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "findings.json",
+          "path": "items",
+          "sha256": "879a572c960d69a36b8a034d7ceffe97c10053fd2e5a7c5c957d8ac3b37c258e",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "id": "tickmill:cost-steps",
+      "study": "tickmill",
+      "check": "Tickmill",
+      "claim": "Reaching the typical EUR/USD spread takes 5 steps from the home page: the menu, the spreads page, the Forex table, and paging through an alphabetical list.",
+      "quote": "Reaching the typical EUR/USD spread takes 5 steps from the home page: the menu, the spreads page, the Forex table, and paging through an alphabetical list.",
+      "value": 5,
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/tickmill/",
+        "captured": "2026-12-05T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "costs.json",
+          "path": "steps",
+          "sha256": "1aa88fa78944d79d0b0427ff40fea947899f55f8ba3a524d060e7e6f73d27dab",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "id": "tickmill:history-eu",
+      "study": "tickmill",
+      "check": "Tickmill Europe",
+      "claim": "Tickmill Europe's risk warning over time: 70% (2024-06), 71% (2025-01), 73% (2026-01), 74% (2026-12).",
+      "quote": "Tickmill Europe 70% (2024-06) → 71% (2025-01) → 73% (2026-01) → 74% (2026-12)",
+      "value": [70, 71, 73, 74],
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/tickmill/",
+        "captured": "2026-12-05T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "market.json",
+          "path": "history[0].points",
+          "sha256": "bd8abd3fbc93949f6285203fbc511c4936d39520b11aba618d6d43cc4edb48b1",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": "tickmill:history-uk",
+      "study": "tickmill",
+      "check": "Tickmill UK",
+      "claim": "Tickmill UK's risk warning over time: 71% (2024-06), 72% (2025-01), 72% (2026-02), 68% (2026-12).",
+      "quote": "Tickmill Uk 71% (2024-06) → 72% (2025-01) → 72% (2026-02) → 68% (2026-12)",
+      "value": [71, 72, 72, 68],
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/tickmill/",
+        "captured": "2026-12-05T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "market.json",
+          "path": "history[1].points",
+          "sha256": "bd8abd3fbc93949f6285203fbc511c4936d39520b11aba618d6d43cc4edb48b1",
+          "count": 4
         }
       ]
     }

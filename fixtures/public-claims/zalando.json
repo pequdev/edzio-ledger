@@ -1,13 +1,13 @@
 {
   "study": "zalando",
-  "generated_at": "2026-12-06T21:23:15+00:00",
+  "generated_at": "2026-12-30T08:41:42+00:00",
   "publication": {
     "url": "https://pequ.dev/publications/zalando-design-systems/",
     "pdf": "design-systems-at-scale-benchmark.pdf"
   },
   "reviewed": {
     "by": "owner",
-    "at": "2026-12-06"
+    "at": "2026-12-30"
   },
   "items": [
     {
@@ -29,6 +29,28 @@
           "path": "items",
           "sha256": "4cf5d1cf96eed537e8005c4911007a75fd02226a8adaa6e04b4cb7e4e84b3b23",
           "count": 23
+        }
+      ]
+    },
+    {
+      "id": "zalando:kiveda",
+      "study": "zalando",
+      "check": "owner",
+      "claim": "Kiveda ran a 3D kitchen configurator in the browser on WebGL in 2013, with 1.2 million configurations from a handful of master models.",
+      "quote": "1.2 million configurations from a handful of master models.",
+      "value": "1.2 million kitchen configurations from a handful of master models",
+      "unit": null,
+      "source": {
+        "url": "https://pequ.dev/publications/zalando-design-systems/",
+        "captured": "2026-12-04T12:00:00Z"
+      },
+      "verdict": "PASS",
+      "evidence": [
+        {
+          "file": "reference-matrix.json",
+          "path": "items[id=kiveda-renders].evidence[1].quote",
+          "sha256": "7491d6b0cffe5a3d90ce4137c198b6204d89bcf1e527ec1cb396ef055484b5ea",
+          "value": "1.2 million kitchen configurations from a handful of master models"
         }
       ]
     }

@@ -14,7 +14,7 @@ afterEach(() => {
   rs.restoreAllMocks();
 });
 
-// The real public export (pequdev/edzio export-public): 25 + 17 + 1 claims, every one backed by its source.
+// The real public export (pequdev/edzio export-public): 26 + 21 + 2 claims, every one backed by its source.
 const published = [...s3.items, ...tickmill.items, ...zalando.items] as PublicClaim[];
 const bodyRows = () => within(screen.getByRole('table')).getAllByRole('row').slice(1);
 
@@ -29,11 +29,11 @@ describe('LedgerTable', () => {
     expect(screen.getByText('Showing 3 of 3 claims')).toBeTruthy();
   });
 
-  test('the published claims: 43 claims in 37 rows (one per wording), all backed, every source on pequ.dev', () => {
+  test('the published claims: 49 claims in 43 rows (one per wording), all backed, every source on pequ.dev', () => {
     render(<LedgerTable claims={published} locale="en" />);
-    expect(bodyRows()).toHaveLength(37);
-    expect(screen.getByText('Showing 43 of 43 claims')).toBeTruthy();
-    expect(within(screen.getByRole('table')).getAllByText('Backed')).toHaveLength(37);
+    expect(bodyRows()).toHaveLength(43);
+    expect(screen.getByText('Showing 49 of 49 claims')).toBeTruthy();
+    expect(within(screen.getByRole('table')).getAllByText('Backed')).toHaveLength(43);
     const hosts = new Set(screen.getAllByRole('link').map((a) => new URL(a.getAttribute('href') ?? '').hostname));
     expect([...hosts]).toEqual(['pequ.dev']);
   });
@@ -76,9 +76,9 @@ describe('LedgerTable', () => {
   test('a study fixed by the host hides the study filter and wins', () => {
     render(<LedgerTable claims={published} locale="en" study="tickmill" />);
     expect(screen.queryByLabelText('Study')).toBeNull();
-    expect(bodyRows()).toHaveLength(15);
-    expect(screen.getByText('Showing 17 of 17 claims')).toBeTruthy();
-    expect(screen.getByText('Showing 17 of 17 claims')).toBeTruthy();
+    expect(bodyRows()).toHaveLength(19);
+    expect(screen.getByText('Showing 21 of 21 claims')).toBeTruthy();
+    expect(screen.getByText('Showing 21 of 21 claims')).toBeTruthy();
   });
 
   test('a fixed study with nothing to show (Polish)', () => {
