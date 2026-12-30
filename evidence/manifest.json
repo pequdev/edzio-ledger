@@ -6,7 +6,7 @@
   "open_data": "CC-BY-4.0",
   "code": "MIT"
  },
- "note": "Open entries are public editions: a scrub of wording or an allow-list of fields, numbers unchanged. source_sha256 is the private file it was made from. Held entries list a file without its content or path; the hash lets a later reader check that the file cited is the file that existed. The fan-commerce entries were added on 2026-12-26 from commit c1c63f2. The other studies' entries were exported on 2026-12-30 from commit 6991020.",
+ "note": "Open entries are public editions: a scrub of wording or an allow-list of fields, numbers unchanged. source_sha256 is the private file it was made from. Held entries list a file without its content or path; the hash lets a later reader check that the file cited is the file that existed. The fan-commerce entries were added on 2026-12-26 from commit c1c63f2. The other studies' entries were exported on 2026-12-30 from commit 17a7fb0.",
  "entries": [
   {
    "id": "piernikowski-method/corpus/charts-check.json",
@@ -1166,7 +1166,12 @@
    "bytes": 15498,
    "rows": 22,
    "date": "2026-12-24",
-   "licence": "CC-BY-4.0"
+   "licence": "CC-BY-4.0",
+   "empty_fields": [
+    "claim_type",
+    "quote",
+    "supersedes"
+   ]
   },
   {
    "id": "fan-commerce/corpus/coding.json",
@@ -1239,9 +1244,9 @@
    "tier": "open",
    "kind": "corpus",
    "path": "evidence/fan-commerce/corpus/ledger-review.json",
-   "sha256": "2deee1c98929f64a2c3a1738e445b7c19f407e4d587c481dc8b5ae3144e703bd",
+   "sha256": "0ae33dac858a3d106284ee6fe168e9e14ac87bb18011e6335715496343daf312",
    "source_sha256": "3d72eb32e2961f73e01a10082d5b590b34e2dfe5b4de38be1ca9e50a4c0a6e72",
-   "bytes": 3744,
+   "bytes": 3723,
    "rows": 11,
    "date": "2026-12-26",
    "licence": "CC-BY-4.0"
@@ -1426,7 +1431,21 @@
    "bytes": 192,
    "rows": null,
    "date": "2026-12-25",
-   "licence": "CC-BY-4.0"
+   "licence": "CC-BY-4.0",
+   "content": "blank",
+   "empty_fields": [
+    "seen_at",
+    "phone",
+    "css_width",
+    "price_first_screen",
+    "format_first_screen",
+    "buy_first_screen",
+    "banner_covers",
+    "sold_out_k",
+    "of_n",
+    "sold_out_offers",
+    "note"
+   ]
   },
   {
    "id": "fan-commerce/operator/stores-reasons.csv",
@@ -1439,7 +1458,13 @@
    "bytes": 461,
    "rows": null,
    "date": "2026-12-25",
-   "licence": "CC-BY-4.0"
+   "licence": "CC-BY-4.0",
+   "content": "blank",
+   "empty_fields": [
+    "operator_first",
+    "own_words",
+    "later_correction"
+   ]
   },
   {
    "id": "fan-commerce/operator/stores-route.csv",
@@ -1452,7 +1477,22 @@
    "bytes": 120,
    "rows": null,
    "date": "2026-12-25",
-   "licence": "CC-BY-4.0"
+   "licence": "CC-BY-4.0",
+   "content": "blank",
+   "empty_fields": [
+    "store",
+    "seen_at",
+    "device",
+    "country",
+    "browser_language",
+    "step_no",
+    "operator_first",
+    "later_correction",
+    "break_kind",
+    "language",
+    "currency",
+    "note"
+   ]
   },
   {
    "id": "fan-commerce/operator/terms-by-hand.csv",
@@ -1460,12 +1500,16 @@
    "tier": "open",
    "kind": "corpus",
    "path": "evidence/fan-commerce/operator/terms-by-hand.csv",
-   "sha256": "741e8c456dcc10356e23f619ae4090ee25a02f95531b9d193b85e7cc9dce0c12",
+   "sha256": "010afa4251cae238595c5aa54b887023b065c0e9a48fde9c7e18c272ed647863",
    "source_sha256": "741e8c456dcc10356e23f619ae4090ee25a02f95531b9d193b85e7cc9dce0c12",
-   "bytes": 989,
+   "bytes": 986,
    "rows": null,
    "date": "2026-12-25",
-   "licence": "CC-BY-4.0"
+   "licence": "CC-BY-4.0",
+   "empty_fields": [
+    "clause_on_use_by_hand",
+    "clause_on_ai"
+   ]
   },
   {
    "id": "fan-commerce/paths.yaml",
@@ -1512,9 +1556,9 @@
    "tier": "open",
    "kind": "corpus",
    "path": "evidence/fan-commerce/public-claims-allow.json",
-   "sha256": "447143d0d8ac4c033acfec65f554bbd9cecb8b0261565fc87a86aefa4cd9e54b",
+   "sha256": "11121f72c6f5308b49482288e5ffa190472fd33752b3226e7cc1d2711d385d69",
    "source_sha256": "c5680b09571f1c59e2e5a407029393395c0c1fb670c734fc4ba21997d0bfcb3a",
-   "bytes": 5880,
+   "bytes": 5859,
    "rows": 26,
    "date": "2026-12-26",
    "licence": "CC-BY-4.0"
@@ -1543,7 +1587,12 @@
    "bytes": 18438,
    "rows": 26,
    "date": "2026-12-26",
-   "licence": "CC-BY-4.0"
+   "licence": "CC-BY-4.0",
+   "empty_fields": [
+    "claim_type",
+    "quote",
+    "supersedes"
+   ]
   },
   {
    "id": "fan-commerce/stores-codes.csv",
@@ -1556,7 +1605,10 @@
    "bytes": 12361,
    "rows": null,
    "date": "2026-12-25",
-   "licence": "CC-BY-4.0"
+   "licence": "CC-BY-4.0",
+   "empty_fields": [
+    "operator_first"
+   ]
   },
   {
    "id": "enterprise-mobile-portals/alerts-concept.md",
@@ -1582,7 +1634,10 @@
    "bytes": 10822,
    "rows": 22,
    "date": "2026-12-18",
-   "licence": "CC-BY-4.0"
+   "licence": "CC-BY-4.0",
+   "empty_fields": [
+    "pages.endpoints"
+   ]
   },
   {
    "id": "enterprise-mobile-portals/capture/2026-12-15/competitor-texts.json",
@@ -1621,7 +1676,8 @@
    "bytes": 85,
    "rows": null,
    "date": "2026-12-18",
-   "licence": "CC-BY-4.0"
+   "licence": "CC-BY-4.0",
+   "content": "word-count"
   },
   {
    "id": "enterprise-mobile-portals/capture/2026-12-15/surface.json",
@@ -1660,7 +1716,10 @@
    "bytes": 13000,
    "rows": 22,
    "date": "2026-12-18",
-   "licence": "CC-BY-4.0"
+   "licence": "CC-BY-4.0",
+   "empty_fields": [
+    "pages.endpoints"
+   ]
   },
   {
    "id": "enterprise-mobile-portals/capture/2026-12-18/apps.json",
@@ -1790,7 +1849,8 @@
    "bytes": 85,
    "rows": null,
    "date": "2026-12-18",
-   "licence": "CC-BY-4.0"
+   "licence": "CC-BY-4.0",
+   "content": "word-count"
   },
   {
    "id": "enterprise-mobile-portals/capture/2026-12-18/surface.json",
@@ -1829,7 +1889,13 @@
    "bytes": 2017,
    "rows": 2,
    "date": "2026-12-18",
-   "licence": "CC-BY-4.0"
+   "licence": "CC-BY-4.0",
+   "empty_fields": [
+    "providers.pages_added",
+    "providers.pages_gone",
+    "providers.keyword_found",
+    "providers.keyword_lost"
+   ]
   },
   {
    "id": "enterprise-mobile-portals/derived.json",
@@ -1881,7 +1947,10 @@
    "bytes": 38581,
    "rows": 6,
    "date": "2026-12-18",
-   "licence": "CC-BY-4.0"
+   "licence": "CC-BY-4.0",
+   "empty_fields": [
+    "failed_attempts"
+   ]
   },
   {
    "id": "enterprise-mobile-portals/literature.json",
@@ -2299,7 +2368,11 @@
    "bytes": 20029,
    "rows": 29,
    "date": "2026-12-18",
-   "licence": "CC-BY-4.0"
+   "licence": "CC-BY-4.0",
+   "empty_fields": [
+    "claim_type",
+    "quote"
+   ]
   },
   {
    "id": "enterprise-mobile-portals/rubric-scores.json",
@@ -2429,7 +2502,10 @@
    "bytes": 7810,
    "rows": 6,
    "date": "2026-12-27",
-   "licence": "CC-BY-4.0"
+   "licence": "CC-BY-4.0",
+   "empty_fields": [
+    "failed_attempts"
+   ]
   },
   {
    "id": "federation/literature.json",
@@ -2479,7 +2555,13 @@
    "bytes": 36995,
    "rows": 55,
    "date": "2026-12-12",
-   "licence": "CC-BY-4.0"
+   "licence": "CC-BY-4.0",
+   "empty_fields": [
+    "unit",
+    "claim_type",
+    "quote",
+    "supersedes"
+   ]
   },
   {
    "id": "federation/runs.json",
@@ -2544,7 +2626,10 @@
    "bytes": 2771,
    "rows": 6,
    "date": "2026-12-05",
-   "licence": "CC-BY-4.0"
+   "licence": "CC-BY-4.0",
+   "empty_fields": [
+    "error"
+   ]
   },
   {
    "id": "tickmill/copy.json",
@@ -2570,7 +2655,10 @@
    "bytes": 3010,
    "rows": null,
    "date": "2026-12-05",
-   "licence": "CC-BY-4.0"
+   "licence": "CC-BY-4.0",
+   "empty_fields": [
+    "accounts.total_usd"
+   ]
   },
   {
    "id": "tickmill/disclosure.json",
@@ -2583,7 +2671,11 @@
    "bytes": 50489,
    "rows": 60,
    "date": "2026-12-05",
-   "licence": "CC-BY-4.0"
+   "licence": "CC-BY-4.0",
+   "empty_fields": [
+    "skipped",
+    "error"
+   ]
   },
   {
    "id": "tickmill/documents/public/cost-and-risk-before-money-moves.pdf",
@@ -2631,7 +2723,10 @@
    "bytes": 18906,
    "rows": 10,
    "date": "2026-12-05",
-   "licence": "CC-BY-4.0"
+   "licence": "CC-BY-4.0",
+   "empty_fields": [
+    "mechanisms"
+   ]
   },
   {
    "id": "tickmill/held/003",
@@ -2681,7 +2776,10 @@
    "bytes": 6689,
    "rows": 6,
    "date": "2026-12-05",
-   "licence": "CC-BY-4.0"
+   "licence": "CC-BY-4.0",
+   "empty_fields": [
+    "failed_attempts"
+   ]
   },
   {
    "id": "tickmill/literature.json",
@@ -2757,7 +2855,13 @@
    "bytes": 18478,
    "rows": 27,
    "date": "2026-12-05",
-   "licence": "CC-BY-4.0"
+   "licence": "CC-BY-4.0",
+   "empty_fields": [
+    "unit",
+    "claim_type",
+    "quote",
+    "supersedes"
+   ]
   },
   {
    "id": "tickmill/sections/achiral-followup.md",
@@ -2796,7 +2900,10 @@
    "bytes": 97729,
    "rows": null,
    "date": "2026-12-05",
-   "licence": "CC-BY-4.0"
+   "licence": "CC-BY-4.0",
+   "empty_fields": [
+    "surfaces.accessibility_statement"
+   ]
   },
   {
    "id": "zalando/claims.json",
@@ -2809,7 +2916,10 @@
    "bytes": 51598,
    "rows": 62,
    "date": "2026-12-04",
-   "licence": "CC-BY-4.0"
+   "licence": "CC-BY-4.0",
+   "empty_fields": [
+    "supersedes"
+   ]
   },
   {
    "id": "zalando/coding.json",
@@ -2848,7 +2958,10 @@
    "bytes": 4669,
    "rows": 3,
    "date": "2026-12-04",
-   "licence": "CC-BY-4.0"
+   "licence": "CC-BY-4.0",
+   "empty_fields": [
+    "note"
+   ]
   },
   {
    "id": "zalando/held/001",
@@ -2929,7 +3042,10 @@
    "bytes": 10246,
    "rows": 7,
    "date": "2026-12-04",
-   "licence": "CC-BY-4.0"
+   "licence": "CC-BY-4.0",
+   "empty_fields": [
+    "mechanisms"
+   ]
   },
   {
    "id": "zalando/hypotheses.json",
@@ -2955,7 +3071,10 @@
    "bytes": 4983,
    "rows": 9,
    "date": "2026-12-04",
-   "licence": "CC-BY-4.0"
+   "licence": "CC-BY-4.0",
+   "empty_fields": [
+    "links.evidence_against"
+   ]
   },
   {
    "id": "zalando/lens-runs.json",
@@ -2968,7 +3087,10 @@
    "bytes": 6861,
    "rows": 6,
    "date": "2026-12-04",
-   "licence": "CC-BY-4.0"
+   "licence": "CC-BY-4.0",
+   "empty_fields": [
+    "failed_attempts"
+   ]
   },
   {
    "id": "zalando/literature.json",
@@ -3055,7 +3177,13 @@
    "bytes": 18670,
    "rows": 27,
    "date": "2026-12-07",
-   "licence": "CC-BY-4.0"
+   "licence": "CC-BY-4.0",
+   "empty_fields": [
+    "unit",
+    "claim_type",
+    "quote",
+    "supersedes"
+   ]
   },
   {
    "id": "zalando/held/008",
@@ -3320,7 +3448,12 @@
    "bytes": 19040,
    "rows": 27,
    "date": "2026-12-19",
-   "licence": "CC-BY-4.0"
+   "licence": "CC-BY-4.0",
+   "empty_fields": [
+    "claim_type",
+    "quote",
+    "supersedes"
+   ]
   },
   {
    "id": "euro/held/004",
@@ -3396,7 +3529,10 @@
    "bytes": 269315,
    "rows": 353,
    "date": "2026-12-02",
-   "licence": "CC-BY-4.0"
+   "licence": "CC-BY-4.0",
+   "empty_fields": [
+    "supersedes"
+   ]
   },
   {
    "id": "s3/competitors.json",
@@ -3503,7 +3639,10 @@
    "bytes": 14664,
    "rows": 10,
    "date": "2026-12-02",
-   "licence": "CC-BY-4.0"
+   "licence": "CC-BY-4.0",
+   "empty_fields": [
+    "mechanisms"
+   ]
   },
   {
    "id": "s3/history.json",
@@ -3555,7 +3694,10 @@
    "bytes": 9507,
    "rows": 16,
    "date": "2026-12-02",
-   "licence": "CC-BY-4.0"
+   "licence": "CC-BY-4.0",
+   "empty_fields": [
+    "links.evidence_against"
+   ]
   },
   {
    "id": "s3/journeys.json",
@@ -3581,7 +3723,10 @@
    "bytes": 7888,
    "rows": 6,
    "date": "2026-12-04",
-   "licence": "CC-BY-4.0"
+   "licence": "CC-BY-4.0",
+   "empty_fields": [
+    "failed_attempts"
+   ]
   },
   {
    "id": "s3/literature.json",
@@ -3683,7 +3828,12 @@
    "bytes": 18557,
    "rows": 26,
    "date": "2026-12-04",
-   "licence": "CC-BY-4.0"
+   "licence": "CC-BY-4.0",
+   "empty_fields": [
+    "claim_type",
+    "quote",
+    "supersedes"
+   ]
   },
   {
    "id": "s3/held/007",

@@ -95,6 +95,10 @@ export function mount(el: HTMLElement, props: MountProps): Unmount;
   one table, with one filter bar and one count. Under Rule 1 an HTML page, bad JSON or another `schema` counts as absent,
   and the table shows the claims alone, as in 1.7. Open files link to the repository at the release tag. `EvidenceLog`
   stays exposed for React 19 hosts and renders the same table without claims.
+- **What is empty (contract 1.9.0).** An evidence entry may carry `content` (`blank`: a form nobody filled in;
+  `word-count`: another site's text, replaced by its length and hash) and `empty_fields` (columns without a value in any
+  row). A blank form reads "Not filled in" instead of "Open", with its own filter option; the `filtered` event still
+  reports `tier: 'open'`. A host on 1.8 that passes a newer manifest, or the reverse, only misses the notes.
 - **Private studies (contract 1.8.0).** `visibility: 'private'` shows a notice and drops any claims or files passed with
   it. It is the second lock: a private study's claims and files never leave the host's export.
 - **Versioning.** The contract is semver, separate from the release version. Major = a breaking change to

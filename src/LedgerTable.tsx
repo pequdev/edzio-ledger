@@ -37,9 +37,10 @@ import type { EvidenceEntry, EvidenceTier, LedgerItem, LedgerProps, PublicClaim,
 export const VIRTUALISE_FROM = 200;
 const ROW_ESTIMATE = 56;
 
-// A claim's status is its verdict, a file's is its tier.
-type Status = Verdict | EvidenceTier;
-const STATUS_ORDER: Record<Status, number> = { PASS: 0, FAIL: 1, UNKNOWN: 2, open: 3, held: 4 };
+// A claim's status is its verdict, a file's is its tier, or `blank` for an open form nobody filled in.
+type Status = Verdict | EvidenceTier | 'blank';
+const STATUS_ORDER: Record<Status, number> = { PASS: 0, FAIL: 1, UNKNOWN: 2, open: 3, blank: 4, held: 5 };
+const fileStatus = (e: EvidenceEntry): Status => (e.content === 'blank' ? 'blank' : e.tier);
 const FILTERED = ['study', 'type', 'check', 'verdict'] as const;
 type Filtered = (typeof FILTERED)[number];
 type ColumnId = 'claim' | Filtered | 'source' | 'captured';
@@ -110,7 +111,7 @@ const toFileRow = (e: EvidenceEntry): LedgerRow => ({
   claim: fileName(e),
   study: claimsStudy(e.study),
   checks: [e.kind],
-  verdicts: [e.tier],
+  verdicts: [fileStatus(e)],
   captured: e.date,
   claims: [],
   file: e,
@@ -120,7 +121,7 @@ const toFileRow = (e: EvidenceEntry): LedgerRow => ({
 type LedgerRecord = Record<Filtered, string>;
 const toRecords = (r: LedgerRow): LedgerRecord[] =>
   r.file
-    ? [{ study: r.study, type: r.type, check: r.file.kind, verdict: r.file.tier }]
+    ? [{ study: r.study, type: r.type, check: r.file.kind, verdict: fileStatus(r.file) }]
     : r.claims.map((c) => ({ study: c.study, type: r.type, check: c.check, verdict: c.verdict }));
 
 const firstStatus = (r: LedgerRow) => STATUS_ORDER[r.verdicts[0] ?? 'UNKNOWN'];
@@ -169,8 +170,10 @@ const label = (t: Strings, col: ColumnId, files: boolean): string => {
   return { claim: l.item, check: l.kind, source: l.source, captured: l.date, verdict: l.status }[col];
 };
 
-const statusText = (t: Strings, s: Status): string =>
-  s === 'open' || s === 'held' ? t.ledger.tiers[s] : t.verdicts[s];
+const statusText = (t: Strings, s: Status): string => {
+  if (s === 'blank') return t.ledger.blank;
+  return isTier(s) ? t.ledger.tiers[s] : t.verdicts[s];
+};
 const studyText = (t: Strings, id: string): string =>
   t.ledger.studies[id] ?? (t.studies as Record<string, string>)[id] ?? id;
 const kindText = (t: Strings, kind: string): string => t.ledger.kinds[kind] ?? kind;
@@ -248,13 +251,24 @@ function keepDates(text: string): ReactNode {
   );
 }
 
-// A file: its name, linked when it is open; a held file says why it is held.
+// What a reader finds empty in an open file (contract 1.9.0)
+function emptyNote(e: EvidenceEntry, t: Strings): string {
+  if (e.content === 'blank') return t.ledger.blankNote;
+  if (e.content === 'word-count') return t.ledger.wordCount;
+  return e.empty_fields?.length ? t.ledger.emptyFields(e.empty_fields.join(', ')) : '';
+}
+
+// A file: its name, linked when it is open, with what is empty in it; a held file says why it is held.
 function fileCell(e: EvidenceEntry, t: Strings, base: string): ReactNode {
   if (e.tier === 'open' && e.path) {
+    const note = emptyNote(e, t);
     return (
-      <a href={`${base}${e.path}`} className="edzio-ledger__path">
-        {fileName(e)}
-      </a>
+      <>
+        <a href={`${base}${e.path}`} className="edzio-ledger__path">
+          {fileName(e)}
+        </a>
+        {note && <span className="edzio-ledger__note">{note}</span>}
+      </>
     );
   }
   return (
@@ -388,7 +402,9 @@ export function LedgerTable({
   const apply = (next: ColumnFiltersState) => {
     setChosen(next);
     const all = withStudy(next);
-    const status = filterValue(all, 'verdict');
+    // A blank form is an open file: its event says so, as in 1.8.0
+    const value = filterValue(all, 'verdict');
+    const status = value === 'blank' ? 'open' : value;
     onEvent?.({
       type: 'filtered',
       study: filterValue(all, 'study') as Study | undefined,
@@ -442,6 +458,7 @@ export function LedgerTable({
   };
 
   const total = matches(records, withStudy([]));
+  const ofStatus = (s: Status) => matches(records, withStudy([{ id: 'verdict', value: s }]));
   const boxed = virtual || files;
   const items = virtual ? virtualizer.getVirtualItems() : [];
   const first = items[0];
@@ -531,8 +548,9 @@ export function LedgerTable({
         <p className="edzio-ledger__summary">
           {t.ledger.summary(
             formatCount(matches(records, withStudy([{ id: 'type', value: 'claim' }])), locale),
-            formatCount(matches(records, withStudy([{ id: 'verdict', value: 'open' }])), locale),
-            formatCount(matches(records, withStudy([{ id: 'verdict', value: 'held' }])), locale),
+            formatCount(ofStatus('open') + ofStatus('blank'), locale),
+            formatCount(ofStatus('held'), locale),
+            ofStatus('blank') ? formatCount(ofStatus('blank'), locale) : '',
           )}{' '}
           {latest && t.ledger.made(evidence.licence.open_data, formatCaptured(latest, locale))}{' '}
           <a href={`${base}evidence/manifest.json`}>{t.ledger.manifest}</a>
