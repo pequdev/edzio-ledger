@@ -63,6 +63,15 @@ export const strings = {
       private: 'Private',
       privateNote: 'The evidence behind this study is private. Its claims and files are not shown here.',
       studies: { 'tickmill-ai': 'TM Mob assistant' } as Record<string, string>,
+      errata: {
+        title: 'Errata',
+        caption: 'Errata: errors found after the study was published, and what it says now',
+        count: (n: string) => `Errata: ${n}.`,
+        date: 'Date',
+        wrong: 'What was wrong',
+        found: 'How it came out',
+        now: 'What it says now',
+      },
       // File kinds and held reasons in the reader's language; the manifest keeps English, a missing term shows it
       kinds: {} as Record<string, string>,
       reasons: {} as Record<string, string>,
@@ -129,6 +138,15 @@ export const strings = {
       private: 'Prywatne',
       privateNote: 'Dowody tego badania są prywatne. Jego twierdzeń i plików tu nie pokazuję.',
       studies: { 'tickmill-ai': 'Asystent TM Mob' } as Record<string, string>,
+      errata: {
+        title: 'Errata',
+        caption: 'Errata — błędy znalezione po publikacji badania i to, co badanie mówi teraz',
+        count: (n: string) => `Errata: ${n}.`,
+        date: 'Data',
+        wrong: 'Co było źle',
+        found: 'Jak to wyszło',
+        now: 'Co mówi teraz',
+      },
       // BRO-311: the terms chapter 11 of the Piernikowski Method uses (bro 23_data_chapter.py KIND_PL, REASON_PL)
       kinds: {
         corpus: 'korpus',

@@ -11,7 +11,7 @@
   "superlative": "\\bnaj\\w{3,}",
   "community": "\\b(opini\\w*|recenzj\\w*|ocen\\w*|klienci|klientów|polecan\\w*|bestseller\\w*)\\b"
  },
- "note": "Home and one category page per shop (washing machines; laptops for x-kom and Komputronik). Euro and OleOle! read in Chrome; Media Expert, x-kom, Neonet from server HTML; the rest rendered headless. Profiles describe copy, never people; Black Friday week inflates promotion everywhere.",
+ "note": "Home and one category page per shop (washing machines; laptops for x-kom and Komputronik). Euro and OleOle! read in Chrome; Media Expert, x-kom, Neonet from server HTML; the rest rendered headless. Profiles describe copy, never people; campaigns still running on 1 December (Black Friday, Cyber Week) inflate promotion.",
  "items": [
   {
    "site": "euro",

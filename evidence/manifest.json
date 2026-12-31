@@ -6,7 +6,7 @@
   "open_data": "CC-BY-4.0",
   "code": "MIT"
  },
- "note": "Open entries are public editions: a scrub of wording or an allow-list of fields, numbers unchanged. source_sha256 is the private file it was made from. Held entries list a file without its content or path; the hash lets a later reader check that the file cited is the file that existed. The fan-commerce entries were added on 2026-12-26 from commit c1c63f2. The other studies' entries were exported on 2026-12-30 from commit e41b92d.",
+ "note": "Open entries are public editions: a scrub of wording or an allow-list of fields, numbers unchanged. source_sha256 is the private file it was made from. Held entries list a file without its content or path; the hash lets a later reader check that the file cited is the file that existed. The fan-commerce entries were added on 2026-12-26 from commit c1c63f2. The other studies' entries were exported on 2026-12-31 from commit d2a8fab.",
  "entries": [
   {
    "id": "piernikowski-method/corpus/charts-check.json",
@@ -719,11 +719,11 @@
    "tier": "open",
    "kind": "document",
    "path": "evidence/piernikowski-method/documents/public/metoda-piernikowskiego.pdf",
-   "sha256": "3f04f5fb9497ad8bc6931bf9d3739e88c374bb79fb420abcf535e434a1981cba",
-   "source_sha256": "3f04f5fb9497ad8bc6931bf9d3739e88c374bb79fb420abcf535e434a1981cba",
-   "bytes": 1723656,
+   "sha256": "061b8c0a7958d0e0de3da29edf4ad1e4f83569a12c4da9052f81b257fee15d74",
+   "source_sha256": "061b8c0a7958d0e0de3da29edf4ad1e4f83569a12c4da9052f81b257fee15d74",
+   "bytes": 1774378,
    "rows": null,
-   "date": "2026-12-24",
+   "date": "2026-12-31",
    "licence": "CC-BY-4.0"
   },
   {
@@ -732,11 +732,11 @@
    "tier": "open",
    "kind": "document",
    "path": "evidence/piernikowski-method/documents/public/the-piernikowski-method.pdf",
-   "sha256": "f2f9fae76630f13b5e8fcceac0f1277d70bfa2b309cbb2fc9c2c24187529af81",
-   "source_sha256": "f2f9fae76630f13b5e8fcceac0f1277d70bfa2b309cbb2fc9c2c24187529af81",
-   "bytes": 1592522,
+   "sha256": "623491102cf0f3ce3d715df1cef83709a150a45c204e8606411912344a446e39",
+   "source_sha256": "623491102cf0f3ce3d715df1cef83709a150a45c204e8606411912344a446e39",
+   "bytes": 1639816,
    "rows": null,
-   "date": "2026-12-24",
+   "date": "2026-12-31",
    "licence": "CC-BY-4.0"
   },
   {
@@ -1257,11 +1257,11 @@
    "tier": "open",
    "kind": "document",
    "path": "evidence/fan-commerce/documents/public/a-reason-to-own.pdf",
-   "sha256": "17d83d5e88dd400b19545452a3ccb138332c5af55509cff5144424f147237289",
-   "source_sha256": "17d83d5e88dd400b19545452a3ccb138332c5af55509cff5144424f147237289",
-   "bytes": 1079874,
+   "sha256": "5758b7110a29f7eba98dbcbe982a7f926fbc4c99a8e1099c605627b5ca159814",
+   "source_sha256": "5758b7110a29f7eba98dbcbe982a7f926fbc4c99a8e1099c605627b5ca159814",
+   "bytes": 1102056,
    "rows": null,
-   "date": "2026-12-26",
+   "date": "2026-12-31",
    "licence": "CC-BY-4.0"
   },
   {
@@ -1270,11 +1270,11 @@
    "tier": "open",
    "kind": "document",
    "path": "evidence/fan-commerce/documents/public/powod-zeby-miec.pdf",
-   "sha256": "bee49dcfe713afbcfcdd218e3d72d29e9c5b91e119eb2b2a9215b80945aae0ea",
-   "source_sha256": "bee49dcfe713afbcfcdd218e3d72d29e9c5b91e119eb2b2a9215b80945aae0ea",
-   "bytes": 1165723,
+   "sha256": "3223d7528c06055d59cd8d464f9d39078c69de8c6d08a250a9538074805f79f2",
+   "source_sha256": "3223d7528c06055d59cd8d464f9d39078c69de8c6d08a250a9538074805f79f2",
+   "bytes": 1189281,
    "rows": null,
-   "date": "2026-12-26",
+   "date": "2026-12-31",
    "licence": "CC-BY-4.0"
   },
   {
@@ -1916,11 +1916,11 @@
    "tier": "open",
    "kind": "document",
    "path": "evidence/enterprise-mobile-portals/documents/public/enterprise-mobile-portals.pdf",
-   "sha256": "3b92fec20339ad312d3cd70269c6eb1123504bd1b914ffd4e3042fb302f7e3bf",
-   "source_sha256": "3b92fec20339ad312d3cd70269c6eb1123504bd1b914ffd4e3042fb302f7e3bf",
-   "bytes": 468931,
+   "sha256": "59ef5c93ceecdd2b8019071c3d642809fd4c3369b5f3fd5f2ef6269bd1062344",
+   "source_sha256": "59ef5c93ceecdd2b8019071c3d642809fd4c3369b5f3fd5f2ef6269bd1062344",
+   "bytes": 488543,
    "rows": null,
-   "date": "2026-12-18",
+   "date": "2026-12-31",
    "licence": "CC-BY-4.0"
   },
   {
@@ -2471,11 +2471,11 @@
    "tier": "open",
    "kind": "document",
    "path": "evidence/federation/documents/public/when-a-remote-fails.pdf",
-   "sha256": "0d578627da9c5847df23122177bef756db957377d46cf003e2b4448bc777c4c3",
-   "source_sha256": "0d578627da9c5847df23122177bef756db957377d46cf003e2b4448bc777c4c3",
-   "bytes": 292699,
+   "sha256": "d04ba8b35b17d7b5dc74ae65c40515745aa90c6daea37aee392f5eb01e5da4d7",
+   "source_sha256": "d04ba8b35b17d7b5dc74ae65c40515745aa90c6daea37aee392f5eb01e5da4d7",
+   "bytes": 311656,
    "rows": null,
-   "date": "2026-12-27",
+   "date": "2026-12-31",
    "licence": "CC-BY-4.0"
   },
   {
@@ -2683,11 +2683,11 @@
    "tier": "open",
    "kind": "document",
    "path": "evidence/tickmill/documents/public/cost-and-risk-before-money-moves.pdf",
-   "sha256": "7a31eda9d9bc03782ca38336ea36af4c3faf1b3bc97bfae065f3fc333ae7c2fc",
-   "source_sha256": "7a31eda9d9bc03782ca38336ea36af4c3faf1b3bc97bfae065f3fc333ae7c2fc",
-   "bytes": 251937,
+   "sha256": "8d64b5ffedb25a0f074179a97a3705bc0a820763042bc77c8fa2d573f07f6aea",
+   "source_sha256": "8d64b5ffedb25a0f074179a97a3705bc0a820763042bc77c8fa2d573f07f6aea",
+   "bytes": 256161,
    "rows": null,
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "licence": "CC-BY-4.0"
   },
   {
@@ -2706,10 +2706,10 @@
    "study": "tickmill",
    "tier": "held",
    "kind": "working notes",
-   "sha256": "c0894a29365e67595fd01524c8541a320c00d8b7b7adba0d3c9c1c792aa9ba4f",
-   "bytes": 288338,
+   "sha256": "f1fe25cb8ba4a8d8d7e665024b077ff6a7867f131ce4cb2080197cf32453cba1",
+   "bytes": 288376,
    "rows": null,
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "reason": "personal working notes, not part of the study"
   },
   {
@@ -2980,11 +2980,11 @@
    "tier": "open",
    "kind": "document",
    "path": "evidence/zalando/documents/public/design-systems-at-scale-benchmark.pdf",
-   "sha256": "5b93f49ba8aaa54c2184c2597e4f99c33c8c60e2b45e983941d322ea25784e0d",
-   "source_sha256": "5b93f49ba8aaa54c2184c2597e4f99c33c8c60e2b45e983941d322ea25784e0d",
-   "bytes": 273682,
+   "sha256": "4171db6bedfb29225fd6cc2454a85f54833c623e7cd1d239d051f1f7092576fb",
+   "source_sha256": "4171db6bedfb29225fd6cc2454a85f54833c623e7cd1d239d051f1f7092576fb",
+   "bytes": 298586,
    "rows": null,
-   "date": "2026-12-04",
+   "date": "2026-12-31",
    "licence": "CC-BY-4.0"
   },
   {
@@ -3300,11 +3300,11 @@
    "tier": "open",
    "kind": "document",
    "path": "evidence/euro/documents/public/gdzie-kupujacy-sie-wahaja.pdf",
-   "sha256": "63cb10da0161a3ca83317e560ca8e4d97b5dcf6b33d64dd7da4226e5a926d44d",
-   "source_sha256": "63cb10da0161a3ca83317e560ca8e4d97b5dcf6b33d64dd7da4226e5a926d44d",
-   "bytes": 449675,
+   "sha256": "6c9bb7921316aa7aebd91a29ef98e749f030913769ebdcf586396f2d4b795dca",
+   "source_sha256": "6c9bb7921316aa7aebd91a29ef98e749f030913769ebdcf586396f2d4b795dca",
+   "bytes": 466962,
    "rows": null,
-   "date": "2026-12-19",
+   "date": "2026-12-31",
    "licence": "CC-BY-4.0"
   },
   {
@@ -3313,11 +3313,11 @@
    "tier": "open",
    "kind": "document",
    "path": "evidence/euro/documents/public/where-shoppers-hesitate.pdf",
-   "sha256": "1fbc42b4e7961ea2599be8bd488d25f56a8051151e14c098cbcdaa18c486fa32",
-   "source_sha256": "1fbc42b4e7961ea2599be8bd488d25f56a8051151e14c098cbcdaa18c486fa32",
-   "bytes": 438614,
+   "sha256": "c6fdf3c51d4e9a3f14d661fd06dffd08fd08bd035dc2ad26eac3ec4cbf275e46",
+   "source_sha256": "c6fdf3c51d4e9a3f14d661fd06dffd08fd08bd035dc2ad26eac3ec4cbf275e46",
+   "bytes": 445397,
    "rows": null,
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "licence": "CC-BY-4.0"
   },
   {
@@ -3326,11 +3326,11 @@
    "tier": "open",
    "kind": "corpus",
    "path": "evidence/euro/findings.json",
-   "sha256": "e2c8b8d9cb680401c96d9a584ec963dd7ff3aa58aad9220e2ba7447283888fa7",
-   "source_sha256": "e2c8b8d9cb680401c96d9a584ec963dd7ff3aa58aad9220e2ba7447283888fa7",
-   "bytes": 19276,
+   "sha256": "1dc6fd618ee26e3df212d284083a5e924199d4e486b4c9eff27475c293b2cadd",
+   "source_sha256": "1dc6fd618ee26e3df212d284083a5e924199d4e486b4c9eff27475c293b2cadd",
+   "bytes": 19305,
    "rows": 12,
-   "date": "2026-12-01",
+   "date": "2026-12-31",
    "licence": "CC-BY-4.0"
   },
   {
@@ -3378,11 +3378,11 @@
    "tier": "open",
    "kind": "corpus",
    "path": "evidence/euro/lens-runs.json",
-   "sha256": "d3b4fc7da8e60ffb2908998534625037191bafb7ca656cae8ce352e9c8dddb73",
-   "source_sha256": "6419fb2540b84144b8727c568f7c793ceb385d4cdb86fbe37cfb52505c2825b9",
-   "bytes": 9237,
+   "sha256": "70a72ecc6f48bd97207af16dfc55b79b7e34f410e9e483f16ae7f30c6fd07026",
+   "source_sha256": "48d926b80a0a13c15a06bede3a315082dbec97bff60b847dc6f25b6e88dafb76",
+   "bytes": 9278,
    "rows": 6,
-   "date": "2026-12-02",
+   "date": "2026-12-31",
    "licence": "CC-BY-4.0"
   },
   {
@@ -3485,11 +3485,11 @@
    "tier": "open",
    "kind": "corpus",
    "path": "evidence/euro/stylometry.json",
-   "sha256": "3c06dd584b3878fe08d36252220582840577c9f83b7dc1d543b447eac283c5b2",
-   "source_sha256": "3c06dd584b3878fe08d36252220582840577c9f83b7dc1d543b447eac283c5b2",
-   "bytes": 10227,
+   "sha256": "9c0c8f0f2a06fb6f692d3e71713f62567d1ca87ea7e1d38ea7d79647591c6b36",
+   "source_sha256": "9c0c8f0f2a06fb6f692d3e71713f62567d1ca87ea7e1d38ea7d79647591c6b36",
+   "bytes": 10262,
    "rows": 8,
-   "date": "2026-12-01",
+   "date": "2026-12-31",
    "licence": "CC-BY-4.0"
   },
   {
@@ -4199,6 +4199,348 @@
    "rows": null,
    "date": "2026-12-11",
    "licence": "CC-BY-4.0"
+  }
+ ],
+ "errata": [
+  {
+   "id": "zalando/errata/1",
+   "study": "zalando",
+   "date": "2026-12-04",
+   "wrong": {
+    "en": "The page said I had coded the rubrics myself to measure agreement. That check had not been done",
+    "pl": "Strona mówiła, że sam zakodowałem rubryki, żeby zmierzyć zgodność. Tego sprawdzenia nie było"
+   },
+   "found": {
+    "en": "A review of the page text, one AI model in six roles",
+    "pl": "Recenzja tekstu strony, jeden model AI w sześciu rolach"
+   },
+   "now": {
+    "en": "The check is named as the next step, and the page says that one model played all six review roles",
+    "pl": "Sprawdzenie jest opisane jako następny krok, a strona mówi, że wszystkie sześć ról zagrał jeden model"
+   }
+  },
+  {
+   "id": "euro/errata/1",
+   "study": "euro",
+   "date": "2026-12-04",
+   "wrong": {
+    "en": "Euro's copy was called the loudest in the market, with no word about when",
+    "pl": "Teksty Euro były nazwane najgłośniejszymi na rynku, bez słowa o tym, kiedy"
+   },
+   "found": {
+    "en": "A review of the page text, one AI model in six roles",
+    "pl": "Recenzja tekstu strony, jeden model AI w sześciu rolach"
+   },
+   "now": {
+    "en": "The page named Black Friday week. That was wrong too, see 31 December",
+    "pl": "Strona podała tydzień Black Friday. To też był błąd, patrz 31 grudnia"
+   }
+  },
+  {
+   "id": "euro/errata/2",
+   "study": "euro",
+   "date": "2026-12-19",
+   "wrong": {
+    "en": "The report gave Euro's fall in revenue as 2.7%, worked out from the rounded 10.9 billion zł",
+    "pl": "Raport podawał spadek przychodów Euro o 2,7%, policzony z zaokrąglonej kwoty 10,9 mld zł"
+   },
+   "found": {
+    "en": "EDZIO compared each number in the PDF with the study data",
+    "pl": "EDZIO porównało każdą liczbę w PDF-ie z danymi badania"
+   },
+   "now": {
+    "en": "2.6%, from 10.91 billion zł in KRS and 11.2 billion zł in 2024, as the press reported. Edition 2",
+    "pl": "2,6%, z 10,91 mld zł w KRS i 11,2 mld zł w 2024 roku według prasy. Wydanie 2"
+   }
+  },
+  {
+   "id": "euro/errata/3",
+   "study": "euro",
+   "date": "2026-12-31",
+   "wrong": {
+    "en": "Black Friday week was given as the time of the reading",
+    "pl": "Jako czas odczytu podany był tydzień Black Friday"
+   },
+   "found": {
+    "en": "I compared the text with the capture dates",
+    "pl": "Porównałem tekst z datami zapisania stron"
+   },
+   "now": {
+    "en": "1 December 2026, four days after Black Friday, with campaigns still running. Edition 3",
+    "pl": "1 grudnia 2026, cztery dni po Black Friday, gdy kampanie jeszcze trwały. Wydanie 3"
+   }
+  },
+  {
+   "id": "euro/errata/4",
+   "study": "euro",
+   "date": "2026-12-31",
+   "wrong": {
+    "en": "18.9 exclamation marks against 1.3 read as an exact gap, and Media Expert as the shop with the most words about delivery",
+    "pl": "18,9 wykrzyknika i 1,3 wyglądało na dokładną różnicę, a Media Expert na sklep z największą liczbą słów o dostawie"
+   },
+   "found": {
+    "en": "I read two other shops both on screen and from their HTML. The rate of exclamation marks moved by up to 1.6 times",
+    "pl": "Dwa inne sklepy przeczytałem i z ekranu, i z HTML-a. Częstość wykrzykników zmieniła się nawet 1,6 raza"
+   },
+   "now": {
+    "en": "The gap is approximate, the order holds, and Media Expert is among the shops with the most such words. Edition 4",
+    "pl": "Różnica jest przybliżona, kolejność się trzyma, a Media Expert jest wśród sklepów, które mają takich słów najwięcej. Wydanie 4"
+   }
+  },
+  {
+   "id": "tickmill/errata/1",
+   "study": "tickmill",
+   "date": "2026-12-05",
+   "wrong": {
+    "en": "The page counted 3 of 8 peers with a typical spread. One of the three was Tickmill itself",
+    "pl": "Strona liczyła 3 z 8 konkurentów z typowym spreadem. Jednym z trzech był sam Tickmill"
+   },
+   "found": {
+    "en": "A review of the page text, one AI model in six roles",
+    "pl": "Recenzja tekstu strony, jeden model AI w sześciu rolach"
+   },
+   "now": {
+    "en": "2 of 8, IG and Pepperstone",
+    "pl": "2 z 8, IG i Pepperstone"
+   }
+  },
+  {
+   "id": "tickmill/errata/2",
+   "study": "tickmill",
+   "date": "2026-12-05",
+   "wrong": {
+    "en": "Cookies before any choice on the UK site were stated as a fact for every visit",
+    "pl": "Ciasteczka przed wyborem na stronie brytyjskiej były podane jako fakt przy każdej wizycie"
+   },
+   "found": {
+    "en": "A review of the page text, one AI model in six roles",
+    "pl": "Recenzja tekstu strony, jeden model AI w sześciu rolach"
+   },
+   "now": {
+    "en": "Seen on one of two visits",
+    "pl": "Widziane przy jednej z dwóch wizyt"
+   }
+  },
+  {
+   "id": "tickmill/errata/3",
+   "study": "tickmill",
+   "date": "2026-12-30",
+   "wrong": {
+    "en": "The report's peer table counted Tickmill among the peers and set a typical spread beside the rule on total cost",
+    "pl": "Tabela w raporcie liczyła Tickmill do konkurentów i stawiała typowy spread obok reguły o całkowitym koszcie"
+   },
+   "found": {
+    "en": "A review of the methods behind all the studies",
+    "pl": "Przegląd metod we wszystkich badaniach"
+   },
+   "now": {
+    "en": "Tickmill and the nine peers are apart, and two claims that rested on the old table are withdrawn",
+    "pl": "Tickmill i dziewięciu konkurentów stoją osobno, a dwa twierdzenia oparte na starej tabeli są wycofane"
+   }
+  },
+  {
+   "id": "tickmill/errata/4",
+   "study": "tickmill",
+   "date": "2026-12-31",
+   "wrong": {
+    "en": "The checkbox without a label was said to fail on every page, with no word about the width",
+    "pl": "Pole wyboru bez etykiety miało łamać regułę na każdej stronie, bez słowa o szerokości ekranu"
+   },
+   "found": {
+    "en": "I went back to the December results, page by page",
+    "pl": "Wróciłem do wyników z grudnia, strona po stronie"
+   },
+   "now": {
+    "en": "It fails at desktop width. On a phone it passes",
+    "pl": "Łamie ją przy szerokości desktopowej. Na telefonie przechodzi"
+   }
+  },
+  {
+   "id": "federation/errata/1",
+   "study": "federation",
+   "date": "2026-12-27",
+   "wrong": {
+    "en": "The page said my blind check of the pilot sample was still open",
+    "pl": "Strona mówiła, że moje ślepe sprawdzenie próby pilotażowej jest jeszcze otwarte"
+   },
+   "found": {
+    "en": "I closed the study's ticket and compared the plan with what had been done",
+    "pl": "Zamykałem zadanie badania i porównałem plan z tym, co zostało zrobione"
+   },
+   "now": {
+    "en": "The check was not done, so no human check backs the labels. No label or figure changed",
+    "pl": "Sprawdzenia nie było, więc za etykietami nie stoi żaden człowiek. Żadna etykieta ani liczba się nie zmieniła"
+   }
+  },
+  {
+   "id": "enterprise-mobile-portals/errata/1",
+   "study": "enterprise-mobile-portals",
+   "date": "2026-12-18",
+   "wrong": {
+    "en": "Three counts were too high: 31 provider pages, 24 API pages and 13 recipes",
+    "pl": "Trzy liczby były za wysokie: 31 stron dostawców, 24 strony API i 13 przepisów"
+   },
+   "found": {
+    "en": "EDZIO counted again from the stored pages",
+    "pl": "EDZIO policzyło jeszcze raz z zapisanych stron"
+   },
+   "now": {
+    "en": "29 provider pages, 22 API pages and 12 recipes",
+    "pl": "29 stron dostawców, 22 strony API i 12 przepisów"
+   }
+  },
+  {
+   "id": "enterprise-mobile-portals/errata/2",
+   "study": "enterprise-mobile-portals",
+   "date": "2026-12-18",
+   "wrong": {
+    "en": "Some scores in the table of voices were off by 0.1, because they had been rounded twice",
+    "pl": "Kilka wyników w tabeli głosów różniło się o 0,1, bo były zaokrąglone dwa razy"
+   },
+   "found": {
+    "en": "The same count from the stored pages",
+    "pl": "To samo liczenie z zapisanych stron"
+   },
+   "now": {
+    "en": "Rounded once",
+    "pl": "Zaokrąglone raz"
+   }
+  },
+  {
+   "id": "enterprise-mobile-portals/errata/3",
+   "study": "enterprise-mobile-portals",
+   "date": "2026-12-18",
+   "wrong": {
+    "en": "1GLOBAL's usage alerts were marked as a fail",
+    "pl": "Alerty zużycia w 1GLOBAL były oznaczone jako „nie”"
+   },
+   "found": {
+    "en": "1GLOBAL's own support article, read again",
+    "pl": "Artykuł pomocy 1GLOBAL, przeczytany jeszcze raz"
+   },
+   "now": {
+    "en": "A pass through support, not yet in the new portal",
+    "pl": "Są przez wsparcie, jeszcze nie w nowym portalu"
+   }
+  },
+  {
+   "id": "enterprise-mobile-portals/errata/4",
+   "study": "enterprise-mobile-portals",
+   "date": "2026-12-18",
+   "wrong": {
+    "en": "BetterRoaming was read as an outside competitor",
+    "pl": "BetterRoaming był czytany jako zewnętrzny konkurent"
+   },
+   "found": {
+    "en": "Google Play lists the same developer for both apps",
+    "pl": "Google Play podaje tego samego wydawcę obu aplikacji"
+   },
+   "now": {
+    "en": "A sister brand of 1GLOBAL",
+    "pl": "Siostrzana marka 1GLOBAL"
+   }
+  },
+  {
+   "id": "fan-commerce/errata/1",
+   "study": "fan-commerce",
+   "date": "2026-12-26",
+   "wrong": {
+    "en": "City Slang's page was marked as saying nothing about support for the artists",
+    "pl": "Strona City Slang była oznaczona jako taka, która nic nie mówi o wsparciu artystów"
+   },
+   "found": {
+    "en": "A review of the second edition read every “not shown” answer again. The line is in the footer",
+    "pl": "Recenzja drugiego wydania jeszcze raz przeczytała każdą odpowiedź „nie pokazano”. To zdanie jest w stopce"
+   },
+   "now": {
+    "en": "It counts as a claim. No page says how the money helps, so that finding holds",
+    "pl": "Liczy się jako twierdzenie. Żadna strona nie mówi, jak te pieniądze pomagają, więc ustalenie się trzyma"
+   }
+  },
+  {
+   "id": "fan-commerce/errata/2",
+   "study": "fan-commerce",
+   "date": "2026-12-26",
+   "wrong": {
+    "en": "The page said a visitor could hear the record at City Slang",
+    "pl": "Strona mówiła, że w City Slang można posłuchać płyty"
+   },
+   "found": {
+    "en": "A review of the page text, one AI model in six roles",
+    "pl": "Recenzja tekstu strony, jeden model AI w sześciu rolach"
+   },
+   "now": {
+    "en": "There is a player with one track. Nobody checked which one",
+    "pl": "Jest odtwarzacz z jednym utworem. Nikt nie sprawdził, z którym"
+   }
+  },
+  {
+   "id": "fan-commerce/errata/3",
+   "study": "fan-commerce",
+   "date": "2026-12-26",
+   "wrong": {
+    "en": "The rules were said to be fixed before any reading",
+    "pl": "Zasady miały być ustalone przed jakimkolwiek odczytem"
+   },
+   "found": {
+    "en": "A review of the page text, one AI model in six roles",
+    "pl": "Recenzja tekstu strony, jeden model AI w sześciu rolach"
+   },
+   "now": {
+    "en": "Fixed after a trial on City Slang and before the full reading",
+    "pl": "Ustalone po próbie na City Slang i przed pełnym odczytem"
+   }
+  },
+  {
+   "id": "piernikowski-method/errata/1",
+   "study": "piernikowski-method",
+   "date": "2026-12-23",
+   "wrong": {
+    "en": "Rocket Internet and Zalora were dated 2010 to 2012",
+    "pl": "Rocket Internet i Zalora miały daty 2010–2012"
+   },
+   "found": {
+    "en": "I checked the dates against my own work history",
+    "pl": "Sprawdziłem daty z własną historią pracy"
+   },
+   "now": {
+    "en": "2011 to 2012, in the text and the figures. No score changed",
+    "pl": "2011–2012, w tekście i na rysunkach. Żaden wynik się nie zmienił"
+   }
+  },
+  {
+   "id": "piernikowski-method/errata/2",
+   "study": "piernikowski-method",
+   "date": "2026-12-24",
+   "wrong": {
+    "en": "The page said most requests from AI crawlers were for assets, and one figure text gave the record count of an earlier edition",
+    "pl": "Strona mówiła, że większość zapytań robotów AI dotyczyła zasobów, a opis jednego rysunku podawał liczbę zapisów z wcześniejszego wydania"
+   },
+   "found": {
+    "en": "The closing review of the whole programme, one AI model in six roles",
+    "pl": "Recenzja zamykająca cały program, jeden model AI w sześciu rolach"
+   },
+   "now": {
+    "en": "Nearly half, 49%. A test now compares the figure text with the index",
+    "pl": "Prawie połowa, 49%. Test porównuje teraz opis rysunku z indeksem"
+   }
+  },
+  {
+   "id": "piernikowski-method/errata/3",
+   "study": "piernikowski-method",
+   "date": "2026-12-24",
+   "wrong": {
+    "en": "Nine passages in edition 5 were unclear, out of date or said more than their source",
+    "pl": "Dziewięć miejsc w wydaniu 5 było niejasnych, nieaktualnych albo mówiło więcej niż źródło"
+   },
+   "found": {
+    "en": "The same review",
+    "pl": "Ta sama recenzja"
+   },
+   "now": {
+    "en": "Corrected in edition 6. No finding or score changed",
+    "pl": "Poprawione w wydaniu 6. Żadne ustalenie ani wynik się nie zmieniły"
+   }
   }
  ]
 }

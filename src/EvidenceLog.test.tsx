@@ -22,7 +22,11 @@ const files = entriesOf(manifest, 's3');
 const open = files.filter((e) => e.tier === 'open');
 const held = files.filter((e) => e.tier === 'held');
 const total = claims.length + files.length;
-const bodyRows = () => within(screen.getByRole('table')).getAllByRole('row').slice(1);
+// The ledger's own table; the errata have one below it (Errata.test.tsx)
+const bodyRows = () =>
+  within(screen.getByRole('table', { name: /^Claims/ }))
+    .getAllByRole('row')
+    .slice(1);
 const ofType = (type: string) => bodyRows().filter((r) => r.getAttribute('data-type') === type);
 const BASE = 'https://example.test/tree/v1/';
 
