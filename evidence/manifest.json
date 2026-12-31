@@ -6,7 +6,7 @@
   "open_data": "CC-BY-4.0",
   "code": "MIT"
  },
- "note": "Open entries are public editions: a scrub of wording or an allow-list of fields, numbers unchanged. source_sha256 is the private file it was made from. Held entries list a file without its content or path; the hash lets a later reader check that the file cited is the file that existed. The fan-commerce entries were added on 2026-12-26 from commit c1c63f2. The other studies' entries were exported on 2026-12-31 from commit d2a8fab.",
+ "note": "Open entries are public editions: a scrub of wording or an allow-list of fields, numbers unchanged. source_sha256 is the private file it was made from. Held entries list a file without its content or path; the hash lets a later reader check that the file cited is the file that existed. The fan-commerce entries were added on 2026-12-26 from commit c1c63f2. The other studies' entries were exported on 2026-12-31 from commit b3e4bcb.",
  "entries": [
   {
    "id": "piernikowski-method/corpus/charts-check.json",
@@ -719,9 +719,9 @@
    "tier": "open",
    "kind": "document",
    "path": "evidence/piernikowski-method/documents/public/metoda-piernikowskiego.pdf",
-   "sha256": "061b8c0a7958d0e0de3da29edf4ad1e4f83569a12c4da9052f81b257fee15d74",
-   "source_sha256": "061b8c0a7958d0e0de3da29edf4ad1e4f83569a12c4da9052f81b257fee15d74",
-   "bytes": 1774378,
+   "sha256": "5869fa2a39a064ebf6a155dafe1da97592d16f194cfa25f5eca9f2b562f72d5f",
+   "source_sha256": "5869fa2a39a064ebf6a155dafe1da97592d16f194cfa25f5eca9f2b562f72d5f",
+   "bytes": 1776409,
    "rows": null,
    "date": "2026-12-31",
    "licence": "CC-BY-4.0"
@@ -732,9 +732,9 @@
    "tier": "open",
    "kind": "document",
    "path": "evidence/piernikowski-method/documents/public/the-piernikowski-method.pdf",
-   "sha256": "623491102cf0f3ce3d715df1cef83709a150a45c204e8606411912344a446e39",
-   "source_sha256": "623491102cf0f3ce3d715df1cef83709a150a45c204e8606411912344a446e39",
-   "bytes": 1639816,
+   "sha256": "47a7cf3525667a833bd89ae189f4719c49e89cf559154ac9850333e28ab81116",
+   "source_sha256": "47a7cf3525667a833bd89ae189f4719c49e89cf559154ac9850333e28ab81116",
+   "bytes": 1641868,
    "rows": null,
    "date": "2026-12-31",
    "licence": "CC-BY-4.0"
