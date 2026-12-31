@@ -16,6 +16,23 @@
       "properties": { "open_data": { "type": "string" }, "code": { "type": "string" } }
     },
     "note": { "type": "string" },
+    "errata": {
+      "type": "array",
+      "description": "Errors found after a study was published, one row each: what was wrong, how it came out, what the study says now. Absent: none is known.",
+      "items": {
+        "type": "object",
+        "required": ["id", "study", "date", "wrong", "found", "now"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9-]+/errata/[0-9]+$" },
+          "study": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+          "wrong": { "$ref": "#/definitions/text" },
+          "found": { "$ref": "#/definitions/text" },
+          "now": { "$ref": "#/definitions/text" }
+        }
+      }
+    },
     "entries": {
       "type": "array",
       "items": {
@@ -51,6 +68,15 @@
             "then": { "required": ["reason"], "not": { "anyOf": [{ "required": ["path"] }, { "required": ["source_sha256"] }, { "required": ["content"] }, { "required": ["empty_fields"] }] } } }
         ]
       }
+    }
+  },
+  "definitions": {
+    "text": {
+      "type": "object",
+      "description": "The same text per language; English is always there.",
+      "required": ["en"],
+      "propertyNames": { "pattern": "^[a-z]{2}$" },
+      "additionalProperties": { "type": "string", "minLength": 1 }
     }
   }
 }

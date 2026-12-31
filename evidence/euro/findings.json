@@ -50,7 +50,7 @@
    "adversary": [
     {
      "by": "asmodeus",
-     "claim": "Kampanie w menu sprzedają w tygodniu Black Friday; ich miejsce to decyzja handlowa.",
+     "claim": "Kampanie w menu sprzedają w czasie Black Friday; ich miejsce to decyzja handlowa.",
      "outcome": "unresolved"
     }
    ],
@@ -222,7 +222,7 @@
    "adversary": [
     {
      "by": "samael",
-     "claim": "Liczba grup mogła wzrosnąć przez kampanię (Promocja, Raty) w tygodniu Black Friday.",
+     "claim": "Liczba grup mogła wzrosnąć przez kampanię (Promocja, Raty), która 1 grudnia jeszcze trwała.",
      "outcome": "upheld"
     }
    ],
@@ -532,7 +532,7 @@
     },
     {
      "by": "samael",
-     "claim": "Zrzut w tygodniu Black Friday: liczba znaczników może być sezonowa.",
+     "claim": "Zrzut z 1 grudnia, w trakcie kampanii Black Friday: liczba znaczników może być sezonowa.",
      "outcome": "unresolved"
     }
    ],

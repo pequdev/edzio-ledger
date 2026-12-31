@@ -7,7 +7,8 @@
 // an evidence `file` may sit one folder below the study folder (D-038); 1.7.0 the `fan-commerce` study; 1.8.0 the
 // Evidence ledger: claims and files in one table (`evidence` on LedgerProps), `item` and `tier` on the `filtered`
 // event, and `visibility`, which marks a study private; 1.9.0 `content` and `empty_fields` on an evidence entry, which
-// say what is empty in an open file, and `kind` on the `evidence-filtered` event.
+// say what is empty in an open file, and `kind` on the `evidence-filtered` event; 1.10.0 `errata` on the evidence
+// manifest, the errors found after a study was published.
 import type { PublicClaimRecord } from './generated/public-claims';
 
 export type Verdict = PublicClaimRecord['verdict'];
@@ -94,12 +95,23 @@ export interface EvidenceEntry {
   // Contract 1.9.0: columns or fields without a value in any row.
   empty_fields?: string[];
 }
+// Contract 1.10.0: an error found after a study was published, one text per language (English is always there).
+export type ErratumText = { en: string } & Partial<Record<string, string>>;
+export interface Erratum {
+  id: string;
+  study: string;
+  date: string;
+  wrong: ErratumText;
+  found: ErratumText;
+  now: ErratumText;
+}
 export interface EvidenceManifest {
   schema: 'evidence-manifest/1';
   generated_at: string;
   source_commit: string;
   licence: { open_data: string; code: string };
   note?: string;
+  errata?: Erratum[];
   entries: EvidenceEntry[];
 }
 export interface EvidenceLogProps {

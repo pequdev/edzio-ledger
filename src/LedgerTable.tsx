@@ -28,7 +28,8 @@ import { useVirtualizer } from '@tanstack/react-virtual';
 import { formatCaptured, formatCount } from 'ledger-format';
 import { type ReactNode, useId, useMemo, useRef, useState } from 'react';
 
-import { claimsStudy, defaultBaseUrl, entriesOf, fileName, fileSize } from './evidence';
+import { Errata } from './Errata';
+import { claimsStudy, defaultBaseUrl, entriesOf, errataOf, fileName, fileSize } from './evidence';
 import './ledger.css';
 import { type Strings, strings } from './strings';
 import type { EvidenceEntry, EvidenceTier, LedgerItem, LedgerProps, PublicClaim, Study, Verdict } from './types';
@@ -351,6 +352,9 @@ export function LedgerTable({
   const records = useMemo(() => grouped.flatMap(toRecords), [grouped]);
   const files = Boolean(evidence);
   const base = evidenceBaseUrl ?? defaultBaseUrl();
+  // The errata follow the study the reader is looking at, fixed by the host or chosen in the filter
+  const seen = columnFilters.find((f) => f.id === 'study')?.value as string | undefined;
+  const errata = errataOf(evidence, seen);
   const latest = grouped.reduce((day, r) => (r.file && r.captured > day ? r.captured : day), '');
 
   const table = useTable({
@@ -554,6 +558,12 @@ export function LedgerTable({
           )}{' '}
           {latest && t.ledger.made(evidence.licence.open_data, formatCaptured(latest, locale))}{' '}
           <a href={`${base}evidence/manifest.json`}>{t.ledger.manifest}</a>
+          {errata.length > 0 && (
+            <>
+              {'. '}
+              <a href={`#${id}-errata`}>{t.ledger.errata.count(formatCount(errata.length, locale))}</a>
+            </>
+          )}
         </p>
       )}
       <fieldset className="edzio-ledger__filters">
@@ -585,6 +595,7 @@ export function LedgerTable({
       ) : (
         body
       )}
+      <Errata items={errata} locale={locale} id={`${id}-errata`} showStudy={!seen} />
     </div>
   );
 }

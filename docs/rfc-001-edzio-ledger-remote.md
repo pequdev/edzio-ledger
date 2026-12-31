@@ -99,6 +99,10 @@ export function mount(el: HTMLElement, props: MountProps): Unmount;
   `word-count`: another site's text, replaced by its length and hash) and `empty_fields` (columns without a value in any
   row). A blank form reads "Not filled in" instead of "Open", with its own filter option; the `filtered` event still
   reports `tier: 'open'`. A host on 1.8 that passes a newer manifest, or the reverse, only misses the notes.
+- **Errata (contract 1.10.0).** The manifest may carry `errata`: the errors found after a study was published, each with
+  its date, what was wrong, how it came out and what the study says now, per language (English is always there). They
+  show in a small table under the ledger, and the summary line counts them and links there. A host on 1.9 that passes a
+  newer manifest, or the reverse, only misses them.
 - **Private studies (contract 1.8.0).** `visibility: 'private'` shows a notice and drops any claims or files passed with
   it. It is the second lock: a private study's claims and files never leave the host's export.
 - **Versioning.** The contract is semver, separate from the release version. Major = a breaking change to

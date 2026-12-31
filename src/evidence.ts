@@ -3,7 +3,7 @@
 import { formatCount } from 'ledger-format';
 
 import { RELEASE } from './release';
-import type { EvidenceEntry, EvidenceManifest, Study } from './types';
+import type { Erratum, EvidenceEntry, EvidenceManifest, Study } from './types';
 
 const REPO = 'https://github.com/pequdev/edzio-ledger/blob/';
 
@@ -22,6 +22,11 @@ export function claimsStudy(id: string): string {
 export function entriesOf(manifest: EvidenceManifest | undefined, study?: string): EvidenceEntry[] {
   const own = (manifest?.entries ?? []).filter((e) => !study || claimsStudy(e.study) === claimsStudy(study));
   return [...own.filter((e) => e.tier === 'open'), ...own.filter((e) => e.tier === 'held')];
+}
+
+/** The errata of one study, oldest first; every study's without `study`. */
+export function errataOf(manifest: EvidenceManifest | undefined, study?: string): Erratum[] {
+  return (manifest?.errata ?? []).filter((e) => !study || claimsStudy(e.study) === claimsStudy(study));
 }
 
 /** An open file's name inside its study folder; a held file has only its id. */

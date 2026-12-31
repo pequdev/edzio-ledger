@@ -345,3 +345,25 @@
 .edzio-ledger__scroll .edzio-ledger__table thead th {
   background: var(--edzio-ink);
 }
+
+/* Errata (contract 1.10.0): a small table of its own under the ledger, so a correction is never lost among the files. */
+.edzio-ledger__errata {
+  margin-top: 2rem;
+}
+
+.edzio-ledger__errata caption {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--edzio-ink);
+}
+
+.edzio-ledger__errata thead th {
+  position: static;
+  height: 2.75rem;
+  padding: 0 1rem;
+  vertical-align: middle;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1rem;
+  text-transform: uppercase;
+}
